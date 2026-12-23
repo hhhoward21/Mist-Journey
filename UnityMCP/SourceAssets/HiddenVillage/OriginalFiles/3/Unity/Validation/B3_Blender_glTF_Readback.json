@@ -1,0 +1,270 @@
+{
+ "editor": "Blender 4.3.2",
+ "unityEditor": false,
+ "files": {
+  "Grove_5C_LOD0": {
+   "meshCount": 1,
+   "faces": 13568,
+   "referenceFaces": 13568,
+   "verticesAfterImport": 15264,
+   "sourceVertices": 15264,
+   "maxAxisBoundsErrorM": 0.0,
+   "colorLayers": 1,
+   "uvLayers": 5,
+   "missingImages": []
+  },
+  "Grove_5C_LOD1": {
+   "meshCount": 1,
+   "faces": 6784,
+   "referenceFaces": 6784,
+   "verticesAfterImport": 10176,
+   "sourceVertices": 10176,
+   "maxAxisBoundsErrorM": 0.0,
+   "colorLayers": 1,
+   "uvLayers": 5,
+   "missingImages": []
+  },
+  "Grove_5C_LOD2": {
+   "meshCount": 1,
+   "faces": 1628,
+   "referenceFaces": 1628,
+   "verticesAfterImport": 3256,
+   "sourceVertices": 3256,
+   "maxAxisBoundsErrorM": 0.0,
+   "colorLayers": 1,
+   "uvLayers": 5,
+   "missingImages": []
+  },
+  "Frame319_LOD0": {
+   "meshCount": 1,
+   "faces": 4080,
+   "referenceFaces": 4080,
+   "verticesAfterImport": 12240,
+   "sourceVertices": 12240,
+   "maxAxisBoundsErrorM": 0.0,
+   "colorLayers": 1,
+   "uvLayers": 5,
+   "missingImages": []
+  },
+  "Frame319_LOD1": {
+   "meshCount": 1,
+   "faces": 2243,
+   "referenceFaces": 2243,
+   "verticesAfterImport": 1223,
+   "sourceVertices": 1223,
+   "maxAxisBoundsErrorM": 0.0,
+   "colorLayers": 1,
+   "uvLayers": 5,
+   "missingImages": []
+  },
+  "Frame319_LOD2": {
+   "meshCount": 1,
+   "faces": 958,
+   "referenceFaces": 958,
+   "verticesAfterImport": 542,
+   "sourceVertices": 542,
+   "maxAxisBoundsErrorM": 0.0,
+   "colorLayers": 1,
+   "uvLayers": 5,
+   "missingImages": []
+  },
+  "Willow_B_LOD0": {
+   "meshCount": 1,
+   "faces": 18321,
+   "referenceFaces": 18321,
+   "verticesAfterImport": 12167,
+   "sourceVertices": 12167,
+   "maxAxisBoundsErrorM": 0.0,
+   "colorLayers": 1,
+   "uvLayers": 5,
+   "missingImages": []
+  },
+  "Willow_B_LOD1": {
+   "meshCount": 1,
+   "faces": 7850,
+   "referenceFaces": 7850,
+   "verticesAfterImport": 6193,
+   "sourceVertices": 6193,
+   "maxAxisBoundsErrorM": 0.0,
+   "colorLayers": 1,
+   "uvLayers": 5,
+   "missingImages": []
+  },
+  "Willow_B_LOD2": {
+   "meshCount": 1,
+   "faces": 1781,
+   "referenceFaces": 1781,
+   "verticesAfterImport": 2230,
+   "sourceVertices": 2230,
+   "maxAxisBoundsErrorM": 0.0,
+   "colorLayers": 1,
+   "uvLayers": 5,
+   "missingImages": []
+  },
+  "Field1297_LOD0": {
+   "meshCount": 1,
+   "faces": 142,
+   "referenceFaces": 142,
+   "verticesAfterImport": 426,
+   "sourceVertices": 426,
+   "maxAxisBoundsErrorM": 0.0,
+   "colorLayers": 1,
+   "uvLayers": 5,
+   "missingImages": []
+  },
+  "Field1297_LOD1": {
+   "meshCount": 1,
+   "faces": 56,
+   "referenceFaces": 56,
+   "verticesAfterImport": 117,
+   "sourceVertices": 117,
+   "maxAxisBoundsErrorM": 0.0,
+   "colorLayers": 1,
+   "uvLayers": 5,
+   "missingImages": []
+  },
+  "Field1297_LOD2": {
+   "meshCount": 1,
+   "faces": 14,
+   "referenceFaces": 14,
+   "verticesAfterImport": 32,
+   "sourceVertices": 32,
+   "maxAxisBoundsErrorM": 0.0,
+   "colorLayers": 1,
+   "uvLayers": 5,
+   "missingImages": []
+  },
+  "Cherry_F_LOD0": {
+   "meshCount": 1,
+   "faces": 55118,
+   "referenceFaces": 55118,
+   "verticesAfterImport": 52907,
+   "sourceVertices": 52907,
+   "maxAxisBoundsErrorM": 0.0,
+   "colorLayers": 1,
+   "uvLayers": 5,
+   "missingImages": []
+  },
+  "Cherry_F_LOD1": {
+   "meshCount": 1,
+   "faces": 26119,
+   "referenceFaces": 26119,
+   "verticesAfterImport": 33554,
+   "sourceVertices": 33554,
+   "maxAxisBoundsErrorM": 0.0,
+   "colorLayers": 1,
+   "uvLayers": 5,
+   "missingImages": []
+  },
+  "Cherry_F_LOD2": {
+   "meshCount": 1,
+   "faces": 6178,
+   "referenceFaces": 6178,
+   "verticesAfterImport": 11207,
+   "sourceVertices": 11207,
+   "maxAxisBoundsErrorM": 0.0,
+   "colorLayers": 1,
+   "uvLayers": 5,
+   "missingImages": []
+  },
+  "Cherry_C_LOD0": {
+   "meshCount": 1,
+   "faces": 48268,
+   "referenceFaces": 48268,
+   "verticesAfterImport": 44755,
+   "sourceVertices": 44755,
+   "maxAxisBoundsErrorM": 0.0,
+   "colorLayers": 1,
+   "uvLayers": 5,
+   "missingImages": []
+  },
+  "Cherry_C_LOD1": {
+   "meshCount": 1,
+   "faces": 22655,
+   "referenceFaces": 22655,
+   "verticesAfterImport": 28032,
+   "sourceVertices": 28032,
+   "maxAxisBoundsErrorM": 0.0,
+   "colorLayers": 1,
+   "uvLayers": 5,
+   "missingImages": []
+  },
+  "Cherry_C_LOD2": {
+   "meshCount": 1,
+   "faces": 5352,
+   "referenceFaces": 5352,
+   "verticesAfterImport": 9446,
+   "sourceVertices": 9446,
+   "maxAxisBoundsErrorM": 0.0,
+   "colorLayers": 1,
+   "uvLayers": 5,
+   "missingImages": []
+  },
+  "GS31_LOD0": {
+   "meshCount": 1,
+   "faces": 10992,
+   "referenceFaces": 10992,
+   "verticesAfterImport": 6001,
+   "sourceVertices": 6001,
+   "maxAxisBoundsErrorM": 0.0,
+   "colorLayers": 1,
+   "uvLayers": 5,
+   "missingImages": []
+  },
+  "GS31_LOD1": {
+   "meshCount": 1,
+   "faces": 4560,
+   "referenceFaces": 4560,
+   "verticesAfterImport": 2723,
+   "sourceVertices": 2723,
+   "maxAxisBoundsErrorM": 0.0,
+   "colorLayers": 1,
+   "uvLayers": 5,
+   "missingImages": []
+  },
+  "GS31_LOD2": {
+   "meshCount": 1,
+   "faces": 1286,
+   "referenceFaces": 1286,
+   "verticesAfterImport": 889,
+   "sourceVertices": 889,
+   "maxAxisBoundsErrorM": 0.0,
+   "colorLayers": 1,
+   "uvLayers": 5,
+   "missingImages": []
+  },
+  "Field1617_LOD0": {
+   "meshCount": 1,
+   "faces": 84,
+   "referenceFaces": 84,
+   "verticesAfterImport": 144,
+   "sourceVertices": 144,
+   "maxAxisBoundsErrorM": 0.0,
+   "colorLayers": 1,
+   "uvLayers": 5,
+   "missingImages": []
+  },
+  "Field1617_LOD1": {
+   "meshCount": 1,
+   "faces": 34,
+   "referenceFaces": 34,
+   "verticesAfterImport": 23,
+   "sourceVertices": 23,
+   "maxAxisBoundsErrorM": 0.0,
+   "colorLayers": 1,
+   "uvLayers": 5,
+   "missingImages": []
+  },
+  "Field1617_LOD2": {
+   "meshCount": 1,
+   "faces": 6,
+   "referenceFaces": 6,
+   "verticesAfterImport": 10,
+   "sourceVertices": 10,
+   "maxAxisBoundsErrorM": 0.0,
+   "colorLayers": 1,
+   "uvLayers": 5,
+   "missingImages": []
+  }
+ }
+}

@@ -1,0 +1,56 @@
+{
+  "phase": "B4.4E-3C",
+  "source": "1ab21d3dd080c0658ee16f930724d45279d23cd8100cb549157c7c647da4e4ad",
+  "frozenInputs": {
+    "Hidden_Village_v78-B4.4A_Shared_Libs.zip": {
+      "size": 473138037,
+      "sha256": "93b6d1fba8e3fa9389e9c29407666bc70ed5252f0bbcc61ca9387b61bad17359"
+    },
+    "Hidden_Village_v78-B4.4B_Nature_Lib_C.zip": {
+      "size": 223935909,
+      "sha256": "524f4c78ce1862066fac9c08692db8bc92e8a2a0f3fc44de6496d9a01158084f"
+    },
+    "Hidden_Village_v78-B3_Unity_Nature_Assets.zip": {
+      "size": 83147682,
+      "sha256": "cddc310b07f800f2532f513853369739b399f758b0d0c507ca9f6f746989d7c5"
+    },
+    "Hidden_Village_v78-B4.4E2_Unity_E1_World.zip": {
+      "size": 281060689,
+      "sha256": "c06fad3b74c00645fecf1d43a76e742794dd23718ad280023b6c24895fe734dc"
+    },
+    "Hidden_Village_v78-B4.4E2_Unity_E2_Prototypes_and_Instances.zip": {
+      "size": 246850329,
+      "sha256": "7775dbee27e6802c647cb44923d642ae0429e7b6bc6a526f7dc9a3e47bf398b7"
+    }
+  },
+  "fivePackageReadback": {
+    "measured": {
+      "vertices": 22152963,
+      "triangles": 15038351,
+      "meshes": 4179,
+      "instances": 257271,
+      "maxMeshVertices": 64547,
+      "prototypeIDs": 898,
+      "gridCells": 195,
+      "resolvedTextureFiles": 144,
+      "localFrameParts": 11,
+      "splitSources": 4
+    },
+    "maxPath": "E1/World_Chunks_128m/4_-6/O1653_Near_000.glb",
+    "missing_textures": 0,
+    "missing_prototypes": 0,
+    "unresolved_instance_references": 0,
+    "missing_materials": 0,
+    "dependency_missing": 0,
+    "unity_editor": "Not run. Unity 實機效能留待 E-4 驗證"
+  },
+  "offline": "PASS",
+  "csharp": "Production data classes run in .NET 8. C# 9, Roslyn 4.11. Runtime compile smoke with UnityEngine 2021.3.33 reference assemblies. Separate Editor compile smoke with surrogate UnityEditor and URP declarations.",
+  "shader": "DXC DXIL SM6.0. Unity Graphics 6000.0/staging headers. D3D macros. No Unity Editor or shader import.",
+  "dxcWarnings": "8 repetitions of URP Clustering.hlsl line 125 Wambig-lit-shift",
+  "unity6": "NOT_RUN",
+  "playmode": "NOT_RUN",
+  "gpu": "NOT_RUN",
+  "WindowsCmd": "NOT_RUN",
+  "originalMediaIncluded": 0
+}

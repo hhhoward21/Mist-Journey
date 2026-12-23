@@ -1,0 +1,3446 @@
+{
+  "files": {
+    "Near": 317,
+    "LOD_Far": 309
+  },
+  "sourceTiles": 314,
+  "nearOnly": [
+    [
+      "-4_4",
+      "O0987"
+    ],
+    [
+      "1_5",
+      "O0805"
+    ],
+    [
+      "4_-1",
+      "O0987"
+    ],
+    [
+      "5_-1",
+      "O0987"
+    ],
+    [
+      "7_4",
+      "O0987"
+    ]
+  ],
+  "nearBorderPositions": 37009,
+  "pairedEqualPositions": 35,
+  "pairedEqualSampledLines": 25,
+  "guardKeys": [
+    "-1_-1/O0987",
+    "-1_-3/O0987",
+    "-1_-4/O0987",
+    "-1_-5/O0987",
+    "-1_-6/O0987",
+    "-1_-7/O0987",
+    "-1_-8/O0987",
+    "-1_-8/O1106",
+    "-1_0/O0987",
+    "-1_1/O0987",
+    "-1_2/O0987",
+    "-1_3/O0987",
+    "-1_3/O1686",
+    "-1_4/O0987",
+    "-1_4/O1686",
+    "-1_5/O0987",
+    "-1_5/O1106",
+    "-2_-1/O0987",
+    "-2_-3/O0987",
+    "-2_-4/O0987",
+    "-2_-5/O0987",
+    "-2_-6/O0987",
+    "-2_-7/O0987",
+    "-2_-8/O0987",
+    "-2_-8/O1106",
+    "-2_0/O0987",
+    "-2_1/O0987",
+    "-2_2/O0987",
+    "-2_3/O0987",
+    "-2_3/O1686",
+    "-2_4/O0987",
+    "-2_4/O1686",
+    "-2_5/O0987",
+    "-2_5/O1106",
+    "-2_5/O1686",
+    "-3_-1/O0987",
+    "-3_-2/O0987",
+    "-3_-3/O0987",
+    "-3_-4/O0987",
+    "-3_-5/O0987",
+    "-3_-6/O0987",
+    "-3_-7/O0987",
+    "-3_-7/O1106",
+    "-3_-8/O0987",
+    "-3_-8/O1106",
+    "-3_0/O0987",
+    "-3_1/O0987",
+    "-3_2/O0987",
+    "-3_3/O0987",
+    "-3_3/O1686",
+    "-3_4/O1686",
+    "-3_5/O0987",
+    "-3_5/O1106",
+    "-3_5/O1686",
+    "-4_-1/O0987",
+    "-4_-3/O0987",
+    "-4_-4/O0987",
+    "-4_-5/O0987",
+    "-4_-6/O0987",
+    "-4_-6/O1106",
+    "-4_-7/O0987",
+    "-4_-7/O1106",
+    "-4_0/O0987",
+    "-4_1/O0987",
+    "-4_2/O0987",
+    "-4_3/O0987",
+    "-4_3/O1686",
+    "-4_4/O1686",
+    "-4_5/O0987",
+    "-4_5/O1106",
+    "-4_5/O1686",
+    "-5_-1/O0987",
+    "-5_-3/O0987",
+    "-5_-4/O0987",
+    "-5_-5/O0987",
+    "-5_-5/O1106",
+    "-5_-6/O0987",
+    "-5_-6/O1106",
+    "-5_0/O0987",
+    "-5_1/O0987",
+    "-5_2/O0987",
+    "-5_3/O0987",
+    "-5_4/O0987",
+    "-5_4/O1686",
+    "-5_5/O0987",
+    "-5_5/O1106",
+    "-5_5/O1686",
+    "-6_-1/O0987",
+    "-6_-1/O1106",
+    "-6_-3/O0987",
+    "-6_-3/O1106",
+    "-6_-4/O0987",
+    "-6_-4/O1106",
+    "-6_-5/O0987",
+    "-6_-5/O1106",
+    "-6_0/O0987",
+    "-6_3/O0987",
+    "-6_4/O0987",
+    "-6_4/O1686",
+    "-6_5/O0987",
+    "-6_5/O1106",
+    "-6_5/O1686",
+    "-7_-1/O0987",
+    "-7_-1/O1053",
+    "-7_-1/O1106",
+    "-7_-1/O1367",
+    "-7_-1/O1964",
+    "-7_-1/O1966",
+    "-7_-2/O0987",
+    "-7_-2/O1106",
+    "-7_-3/O0987",
+    "-7_-3/O1106",
+    "-7_0/O0987",
+    "-7_0/O1053",
+    "-7_0/O1106",
+    "-7_0/O1367",
+    "-7_0/O1964",
+    "-7_0/O1966",
+    "-7_1/O0987",
+    "-7_1/O1106",
+    "-7_2/O0987",
+    "-7_2/O1106",
+    "-7_3/O0987",
+    "-7_3/O1106",
+    "-7_4/O0987",
+    "-7_4/O1106",
+    "-7_4/O1686",
+    "-7_5/O0987",
+    "-7_5/O1106",
+    "-8_-1/O0987",
+    "-8_-1/O1106",
+    "-8_0/O0987",
+    "-8_0/O1106",
+    "0_-1/O0987",
+    "0_-2/O0987",
+    "0_-3/O0987",
+    "0_-4/O0987",
+    "0_-5/O0987",
+    "0_-6/O0987",
+    "0_-7/O0987",
+    "0_-8/O0987",
+    "0_-8/O1106",
+    "0_0/O0987",
+    "0_1/O0987",
+    "0_2/O0987",
+    "0_3/O0987",
+    "0_3/O1686",
+    "0_4/O0987",
+    "0_4/O1686",
+    "0_5/O0987",
+    "0_5/O1106",
+    "1_-1/O0987",
+    "1_-2/O0987",
+    "1_-3/O0987",
+    "1_-4/O0987",
+    "1_-5/O0987",
+    "1_-6/O0987",
+    "1_-7/O0987",
+    "1_-8/O0987",
+    "1_-8/O1106",
+    "1_0/O0987",
+    "1_1/O0987",
+    "1_2/O0987",
+    "1_3/O0987",
+    "1_4/O0987",
+    "1_4/O1686",
+    "1_5/O0987",
+    "1_5/O1106",
+    "1_5/O1686",
+    "1_6/O0987",
+    "1_6/O1106",
+    "2_-1/O0987",
+    "2_-2/O0987",
+    "2_-4/O0987",
+    "2_-5/O0987",
+    "2_-6/O0987",
+    "2_-7/O0987",
+    "2_-8/O0987",
+    "2_-8/O1106",
+    "2_0/O0987",
+    "2_1/O0987",
+    "2_2/O0987",
+    "2_3/O0987",
+    "2_3/O1686",
+    "2_4/O0987",
+    "2_4/O1686",
+    "2_5/O0805",
+    "2_5/O0987",
+    "2_5/O1106",
+    "2_6/O0987",
+    "2_6/O1106",
+    "3_-1/O0987",
+    "3_-2/O0987",
+    "3_-3/O0987",
+    "3_-4/O0987",
+    "3_-5/O0987",
+    "3_-6/O0987",
+    "3_-7/O0987",
+    "3_-8/O0987",
+    "3_-8/O1106",
+    "3_0/O0987",
+    "3_1/O0987",
+    "3_2/O0987",
+    "3_3/O0987",
+    "3_3/O1686",
+    "3_4/O0987",
+    "3_4/O1686",
+    "3_5/O0807",
+    "3_5/O0987",
+    "3_5/O1686",
+    "3_6/O0987",
+    "3_6/O1106",
+    "4_-2/O0987",
+    "4_-3/O0987",
+    "4_-4/O0987",
+    "4_-5/O0987",
+    "4_-6/O0987",
+    "4_-7/O0987",
+    "4_-7/O1106",
+    "4_-8/O0987",
+    "4_-8/O1106",
+    "4_0/O0987",
+    "4_1/O0987",
+    "4_2/O0987",
+    "4_3/O0987",
+    "4_4/O0987",
+    "4_4/O1686",
+    "4_5/O0807",
+    "4_5/O0987",
+    "4_5/O1106",
+    "4_5/O1686",
+    "4_6/O0987",
+    "4_6/O1106",
+    "5_-2/O0987",
+    "5_-3/O0987",
+    "5_-3/O1106",
+    "5_-4/O0987",
+    "5_-4/O1106",
+    "5_-5/O0987",
+    "5_-5/O1106",
+    "5_-6/O0987",
+    "5_-6/O1106",
+    "5_-7/O0987",
+    "5_-7/O1106",
+    "5_0/O0987",
+    "5_1/O0987",
+    "5_3/O0987",
+    "5_4/O0987",
+    "5_4/O1686",
+    "5_5/O0987",
+    "5_5/O1106",
+    "5_5/O1686",
+    "6_-1/O0987",
+    "6_-1/O1106",
+    "6_-2/O0987",
+    "6_-2/O1106",
+    "6_-3/O0987",
+    "6_-3/O1106",
+    "6_0/O0987",
+    "6_1/O0987",
+    "6_3/O0987",
+    "6_4/O0987",
+    "6_4/O1106",
+    "6_4/O1127",
+    "6_4/O1686",
+    "6_5/O0987",
+    "6_5/O1106",
+    "6_5/O1686",
+    "7_-1/O0987",
+    "7_-1/O1106",
+    "7_0/O0987",
+    "7_0/O1106",
+    "7_3/O0987",
+    "7_3/O1106",
+    "7_4/O1127",
+    "7_4/O1686",
+    "8_0/O0987",
+    "8_0/O1106",
+    "8_1/O0987",
+    "8_1/O1106",
+    "8_2/O0987",
+    "8_2/O1106",
+    "8_3/O0987",
+    "8_3/O1106"
+  ],
+  "largestFiniteSampleM": 293.79158760340835,
+  "differences": [
+    {
+      "tile": [
+        "-1_-1",
+        "O0987"
+      ],
+      "onlyNear": 0,
+      "onlyFar": 0,
+      "nearToFarM": 2.200454202532501,
+      "farToNearM": 0.0,
+      "guard": true
+    },
+    {
+      "tile": [
+        "-1_-3",
+        "O0987"
+      ],
+      "onlyNear": 1,
+      "onlyFar": 0,
+      "nearToFarM": 3.453302686675511,
+      "farToNearM": 0.0,
+      "guard": true
+    },
+    {
+      "tile": [
+        "-1_-4",
+        "O0987"
+      ],
+      "onlyNear": 7,
+      "onlyFar": 0,
+      "nearToFarM": 18.426589887251627,
+      "farToNearM": 0.0,
+      "guard": true
+    },
+    {
+      "tile": [
+        "-1_-5",
+        "O0987"
+      ],
+      "onlyNear": 31,
+      "onlyFar": 0,
+      "nearToFarM": 46.983195758818816,
+      "farToNearM": 0.0,
+      "guard": true
+    },
+    {
+      "tile": [
+        "-1_-6",
+        "O0987"
+      ],
+      "onlyNear": 24,
+      "onlyFar": 0,
+      "nearToFarM": 44.281638979911804,
+      "farToNearM": 0.0,
+      "guard": true
+    },
+    {
+      "tile": [
+        "-1_-7",
+        "O0987"
+      ],
+      "onlyNear": 0,
+      "onlyFar": 0,
+      "nearToFarM": 2.200453601245054,
+      "farToNearM": 0.0,
+      "guard": true
+    },
+    {
+      "tile": [
+        "-1_-8",
+        "O0987"
+      ],
+      "onlyNear": 6,
+      "onlyFar": 0,
+      "nearToFarM": 6.8536916936682655,
+      "farToNearM": 0.0,
+      "guard": true
+    },
+    {
+      "tile": [
+        "-1_-8",
+        "O1106"
+      ],
+      "onlyNear": 6,
+      "onlyFar": 5,
+      "nearToFarM": 3.7410122376351365,
+      "farToNearM": 6.357023239135742,
+      "guard": true
+    },
+    {
+      "tile": [
+        "-1_0",
+        "O0987"
+      ],
+      "onlyNear": 14,
+      "onlyFar": 0,
+      "nearToFarM": 22.679541810748315,
+      "farToNearM": 0.0,
+      "guard": true
+    },
+    {
+      "tile": [
+        "-1_1",
+        "O0987"
+      ],
+      "onlyNear": 351,
+      "onlyFar": 0,
+      "nearToFarM": 57.99549831443273,
+      "farToNearM": 0.0,
+      "guard": true
+    },
+    {
+      "tile": [
+        "-1_2",
+        "O0987"
+      ],
+      "onlyNear": 210,
+      "onlyFar": 0,
+      "nearToFarM": 43.76394024776534,
+      "farToNearM": 0.0,
+      "guard": true
+    },
+    {
+      "tile": [
+        "-1_3",
+        "O0987"
+      ],
+      "onlyNear": 9,
+      "onlyFar": 0,
+      "nearToFarM": 9.070065474707164,
+      "farToNearM": 0.0,
+      "guard": true
+    },
+    {
+      "tile": [
+        "-1_3",
+        "O1686"
+      ],
+      "onlyNear": 226,
+      "onlyFar": 0,
+      "nearToFarM": 48.8246942871617,
+      "farToNearM": 0.0,
+      "guard": true
+    },
+    {
+      "tile": [
+        "-1_4",
+        "O0987"
+      ],
+      "onlyNear": 13,
+      "onlyFar": 0,
+      "nearToFarM": 10.37789272119814,
+      "farToNearM": 0.0,
+      "guard": true
+    },
+    {
+      "tile": [
+        "-1_4",
+        "O1686"
+      ],
+      "onlyNear": 282,
+      "onlyFar": 0,
+      "nearToFarM": 129.87268140613773,
+      "farToNearM": 0.0,
+      "guard": true
+    },
+    {
+      "tile": [
+        "-1_5",
+        "O0987"
+      ],
+      "onlyNear": 4,
+      "onlyFar": 0,
+      "nearToFarM": 2.9647849372165633,
+      "farToNearM": 0.0,
+      "guard": true
+    },
+    {
+      "tile": [
+        "-1_5",
+        "O1106"
+      ],
+      "onlyNear": 6,
+      "onlyFar": 6,
+      "nearToFarM": 6.201589541590815,
+      "farToNearM": 19.221250313066108,
+      "guard": true
+    },
+    {
+      "tile": [
+        "-2_-1",
+        "O0987"
+      ],
+      "onlyNear": 0,
+      "onlyFar": 0,
+      "nearToFarM": 2.200454202532501,
+      "farToNearM": 0.0,
+      "guard": true
+    },
+    {
+      "tile": [
+        "-2_-3",
+        "O0987"
+      ],
+      "onlyNear": 4,
+      "onlyFar": 0,
+      "nearToFarM": 6.182078818519846,
+      "farToNearM": 0.0,
+      "guard": true
+    },
+    {
+      "tile": [
+        "-2_-4",
+        "O0987"
+      ],
+      "onlyNear": 2,
+      "onlyFar": 0,
+      "nearToFarM": 3.9457855245187217,
+      "farToNearM": 0.0,
+      "guard": true
+    },
+    {
+      "tile": [
+        "-2_-5",
+        "O0987"
+      ],
+      "onlyNear": 13,
+      "onlyFar": 0,
+      "nearToFarM": 31.96115216783433,
+      "farToNearM": 0.0,
+      "guard": true
+    },
+    {
+      "tile": [
+        "-2_-6",
+        "O0987"
+      ],
+      "onlyNear": 51,
+      "onlyFar": 0,
+      "nearToFarM": 44.281638979911804,
+      "farToNearM": 0.0,
+      "guard": true
+    },
+    {
+      "tile": [
+        "-2_-7",
+        "O0987"
+      ],
+      "onlyNear": 1,
+      "onlyFar": 0,
+      "nearToFarM": 3.507831573486328,
+      "farToNearM": 0.0,
+      "guard": true
+    },
+    {
+      "tile": [
+        "-2_-8",
+        "O0987"
+      ],
+      "onlyNear": 5,
+      "onlyFar": 0,
+      "nearToFarM": 7.57522555364127,
+      "farToNearM": 0.0,
+      "guard": true
+    },
+    {
+      "tile": [
+        "-2_-8",
+        "O1106"
+      ],
+      "onlyNear": 6,
+      "onlyFar": 6,
+      "nearToFarM": 4.4214902762931745,
+      "farToNearM": 11.030409041524434,
+      "guard": true
+    },
+    {
+      "tile": [
+        "-2_0",
+        "O0987"
+      ],
+      "onlyNear": 27,
+      "onlyFar": 0,
+      "nearToFarM": 44.21534157737644,
+      "farToNearM": 0.0,
+      "guard": true
+    },
+    {
+      "tile": [
+        "-2_1",
+        "O0987"
+      ],
+      "onlyNear": 49,
+      "onlyFar": 0,
+      "nearToFarM": 39.94796701451915,
+      "farToNearM": 0.0,
+      "guard": true
+    },
+    {
+      "tile": [
+        "-2_2",
+        "O0987"
+      ],
+      "onlyNear": 32,
+      "onlyFar": 0,
+      "nearToFarM": 51.278710882584214,
+      "farToNearM": 0.0,
+      "guard": true
+    },
+    {
+      "tile": [
+        "-2_3",
+        "O0987"
+      ],
+      "onlyNear": 32,
+      "onlyFar": 0,
+      "nearToFarM": 42.638179840123115,
+      "farToNearM": 0.0,
+      "guard": true
+    },
+    {
+      "tile": [
+        "-2_3",
+        "O1686"
+      ],
+      "onlyNear": 175,
+      "onlyFar": 0,
+      "nearToFarM": 47.09979653962543,
+      "farToNearM": 0.0,
+      "guard": true
+    },
+    {
+      "tile": [
+        "-2_4",
+        "O0987"
+      ],
+      "onlyNear": 25,
+      "onlyFar": 0,
+      "nearToFarM": 69.00055395246059,
+      "farToNearM": 0.0,
+      "guard": true
+    },
+    {
+      "tile": [
+        "-2_4",
+        "O1686"
+      ],
+      "onlyNear": 359,
+      "onlyFar": 0,
+      "nearToFarM": 80.70882618041026,
+      "farToNearM": 0.0,
+      "guard": true
+    },
+    {
+      "tile": [
+        "-2_5",
+        "O0987"
+      ],
+      "onlyNear": 31,
+      "onlyFar": 0,
+      "nearToFarM": 35.74069176667452,
+      "farToNearM": 0.0,
+      "guard": true
+    },
+    {
+      "tile": [
+        "-2_5",
+        "O1106"
+      ],
+      "onlyNear": 6,
+      "onlyFar": 6,
+      "nearToFarM": 6.201589541590815,
+      "farToNearM": 8.329995155334473,
+      "guard": true
+    },
+    {
+      "tile": [
+        "-2_5",
+        "O1686"
+      ],
+      "onlyNear": 140,
+      "onlyFar": 0,
+      "nearToFarM": 16.711243472771773,
+      "farToNearM": 0.0,
+      "guard": true
+    },
+    {
+      "tile": [
+        "-3_-1",
+        "O0987"
+      ],
+      "onlyNear": 0,
+      "onlyFar": 0,
+      "nearToFarM": 1.753918962411157,
+      "farToNearM": 0.0,
+      "guard": true
+    },
+    {
+      "tile": [
+        "-3_-2",
+        "O0987"
+      ],
+      "onlyNear": 1,
+      "onlyFar": 0,
+      "nearToFarM": 3.876438908566858,
+      "farToNearM": 0.0,
+      "guard": true
+    },
+    {
+      "tile": [
+        "-3_-3",
+        "O0987"
+      ],
+      "onlyNear": 5,
+      "onlyFar": 0,
+      "nearToFarM": 6.182078818519846,
+      "farToNearM": 0.0,
+      "guard": true
+    },
+    {
+      "tile": [
+        "-3_-4",
+        "O0987"
+      ],
+      "onlyNear": 1,
+      "onlyFar": 0,
+      "nearToFarM": 5.063412218492818,
+      "farToNearM": 0.0,
+      "guard": true
+    },
+    {
+      "tile": [
+        "-3_-5",
+        "O0987"
+      ],
+      "onlyNear": 5,
+      "onlyFar": 0,
+      "nearToFarM": 8.642656093742692,
+      "farToNearM": 0.0,
+      "guard": true
+    },
+    {
+      "tile": [
+        "-3_-6",
+        "O0987"
+      ],
+      "onlyNear": 31,
+      "onlyFar": 0,
+      "nearToFarM": 44.281638979911804,
+      "farToNearM": 0.0,
+      "guard": true
+    },
+    {
+      "tile": [
+        "-3_-7",
+        "O0987"
+      ],
+      "onlyNear": 6,
+      "onlyFar": 0,
+      "nearToFarM": 3.778442339097905,
+      "farToNearM": 0.0,
+      "guard": true
+    },
+    {
+      "tile": [
+        "-3_-7",
+        "O1106"
+      ],
+      "onlyNear": 6,
+      "onlyFar": 6,
+      "nearToFarM": 2.8353658847464476,
+      "farToNearM": 3.2445449829101562,
+      "guard": true
+    },
+    {
+      "tile": [
+        "-3_-8",
+        "O0987"
+      ],
+      "onlyNear": 4,
+      "onlyFar": 0,
+      "nearToFarM": 7.57522555364127,
+      "farToNearM": 0.0,
+      "guard": true
+    },
+    {
+      "tile": [
+        "-3_-8",
+        "O1106"
+      ],
+      "onlyNear": 6,
+      "onlyFar": 6,
+      "nearToFarM": 4.4214902762931745,
+      "farToNearM": 11.030409041524434,
+      "guard": true
+    },
+    {
+      "tile": [
+        "-3_0",
+        "O0987"
+      ],
+      "onlyNear": 2,
+      "onlyFar": 0,
+      "nearToFarM": 7.102417937500852,
+      "farToNearM": 0.0,
+      "guard": true
+    },
+    {
+      "tile": [
+        "-3_1",
+        "O0987"
+      ],
+      "onlyNear": 9,
+      "onlyFar": 0,
+      "nearToFarM": 12.364186234615042,
+      "farToNearM": 0.0,
+      "guard": true
+    },
+    {
+      "tile": [
+        "-3_2",
+        "O0987"
+      ],
+      "onlyNear": 32,
+      "onlyFar": 0,
+      "nearToFarM": 50.35195430644388,
+      "farToNearM": 0.0,
+      "guard": true
+    },
+    {
+      "tile": [
+        "-3_3",
+        "O0987"
+      ],
+      "onlyNear": 29,
+      "onlyFar": 0,
+      "nearToFarM": 39.75144165805331,
+      "farToNearM": 0.0,
+      "guard": true
+    },
+    {
+      "tile": [
+        "-3_3",
+        "O1686"
+      ],
+      "onlyNear": 127,
+      "onlyFar": 0,
+      "nearToFarM": 8.971726313133507,
+      "farToNearM": 0.0,
+      "guard": true
+    },
+    {
+      "tile": [
+        "-3_4",
+        "O1686"
+      ],
+      "onlyNear": 307,
+      "onlyFar": 0,
+      "nearToFarM": 27.73619032955648,
+      "farToNearM": 0.0,
+      "guard": true
+    },
+    {
+      "tile": [
+        "-3_5",
+        "O0987"
+      ],
+      "onlyNear": 14,
+      "onlyFar": 0,
+      "nearToFarM": 14.021200703597588,
+      "farToNearM": 0.0,
+      "guard": true
+    },
+    {
+      "tile": [
+        "-3_5",
+        "O1106"
+      ],
+      "onlyNear": 6,
+      "onlyFar": 6,
+      "nearToFarM": 5.76055323056447,
+      "farToNearM": 17.465293884277344,
+      "guard": true
+    },
+    {
+      "tile": [
+        "-3_5",
+        "O1686"
+      ],
+      "onlyNear": 147,
+      "onlyFar": 0,
+      "nearToFarM": 14.996757207048566,
+      "farToNearM": 0.0,
+      "guard": true
+    },
+    {
+      "tile": [
+        "-4_-1",
+        "O0987"
+      ],
+      "onlyNear": 4,
+      "onlyFar": 0,
+      "nearToFarM": 9.21327019891643,
+      "farToNearM": 0.0,
+      "guard": true
+    },
+    {
+      "tile": [
+        "-4_-3",
+        "O0987"
+      ],
+      "onlyNear": 1,
+      "onlyFar": 0,
+      "nearToFarM": 3.1480498000439012,
+      "farToNearM": 0.0,
+      "guard": true
+    },
+    {
+      "tile": [
+        "-4_-4",
+        "O0987"
+      ],
+      "onlyNear": 0,
+      "onlyFar": 0,
+      "nearToFarM": 3.1480462814202896,
+      "farToNearM": 0.0,
+      "guard": true
+    },
+    {
+      "tile": [
+        "-4_-5",
+        "O0987"
+      ],
+      "onlyNear": 11,
+      "onlyFar": 0,
+      "nearToFarM": 22.263266802881287,
+      "farToNearM": 0.0,
+      "guard": true
+    },
+    {
+      "tile": [
+        "-4_-6",
+        "O0987"
+      ],
+      "onlyNear": 25,
+      "onlyFar": 0,
+      "nearToFarM": 21.75967920369161,
+      "farToNearM": 0.0,
+      "guard": true
+    },
+    {
+      "tile": [
+        "-4_-6",
+        "O1106"
+      ],
+      "onlyNear": 6,
+      "onlyFar": 6,
+      "nearToFarM": 4.2202301025390625,
+      "farToNearM": 7.589866638183594,
+      "guard": true
+    },
+    {
+      "tile": [
+        "-4_-7",
+        "O0987"
+      ],
+      "onlyNear": 5,
+      "onlyFar": 0,
+      "nearToFarM": 6.422956076496834,
+      "farToNearM": 0.0,
+      "guard": true
+    },
+    {
+      "tile": [
+        "-4_-7",
+        "O1106"
+      ],
+      "onlyNear": 6,
+      "onlyFar": 6,
+      "nearToFarM": 4.2202301025390625,
+      "farToNearM": 5.602073669433594,
+      "guard": true
+    },
+    {
+      "tile": [
+        "-4_0",
+        "O0987"
+      ],
+      "onlyNear": 4,
+      "onlyFar": 0,
+      "nearToFarM": 9.21327019891643,
+      "farToNearM": 0.0,
+      "guard": true
+    },
+    {
+      "tile": [
+        "-4_1",
+        "O0987"
+      ],
+      "onlyNear": 4,
+      "onlyFar": 0,
+      "nearToFarM": 7.894035719280801,
+      "farToNearM": 0.0,
+      "guard": true
+    },
+    {
+      "tile": [
+        "-4_2",
+        "O0987"
+      ],
+      "onlyNear": 23,
+      "onlyFar": 0,
+      "nearToFarM": 34.61899690368198,
+      "farToNearM": 0.0,
+      "guard": true
+    },
+    {
+      "tile": [
+        "-4_3",
+        "O0987"
+      ],
+      "onlyNear": 47,
+      "onlyFar": 0,
+      "nearToFarM": 30.40917674797867,
+      "farToNearM": 0.0,
+      "guard": true
+    },
+    {
+      "tile": [
+        "-4_3",
+        "O1686"
+      ],
+      "onlyNear": 155,
+      "onlyFar": 0,
+      "nearToFarM": 49.68846622018628,
+      "farToNearM": 0.0,
+      "guard": true
+    },
+    {
+      "tile": [
+        "-4_4",
+        "O1686"
+      ],
+      "onlyNear": 389,
+      "onlyFar": 0,
+      "nearToFarM": 71.4313956411088,
+      "farToNearM": 0.0,
+      "guard": true
+    },
+    {
+      "tile": [
+        "-4_5",
+        "O0987"
+      ],
+      "onlyNear": 8,
+      "onlyFar": 0,
+      "nearToFarM": 5.608473425676368,
+      "farToNearM": 0.0,
+      "guard": true
+    },
+    {
+      "tile": [
+        "-4_5",
+        "O1106"
+      ],
+      "onlyNear": 6,
+      "onlyFar": 6,
+      "nearToFarM": 7.9015474572721365,
+      "farToNearM": 23.956527709960938,
+      "guard": true
+    },
+    {
+      "tile": [
+        "-4_5",
+        "O1686"
+      ],
+      "onlyNear": 193,
+      "onlyFar": 0,
+      "nearToFarM": 128.03924739687008,
+      "farToNearM": 0.0,
+      "guard": true
+    },
+    {
+      "tile": [
+        "-5_-1",
+        "O0987"
+      ],
+      "onlyNear": 1,
+      "onlyFar": 0,
+      "nearToFarM": 3.1020604846679274,
+      "farToNearM": 0.0,
+      "guard": true
+    },
+    {
+      "tile": [
+        "-5_-3",
+        "O0987"
+      ],
+      "onlyNear": 0,
+      "onlyFar": 0,
+      "nearToFarM": 0.8063269127383356,
+      "farToNearM": 0.0,
+      "guard": true
+    },
+    {
+      "tile": [
+        "-5_-4",
+        "O0987"
+      ],
+      "onlyNear": 2,
+      "onlyFar": 0,
+      "nearToFarM": 6.841430220573383,
+      "farToNearM": 0.0,
+      "guard": true
+    },
+    {
+      "tile": [
+        "-5_-5",
+        "O0987"
+      ],
+      "onlyNear": 7,
+      "onlyFar": 0,
+      "nearToFarM": 7.678667393435412,
+      "farToNearM": 0.0,
+      "guard": true
+    },
+    {
+      "tile": [
+        "-5_-5",
+        "O1106"
+      ],
+      "onlyNear": 6,
+      "onlyFar": 7,
+      "nearToFarM": 3.1244831672042164,
+      "farToNearM": 7.662891387939453,
+      "guard": true
+    },
+    {
+      "tile": [
+        "-5_-6",
+        "O0987"
+      ],
+      "onlyNear": 8,
+      "onlyFar": 0,
+      "nearToFarM": 9.31075434175596,
+      "farToNearM": 0.0,
+      "guard": true
+    },
+    {
+      "tile": [
+        "-5_-6",
+        "O1106"
+      ],
+      "onlyNear": 6,
+      "onlyFar": 6,
+      "nearToFarM": 4.196818469132183,
+      "farToNearM": 7.662891387939453,
+      "guard": true
+    },
+    {
+      "tile": [
+        "-5_0",
+        "O0987"
+      ],
+      "onlyNear": 2,
+      "onlyFar": 0,
+      "nearToFarM": 3.6218464721255748,
+      "farToNearM": 0.0,
+      "guard": true
+    },
+    {
+      "tile": [
+        "-5_1",
+        "O0987"
+      ],
+      "onlyNear": 1,
+      "onlyFar": 0,
+      "nearToFarM": 3.5910991757944175,
+      "farToNearM": 0.0,
+      "guard": true
+    },
+    {
+      "tile": [
+        "-5_2",
+        "O0987"
+      ],
+      "onlyNear": 14,
+      "onlyFar": 0,
+      "nearToFarM": 34.61899690368198,
+      "farToNearM": 0.0,
+      "guard": true
+    },
+    {
+      "tile": [
+        "-5_3",
+        "O0987"
+      ],
+      "onlyNear": 9,
+      "onlyFar": 0,
+      "nearToFarM": 12.478165877046449,
+      "farToNearM": 0.0,
+      "guard": true
+    },
+    {
+      "tile": [
+        "-5_4",
+        "O0987"
+      ],
+      "onlyNear": 12,
+      "onlyFar": 0,
+      "nearToFarM": 12.375362417785,
+      "farToNearM": 0.0,
+      "guard": true
+    },
+    {
+      "tile": [
+        "-5_4",
+        "O1686"
+      ],
+      "onlyNear": 235,
+      "onlyFar": 0,
+      "nearToFarM": 122.1899786469212,
+      "farToNearM": 0.0,
+      "guard": true
+    },
+    {
+      "tile": [
+        "-5_5",
+        "O0987"
+      ],
+      "onlyNear": 8,
+      "onlyFar": 0,
+      "nearToFarM": 6.09054198083926,
+      "farToNearM": 0.0,
+      "guard": true
+    },
+    {
+      "tile": [
+        "-5_5",
+        "O1106"
+      ],
+      "onlyNear": 6,
+      "onlyFar": 6,
+      "nearToFarM": 7.9015474572721365,
+      "farToNearM": 23.956527709960938,
+      "guard": true
+    },
+    {
+      "tile": [
+        "-5_5",
+        "O1686"
+      ],
+      "onlyNear": 199,
+      "onlyFar": 0,
+      "nearToFarM": 51.09431789909104,
+      "farToNearM": 0.0,
+      "guard": true
+    },
+    {
+      "tile": [
+        "-6_-1",
+        "O0987"
+      ],
+      "onlyNear": 170,
+      "onlyFar": 0,
+      "nearToFarM": 47.78944281724096,
+      "farToNearM": 0.0,
+      "guard": true
+    },
+    {
+      "tile": [
+        "-6_-1",
+        "O1106"
+      ],
+      "onlyNear": 6,
+      "onlyFar": 4,
+      "nearToFarM": 22.601312271579925,
+      "farToNearM": 11.8853040933609,
+      "guard": true
+    },
+    {
+      "tile": [
+        "-6_-3",
+        "O0987"
+      ],
+      "onlyNear": 4,
+      "onlyFar": 0,
+      "nearToFarM": 4.7942246906630785,
+      "farToNearM": 0.0,
+      "guard": true
+    },
+    {
+      "tile": [
+        "-6_-3",
+        "O1106"
+      ],
+      "onlyNear": 6,
+      "onlyFar": 6,
+      "nearToFarM": 5.94071323994775,
+      "farToNearM": 6.609794616699219,
+      "guard": true
+    },
+    {
+      "tile": [
+        "-6_-4",
+        "O0987"
+      ],
+      "onlyNear": 4,
+      "onlyFar": 0,
+      "nearToFarM": 4.7942246906630785,
+      "farToNearM": 0.0,
+      "guard": true
+    },
+    {
+      "tile": [
+        "-6_-4",
+        "O1106"
+      ],
+      "onlyNear": 6,
+      "onlyFar": 6,
+      "nearToFarM": 4.900011649014232,
+      "farToNearM": 4.963401794433594,
+      "guard": true
+    },
+    {
+      "tile": [
+        "-6_-5",
+        "O0987"
+      ],
+      "onlyNear": 4,
+      "onlyFar": 0,
+      "nearToFarM": 7.678667393435412,
+      "farToNearM": 0.0,
+      "guard": true
+    },
+    {
+      "tile": [
+        "-6_-5",
+        "O1106"
+      ],
+      "onlyNear": 6,
+      "onlyFar": 7,
+      "nearToFarM": 4.900011649014232,
+      "farToNearM": 4.963401794433594,
+      "guard": true
+    },
+    {
+      "tile": [
+        "-6_0",
+        "O0987"
+      ],
+      "onlyNear": 299,
+      "onlyFar": 0,
+      "nearToFarM": 71.5862156481042,
+      "farToNearM": 0.0,
+      "guard": true
+    },
+    {
+      "tile": [
+        "-6_3",
+        "O0987"
+      ],
+      "onlyNear": 3,
+      "onlyFar": 0,
+      "nearToFarM": 8.856332666855819,
+      "farToNearM": 0.0,
+      "guard": true
+    },
+    {
+      "tile": [
+        "-6_4",
+        "O0987"
+      ],
+      "onlyNear": 20,
+      "onlyFar": 0,
+      "nearToFarM": 94.41810151307862,
+      "farToNearM": 0.0,
+      "guard": true
+    },
+    {
+      "tile": [
+        "-6_4",
+        "O1686"
+      ],
+      "onlyNear": 343,
+      "onlyFar": 0,
+      "nearToFarM": 80.98300661103586,
+      "farToNearM": 0.0,
+      "guard": true
+    },
+    {
+      "tile": [
+        "-6_5",
+        "O0987"
+      ],
+      "onlyNear": 17,
+      "onlyFar": 0,
+      "nearToFarM": 8.32698287842699,
+      "farToNearM": 0.0,
+      "guard": true
+    },
+    {
+      "tile": [
+        "-6_5",
+        "O1106"
+      ],
+      "onlyNear": 6,
+      "onlyFar": 6,
+      "nearToFarM": 22.752796058952846,
+      "farToNearM": 26.028077983450594,
+      "guard": true
+    },
+    {
+      "tile": [
+        "-6_5",
+        "O1686"
+      ],
+      "onlyNear": 242,
+      "onlyFar": 0,
+      "nearToFarM": 69.60013199527054,
+      "farToNearM": 0.0,
+      "guard": true
+    },
+    {
+      "tile": [
+        "-7_-1",
+        "O0987"
+      ],
+      "onlyNear": 175,
+      "onlyFar": 0,
+      "nearToFarM": 47.6857309824939,
+      "farToNearM": 0.0,
+      "guard": true
+    },
+    {
+      "tile": [
+        "-7_-1",
+        "O1053"
+      ],
+      "onlyNear": 14,
+      "onlyFar": 9,
+      "nearToFarM": 0.1680192585661442,
+      "farToNearM": 0.07099302731995807,
+      "guard": true
+    },
+    {
+      "tile": [
+        "-7_-1",
+        "O1106"
+      ],
+      "onlyNear": 12,
+      "onlyFar": 12,
+      "nearToFarM": 22.601312271579925,
+      "farToNearM": 29.019718986251554,
+      "guard": true
+    },
+    {
+      "tile": [
+        "-7_-1",
+        "O1367"
+      ],
+      "onlyNear": 237,
+      "onlyFar": 83,
+      "nearToFarM": 0.6955493831108991,
+      "farToNearM": 0.6426812224590418,
+      "guard": true
+    },
+    {
+      "tile": [
+        "-7_-1",
+        "O1964"
+      ],
+      "onlyNear": 58,
+      "onlyFar": 25,
+      "nearToFarM": 0.5823589656377607,
+      "farToNearM": 0.5100332730120437,
+      "guard": true
+    },
+    {
+      "tile": [
+        "-7_-1",
+        "O1966"
+      ],
+      "onlyNear": 82,
+      "onlyFar": 36,
+      "nearToFarM": 0.5922014829051161,
+      "farToNearM": 0.5506653242344718,
+      "guard": true
+    },
+    {
+      "tile": [
+        "-7_-2",
+        "O0987"
+      ],
+      "onlyNear": 4,
+      "onlyFar": 0,
+      "nearToFarM": 5.688776878872797,
+      "farToNearM": 0.0,
+      "guard": true
+    },
+    {
+      "tile": [
+        "-7_-2",
+        "O1106"
+      ],
+      "onlyNear": 6,
+      "onlyFar": 6,
+      "nearToFarM": 3.4829648710473857,
+      "farToNearM": 3.9427528381347656,
+      "guard": true
+    },
+    {
+      "tile": [
+        "-7_-3",
+        "O0987"
+      ],
+      "onlyNear": 4,
+      "onlyFar": 0,
+      "nearToFarM": 3.518779313241303,
+      "farToNearM": 0.0,
+      "guard": true
+    },
+    {
+      "tile": [
+        "-7_-3",
+        "O1106"
+      ],
+      "onlyNear": 6,
+      "onlyFar": 6,
+      "nearToFarM": 5.94071323994775,
+      "farToNearM": 6.609794616699219,
+      "guard": true
+    },
+    {
+      "tile": [
+        "-7_0",
+        "O0987"
+      ],
+      "onlyNear": 307,
+      "onlyFar": 0,
+      "nearToFarM": 70.99608934699565,
+      "farToNearM": 0.0,
+      "guard": true
+    },
+    {
+      "tile": [
+        "-7_0",
+        "O1053"
+      ],
+      "onlyNear": 14,
+      "onlyFar": 9,
+      "nearToFarM": 0.1680192585661442,
+      "farToNearM": 0.07099302731995807,
+      "guard": true
+    },
+    {
+      "tile": [
+        "-7_0",
+        "O1106"
+      ],
+      "onlyNear": 6,
+      "onlyFar": 9,
+      "nearToFarM": 4.78591008441622,
+      "farToNearM": 111.18572886439416,
+      "guard": true
+    },
+    {
+      "tile": [
+        "-7_0",
+        "O1367"
+      ],
+      "onlyNear": 237,
+      "onlyFar": 83,
+      "nearToFarM": 0.6955493831108991,
+      "farToNearM": 0.6426812224590418,
+      "guard": true
+    },
+    {
+      "tile": [
+        "-7_0",
+        "O1964"
+      ],
+      "onlyNear": 58,
+      "onlyFar": 25,
+      "nearToFarM": 0.5823589656377607,
+      "farToNearM": 0.5100332730120437,
+      "guard": true
+    },
+    {
+      "tile": [
+        "-7_0",
+        "O1966"
+      ],
+      "onlyNear": 82,
+      "onlyFar": 36,
+      "nearToFarM": 0.5922014829051161,
+      "farToNearM": 0.5506653242344718,
+      "guard": true
+    },
+    {
+      "tile": [
+        "-7_1",
+        "O0987"
+      ],
+      "onlyNear": 8,
+      "onlyFar": 0,
+      "nearToFarM": 16.769705039525867,
+      "farToNearM": 0.0,
+      "guard": true
+    },
+    {
+      "tile": [
+        "-7_1",
+        "O1106"
+      ],
+      "onlyNear": 6,
+      "onlyFar": 6,
+      "nearToFarM": 4.402129025489825,
+      "farToNearM": 6.561241149902344,
+      "guard": true
+    },
+    {
+      "tile": [
+        "-7_2",
+        "O0987"
+      ],
+      "onlyNear": 5,
+      "onlyFar": 0,
+      "nearToFarM": 6.7785863341877715,
+      "farToNearM": 0.0,
+      "guard": true
+    },
+    {
+      "tile": [
+        "-7_2",
+        "O1106"
+      ],
+      "onlyNear": 6,
+      "onlyFar": 6,
+      "nearToFarM": 4.402129025489825,
+      "farToNearM": 4.5612548576139895,
+      "guard": true
+    },
+    {
+      "tile": [
+        "-7_3",
+        "O0987"
+      ],
+      "onlyNear": 8,
+      "onlyFar": 0,
+      "nearToFarM": 8.856332666855819,
+      "farToNearM": 0.0,
+      "guard": true
+    },
+    {
+      "tile": [
+        "-7_3",
+        "O1106"
+      ],
+      "onlyNear": 6,
+      "onlyFar": 6,
+      "nearToFarM": 3.2182841086298954,
+      "farToNearM": 3.3428555110802836,
+      "guard": true
+    },
+    {
+      "tile": [
+        "-7_4",
+        "O0987"
+      ],
+      "onlyNear": 13,
+      "onlyFar": 0,
+      "nearToFarM": 10.503186837167034,
+      "farToNearM": 0.0,
+      "guard": true
+    },
+    {
+      "tile": [
+        "-7_4",
+        "O1106"
+      ],
+      "onlyNear": 6,
+      "onlyFar": 6,
+      "nearToFarM": 7.383795641599019,
+      "farToNearM": 8.723584996196607,
+      "guard": true
+    },
+    {
+      "tile": [
+        "-7_4",
+        "O1686"
+      ],
+      "onlyNear": 90,
+      "onlyFar": 0,
+      "nearToFarM": 80.98300661103586,
+      "farToNearM": 0.0,
+      "guard": true
+    },
+    {
+      "tile": [
+        "-7_5",
+        "O0987"
+      ],
+      "onlyNear": 8,
+      "onlyFar": 0,
+      "nearToFarM": 4.7337920379107326,
+      "farToNearM": 0.0,
+      "guard": true
+    },
+    {
+      "tile": [
+        "-7_5",
+        "O1106"
+      ],
+      "onlyNear": 6,
+      "onlyFar": 6,
+      "nearToFarM": 22.752796058952846,
+      "farToNearM": 26.028077983450594,
+      "guard": true
+    },
+    {
+      "tile": [
+        "-8_-1",
+        "O0987"
+      ],
+      "onlyNear": 4,
+      "onlyFar": 0,
+      "nearToFarM": 7.061642118132008,
+      "farToNearM": 0.0,
+      "guard": true
+    },
+    {
+      "tile": [
+        "-8_-1",
+        "O1106"
+      ],
+      "onlyNear": 6,
+      "onlyFar": 6,
+      "nearToFarM": 5.169598664646828,
+      "farToNearM": 13.497947692871094,
+      "guard": true
+    },
+    {
+      "tile": [
+        "-8_0",
+        "O0987"
+      ],
+      "onlyNear": 4,
+      "onlyFar": 0,
+      "nearToFarM": 7.799201880957052,
+      "farToNearM": 0.0,
+      "guard": true
+    },
+    {
+      "tile": [
+        "-8_0",
+        "O1106"
+      ],
+      "onlyNear": 6,
+      "onlyFar": 7,
+      "nearToFarM": 5.169598664646828,
+      "farToNearM": 47.45003858208656,
+      "guard": true
+    },
+    {
+      "tile": [
+        "0_-1",
+        "O0987"
+      ],
+      "onlyNear": 125,
+      "onlyFar": 0,
+      "nearToFarM": 70.76458659671404,
+      "farToNearM": 0.0,
+      "guard": true
+    },
+    {
+      "tile": [
+        "0_-2",
+        "O0987"
+      ],
+      "onlyNear": 87,
+      "onlyFar": 0,
+      "nearToFarM": 29.74431232212499,
+      "farToNearM": 0.0,
+      "guard": true
+    },
+    {
+      "tile": [
+        "0_-3",
+        "O0987"
+      ],
+      "onlyNear": 131,
+      "onlyFar": 0,
+      "nearToFarM": 13.926210998984077,
+      "farToNearM": 0.0,
+      "guard": true
+    },
+    {
+      "tile": [
+        "0_-4",
+        "O0987"
+      ],
+      "onlyNear": 0,
+      "onlyFar": 0,
+      "nearToFarM": 2.2347965242834045,
+      "farToNearM": 0.0,
+      "guard": true
+    },
+    {
+      "tile": [
+        "0_-5",
+        "O0987"
+      ],
+      "onlyNear": 64,
+      "onlyFar": 0,
+      "nearToFarM": 99.37369210197238,
+      "farToNearM": 0.0,
+      "guard": true
+    },
+    {
+      "tile": [
+        "0_-6",
+        "O0987"
+      ],
+      "onlyNear": 39,
+      "onlyFar": 0,
+      "nearToFarM": 62.85252607300892,
+      "farToNearM": 0.0,
+      "guard": true
+    },
+    {
+      "tile": [
+        "0_-7",
+        "O0987"
+      ],
+      "onlyNear": 4,
+      "onlyFar": 0,
+      "nearToFarM": 1.6389358303708765,
+      "farToNearM": 0.0,
+      "guard": true
+    },
+    {
+      "tile": [
+        "0_-8",
+        "O0987"
+      ],
+      "onlyNear": 5,
+      "onlyFar": 0,
+      "nearToFarM": 6.352935609500414,
+      "farToNearM": 0.0,
+      "guard": true
+    },
+    {
+      "tile": [
+        "0_-8",
+        "O1106"
+      ],
+      "onlyNear": 6,
+      "onlyFar": 4,
+      "nearToFarM": 2.640822160597697,
+      "farToNearM": 3.9311599731445312,
+      "guard": true
+    },
+    {
+      "tile": [
+        "0_0",
+        "O0987"
+      ],
+      "onlyNear": 112,
+      "onlyFar": 0,
+      "nearToFarM": 70.75820288486025,
+      "farToNearM": 0.0,
+      "guard": true
+    },
+    {
+      "tile": [
+        "0_1",
+        "O0987"
+      ],
+      "onlyNear": 469,
+      "onlyFar": 0,
+      "nearToFarM": 89.16358277769355,
+      "farToNearM": 0.0,
+      "guard": true
+    },
+    {
+      "tile": [
+        "0_2",
+        "O0987"
+      ],
+      "onlyNear": 336,
+      "onlyFar": 0,
+      "nearToFarM": 64.78152687434705,
+      "farToNearM": 0.0,
+      "guard": true
+    },
+    {
+      "tile": [
+        "0_3",
+        "O0987"
+      ],
+      "onlyNear": 247,
+      "onlyFar": 0,
+      "nearToFarM": 21.90534408806719,
+      "farToNearM": 0.0,
+      "guard": true
+    },
+    {
+      "tile": [
+        "0_3",
+        "O1686"
+      ],
+      "onlyNear": 168,
+      "onlyFar": 0,
+      "nearToFarM": 48.8246942871617,
+      "farToNearM": 0.0,
+      "guard": true
+    },
+    {
+      "tile": [
+        "0_4",
+        "O0987"
+      ],
+      "onlyNear": 65,
+      "onlyFar": 0,
+      "nearToFarM": 21.90534408806719,
+      "farToNearM": 0.0,
+      "guard": true
+    },
+    {
+      "tile": [
+        "0_4",
+        "O1686"
+      ],
+      "onlyNear": 318,
+      "onlyFar": 0,
+      "nearToFarM": 144.3439335969858,
+      "farToNearM": 0.0,
+      "guard": true
+    },
+    {
+      "tile": [
+        "0_5",
+        "O0987"
+      ],
+      "onlyNear": 167,
+      "onlyFar": 0,
+      "nearToFarM": 100.42182521886848,
+      "farToNearM": 0.0,
+      "guard": true
+    },
+    {
+      "tile": [
+        "0_5",
+        "O1106"
+      ],
+      "onlyNear": 6,
+      "onlyFar": 6,
+      "nearToFarM": 11.49877047487421,
+      "farToNearM": 20.470803260803223,
+      "guard": true
+    },
+    {
+      "tile": [
+        "1_-1",
+        "O0987"
+      ],
+      "onlyNear": 108,
+      "onlyFar": 0,
+      "nearToFarM": 139.024439699161,
+      "farToNearM": 0.0,
+      "guard": true
+    },
+    {
+      "tile": [
+        "1_-2",
+        "O0987"
+      ],
+      "onlyNear": 56,
+      "onlyFar": 0,
+      "nearToFarM": 87.64213671085903,
+      "farToNearM": 0.0,
+      "guard": true
+    },
+    {
+      "tile": [
+        "1_-3",
+        "O0987"
+      ],
+      "onlyNear": 131,
+      "onlyFar": 0,
+      "nearToFarM": 13.571238372338081,
+      "farToNearM": 0.0,
+      "guard": true
+    },
+    {
+      "tile": [
+        "1_-4",
+        "O0987"
+      ],
+      "onlyNear": 138,
+      "onlyFar": 0,
+      "nearToFarM": 13.571238372338081,
+      "farToNearM": 0.0,
+      "guard": true
+    },
+    {
+      "tile": [
+        "1_-5",
+        "O0987"
+      ],
+      "onlyNear": 60,
+      "onlyFar": 0,
+      "nearToFarM": 55.688997151882404,
+      "farToNearM": 0.0,
+      "guard": true
+    },
+    {
+      "tile": [
+        "1_-6",
+        "O0987"
+      ],
+      "onlyNear": 39,
+      "onlyFar": 0,
+      "nearToFarM": 34.38230920306576,
+      "farToNearM": 0.0,
+      "guard": true
+    },
+    {
+      "tile": [
+        "1_-7",
+        "O0987"
+      ],
+      "onlyNear": 4,
+      "onlyFar": 0,
+      "nearToFarM": 3.64910888671875,
+      "farToNearM": 0.0,
+      "guard": true
+    },
+    {
+      "tile": [
+        "1_-8",
+        "O0987"
+      ],
+      "onlyNear": 4,
+      "onlyFar": 0,
+      "nearToFarM": 6.352935609500414,
+      "farToNearM": 0.0,
+      "guard": true
+    },
+    {
+      "tile": [
+        "1_-8",
+        "O1106"
+      ],
+      "onlyNear": 6,
+      "onlyFar": 5,
+      "nearToFarM": 2.265412653495787,
+      "farToNearM": 3.8978282846830625,
+      "guard": true
+    },
+    {
+      "tile": [
+        "1_0",
+        "O0987"
+      ],
+      "onlyNear": 116,
+      "onlyFar": 0,
+      "nearToFarM": null,
+      "farToNearM": 0.0,
+      "guard": true
+    },
+    {
+      "tile": [
+        "1_1",
+        "O0987"
+      ],
+      "onlyNear": 49,
+      "onlyFar": 0,
+      "nearToFarM": 80.61148081581301,
+      "farToNearM": 0.0,
+      "guard": true
+    },
+    {
+      "tile": [
+        "1_2",
+        "O0987"
+      ],
+      "onlyNear": 6,
+      "onlyFar": 0,
+      "nearToFarM": 16.45980512362103,
+      "farToNearM": 0.0,
+      "guard": true
+    },
+    {
+      "tile": [
+        "1_3",
+        "O0987"
+      ],
+      "onlyNear": 191,
+      "onlyFar": 0,
+      "nearToFarM": 17.712684474033804,
+      "farToNearM": 0.0,
+      "guard": true
+    },
+    {
+      "tile": [
+        "1_4",
+        "O0987"
+      ],
+      "onlyNear": 115,
+      "onlyFar": 0,
+      "nearToFarM": 104.6586850355831,
+      "farToNearM": 0.0,
+      "guard": true
+    },
+    {
+      "tile": [
+        "1_4",
+        "O1686"
+      ],
+      "onlyNear": 703,
+      "onlyFar": 0,
+      "nearToFarM": 230.5804332786967,
+      "farToNearM": 0.0,
+      "guard": true
+    },
+    {
+      "tile": [
+        "1_5",
+        "O0987"
+      ],
+      "onlyNear": 247,
+      "onlyFar": 0,
+      "nearToFarM": 120.51663639750454,
+      "farToNearM": 0.0,
+      "guard": true
+    },
+    {
+      "tile": [
+        "1_5",
+        "O1106"
+      ],
+      "onlyNear": 6,
+      "onlyFar": 7,
+      "nearToFarM": 27.89083696018958,
+      "farToNearM": 84.73618814887713,
+      "guard": true
+    },
+    {
+      "tile": [
+        "1_5",
+        "O1686"
+      ],
+      "onlyNear": 461,
+      "onlyFar": 0,
+      "nearToFarM": 153.664317330594,
+      "farToNearM": 0.0,
+      "guard": true
+    },
+    {
+      "tile": [
+        "1_6",
+        "O0987"
+      ],
+      "onlyNear": 10,
+      "onlyFar": 0,
+      "nearToFarM": 18.441133483927175,
+      "farToNearM": 0.0,
+      "guard": true
+    },
+    {
+      "tile": [
+        "1_6",
+        "O1106"
+      ],
+      "onlyNear": 6,
+      "onlyFar": 5,
+      "nearToFarM": 27.89083696018958,
+      "farToNearM": 32.075280450106625,
+      "guard": true
+    },
+    {
+      "tile": [
+        "2_-1",
+        "O0987"
+      ],
+      "onlyNear": 93,
+      "onlyFar": 0,
+      "nearToFarM": 63.78972175793402,
+      "farToNearM": 0.0,
+      "guard": true
+    },
+    {
+      "tile": [
+        "2_-2",
+        "O0987"
+      ],
+      "onlyNear": 48,
+      "onlyFar": 0,
+      "nearToFarM": 61.66706210997827,
+      "farToNearM": 0.0,
+      "guard": true
+    },
+    {
+      "tile": [
+        "2_-4",
+        "O0987"
+      ],
+      "onlyNear": 141,
+      "onlyFar": 0,
+      "nearToFarM": 14.020065796171911,
+      "farToNearM": 0.0,
+      "guard": true
+    },
+    {
+      "tile": [
+        "2_-5",
+        "O0987"
+      ],
+      "onlyNear": 112,
+      "onlyFar": 0,
+      "nearToFarM": 114.67840840492744,
+      "farToNearM": 0.0,
+      "guard": true
+    },
+    {
+      "tile": [
+        "2_-6",
+        "O0987"
+      ],
+      "onlyNear": 56,
+      "onlyFar": 0,
+      "nearToFarM": 62.90726680166779,
+      "farToNearM": 0.0,
+      "guard": true
+    },
+    {
+      "tile": [
+        "2_-7",
+        "O0987"
+      ],
+      "onlyNear": 1,
+      "onlyFar": 0,
+      "nearToFarM": 3.64910888671875,
+      "farToNearM": 0.0,
+      "guard": true
+    },
+    {
+      "tile": [
+        "2_-8",
+        "O0987"
+      ],
+      "onlyNear": 4,
+      "onlyFar": 0,
+      "nearToFarM": 8.440289998975285,
+      "farToNearM": 0.0,
+      "guard": true
+    },
+    {
+      "tile": [
+        "2_-8",
+        "O1106"
+      ],
+      "onlyNear": 6,
+      "onlyFar": 6,
+      "nearToFarM": 2.1931490784388363,
+      "farToNearM": 3.8978282846830625,
+      "guard": true
+    },
+    {
+      "tile": [
+        "2_0",
+        "O0987"
+      ],
+      "onlyNear": 101,
+      "onlyFar": 0,
+      "nearToFarM": 86.54449813655971,
+      "farToNearM": 0.0,
+      "guard": true
+    },
+    {
+      "tile": [
+        "2_1",
+        "O0987"
+      ],
+      "onlyNear": 36,
+      "onlyFar": 0,
+      "nearToFarM": 46.26196516065496,
+      "farToNearM": 0.0,
+      "guard": true
+    },
+    {
+      "tile": [
+        "2_2",
+        "O0987"
+      ],
+      "onlyNear": 0,
+      "onlyFar": 0,
+      "nearToFarM": 1.44918116186381,
+      "farToNearM": 0.0,
+      "guard": true
+    },
+    {
+      "tile": [
+        "2_3",
+        "O0987"
+      ],
+      "onlyNear": 29,
+      "onlyFar": 0,
+      "nearToFarM": 24.15443923250041,
+      "farToNearM": 0.0,
+      "guard": true
+    },
+    {
+      "tile": [
+        "2_3",
+        "O1686"
+      ],
+      "onlyNear": 101,
+      "onlyFar": 0,
+      "nearToFarM": 45.63421104656434,
+      "farToNearM": 0.0,
+      "guard": true
+    },
+    {
+      "tile": [
+        "2_4",
+        "O0987"
+      ],
+      "onlyNear": 38,
+      "onlyFar": 0,
+      "nearToFarM": 24.15443923250041,
+      "farToNearM": 0.0,
+      "guard": true
+    },
+    {
+      "tile": [
+        "2_4",
+        "O1686"
+      ],
+      "onlyNear": 251,
+      "onlyFar": 0,
+      "nearToFarM": 166.5416980906279,
+      "farToNearM": 0.0,
+      "guard": true
+    },
+    {
+      "tile": [
+        "2_5",
+        "O0805"
+      ],
+      "onlyNear": 13,
+      "onlyFar": 0,
+      "nearToFarM": null,
+      "farToNearM": 0.0,
+      "guard": true
+    },
+    {
+      "tile": [
+        "2_5",
+        "O0987"
+      ],
+      "onlyNear": 22,
+      "onlyFar": 0,
+      "nearToFarM": 40.62258045022295,
+      "farToNearM": 0.0,
+      "guard": true
+    },
+    {
+      "tile": [
+        "2_5",
+        "O1106"
+      ],
+      "onlyNear": 6,
+      "onlyFar": 3,
+      "nearToFarM": 101.75581305927969,
+      "farToNearM": 88.19205417670004,
+      "guard": true
+    },
+    {
+      "tile": [
+        "2_6",
+        "O0987"
+      ],
+      "onlyNear": 26,
+      "onlyFar": 0,
+      "nearToFarM": 84.0121263351074,
+      "farToNearM": 0.0,
+      "guard": true
+    },
+    {
+      "tile": [
+        "2_6",
+        "O1106"
+      ],
+      "onlyNear": 12,
+      "onlyFar": 7,
+      "nearToFarM": 45.814424606465295,
+      "farToNearM": 27.970718383789062,
+      "guard": true
+    },
+    {
+      "tile": [
+        "3_-1",
+        "O0987"
+      ],
+      "onlyNear": 107,
+      "onlyFar": 0,
+      "nearToFarM": 139.28815982691262,
+      "farToNearM": 0.0,
+      "guard": true
+    },
+    {
+      "tile": [
+        "3_-2",
+        "O0987"
+      ],
+      "onlyNear": 54,
+      "onlyFar": 0,
+      "nearToFarM": 88.22499381672009,
+      "farToNearM": 0.0,
+      "guard": true
+    },
+    {
+      "tile": [
+        "3_-3",
+        "O0987"
+      ],
+      "onlyNear": 2,
+      "onlyFar": 0,
+      "nearToFarM": 4.458345413208008,
+      "farToNearM": 0.0,
+      "guard": true
+    },
+    {
+      "tile": [
+        "3_-4",
+        "O0987"
+      ],
+      "onlyNear": 17,
+      "onlyFar": 0,
+      "nearToFarM": 18.426540076732635,
+      "farToNearM": 0.0,
+      "guard": true
+    },
+    {
+      "tile": [
+        "3_-5",
+        "O0987"
+      ],
+      "onlyNear": 67,
+      "onlyFar": 0,
+      "nearToFarM": 90.15848250051677,
+      "farToNearM": 0.0,
+      "guard": true
+    },
+    {
+      "tile": [
+        "3_-6",
+        "O0987"
+      ],
+      "onlyNear": 68,
+      "onlyFar": 0,
+      "nearToFarM": 63.86828086075517,
+      "farToNearM": 0.0,
+      "guard": true
+    },
+    {
+      "tile": [
+        "3_-7",
+        "O0987"
+      ],
+      "onlyNear": 1,
+      "onlyFar": 0,
+      "nearToFarM": 2.9672224069817594,
+      "farToNearM": 0.0,
+      "guard": true
+    },
+    {
+      "tile": [
+        "3_-8",
+        "O0987"
+      ],
+      "onlyNear": 4,
+      "onlyFar": 0,
+      "nearToFarM": 8.440289998975285,
+      "farToNearM": 0.0,
+      "guard": true
+    },
+    {
+      "tile": [
+        "3_-8",
+        "O1106"
+      ],
+      "onlyNear": 6,
+      "onlyFar": 6,
+      "nearToFarM": 4.126716707291366,
+      "farToNearM": 10.722520336854434,
+      "guard": true
+    },
+    {
+      "tile": [
+        "3_0",
+        "O0987"
+      ],
+      "onlyNear": 96,
+      "onlyFar": 0,
+      "nearToFarM": 73.9038437271621,
+      "farToNearM": 0.0,
+      "guard": true
+    },
+    {
+      "tile": [
+        "3_1",
+        "O0987"
+      ],
+      "onlyNear": 52,
+      "onlyFar": 0,
+      "nearToFarM": 82.9901800264511,
+      "farToNearM": 0.0,
+      "guard": true
+    },
+    {
+      "tile": [
+        "3_2",
+        "O0987"
+      ],
+      "onlyNear": 4,
+      "onlyFar": 0,
+      "nearToFarM": 10.662460202414797,
+      "farToNearM": 0.0,
+      "guard": true
+    },
+    {
+      "tile": [
+        "3_3",
+        "O0987"
+      ],
+      "onlyNear": 31,
+      "onlyFar": 0,
+      "nearToFarM": 16.848991350770238,
+      "farToNearM": 0.0,
+      "guard": true
+    },
+    {
+      "tile": [
+        "3_3",
+        "O1686"
+      ],
+      "onlyNear": 61,
+      "onlyFar": 0,
+      "nearToFarM": 29.52735750901233,
+      "farToNearM": 0.0,
+      "guard": true
+    },
+    {
+      "tile": [
+        "3_4",
+        "O0987"
+      ],
+      "onlyNear": 51,
+      "onlyFar": 0,
+      "nearToFarM": 21.848725445515324,
+      "farToNearM": 0.0,
+      "guard": true
+    },
+    {
+      "tile": [
+        "3_4",
+        "O1686"
+      ],
+      "onlyNear": 271,
+      "onlyFar": 0,
+      "nearToFarM": 103.04341638839415,
+      "farToNearM": 0.0,
+      "guard": true
+    },
+    {
+      "tile": [
+        "3_5",
+        "O0807"
+      ],
+      "onlyNear": 11,
+      "onlyFar": 0,
+      "nearToFarM": 23.94256462911967,
+      "farToNearM": 0.0,
+      "guard": true
+    },
+    {
+      "tile": [
+        "3_5",
+        "O0987"
+      ],
+      "onlyNear": 36,
+      "onlyFar": 0,
+      "nearToFarM": 21.848725445515324,
+      "farToNearM": 0.0,
+      "guard": true
+    },
+    {
+      "tile": [
+        "3_5",
+        "O1686"
+      ],
+      "onlyNear": 82,
+      "onlyFar": 0,
+      "nearToFarM": 29.92723748804652,
+      "farToNearM": 0.0,
+      "guard": true
+    },
+    {
+      "tile": [
+        "3_6",
+        "O0987"
+      ],
+      "onlyNear": 13,
+      "onlyFar": 0,
+      "nearToFarM": 27.179304947004656,
+      "farToNearM": 0.0,
+      "guard": true
+    },
+    {
+      "tile": [
+        "3_6",
+        "O1106"
+      ],
+      "onlyNear": 6,
+      "onlyFar": 6,
+      "nearToFarM": 19.749336146888382,
+      "farToNearM": 27.970718383789062,
+      "guard": true
+    },
+    {
+      "tile": [
+        "4_-2",
+        "O0987"
+      ],
+      "onlyNear": 290,
+      "onlyFar": 0,
+      "nearToFarM": 88.14068122037939,
+      "farToNearM": 0.0,
+      "guard": true
+    },
+    {
+      "tile": [
+        "4_-3",
+        "O0987"
+      ],
+      "onlyNear": 2,
+      "onlyFar": 0,
+      "nearToFarM": 4.4583499915985225,
+      "farToNearM": 0.0,
+      "guard": true
+    },
+    {
+      "tile": [
+        "4_-4",
+        "O0987"
+      ],
+      "onlyNear": 1,
+      "onlyFar": 0,
+      "nearToFarM": 4.4583499915985225,
+      "farToNearM": 0.0,
+      "guard": true
+    },
+    {
+      "tile": [
+        "4_-5",
+        "O0987"
+      ],
+      "onlyNear": 33,
+      "onlyFar": 0,
+      "nearToFarM": 65.06352233886719,
+      "farToNearM": 0.0,
+      "guard": true
+    },
+    {
+      "tile": [
+        "4_-6",
+        "O0987"
+      ],
+      "onlyNear": 51,
+      "onlyFar": 0,
+      "nearToFarM": 60.17157045006752,
+      "farToNearM": 0.0,
+      "guard": true
+    },
+    {
+      "tile": [
+        "4_-7",
+        "O0987"
+      ],
+      "onlyNear": 5,
+      "onlyFar": 0,
+      "nearToFarM": 7.767241806696567,
+      "farToNearM": 0.0,
+      "guard": true
+    },
+    {
+      "tile": [
+        "4_-7",
+        "O1106"
+      ],
+      "onlyNear": 6,
+      "onlyFar": 6,
+      "nearToFarM": 22.887776032952036,
+      "farToNearM": 86.95087104089453,
+      "guard": true
+    },
+    {
+      "tile": [
+        "4_-8",
+        "O0987"
+      ],
+      "onlyNear": 4,
+      "onlyFar": 0,
+      "nearToFarM": 7.767241806696567,
+      "farToNearM": 0.0,
+      "guard": true
+    },
+    {
+      "tile": [
+        "4_-8",
+        "O1106"
+      ],
+      "onlyNear": 6,
+      "onlyFar": 6,
+      "nearToFarM": 42.931794406099336,
+      "farToNearM": 53.984599113464355,
+      "guard": true
+    },
+    {
+      "tile": [
+        "4_0",
+        "O0987"
+      ],
+      "onlyNear": 266,
+      "onlyFar": 0,
+      "nearToFarM": 64.87234494988671,
+      "farToNearM": 0.0,
+      "guard": true
+    },
+    {
+      "tile": [
+        "4_1",
+        "O0987"
+      ],
+      "onlyNear": 33,
+      "onlyFar": 0,
+      "nearToFarM": 42.23983180872458,
+      "farToNearM": 0.0,
+      "guard": true
+    },
+    {
+      "tile": [
+        "4_2",
+        "O0987"
+      ],
+      "onlyNear": 1,
+      "onlyFar": 0,
+      "nearToFarM": 3.1574707471288774,
+      "farToNearM": 0.0,
+      "guard": true
+    },
+    {
+      "tile": [
+        "4_3",
+        "O0987"
+      ],
+      "onlyNear": 7,
+      "onlyFar": 0,
+      "nearToFarM": 13.453026667199163,
+      "farToNearM": 0.0,
+      "guard": true
+    },
+    {
+      "tile": [
+        "4_4",
+        "O0987"
+      ],
+      "onlyNear": 9,
+      "onlyFar": 0,
+      "nearToFarM": 10.367074063404816,
+      "farToNearM": 0.0,
+      "guard": true
+    },
+    {
+      "tile": [
+        "4_4",
+        "O1686"
+      ],
+      "onlyNear": 371,
+      "onlyFar": 0,
+      "nearToFarM": 137.03380423786797,
+      "farToNearM": 0.0,
+      "guard": true
+    },
+    {
+      "tile": [
+        "4_5",
+        "O0807"
+      ],
+      "onlyNear": 11,
+      "onlyFar": 0,
+      "nearToFarM": 23.94256462911967,
+      "farToNearM": 0.0,
+      "guard": true
+    },
+    {
+      "tile": [
+        "4_5",
+        "O0987"
+      ],
+      "onlyNear": 15,
+      "onlyFar": 0,
+      "nearToFarM": 10.357048554582061,
+      "farToNearM": 0.0,
+      "guard": true
+    },
+    {
+      "tile": [
+        "4_5",
+        "O1106"
+      ],
+      "onlyNear": 6,
+      "onlyFar": 6,
+      "nearToFarM": 7.441996832230577,
+      "farToNearM": 9.69989013671875,
+      "guard": true
+    },
+    {
+      "tile": [
+        "4_5",
+        "O1686"
+      ],
+      "onlyNear": 239,
+      "onlyFar": 0,
+      "nearToFarM": 128.99322085426954,
+      "farToNearM": 0.0,
+      "guard": true
+    },
+    {
+      "tile": [
+        "4_6",
+        "O0987"
+      ],
+      "onlyNear": 7,
+      "onlyFar": 0,
+      "nearToFarM": 11.062262202655573,
+      "farToNearM": 0.0,
+      "guard": true
+    },
+    {
+      "tile": [
+        "4_6",
+        "O1106"
+      ],
+      "onlyNear": 6,
+      "onlyFar": 6,
+      "nearToFarM": 7.441996832230577,
+      "farToNearM": 9.69989013671875,
+      "guard": true
+    },
+    {
+      "tile": [
+        "5_-2",
+        "O0987"
+      ],
+      "onlyNear": 383,
+      "onlyFar": 0,
+      "nearToFarM": 83.14211913716682,
+      "farToNearM": 0.0,
+      "guard": true
+    },
+    {
+      "tile": [
+        "5_-3",
+        "O0987"
+      ],
+      "onlyNear": 14,
+      "onlyFar": 0,
+      "nearToFarM": 13.671637445027958,
+      "farToNearM": 0.0,
+      "guard": true
+    },
+    {
+      "tile": [
+        "5_-3",
+        "O1106"
+      ],
+      "onlyNear": 6,
+      "onlyFar": 6,
+      "nearToFarM": 3.5967825285923656,
+      "farToNearM": 9.311519622802734,
+      "guard": true
+    },
+    {
+      "tile": [
+        "5_-4",
+        "O0987"
+      ],
+      "onlyNear": 13,
+      "onlyFar": 0,
+      "nearToFarM": 13.671637445027958,
+      "farToNearM": 0.0,
+      "guard": true
+    },
+    {
+      "tile": [
+        "5_-4",
+        "O1106"
+      ],
+      "onlyNear": 6,
+      "onlyFar": 6,
+      "nearToFarM": 20.3413239859654,
+      "farToNearM": 28.87779426574707,
+      "guard": true
+    },
+    {
+      "tile": [
+        "5_-5",
+        "O0987"
+      ],
+      "onlyNear": 14,
+      "onlyFar": 0,
+      "nearToFarM": 50.43819785843232,
+      "farToNearM": 0.0,
+      "guard": true
+    },
+    {
+      "tile": [
+        "5_-5",
+        "O1106"
+      ],
+      "onlyNear": 6,
+      "onlyFar": 6,
+      "nearToFarM": 20.3413239859654,
+      "farToNearM": 28.87779426574707,
+      "guard": true
+    },
+    {
+      "tile": [
+        "5_-6",
+        "O0987"
+      ],
+      "onlyNear": 18,
+      "onlyFar": 0,
+      "nearToFarM": 50.43819785843232,
+      "farToNearM": 0.0,
+      "guard": true
+    },
+    {
+      "tile": [
+        "5_-6",
+        "O1106"
+      ],
+      "onlyNear": 6,
+      "onlyFar": 6,
+      "nearToFarM": 14.28039260132277,
+      "farToNearM": 19.251046709321482,
+      "guard": true
+    },
+    {
+      "tile": [
+        "5_-7",
+        "O0987"
+      ],
+      "onlyNear": 6,
+      "onlyFar": 0,
+      "nearToFarM": 4.891811499264205,
+      "farToNearM": 0.0,
+      "guard": true
+    },
+    {
+      "tile": [
+        "5_-7",
+        "O1106"
+      ],
+      "onlyNear": 6,
+      "onlyFar": 6,
+      "nearToFarM": 14.28039260132277,
+      "farToNearM": 24.88873242747325,
+      "guard": true
+    },
+    {
+      "tile": [
+        "5_0",
+        "O0987"
+      ],
+      "onlyNear": 296,
+      "onlyFar": 0,
+      "nearToFarM": 65.6664208878272,
+      "farToNearM": 0.0,
+      "guard": true
+    },
+    {
+      "tile": [
+        "5_1",
+        "O0987"
+      ],
+      "onlyNear": 13,
+      "onlyFar": 0,
+      "nearToFarM": 12.804337579081807,
+      "farToNearM": 0.0,
+      "guard": true
+    },
+    {
+      "tile": [
+        "5_3",
+        "O0987"
+      ],
+      "onlyNear": 0,
+      "onlyFar": 0,
+      "nearToFarM": 3.9693260192871094,
+      "farToNearM": 0.0,
+      "guard": true
+    },
+    {
+      "tile": [
+        "5_4",
+        "O0987"
+      ],
+      "onlyNear": 6,
+      "onlyFar": 0,
+      "nearToFarM": 7.910148174439654,
+      "farToNearM": 0.0,
+      "guard": true
+    },
+    {
+      "tile": [
+        "5_4",
+        "O1686"
+      ],
+      "onlyNear": 312,
+      "onlyFar": 0,
+      "nearToFarM": 131.31404015223103,
+      "farToNearM": 0.0,
+      "guard": true
+    },
+    {
+      "tile": [
+        "5_5",
+        "O0987"
+      ],
+      "onlyNear": 12,
+      "onlyFar": 0,
+      "nearToFarM": 9.408657190159856,
+      "farToNearM": 0.0,
+      "guard": true
+    },
+    {
+      "tile": [
+        "5_5",
+        "O1106"
+      ],
+      "onlyNear": 6,
+      "onlyFar": 6,
+      "nearToFarM": 4.5336657486081515,
+      "farToNearM": 4.821620941162109,
+      "guard": true
+    },
+    {
+      "tile": [
+        "5_5",
+        "O1686"
+      ],
+      "onlyNear": 216,
+      "onlyFar": 0,
+      "nearToFarM": 130.64024628681403,
+      "farToNearM": 0.0,
+      "guard": true
+    },
+    {
+      "tile": [
+        "6_-1",
+        "O0987"
+      ],
+      "onlyNear": 283,
+      "onlyFar": 0,
+      "nearToFarM": 64.81466920007809,
+      "farToNearM": 0.0,
+      "guard": true
+    },
+    {
+      "tile": [
+        "6_-1",
+        "O1106"
+      ],
+      "onlyNear": 6,
+      "onlyFar": 6,
+      "nearToFarM": 7.625618154490325,
+      "farToNearM": 10.710633993148804,
+      "guard": true
+    },
+    {
+      "tile": [
+        "6_-2",
+        "O0987"
+      ],
+      "onlyNear": 106,
+      "onlyFar": 0,
+      "nearToFarM": 23.019135166112637,
+      "farToNearM": 0.0,
+      "guard": true
+    },
+    {
+      "tile": [
+        "6_-2",
+        "O1106"
+      ],
+      "onlyNear": 6,
+      "onlyFar": 6,
+      "nearToFarM": 5.698055031280296,
+      "farToNearM": 13.642326831817627,
+      "guard": true
+    },
+    {
+      "tile": [
+        "6_-3",
+        "O0987"
+      ],
+      "onlyNear": 5,
+      "onlyFar": 0,
+      "nearToFarM": 8.10700611069681,
+      "farToNearM": 0.0,
+      "guard": true
+    },
+    {
+      "tile": [
+        "6_-3",
+        "O1106"
+      ],
+      "onlyNear": 6,
+      "onlyFar": 6,
+      "nearToFarM": 5.698055031280296,
+      "farToNearM": 13.642326831817627,
+      "guard": true
+    },
+    {
+      "tile": [
+        "6_0",
+        "O0987"
+      ],
+      "onlyNear": 47,
+      "onlyFar": 0,
+      "nearToFarM": 11.838392927696752,
+      "farToNearM": 0.0,
+      "guard": true
+    },
+    {
+      "tile": [
+        "6_1",
+        "O0987"
+      ],
+      "onlyNear": 0,
+      "onlyFar": 0,
+      "nearToFarM": 3.591081237500893,
+      "farToNearM": 0.0,
+      "guard": true
+    },
+    {
+      "tile": [
+        "6_3",
+        "O0987"
+      ],
+      "onlyNear": 9,
+      "onlyFar": 0,
+      "nearToFarM": 3.0543987059563387,
+      "farToNearM": 0.0,
+      "guard": true
+    },
+    {
+      "tile": [
+        "6_4",
+        "O0987"
+      ],
+      "onlyNear": 37,
+      "onlyFar": 0,
+      "nearToFarM": 16.118302466320113,
+      "farToNearM": 0.0,
+      "guard": true
+    },
+    {
+      "tile": [
+        "6_4",
+        "O1106"
+      ],
+      "onlyNear": 3,
+      "onlyFar": 3,
+      "nearToFarM": 6.880776834998789,
+      "farToNearM": 7.545036315917969,
+      "guard": true
+    },
+    {
+      "tile": [
+        "6_4",
+        "O1127"
+      ],
+      "onlyNear": 11,
+      "onlyFar": 0,
+      "nearToFarM": null,
+      "farToNearM": 0.0,
+      "guard": true
+    },
+    {
+      "tile": [
+        "6_4",
+        "O1686"
+      ],
+      "onlyNear": 259,
+      "onlyFar": 0,
+      "nearToFarM": 42.403204384215925,
+      "farToNearM": 0.0,
+      "guard": true
+    },
+    {
+      "tile": [
+        "6_5",
+        "O0987"
+      ],
+      "onlyNear": 31,
+      "onlyFar": 0,
+      "nearToFarM": 16.118302466320113,
+      "farToNearM": 0.0,
+      "guard": true
+    },
+    {
+      "tile": [
+        "6_5",
+        "O1106"
+      ],
+      "onlyNear": 6,
+      "onlyFar": 6,
+      "nearToFarM": 6.880776834998789,
+      "farToNearM": 7.545036315917969,
+      "guard": true
+    },
+    {
+      "tile": [
+        "6_5",
+        "O1686"
+      ],
+      "onlyNear": 76,
+      "onlyFar": 0,
+      "nearToFarM": 10.545274783033012,
+      "farToNearM": 0.0,
+      "guard": true
+    },
+    {
+      "tile": [
+        "7_-1",
+        "O0987"
+      ],
+      "onlyNear": 9,
+      "onlyFar": 0,
+      "nearToFarM": 11.080498536866234,
+      "farToNearM": 0.0,
+      "guard": true
+    },
+    {
+      "tile": [
+        "7_-1",
+        "O1106"
+      ],
+      "onlyNear": 6,
+      "onlyFar": 6,
+      "nearToFarM": 21.483265786962864,
+      "farToNearM": 31.489059448242188,
+      "guard": true
+    },
+    {
+      "tile": [
+        "7_0",
+        "O0987"
+      ],
+      "onlyNear": 7,
+      "onlyFar": 0,
+      "nearToFarM": 9.630879609932524,
+      "farToNearM": 0.0,
+      "guard": true
+    },
+    {
+      "tile": [
+        "7_0",
+        "O1106"
+      ],
+      "onlyNear": 6,
+      "onlyFar": 6,
+      "nearToFarM": 26.226780384902074,
+      "farToNearM": 40.271230697631836,
+      "guard": true
+    },
+    {
+      "tile": [
+        "7_3",
+        "O0987"
+      ],
+      "onlyNear": 97,
+      "onlyFar": 0,
+      "nearToFarM": 82.01341067746164,
+      "farToNearM": 0.0,
+      "guard": true
+    },
+    {
+      "tile": [
+        "7_3",
+        "O1106"
+      ],
+      "onlyNear": 3,
+      "onlyFar": 3,
+      "nearToFarM": 3.1139021656257526,
+      "farToNearM": 3.902158737182617,
+      "guard": true
+    },
+    {
+      "tile": [
+        "7_4",
+        "O1127"
+      ],
+      "onlyNear": 11,
+      "onlyFar": 0,
+      "nearToFarM": 293.79158760340835,
+      "farToNearM": 0.0,
+      "guard": true
+    },
+    {
+      "tile": [
+        "7_4",
+        "O1686"
+      ],
+      "onlyNear": 102,
+      "onlyFar": 0,
+      "nearToFarM": 42.403204384215925,
+      "farToNearM": 0.0,
+      "guard": true
+    },
+    {
+      "tile": [
+        "8_0",
+        "O0987"
+      ],
+      "onlyNear": 5,
+      "onlyFar": 0,
+      "nearToFarM": 7.178058146379048,
+      "farToNearM": 0.0,
+      "guard": true
+    },
+    {
+      "tile": [
+        "8_0",
+        "O1106"
+      ],
+      "onlyNear": 6,
+      "onlyFar": 6,
+      "nearToFarM": 26.226780384902074,
+      "farToNearM": 40.271230697631836,
+      "guard": true
+    },
+    {
+      "tile": [
+        "8_1",
+        "O0987"
+      ],
+      "onlyNear": 5,
+      "onlyFar": 0,
+      "nearToFarM": 6.275266725475306,
+      "farToNearM": 0.0,
+      "guard": true
+    },
+    {
+      "tile": [
+        "8_1",
+        "O1106"
+      ],
+      "onlyNear": 6,
+      "onlyFar": 6,
+      "nearToFarM": 6.761404628376954,
+      "farToNearM": 13.483687043190002,
+      "guard": true
+    },
+    {
+      "tile": [
+        "8_2",
+        "O0987"
+      ],
+      "onlyNear": 4,
+      "onlyFar": 0,
+      "nearToFarM": 6.304875951799839,
+      "farToNearM": 0.0,
+      "guard": true
+    },
+    {
+      "tile": [
+        "8_2",
+        "O1106"
+      ],
+      "onlyNear": 6,
+      "onlyFar": 6,
+      "nearToFarM": 6.761404628376954,
+      "farToNearM": 8.547635078430176,
+      "guard": true
+    },
+    {
+      "tile": [
+        "8_3",
+        "O0987"
+      ],
+      "onlyNear": 7,
+      "onlyFar": 0,
+      "nearToFarM": 9.350942740924346,
+      "farToNearM": 0.0,
+      "guard": true
+    },
+    {
+      "tile": [
+        "8_3",
+        "O1106"
+      ],
+      "onlyNear": 6,
+      "onlyFar": 6,
+      "nearToFarM": 3.7906240035866183,
+      "farToNearM": 3.902158737182617,
+      "guard": true
+    }
+  ],
+  "scope": "Per-source tile near vs far border samples, endpoints and midpoints to opposite edge segments in both directions. 10 microns. No claim about pixels or unrelated input seams."
+}

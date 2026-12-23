@@ -1,0 +1,59 @@
+{
+  "code": "Production decoder without UnityEngine",
+  "meshes": 4179,
+  "glb": 4137,
+  "gltf": 42,
+  "vertices": 22152963,
+  "triangles": 15038351,
+  "largest": 64547,
+  "geometryDigestMatches": 4179,
+  "cells": 195,
+  "emptyCells": 5,
+  "batches": 24071,
+  "matrixRows": 257271,
+  "matrixSHA": "357b3f72535ef7aa6c80cafba67984a2a72124fb520347425a2fa7972d8f8bd3",
+  "hostExtras": 447530,
+  "rejected": [
+    "version",
+    "checksum",
+    "truncated",
+    "coordinate",
+    "pathEscape",
+    "cancelled"
+  ],
+  "pilotPlans": [
+    {
+      "name": "A  跨谷水橋",
+      "meshes": 71,
+      "drawParts": 102
+    },
+    {
+      "name": "B  村落與書院",
+      "meshes": 29,
+      "drawParts": 54
+    },
+    {
+      "name": "B2  適配茶籬",
+      "meshes": 4,
+      "drawParts": 33
+    },
+    {
+      "name": "C  東北遺跡",
+      "meshes": 26,
+      "drawParts": 67
+    },
+    {
+      "name": "D  活樹根橋",
+      "meshes": 12,
+      "drawParts": 43
+    },
+    {
+      "name": "E  靜湖與船屋",
+      "meshes": 14,
+      "drawParts": 40
+    }
+  ],
+  "singleModelPlans": 898,
+  "seconds": 11.2772662,
+  "unityEditor": "NOT_RUN"
+}

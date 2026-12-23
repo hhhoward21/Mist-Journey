@@ -1,0 +1,13 @@
+{
+  "offlineCore": "PASS",
+  "runtime": "C# 9 / Roslyn 4.11 using .NET 8 and UnityEngine reference assemblies 2021.3.33, separate assembly compile smoke only",
+  "editor": "C# separate assembly smoke with surrogate UnityEditor and URP declarations",
+  "shader": "Property names, macro presence, instancing capacity, balanced braces only",
+  "unity6": "NOT_RUN",
+  "gpu": "NOT_RUN",
+  "WindowsCmd": "NOT_RUN",
+  "geometryReadback": "B4_4E3A_CSharp_Readback.json",
+  "checks": "B4_4E3B_Streaming_Audit.json",
+  "publishedE3A": "26b1937c4ec55f4587a4962d3912e044a192b72bd79efcc8affa8c659c689d78",
+  "rawMeshesIncluded": 0
+}

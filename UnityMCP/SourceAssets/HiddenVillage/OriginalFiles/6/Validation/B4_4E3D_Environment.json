@@ -1,0 +1,131 @@
+{
+  "phase": "E3D",
+  "basePackage": "Hidden_Village_v78-B4.4E3C_Unity_Toolkit.zip",
+  "baseSHA": "fa276ee97dac4c6ed41adbc12814ff7c8aece05542b005ae0e3332ebbf6b9176",
+  "inputs": {
+    "Hidden_Village_v78-B4.4A_Shared_Libs.zip": {
+      "size": 473138037,
+      "sha256": "93b6d1fba8e3fa9389e9c29407666bc70ed5252f0bbcc61ca9387b61bad17359"
+    },
+    "Hidden_Village_v78-B4.4B_Nature_Lib_C.zip": {
+      "size": 223935909,
+      "sha256": "524f4c78ce1862066fac9c08692db8bc92e8a2a0f3fc44de6496d9a01158084f"
+    },
+    "Hidden_Village_v78-B3_Unity_Nature_Assets.zip": {
+      "size": 83147682,
+      "sha256": "cddc310b07f800f2532f513853369739b399f758b0d0c507ca9f6f746989d7c5"
+    },
+    "Hidden_Village_v78-B4.4E2_Unity_E1_World.zip": {
+      "size": 281060689,
+      "sha256": "c06fad3b74c00645fecf1d43a76e742794dd23718ad280023b6c24895fe734dc"
+    },
+    "Hidden_Village_v78-B4.4E2_Unity_E2_Prototypes_and_Instances.zip": {
+      "size": 246850329,
+      "sha256": "7775dbee27e6802c647cb44923d642ae0429e7b6bc6a526f7dc9a3e47bf398b7"
+    }
+  },
+  "entrypoint": "Hidden Village/Start Here - E3D",
+  "externallyAssembled": true,
+  "withoutMedia": true,
+  "verifiedMatrix": {
+    "roleRows": {
+      "CHERRY_TREE": 150,
+      "TREE_SLOT": 3790,
+      "CROWN_TIP": 49458,
+      "COMPONENT_REVIEW": 2906,
+      "GIANT_FOLIAGE": 3573
+    },
+    "matrixSHA": "357b3f72535ef7aa6c80cafba67984a2a72124fb520347425a2fa7972d8f8bd3",
+    "byteEqual": true,
+    "seedChecks": 257271,
+    "choices": [
+      990,
+      1966,
+      984
+    ],
+    "rejected": 41,
+    "fixtureOnly": true
+  },
+  "geometry": {
+    "code": "Production decoder without UnityEngine",
+    "meshes": 4179,
+    "glb": 4137,
+    "gltf": 42,
+    "vertices": 22152963,
+    "triangles": 15038351,
+    "largest": 64547,
+    "geometryDigestMatches": 4179,
+    "cells": 195,
+    "emptyCells": 5,
+    "batches": 24071,
+    "matrixRows": 257271,
+    "matrixSHA": "357b3f72535ef7aa6c80cafba67984a2a72124fb520347425a2fa7972d8f8bd3",
+    "hostExtras": 447530,
+    "rejected": [
+      "version",
+      "checksum",
+      "truncated",
+      "coordinate",
+      "pathEscape",
+      "cancelled"
+    ],
+    "pilotPlans": [
+      {
+        "name": "A  跨谷水橋",
+        "meshes": 71,
+        "drawParts": 102
+      },
+      {
+        "name": "B  村落與書院",
+        "meshes": 29,
+        "drawParts": 54
+      },
+      {
+        "name": "B2  適配茶籬",
+        "meshes": 4,
+        "drawParts": 33
+      },
+      {
+        "name": "C  東北遺跡",
+        "meshes": 26,
+        "drawParts": 67
+      },
+      {
+        "name": "D  活樹根橋",
+        "meshes": 12,
+        "drawParts": 43
+      },
+      {
+        "name": "E  靜湖與船屋",
+        "meshes": 14,
+        "drawParts": 40
+      }
+    ],
+    "singleModelPlans": 898,
+    "seconds": 14.3013944,
+    "unityEditor": "NOT_RUN"
+  },
+  "regressions": {
+    "E3A": "matched excluding time",
+    "E3B": "matched",
+    "E3C": "matched including mask and wind"
+  },
+  "unchangedShaderSources": {
+    "HiddenVillage_Unity6_URP/Assets/HiddenVillage/Shaders/HVDiagnostic.shader": "fdbb56ef67a3fbff4b21bea0aac7944ecc1e139d5401a2296422134059a1a98d",
+    "HiddenVillage_Unity6_URP/Assets/HiddenVillage/Shaders/HVSkyColor.hlsl": "026f6231651df78ced2ecd8f1f8f2fec8fda72ce29404617ce4585f29442576f",
+    "HiddenVillage_Unity6_URP/Assets/HiddenVillage/Shaders/HVSurfaceCommon.hlsl": "79e2d9f0e1f22b41a33084e4e73d82339bc21303fd39daa60b10ce4855c08799",
+    "HiddenVillage_Unity6_URP/Assets/HiddenVillage/Shaders/HV_Droplets.shader": "04fc636ea0840c053a9c7c84e7985244bf633e2802b42f1042efc3f3c50afd98",
+    "HiddenVillage_Unity6_URP/Assets/HiddenVillage/Shaders/HV_FoliageWind.shader": "5951b59bf59e3d2263fa6010dd24c7b81b5b6af4ef978b90c28816a155acb14f",
+    "HiddenVillage_Unity6_URP/Assets/HiddenVillage/Shaders/HV_MeadowGrass.shader": "1879c27cb1bbed7fef17b6d51f774412e38c18351e6c692e5cf9b8763cf86239",
+    "HiddenVillage_Unity6_URP/Assets/HiddenVillage/Shaders/HV_Sky.shader": "89467e22695fbd6f145e6d9528012c012454216f13b0dcb95c8da8b99c498bd8",
+    "HiddenVillage_Unity6_URP/Assets/HiddenVillage/Shaders/HV_TriplanarLit.shader": "a03a3e0c03550beed7a95a984c1f58dc7f0f5c10588b06775cc0bcffce207b5c",
+    "HiddenVillage_Unity6_URP/Assets/HiddenVillage/Shaders/HV_WaterSuite.shader": "e18ffb776be000574bfa1de7f4981ba1398a713c32eb49644f49b426afcae65b"
+  },
+  "shaderValidation": "Identical to E3C by SHA-256. DXC 54/54 from E3C only.",
+  "cs": "Headless .NET 8.0.11 + Roslyn 4.11 + Newtonsoft.Json 13.0.3. Separate C# 9 type checks against .NET Standard 2.1, UnityEngine 2021.3.33, surrogate Editor/URP declarations. CS1701 cross-version warning.",
+  "unity6": "NOT_RUN",
+  "gpu": "NOT_RUN",
+  "windows": "NOT_RUN",
+  "walk": "NOT_RUN",
+  "state": "OFFLINE_TESTED"
+}

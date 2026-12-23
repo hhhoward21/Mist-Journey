@@ -1,0 +1,208 @@
+{
+  "phase": "B4.4E-3B",
+  "offline": "PASS",
+  "unity6Editor": "NOT_RUN",
+  "gpu": "NOT_RUN",
+  "walk": "NOT_RUN",
+  "selectionScope": "Production CPU distance selection at 60-degree vertical FOV. Main counts use all directions. frustum16x9 fields additionally test the actual view direction and batch AABBs. No static surfaces in instance costs.",
+  "residency": {
+    "cellCentres": 195,
+    "coldBootCentres": 195,
+    "nearTerrainPeakAtCentres": 45,
+    "uniqueVisualURIs": 2102,
+    "duplicateOwners": 0,
+    "residentWaterParts": 185,
+    "landmarks": 10,
+    "sharedLandmarkUris": 33,
+    "nearOnlyTerrainSourceCells": 5,
+    "nearOnlyTerrainFiles": 5,
+    "optionalGuardPairs": 284,
+    "commitScenarios": 410,
+    "blockedMissingDependencyScenarios": 4,
+    "directionsChecked": "Near and Far, partial, complete, cancelled"
+  },
+  "instances": {
+    "families": 531,
+    "hardLimits": 38,
+    "repeatedLOD": 321,
+    "inputRows": 257271,
+    "candidateBatches": 24071,
+    "rejectedAllOutside": 24071,
+    "populationAtOwnCellCentres": 253634,
+    "distanceRejectedAtOwnCellCentres": 3637,
+    "splitGroupsBeforeParts": 25868,
+    "maxSplit": 256,
+    "staticOnly": 5
+  },
+  "physics": {
+    "staticParts": 1143,
+    "uniqueInstanceProxies": 45504,
+    "activeFrames": 11,
+    "bridgeBoards": 2,
+    "inactiveFrame1261": true,
+    "largeSharedRockInstances": 1548,
+    "pieceGroupsByCell": 829,
+    "maxVertices": 64987,
+    "expandedTriangles": 24611099,
+    "storedTrianglesBeforeCrossCellReuse": 7808456,
+    "playerRingsCompared": 195
+  },
+  "sites": [
+    {
+      "frustum16x9": {
+        "keptBatches": 1179,
+        "additionalInstanceCull": 307,
+        "batchOnlyTriangles": 4610411,
+        "rejectedBatches": 9745,
+        "instanceRows": 2622,
+        "modelIDs": 56,
+        "triangles": 4605636,
+        "estimatedSubmeshSubmissions": 385
+      },
+      "location": "A  跨谷水橋",
+      "physicsCells": 9,
+      "visibleTerrainNear": 39,
+      "instanceCells": 85,
+      "modelIDs": 111,
+      "lod012AndDistanceCulled": [
+        0,
+        127,
+        25314,
+        107401
+      ],
+      "outsideLoadedCells": 124429,
+      "lod0TrianglesSameRows": 56386985,
+      "selectedTriangles": 7744855
+    },
+    {
+      "frustum16x9": {
+        "keptBatches": 3769,
+        "additionalInstanceCull": 218,
+        "batchOnlyTriangles": 2124848,
+        "rejectedBatches": 14845,
+        "instanceRows": 3018,
+        "modelIDs": 109,
+        "triangles": 2068385,
+        "estimatedSubmeshSubmissions": 1244
+      },
+      "location": "B  村落與書院",
+      "physicsCells": 9,
+      "visibleTerrainNear": 48,
+      "instanceCells": 126,
+      "modelIDs": 158,
+      "lod012AndDistanceCulled": [
+        28,
+        2235,
+        14012,
+        163263
+      ],
+      "outsideLoadedCells": 77733,
+      "lod0TrianglesSameRows": 63007006,
+      "selectedTriangles": 8743205
+    },
+    {
+      "frustum16x9": {
+        "keptBatches": 677,
+        "additionalInstanceCull": 781,
+        "batchOnlyTriangles": 7709850,
+        "rejectedBatches": 9619,
+        "instanceRows": 7731,
+        "modelIDs": 111,
+        "triangles": 3686991,
+        "estimatedSubmeshSubmissions": 574
+      },
+      "location": "B2  適配茶籬",
+      "physicsCells": 9,
+      "visibleTerrainNear": 45,
+      "instanceCells": 86,
+      "modelIDs": 232,
+      "lod012AndDistanceCulled": [
+        163,
+        1109,
+        22241,
+        92705
+      ],
+      "outsideLoadedCells": 141053,
+      "lod0TrianglesSameRows": 59773167,
+      "selectedTriangles": 15297060
+    },
+    {
+      "frustum16x9": {
+        "keptBatches": 1963,
+        "additionalInstanceCull": 2360,
+        "batchOnlyTriangles": 23323092,
+        "rejectedBatches": 9625,
+        "instanceRows": 16315,
+        "modelIDs": 141,
+        "triangles": 18549202,
+        "estimatedSubmeshSubmissions": 2133
+      },
+      "location": "C  東北遺跡",
+      "physicsCells": 9,
+      "visibleTerrainNear": 41,
+      "instanceCells": 82,
+      "modelIDs": 254,
+      "lod012AndDistanceCulled": [
+        393,
+        5890,
+        24839,
+        95664
+      ],
+      "outsideLoadedCells": 130485,
+      "lod0TrianglesSameRows": 153714024,
+      "selectedTriangles": 33034980
+    },
+    {
+      "frustum16x9": {
+        "keptBatches": 6744,
+        "additionalInstanceCull": 261,
+        "batchOnlyTriangles": 4840774,
+        "rejectedBatches": 5441,
+        "instanceRows": 5995,
+        "modelIDs": 128,
+        "triangles": 4490073,
+        "estimatedSubmeshSubmissions": 1240
+      },
+      "location": "D  活樹根橋",
+      "physicsCells": 9,
+      "visibleTerrainNear": 36,
+      "instanceCells": 79,
+      "modelIDs": 191,
+      "lod012AndDistanceCulled": [
+        332,
+        1073,
+        14582,
+        80923
+      ],
+      "outsideLoadedCells": 160361,
+      "lod0TrianglesSameRows": 57663937,
+      "selectedTriangles": 10865922
+    },
+    {
+      "frustum16x9": {
+        "keptBatches": 425,
+        "additionalInstanceCull": 242,
+        "batchOnlyTriangles": 1365211,
+        "rejectedBatches": 9673,
+        "instanceRows": 1851,
+        "modelIDs": 104,
+        "triangles": 1287461,
+        "estimatedSubmeshSubmissions": 695
+      },
+      "location": "E  靜湖與船屋",
+      "physicsCells": 9,
+      "visibleTerrainNear": 34,
+      "instanceCells": 73,
+      "modelIDs": 185,
+      "lod012AndDistanceCulled": [
+        0,
+        3115,
+        13070,
+        62355
+      ],
+      "outsideLoadedCells": 178731,
+      "lod0TrianglesSameRows": 41976778,
+      "selectedTriangles": 7258371
+    }
+  ]
+}

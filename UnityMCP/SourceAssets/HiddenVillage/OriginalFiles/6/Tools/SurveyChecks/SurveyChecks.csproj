@@ -1,0 +1,21 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net8.0</TargetFramework>
+    <LangVersion>9</LangVersion>
+  </PropertyGroup>
+  <ItemGroup>
+    <PackageReference Include="Newtonsoft.Json" Version="13.0.3"/>
+    <Compile Include="../../HiddenVillage_Unity6_URP/Assets/HiddenVillage/Runtime/HVCellReader.cs"/>
+    <Compile Include="../../HiddenVillage_Unity6_URP/Assets/HiddenVillage/Runtime/HVGltfLoader.cs"/>
+    <Compile Include="../../HiddenVillage_Unity6_URP/Assets/HiddenVillage/Runtime/HVSelection.cs"/>
+    <Compile Include="../../HiddenVillage_Unity6_URP/Assets/HiddenVillage/Runtime/HVLandmarkAndWaterManager.cs"/>
+    <Compile Include="../../HiddenVillage_Unity6_URP/Assets/HiddenVillage/Runtime/HVPhysicsPlan.cs"/>
+    <Compile Include="../../HiddenVillage_Unity6_URP/Assets/HiddenVillage/Runtime/HVStreamPlan.cs"/>
+    <Compile Include="../../HiddenVillage_Unity6_URP/Assets/HiddenVillage/Runtime/HVBatchSelector.cs"/>
+    <Compile Include="../../HiddenVillage_Unity6_URP/Assets/HiddenVillage/Runtime/HVEdgeGuard.cs"/>
+    <Compile Include="../../HiddenVillage_Unity6_URP/Assets/HiddenVillage/Runtime/HVSurvey.cs"/>
+    <Compile Include="../../HiddenVillage_Unity6_URP/Assets/HiddenVillage/Runtime/HVTreeGlb.cs"/>
+    <Compile Include="../../HiddenVillage_Unity6_URP/Assets/HiddenVillage/Runtime/HVTreeRules.cs"/>
+  </ItemGroup>
+</Project>

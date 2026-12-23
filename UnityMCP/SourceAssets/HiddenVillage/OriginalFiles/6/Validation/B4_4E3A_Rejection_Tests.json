@@ -1,0 +1,14 @@
+{
+  "unexpectedAccepts": 0,
+  "rejected": [
+    "missingInput",
+    "incorrectArchive",
+    "missingPayload",
+    "empty",
+    "cut",
+    "wrongVersion",
+    "corrupt",
+    "wrongKey"
+  ],
+  "testedCell": "1_4.hvcell"
+}

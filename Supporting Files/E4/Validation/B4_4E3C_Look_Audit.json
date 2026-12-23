@@ -1,0 +1,93 @@
+{
+  "rejectionChecks": [
+    "shader family",
+    "wrong source key",
+    "missing profile",
+    "missing image",
+    "slot bounds",
+    "cancelled grass generation"
+  ],
+  "emitters": {
+    "AW_EaveDrops": {
+      "count": 108,
+      "activeDryAt2s": 0,
+      "activeRainAt2s": 86
+    },
+    "B2_Drip_Drops": {
+      "count": 65,
+      "activeDryAt2s": 9,
+      "activeRainAt2s": 9
+    },
+    "B2_Waterfall_Spray": {
+      "count": 1352,
+      "activeDryAt2s": 1352,
+      "activeRainAt2s": 1352
+    },
+    "B2_Weir_Spray": {
+      "count": 1890,
+      "activeDryAt2s": 1890,
+      "activeRainAt2s": 1890
+    },
+    "Clock_Spray": {
+      "count": 243,
+      "activeDryAt2s": 176,
+      "activeRainAt2s": 176
+    },
+    "Fountain_Spray": {
+      "count": 532,
+      "activeDryAt2s": 532,
+      "activeRainAt2s": 532
+    },
+    "Mill_Spray": {
+      "count": 243,
+      "activeDryAt2s": 229,
+      "activeRainAt2s": 229
+    },
+    "Rain_Field": {
+      "count": 5400,
+      "activeDryAt2s": 0,
+      "activeRainAt2s": 5400
+    }
+  },
+  "maxEmitterErrorM": 0.0,
+  "maskR8SHA": "5f84d495264b08c1f7d522a302f62bb3053fa629b06fc81ea2e8199571690676",
+  "grass": {
+    "tiles": 195,
+    "stableReplay": 195,
+    "totalEligibleRootsBeforeCameraAndBudget": 1675545,
+    "peakRootsPerTile": 16190,
+    "sourceCounts": {
+      "987": 1670174,
+      "1430": 5367,
+      "687": 4
+    },
+    "rejectedAtClearanceOrDensity": 1513863,
+    "maskViolations": 0,
+    "duplicateRoots": 0,
+    "tuftSelectionSupport": [
+      419254,
+      418514,
+      418291,
+      419486,
+      419254,
+      418514,
+      418291,
+      419486
+    ]
+  },
+  "bindings": 5159,
+  "water": [
+    "aqueduct",
+    "indigo",
+    "lake",
+    "river",
+    "stream_pool",
+    "travertine",
+    "water_clock",
+    "waterfall"
+  ],
+  "offline": "PASS",
+  "unityEditor": "NOT_RUN",
+  "fps": "NOT_RUN",
+  "gpu": "NOT_RUN"
+}

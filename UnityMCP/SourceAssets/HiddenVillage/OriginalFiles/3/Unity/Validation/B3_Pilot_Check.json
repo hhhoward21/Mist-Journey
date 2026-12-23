@@ -1,0 +1,302 @@
+{
+ "method": "Raw compact glTF read. Mirror X as in the optional preview script. Bounds from transformed vertices in Y-up Unity metres. Expanded triangle totals include all placements without culling, exclude terrain, textures, shadow passes and batching. No Editor run or FPS measurement.",
+ "slices": {
+  "Avenue": {
+   "placements": 12,
+   "sharedModels": 10,
+   "lod": [
+    {
+     "level": 0,
+     "prototypeTriangles": 475522,
+     "expandedTriangles": 573832,
+     "modelBufferBytes": 22317108,
+     "baseTextures": [
+      "107965d51b13d0ca.png",
+      "74ea5154383e5b20.png",
+      "7e3646030319a6a0.png"
+     ],
+     "min": [
+      629.104667874292,
+      2.2072594,
+      -22.64693783408203
+     ],
+     "max": [
+      669.9739332515625,
+      15.09972580336914,
+      21.713825966967775
+     ],
+     "sizeM": [
+      40.869,
+      12.892,
+      44.361
+     ]
+    },
+    {
+     "level": 1,
+     "prototypeTriangles": 223575,
+     "expandedTriangles": 269943,
+     "modelBufferBytes": 13546448,
+     "baseTextures": [
+      "107965d51b13d0ca.png",
+      "74ea5154383e5b20.png",
+      "7e3646030319a6a0.png"
+     ],
+     "min": [
+      629.104667874292,
+      2.2072594,
+      -22.64693783408203
+     ],
+     "max": [
+      669.9739332515625,
+      15.09972580336914,
+      21.713825966967775
+     ],
+     "sizeM": [
+      40.869,
+      12.892,
+      44.361
+     ]
+    },
+    {
+     "level": 2,
+     "prototypeTriangles": 52955,
+     "expandedTriangles": 63905,
+     "modelBufferBytes": 4421708,
+     "baseTextures": [
+      "107965d51b13d0ca.png",
+      "74ea5154383e5b20.png",
+      "7e3646030319a6a0.png"
+     ],
+     "min": [
+      629.104667874292,
+      2.2072594,
+      -22.64693783408203
+     ],
+     "max": [
+      669.9739332515625,
+      15.09972580336914,
+      21.713825966967775
+     ],
+     "sizeM": [
+      40.869,
+      12.892,
+      44.361
+     ]
+    }
+   ]
+  },
+  "Lake": {
+   "placements": 92,
+   "sharedModels": 7,
+   "lod": [
+    {
+     "level": 0,
+     "prototypeTriangles": 75592,
+     "expandedTriangles": 86366,
+     "modelBufferBytes": 3075012,
+     "baseTextures": [
+      "0ba29721cae148fd.png",
+      "6790209a83c7ab8a.png",
+      "6818963650e4a2b3.png",
+      "cd14fec5749a0600.png"
+     ],
+     "min": [
+      -524.2226894590627,
+      -5.593819547039058,
+      737.806851197721
+     ],
+     "max": [
+      -500.3951489328125,
+      11.105569738623046,
+      769.7157802423434
+     ],
+     "sizeM": [
+      23.828,
+      16.699,
+      31.909
+     ]
+    },
+    {
+     "level": 1,
+     "prototypeTriangles": 33649,
+     "expandedTriangles": 37929,
+     "modelBufferBytes": 1667620,
+     "baseTextures": [
+      "0ba29721cae148fd.png",
+      "6790209a83c7ab8a.png",
+      "6818963650e4a2b3.png",
+      "cd14fec5749a0600.png"
+     ],
+     "min": [
+      -524.2226894590627,
+      -5.58980918361555,
+      737.808963107854
+     ],
+     "max": [
+      -500.3951489328125,
+      11.105569738623046,
+      769.7157802423434
+     ],
+     "sizeM": [
+      23.828,
+      16.695,
+      31.907
+     ]
+    },
+    {
+     "level": 2,
+     "prototypeTriangles": 7928,
+     "expandedTriangles": 9022,
+     "modelBufferBytes": 556900,
+     "baseTextures": [
+      "0ba29721cae148fd.png",
+      "6790209a83c7ab8a.png",
+      "6818963650e4a2b3.png",
+      "cd14fec5749a0600.png"
+     ],
+     "min": [
+      -524.3017097166926,
+      -5.5977402700724745,
+      737.9004259838241
+     ],
+     "max": [
+      -500.3951489328125,
+      11.105569738623046,
+      769.6101622838112
+     ],
+     "sizeM": [
+      23.907,
+      16.703,
+      31.71
+     ]
+    }
+   ]
+  },
+  "MotherGrove": {
+   "placements": 675,
+   "sharedModels": 25,
+   "lod": [
+    {
+     "level": 0,
+     "prototypeTriangles": 206210,
+     "expandedTriangles": 8361779,
+     "modelBufferBytes": 11461072,
+     "baseTextures": [
+      "0ba29721cae148fd.png",
+      "0d7d85bd94f54cb8.jpg",
+      "12575539ad7b7eb4.png",
+      "2108cfcb07ed1e7d.png",
+      "257a0fda095e0571.jpg",
+      "27fc191a8f143a05.png",
+      "2b3299d31d5ba7ff.png",
+      "324ada5b06015ab7.png",
+      "4d82436f3c131004.png",
+      "5d45d5360470fa43.jpg",
+      "a2a93f6dd26633f2.jpg",
+      "a3d08ecd55f1629b.png",
+      "bc4993722a882331.png",
+      "d5c3a2f019f498de.png",
+      "e6bd0531d64b69c2.png",
+      "ef06f3a5dba9e434.png",
+      "f873188ef879bcc5.png"
+     ],
+     "min": [
+      -882.2922487,
+      2.57868815625,
+      -193.7076969
+     ],
+     "max": [
+      -777.9149279697542,
+      120.9654846,
+      -98.6997375
+     ],
+     "sizeM": [
+      104.377,
+      118.387,
+      95.008
+     ]
+    },
+    {
+     "level": 1,
+     "prototypeTriangles": 95961,
+     "expandedTriangles": 4149418,
+     "modelBufferBytes": 4401296,
+     "baseTextures": [
+      "0ba29721cae148fd.png",
+      "0d7d85bd94f54cb8.jpg",
+      "12575539ad7b7eb4.png",
+      "2108cfcb07ed1e7d.png",
+      "257a0fda095e0571.jpg",
+      "27fc191a8f143a05.png",
+      "2b3299d31d5ba7ff.png",
+      "324ada5b06015ab7.png",
+      "4d82436f3c131004.png",
+      "5d45d5360470fa43.jpg",
+      "a2a93f6dd26633f2.jpg",
+      "a3d08ecd55f1629b.png",
+      "bc4993722a882331.png",
+      "d5c3a2f019f498de.png",
+      "e6bd0531d64b69c2.png",
+      "ef06f3a5dba9e434.png",
+      "f873188ef879bcc5.png"
+     ],
+     "min": [
+      -882.2922487,
+      2.57868815625,
+      -193.7076969
+     ],
+     "max": [
+      -777.9149279697542,
+      120.9654846,
+      -98.6997375
+     ],
+     "sizeM": [
+      104.377,
+      118.387,
+      95.008
+     ]
+    },
+    {
+     "level": 2,
+     "prototypeTriangles": 28653,
+     "expandedTriangles": 1005717,
+     "modelBufferBytes": 1535404,
+     "baseTextures": [
+      "0ba29721cae148fd.png",
+      "0d7d85bd94f54cb8.jpg",
+      "12575539ad7b7eb4.png",
+      "2108cfcb07ed1e7d.png",
+      "257a0fda095e0571.jpg",
+      "27fc191a8f143a05.png",
+      "2b3299d31d5ba7ff.png",
+      "324ada5b06015ab7.png",
+      "4d82436f3c131004.png",
+      "5d45d5360470fa43.jpg",
+      "a2a93f6dd26633f2.jpg",
+      "a3d08ecd55f1629b.png",
+      "bc4993722a882331.png",
+      "d5c3a2f019f498de.png",
+      "e6bd0531d64b69c2.png",
+      "ef06f3a5dba9e434.png",
+      "f873188ef879bcc5.png"
+     ],
+     "min": [
+      -882.2922487,
+      2.57868815625,
+      -193.7076969
+     ],
+     "max": [
+      -777.9185955054118,
+      120.9654846,
+      -98.6997375
+     ],
+     "sizeM": [
+      104.374,
+      118.387,
+      95.008
+     ]
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,439 @@
+{
+ "compiler": "DXC DXIL SM6.0. Unity Graphics 6000.0/staging headers. D3D macros. No Unity Editor or shader import.",
+ "compiled": 54,
+ "attempts": 54,
+ "variants": [
+  {
+   "source": "HV_Droplets0",
+   "stage": "vertex",
+   "entry": "DropVert",
+   "variant": "normal",
+   "ok": true,
+   "warnings": 0
+  },
+  {
+   "source": "HV_Droplets0",
+   "stage": "vertex",
+   "entry": "DropVert",
+   "variant": "instanced",
+   "ok": true,
+   "warnings": 0
+  },
+  {
+   "source": "HV_Droplets0",
+   "stage": "fragment",
+   "entry": "DropFrag",
+   "variant": "normal",
+   "ok": true,
+   "warnings": 0
+  },
+  {
+   "source": "HV_Droplets0",
+   "stage": "fragment",
+   "entry": "DropFrag",
+   "variant": "instanced",
+   "ok": true,
+   "warnings": 0
+  },
+  {
+   "source": "HV_FoliageWind0",
+   "stage": "vertex",
+   "entry": "HVVert",
+   "variant": "normal",
+   "ok": true,
+   "warnings": 0
+  },
+  {
+   "source": "HV_FoliageWind0",
+   "stage": "vertex",
+   "entry": "HVVert",
+   "variant": "instanced",
+   "ok": true,
+   "warnings": 0
+  },
+  {
+   "source": "HV_FoliageWind0",
+   "stage": "vertex",
+   "entry": "HVVert",
+   "variant": "forwardPlusShadows",
+   "ok": true,
+   "warnings": 1
+  },
+  {
+   "source": "HV_FoliageWind0",
+   "stage": "fragment",
+   "entry": "HVLit",
+   "variant": "normal",
+   "ok": true,
+   "warnings": 0
+  },
+  {
+   "source": "HV_FoliageWind0",
+   "stage": "fragment",
+   "entry": "HVLit",
+   "variant": "instanced",
+   "ok": true,
+   "warnings": 0
+  },
+  {
+   "source": "HV_FoliageWind0",
+   "stage": "fragment",
+   "entry": "HVLit",
+   "variant": "forwardPlusShadows",
+   "ok": true,
+   "warnings": 1
+  },
+  {
+   "source": "HV_FoliageWind1",
+   "stage": "vertex",
+   "entry": "HVVert",
+   "variant": "normal",
+   "ok": true,
+   "warnings": 0
+  },
+  {
+   "source": "HV_FoliageWind1",
+   "stage": "vertex",
+   "entry": "HVVert",
+   "variant": "instanced",
+   "ok": true,
+   "warnings": 0
+  },
+  {
+   "source": "HV_FoliageWind1",
+   "stage": "fragment",
+   "entry": "HVDepth",
+   "variant": "normal",
+   "ok": true,
+   "warnings": 0
+  },
+  {
+   "source": "HV_FoliageWind1",
+   "stage": "fragment",
+   "entry": "HVDepth",
+   "variant": "instanced",
+   "ok": true,
+   "warnings": 0
+  },
+  {
+   "source": "HV_FoliageWind2",
+   "stage": "vertex",
+   "entry": "HVVert",
+   "variant": "normal",
+   "ok": true,
+   "warnings": 0
+  },
+  {
+   "source": "HV_FoliageWind2",
+   "stage": "vertex",
+   "entry": "HVVert",
+   "variant": "instanced",
+   "ok": true,
+   "warnings": 0
+  },
+  {
+   "source": "HV_FoliageWind2",
+   "stage": "fragment",
+   "entry": "HVDepth",
+   "variant": "normal",
+   "ok": true,
+   "warnings": 0
+  },
+  {
+   "source": "HV_FoliageWind2",
+   "stage": "fragment",
+   "entry": "HVDepth",
+   "variant": "instanced",
+   "ok": true,
+   "warnings": 0
+  },
+  {
+   "source": "HV_MeadowGrass0",
+   "stage": "vertex",
+   "entry": "HVVert",
+   "variant": "normal",
+   "ok": true,
+   "warnings": 0
+  },
+  {
+   "source": "HV_MeadowGrass0",
+   "stage": "vertex",
+   "entry": "HVVert",
+   "variant": "instanced",
+   "ok": true,
+   "warnings": 0
+  },
+  {
+   "source": "HV_MeadowGrass0",
+   "stage": "vertex",
+   "entry": "HVVert",
+   "variant": "forwardPlusShadows",
+   "ok": true,
+   "warnings": 1
+  },
+  {
+   "source": "HV_MeadowGrass0",
+   "stage": "fragment",
+   "entry": "HVLit",
+   "variant": "normal",
+   "ok": true,
+   "warnings": 0
+  },
+  {
+   "source": "HV_MeadowGrass0",
+   "stage": "fragment",
+   "entry": "HVLit",
+   "variant": "instanced",
+   "ok": true,
+   "warnings": 0
+  },
+  {
+   "source": "HV_MeadowGrass0",
+   "stage": "fragment",
+   "entry": "HVLit",
+   "variant": "forwardPlusShadows",
+   "ok": true,
+   "warnings": 1
+  },
+  {
+   "source": "HV_MeadowGrass1",
+   "stage": "vertex",
+   "entry": "HVVert",
+   "variant": "normal",
+   "ok": true,
+   "warnings": 0
+  },
+  {
+   "source": "HV_MeadowGrass1",
+   "stage": "vertex",
+   "entry": "HVVert",
+   "variant": "instanced",
+   "ok": true,
+   "warnings": 0
+  },
+  {
+   "source": "HV_MeadowGrass1",
+   "stage": "fragment",
+   "entry": "HVDepth",
+   "variant": "normal",
+   "ok": true,
+   "warnings": 0
+  },
+  {
+   "source": "HV_MeadowGrass1",
+   "stage": "fragment",
+   "entry": "HVDepth",
+   "variant": "instanced",
+   "ok": true,
+   "warnings": 0
+  },
+  {
+   "source": "HV_MeadowGrass2",
+   "stage": "vertex",
+   "entry": "HVVert",
+   "variant": "normal",
+   "ok": true,
+   "warnings": 0
+  },
+  {
+   "source": "HV_MeadowGrass2",
+   "stage": "vertex",
+   "entry": "HVVert",
+   "variant": "instanced",
+   "ok": true,
+   "warnings": 0
+  },
+  {
+   "source": "HV_MeadowGrass2",
+   "stage": "fragment",
+   "entry": "HVDepth",
+   "variant": "normal",
+   "ok": true,
+   "warnings": 0
+  },
+  {
+   "source": "HV_MeadowGrass2",
+   "stage": "fragment",
+   "entry": "HVDepth",
+   "variant": "instanced",
+   "ok": true,
+   "warnings": 0
+  },
+  {
+   "source": "HV_Sky0",
+   "stage": "vertex",
+   "entry": "SkyVert",
+   "variant": "normal",
+   "ok": true,
+   "warnings": 0
+  },
+  {
+   "source": "HV_Sky0",
+   "stage": "fragment",
+   "entry": "SkyFrag",
+   "variant": "normal",
+   "ok": true,
+   "warnings": 0
+  },
+  {
+   "source": "HV_TriplanarLit0",
+   "stage": "vertex",
+   "entry": "HVVert",
+   "variant": "normal",
+   "ok": true,
+   "warnings": 0
+  },
+  {
+   "source": "HV_TriplanarLit0",
+   "stage": "vertex",
+   "entry": "HVVert",
+   "variant": "instanced",
+   "ok": true,
+   "warnings": 0
+  },
+  {
+   "source": "HV_TriplanarLit0",
+   "stage": "vertex",
+   "entry": "HVVert",
+   "variant": "forwardPlusShadows",
+   "ok": true,
+   "warnings": 1
+  },
+  {
+   "source": "HV_TriplanarLit0",
+   "stage": "fragment",
+   "entry": "HVLit",
+   "variant": "normal",
+   "ok": true,
+   "warnings": 0
+  },
+  {
+   "source": "HV_TriplanarLit0",
+   "stage": "fragment",
+   "entry": "HVLit",
+   "variant": "instanced",
+   "ok": true,
+   "warnings": 0
+  },
+  {
+   "source": "HV_TriplanarLit0",
+   "stage": "fragment",
+   "entry": "HVLit",
+   "variant": "forwardPlusShadows",
+   "ok": true,
+   "warnings": 1
+  },
+  {
+   "source": "HV_TriplanarLit1",
+   "stage": "vertex",
+   "entry": "HVVert",
+   "variant": "normal",
+   "ok": true,
+   "warnings": 0
+  },
+  {
+   "source": "HV_TriplanarLit1",
+   "stage": "vertex",
+   "entry": "HVVert",
+   "variant": "instanced",
+   "ok": true,
+   "warnings": 0
+  },
+  {
+   "source": "HV_TriplanarLit1",
+   "stage": "fragment",
+   "entry": "HVDepth",
+   "variant": "normal",
+   "ok": true,
+   "warnings": 0
+  },
+  {
+   "source": "HV_TriplanarLit1",
+   "stage": "fragment",
+   "entry": "HVDepth",
+   "variant": "instanced",
+   "ok": true,
+   "warnings": 0
+  },
+  {
+   "source": "HV_TriplanarLit2",
+   "stage": "vertex",
+   "entry": "HVVert",
+   "variant": "normal",
+   "ok": true,
+   "warnings": 0
+  },
+  {
+   "source": "HV_TriplanarLit2",
+   "stage": "vertex",
+   "entry": "HVVert",
+   "variant": "instanced",
+   "ok": true,
+   "warnings": 0
+  },
+  {
+   "source": "HV_TriplanarLit2",
+   "stage": "fragment",
+   "entry": "HVDepth",
+   "variant": "normal",
+   "ok": true,
+   "warnings": 0
+  },
+  {
+   "source": "HV_TriplanarLit2",
+   "stage": "fragment",
+   "entry": "HVDepth",
+   "variant": "instanced",
+   "ok": true,
+   "warnings": 0
+  },
+  {
+   "source": "HV_WaterSuite0",
+   "stage": "vertex",
+   "entry": "HVVert",
+   "variant": "normal",
+   "ok": true,
+   "warnings": 0
+  },
+  {
+   "source": "HV_WaterSuite0",
+   "stage": "vertex",
+   "entry": "HVVert",
+   "variant": "instanced",
+   "ok": true,
+   "warnings": 0
+  },
+  {
+   "source": "HV_WaterSuite0",
+   "stage": "vertex",
+   "entry": "HVVert",
+   "variant": "forwardPlusShadows",
+   "ok": true,
+   "warnings": 1
+  },
+  {
+   "source": "HV_WaterSuite0",
+   "stage": "fragment",
+   "entry": "HVWater",
+   "variant": "normal",
+   "ok": true,
+   "warnings": 0
+  },
+  {
+   "source": "HV_WaterSuite0",
+   "stage": "fragment",
+   "entry": "HVWater",
+   "variant": "instanced",
+   "ok": true,
+   "warnings": 0
+  },
+  {
+   "source": "HV_WaterSuite0",
+   "stage": "fragment",
+   "entry": "HVWater",
+   "variant": "forwardPlusShadows",
+   "ok": true,
+   "warnings": 1
+  }
+ ]
+}

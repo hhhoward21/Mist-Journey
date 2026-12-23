@@ -1,0 +1,19 @@
+{
+  "roleRows": {
+    "CHERRY_TREE": 150,
+    "TREE_SLOT": 3790,
+    "CROWN_TIP": 49458,
+    "COMPONENT_REVIEW": 2906,
+    "GIANT_FOLIAGE": 3573
+  },
+  "matrixSHA": "357b3f72535ef7aa6c80cafba67984a2a72124fb520347425a2fa7972d8f8bd3",
+  "byteEqual": true,
+  "seedChecks": 257271,
+  "choices": [
+    990,
+    1966,
+    984
+  ],
+  "rejected": 41,
+  "fixtureOnly": true
+}

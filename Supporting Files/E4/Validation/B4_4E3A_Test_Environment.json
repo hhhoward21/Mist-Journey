@@ -1,0 +1,18 @@
+{
+  "offline": "PASS",
+  "sourceAssembliesValidated": 2,
+  "identicalHVC3Files": 195,
+  "rawCellBytes": 53706128,
+  "totalE3Bytes": 57792565,
+  "sourceSHA": "357b3f72535ef7aa6c80cafba67984a2a72124fb520347425a2fa7972d8f8bd3",
+  "coreExecution": "Roslyn 4.11, C# 9, .NET 8.0.11, Newtonsoft.Json 13.0.3. CLI actual read and hashes.",
+  "unityRuntimeSource": "Compile smoke test with UnityEngine 2021.3.33 reference assemblies and .NET 8. No Unity runtime executed.",
+  "editorSource": "C# syntax and partial type check with surrogate Editor and URP declarations plus UnityEngine references. Not a Unity build.",
+  "shader": "Property names, tags, entry asset name and matching delimiters checked. No Shader compiler.",
+  "unity6": "NOT_RUN",
+  "windowsCmd": "NOT_RUN",
+  "gpu": "NOT_RUN",
+  "performance": "NOT_RUN",
+  "walkTest": "NOT_RUN",
+  "python": "Linux Python 3.12.16 and NumPy 2.3.5"
+}
