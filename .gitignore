@@ -1,9 +1,9 @@
-UnityMCP/Library/
-UnityMCP/Logs/
-UnityMCP/Builds/
-UnityMCP/UserSettings/
+MistJourney-Unity/Library/
+MistJourney-Unity/Logs/
+MistJourney-Unity/Builds/
+MistJourney-Unity/UserSettings/
 **/node_modules/
-UnityMCP/*.csproj
+MistJourney-Unity/*.csproj
 *.sln
 *.slnx
 *.aux

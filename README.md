@@ -4,11 +4,11 @@ Unity RPG project and supporting course materials.
 
 ## Open the project
 
-Install Git LFS, then run `git lfs install` and `git lfs pull` after cloning. Open `UnityMCP/` in Unity 6000.6.12f1. Unity regenerates Library and other local caches.
+Install Git LFS, then run `git lfs install` and `git lfs pull` after cloning. Open `MistJourney-Unity/` in Unity 6000.6.12f1. Unity regenerates Library and other local caches.
 
 ## Contents
 
-- `UnityMCP/` — Unity project, source assets and world payload.
+- `MistJourney-Unity/` — Unity project, source assets and world payload.
 - `Mist Journey Report/` — report source.
 - `Mist Journey Slides/` — presentation.
 - `Mist Journey Asset Sources/` — asset inventories.
