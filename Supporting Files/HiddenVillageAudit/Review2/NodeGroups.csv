@@ -1,0 +1,253 @@
+﻿source group,live owners,nodes,links,consumer,materials,limit
+A|.gs_translucency.008,0,7,11,無現行材質引用,,
+A|.gs_translucency.012,0,7,11,無現行材質引用,,
+A|.gs_translucency.021,0,8,14,無現行材質引用,,
+A|.gs_translucency.022,0,7,11,無現行材質引用,,
+A|.gs_translucency.023,0,7,11,無現行材質引用,,
+A|AW4_Optics_cave,1,75,116,HVWaterInputs.hlsl / HVOriginalWater + HVWater,A|B2 · cave,即時渲染轉換，未逐節點驗證視覺等價
+A|AW4_Optics_estuary,1,94,156,HVWaterInputs.hlsl / HVOriginalWater + HVWater,A|B2 · estuary,即時渲染轉換，未逐節點驗證視覺等價
+A|AW4_Optics_foam,2,40,53,HVWaterInputs.hlsl / HVOriginalWater + HVWater,A|B2 · foam | A|B2 · foam.001,即時渲染轉換，未逐節點驗證視覺等價
+A|AW4_Optics_forebay,1,89,150,HVWaterInputs.hlsl / HVOriginalWater + HVWater,A|B2 · forebay,即時渲染轉換，未逐節點驗證視覺等價
+A|AW4_Optics_glint,1,40,53,HVWaterInputs.hlsl / HVOriginalWater + HVWater,A|B2 · glint,即時渲染轉換，未逐節點驗證視覺等價
+A|AW4_Optics_indigo,1,46,64,HVWaterInputs.hlsl / HVOriginalWater + HVWater,A|B2 · indigo,即時渲染轉換，未逐節點驗證視覺等價
+A|AW4_Optics_lace,1,54,87,HVWaterInputs.hlsl / HVOriginalWater + HVWater,A|B2 · lace,即時渲染轉換，未逐節點驗證視覺等價
+A|AW4_Optics_lake,1,56,77,HVWaterInputs.hlsl / HVOriginalWater + HVWater,A|B2 · lake,即時渲染轉換，未逐節點驗證視覺等價
+A|AW4_Optics_leat,1,89,150,HVWaterInputs.hlsl / HVOriginalWater + HVWater,A|B2 · leat,即時渲染轉換，未逐節點驗證視覺等價
+A|AW4_Optics_mineral,1,46,64,HVWaterInputs.hlsl / HVOriginalWater + HVWater,A|B2 · mineral,即時渲染轉換，未逐節點驗證視覺等價
+A|AW4_Optics_mouth,2,79,120,HVWaterInputs.hlsl / HVOriginalWater + HVWater,A|B2 · estuary | A|B2 · lake,即時渲染轉換，未逐節點驗證視覺等價
+A|AW4_Optics_paddy,1,45,61,HVWaterInputs.hlsl / HVOriginalWater + HVWater,A|B2 · paddy,即時渲染轉換，未逐節點驗證視覺等價
+A|AW4_Optics_plunge,1,45,61,HVWaterInputs.hlsl / HVOriginalWater + HVWater,A|B2 · plunge,即時渲染轉換，未逐節點驗證視覺等價
+A|AW4_Optics_pond,2,45,61,HVWaterInputs.hlsl / HVOriginalWater + HVWater,A|B2 · pond | A|B2 · pond.001,即時渲染轉換，未逐節點驗證視覺等價
+A|AW4_Optics_pool,2,45,61,HVWaterInputs.hlsl / HVOriginalWater + HVWater,A|B2 · pool | A|B2 · pool.001,即時渲染轉換，未逐節點驗證視覺等價
+A|AW4_Optics_river,1,74,98,HVWaterInputs.hlsl / HVOriginalWater + HVWater,A|B2 · river,即時渲染轉換，未逐節點驗證視覺等價
+A|AW4_Optics_spill,1,57,89,HVWaterInputs.hlsl / HVOriginalWater + HVWater,A|B2 · spill,即時渲染轉換，未逐節點驗證視覺等價
+A|AW4_Optics_stream,2,89,150,HVWaterInputs.hlsl / HVOriginalWater + HVWater,A|B2 · stream | A|B2 · stream.001,即時渲染轉換，未逐節點驗證視覺等價
+A|AW4_Optics_tarn,1,66,107,HVWaterInputs.hlsl / HVOriginalWater + HVWater,A|B2 · tarn,即時渲染轉換，未逐節點驗證視覺等價
+A|AW4_Optics_waterfall,1,54,87,HVWaterInputs.hlsl / HVOriginalWater + HVWater,A|B2 · waterfall,即時渲染轉換，未逐節點驗證視覺等價
+A|AW4_Optics_weir,1,43,55,HVWaterInputs.hlsl / HVOriginalWater + HVWater,A|B2 · weir,即時渲染轉換，未逐節點驗證視覺等價
+A|AW4_SunGlints,17,74,85,HVSurfaceCommon.hlsl / _HV_Glints,A|B2 · cave | A|B2 · estuary | A|B2 · forebay | A|B2 · indigo | A|B2 · lake | A|B2 · leat | A|B2 · mineral | A|B2 · paddy | A|B2 · plunge | A|B2 · pond | A|B2 · pond.001 | A|B2 · pool | A|B2 · pool.001 | A|B2 · river | A|B2 · stream | A|B2 · stream.001 | A|B2 · tarn,即時渲染轉換，未逐節點驗證視覺等價
+A|AW4_Waves_Channel,6,27,30,HVSceneLight.SetWater + HVWaveMetric,A|B2 · cave | A|B2 · forebay | A|B2 · leat | A|B2 · spill | A|B2 · stream | A|B2 · stream.001,即時渲染轉換，未逐節點驗證視覺等價
+A|AW4_Waves_Foam,3,27,30,HVSceneLight.SetWater + HVWaveMetric,A|B2 · foam | A|B2 · foam.001 | A|B2 · glint,即時渲染轉換，未逐節點驗證視覺等價
+A|AW4_Waves_Indigo,1,32,37,HVSceneLight.SetWater + HVWaveMetric,A|B2 · indigo,即時渲染轉換，未逐節點驗證視覺等價
+A|AW4_Waves_Lake,2,32,37,HVSceneLight.SetWater + HVWaveMetric,A|B2 · estuary | A|B2 · lake,即時渲染轉換，未逐節點驗證視覺等價
+A|AW4_Waves_Pond,8,32,37,HVSceneLight.SetWater + HVWaveMetric,A|B2 · lace | A|B2 · paddy | A|B2 · plunge | A|B2 · pond | A|B2 · pond.001 | A|B2 · pool | A|B2 · pool.001 | A|B2 · waterfall,即時渲染轉換，未逐節點驗證視覺等價
+A|AW4_Waves_River,1,27,30,HVSceneLight.SetWater + HVWaveMetric,A|B2 · river,即時渲染轉換，未逐節點驗證視覺等價
+A|AW4_Waves_Stream,5,27,30,HVSceneLight.SetWater + HVWaveMetric,A|B2 · estuary | A|B2 · lake | A|B2 · stream | A|B2 · stream.001 | A|B2 · tarn,即時渲染轉換，未逐節點驗證視覺等價
+A|AW4_Waves_Tarn,3,32,37,HVSceneLight.SetWater + HVWaveMetric,A|B2 · stream | A|B2 · stream.001 | A|B2 · tarn,即時渲染轉換，未逐節點驗證視覺等價
+A|AW4_Waves_Travertine,1,32,37,HVSceneLight.SetWater + HVWaveMetric,A|B2 · mineral,即時渲染轉換，未逐節點驗證視覺等價
+A|AW4_Waves_Waterfall,2,27,30,HVSceneLight.SetWater + HVWaveMetric,A|B2 · lace | A|B2 · waterfall,即時渲染轉換，未逐節點驗證視覺等價
+A|AW4_Waves_Weir,2,27,30,HVSceneLight.SetWater + HVWaveMetric,A|B2 · spill | A|B2 · weir,即時渲染轉換，未逐節點驗證視覺等價
+A|AW4_Wet_Grass,1,87,111,HVSurfaceCommon.hlsl / _AWSoak,A|B42 · ground · .gs_pl1_img.050,即時渲染轉換，未逐節點驗證視覺等價
+A|AW4_Wet_Road,1,87,113,HVSurfaceCommon.hlsl / _AWSoak,A|CampusGround • roadbed and meadow loam,即時渲染轉換，未逐節點驗證視覺等價
+A|AW4_Wet_Rock,12,87,111,HVSurfaceCommon.hlsl / _AWSoak,A|B3 Weathering Bedded rock spur 1 | A|B3 Weathering Bedded rock spur 2 | A|B3 Weathering Bedded rock spur 3 | A|B3 Weathering Bedded rock spur 4 | A|B3 Weathering Bedded rock spur 5 | A|B3 Weathering Bedded rock spur 6 | A|B3 Weathering Bedrock · cave vault and cliff should | A|B3 Weathering Sandstone cliffs and alluvial banks | A|B4 Aqueduct • Sandstone • Color | A|North spring limestone • Color | A|Sandstone • Color | A|West falls limestone • Color,即時渲染轉換，未逐節點驗證視覺等價
+A|AW4_Wet_Stone,2,87,111,HVSurfaceCommon.hlsl / _AWSoak,A|B4 Stone • Material_494 | A|B4 Stone • Material_523.001,即時渲染轉換，未逐節點驗證視覺等價
+A|AW4_Wet_Tile,8,96,121,HVSurfaceCommon.hlsl / _AWSoak,A|B4 Ceramic • Material_255 | A|B4 Ceramic • Material_262 | A|B4 Ceramic • Material_266 | A|B4 Pantile • Material_255 | A|B4 Pantile • Material_262 | A|B4 Pantile • Material_266 | A|B4 Straw • Wayside huts_ThatchRoof | A|B4 Tile • Material_455,即時渲染轉換，未逐節點驗證視覺等價
+A|AW4_Wet_Wood,3,87,111,HVSurfaceCommon.hlsl / _AWSoak,A|B4 Joined oak • Material_493 | A|B4 Oak X • Material_241 | A|B4 Oak X • Material_242,即時渲染轉換，未逐節點驗證視覺等價
+A|AW_RainSurface,47,35,42,HVSurfaceCommon.hlsl / HVRainRing,A|B2 · cave | A|B2 · estuary | A|B2 · foam | A|B2 · foam.001 | A|B2 · forebay | A|B2 · glint | A|B2 · indigo | A|B2 · lake | A|B2 · leat | A|B2 · mineral | A|B2 · paddy | A|B2 · plunge | A|B2 · pond | A|B2 · pond.001 | A|B2 · pool | A|B2 · pool.001 | A|B2 · river | A|B2 · stream | A|B2 · stream.001 | A|B2 · tarn | A|B3 Weathering Bedded rock spur 1 | A|B3 Weathering Bedded rock spur 2 | A|B3 Weathering Bedded rock spur 3 | A|B3 Weathering Bedded rock spur 4 | A|B3 Weathering Bedded rock spur 5 | A|B3 Weathering Bedded rock spur 6 | A|B3 Weathering Bedrock · cave vault and cliff should | A|B3 Weathering Sandstone cliffs and alluvial banks | A|B4 Aqueduct • Sandstone • Color | A|B4 Ceramic • Material_255 | A|B4 Ceramic • Material_262 | A|B4 Ceramic • Material_266 | A|B4 Joined oak • Material_493 | A|B4 Oak X • Material_241 | A|B4 Oak X • Material_242 | A|B4 Pantile • Material_255 | A|B4 Pantile • Material_262 | A|B4 Pantile • Material_266 | A|B4 Stone • Material_494 | A|B4 Stone • Material_523.001 | A|B4 Straw • Wayside huts_ThatchRoof | A|B4 Tile • Material_455 | A|B42 · ground · .gs_pl1_img.050 | A|CampusGround • roadbed and meadow loam | A|North spring limestone • Color | A|Sandstone • Color | A|West falls limestone • Color,即時渲染轉換，未逐節點驗證視覺等價
+A|AW_WaterTransition,11,41,78,HVSurfaceCommon.hlsl / blend + HVWater,A|B2 · cave | A|B2 · estuary | A|B2 · forebay | A|B2 · lace | A|B2 · lake | A|B2 · leat | A|B2 · spill | A|B2 · stream | A|B2 · stream.001 | A|B2 · tarn | A|B2 · waterfall,即時渲染轉換，未逐節點驗證視覺等價
+A|B2 河口 · 溪湖共用水紋,2,34,43,HVSurfaceCommon.hlsl / blend + HVWater,A|B2 · estuary | A|B2 · lake,即時渲染轉換，未逐節點驗證視覺等價
+A|B24_Dream_indigo,1,31,35,HVSurfaceCommon.hlsl / _HV_Dream,A|B2 · indigo,即時渲染轉換，未逐節點驗證視覺等價
+A|B24_Dream_lake,1,144,174,HVSurfaceCommon.hlsl / _HV_Dream,A|B2 · lake,即時渲染轉換，未逐節點驗證視覺等價
+A|B24_Dream_mineral,1,31,35,HVSurfaceCommon.hlsl / _HV_Dream,A|B2 · mineral,即時渲染轉換，未逐節點驗證視覺等價
+A|B24_Dream_tarn,1,108,129,HVSurfaceCommon.hlsl / _HV_Dream,A|B2 · tarn,即時渲染轉換，未逐節點驗證視覺等價
+A|B3 • Linked crowns and ground flora,0,27,37,無現行材質引用,,
+A|B4 • Ancestral • chestnut,0,11,10,無現行材質引用,,
+A|B4 • Ancestral • goldwood,0,11,10,無現行材質引用,,
+A|B4 • Ancestral • lotus end,0,11,10,無現行材質引用,,
+A|B4 • Ancestral • pegs,0,11,10,無現行材質引用,,
+A|B4 • Ancestral • rafter,0,11,10,無現行材質引用,,
+A|B4 • Aqueduct,12,43,55,HVSourceFinishes.hlsl / program 1,A|B4 Aqueduct • Material_397 | A|B4 Aqueduct • Material_430 | A|B4 Aqueduct • Material_431 | A|B4 Aqueduct • Material_432 | A|B4 Aqueduct • Material_433 | A|B4 Aqueduct • Material_434 | A|B4 Aqueduct • Material_437 | A|B4 Aqueduct • Material_438 | A|B4 Aqueduct • Material_447 | A|B4 Aqueduct • Material_448 | A|B4 Aqueduct • Material_75 | A|B4 Aqueduct • Sandstone • Color,即時渲染轉換，未逐節點驗證視覺等價
+A|B4 • Bamboo,1,29,35,HVSourceFinishes.hlsl / program 2,A|B4 Bamboo • Wayside huts_Props,即時渲染轉換，未逐節點驗證視覺等價
+A|B4 • Bark,1,44,58,HVSourceFinishes.hlsl / program 3,A|B4 Bark • B3 bark old,即時渲染轉換，未逐節點驗證視覺等價
+A|B4 • Block,7,48,63,HVSourceFinishes.hlsl / program 4,A|B4 Block • Material_252 | A|B4 Block • Material_378 | A|B4 Block • Material_454 | A|B4 Block • Material_504 | A|B4 Block • Material_522.001 | A|B4 Block • Material_75 | A|B4 Block • Wayside huts_Plinth,即時渲染轉換，未逐節點驗證視覺等價
+A|B4 • Bronze,18,28,34,HVSourceFinishes.hlsl / program 5,A|B4 Bronze • Material_108 | A|B4 Bronze • Material_109 | A|B4 Bronze • Material_374 | A|B4 Bronze • Material_375 | A|B4 Bronze • Material_376 | A|B4 Bronze • Material_377 | A|B4 Bronze • Material_379 | A|B4 Bronze • Material_389 | A|B4 Bronze • Material_390 | A|B4 Bronze • Material_391 | A|B4 Bronze • Material_392 | A|B4 Bronze • Material_393 | A|B4 Bronze • Material_395 | A|B4 Bronze • Material_396 | A|B4 Bronze • Material_518 | A|B4 Bronze • Material_520 | A|B4 Bronze • Material_523.003 | A|B4 Bronze • Material_75,即時渲染轉換，未逐節點驗證視覺等價
+A|B4 • Calcite,1,44,53,HVSourceFinishes.hlsl / program 6,A|B4 Calcite • B2 wet · Karst limestone • Color,即時渲染轉換，未逐節點驗證視覺等價
+A|B4 • Ceramic,11,27,33,HVSourceFinishes.hlsl / program 7,A|B4 Ceramic • Material_255 | A|B4 Ceramic • Material_256 | A|B4 Ceramic • Material_262 | A|B4 Ceramic • Material_266 | A|B4 Ceramic • Material_268 | A|B4 Ceramic • Material_486.001 | A|B4 Ceramic • Material_489.001 | A|B4 Ceramic • Material_490.001 | A|B4 Ceramic • Material_491.001 | A|B4 Ceramic • Material_6 | A|B4 Ceramic • Wayside huts_Props,即時渲染轉換，未逐節點驗證視覺等價
+A|B4 • Column • lash,0,11,10,無現行材質引用,,
+A|B4 • Daub,1,45,56,HVSourceFinishes.hlsl / program 8,A|B4 Daub • Wayside huts_Wall,即時渲染轉換，未逐節點驗證視覺等價
+A|B4 • Earth,1,41,51,HVSourceFinishes.hlsl / program 9,A|B4 Earth • Material_267,即時渲染轉換，未逐節點驗證視覺等價
+A|B4 • Floor,1,48,61,HVSourceFinishes.hlsl / program 10,A|B4 Floor • Material_436,即時渲染轉換，未逐節點驗證視覺等價
+A|B4 • Glass,5,22,26,HVSourceFinishes.hlsl / program 11,A|B4 Glass • Material_353 | A|B4 Glass • Material_385 | A|B4 Glass • Material_510 | A|B4 Glass • Material_511 | A|B4 Glass • Material_519,即時渲染轉換，未逐節點驗證視覺等價
+A|B4 • Hemp,1,29,35,HVSourceFinishes.hlsl / program 12,A|B4 Hemp • Material_75,即時渲染轉換，未逐節點驗證視覺等價
+A|B4 • Houses • entry,0,11,10,無現行材質引用,,
+A|B4 • Houses • paper screen,0,11,10,無現行材質引用,,
+A|B4 • Houses • roof ribs blue,0,11,10,無現行材質引用,,
+A|B4 • Houses • roof ribs kiln,0,11,10,無現行材質引用,,
+A|B4 • Houses • roof ribs pewter,0,11,10,無現行材質引用,,
+A|B4 • Iron,5,28,34,HVSourceFinishes.hlsl / program 13,A|B4 Iron • Material_384 | A|B4 Iron • Material_461.001 | A|B4 Iron • Material_75 | A|B4 Iron • Material_92 | A|B4 Iron • Oxidised iron fittings,即時渲染轉換，未逐節點驗證視覺等價
+A|B4 • Joined oak,42,35,46,HVSourceFinishes.hlsl / program 14,A|B4 Joined oak • Material_100 | A|B4 Joined oak • Material_101 | A|B4 Joined oak • Material_294 | A|B4 Joined oak • Material_295 | A|B4 Joined oak • Material_3 | A|B4 Joined oak • Material_32 | A|B4 Joined oak • Material_33 | A|B4 Joined oak • Material_38 | A|B4 Joined oak • Material_4 | A|B4 Joined oak • Material_41 | A|B4 Joined oak • Material_42 | A|B4 Joined oak • Material_43 | A|B4 Joined oak • Material_44 | A|B4 Joined oak • Material_45 | A|B4 Joined oak • Material_48 | A|B4 Joined oak • Material_493 | A|B4 Joined oak • Material_5 | A|B4 Joined oak • Material_506 | A|B4 Joined oak • Material_507 | A|B4 Joined oak • Material_509 | A|B4 Joined oak • Material_53 | A|B4 Joined oak • Material_62 | A|B4 Joined oak • Material_63 | A|B4 Joined oak • Material_70 | A|B4 Joined oak • Material_73 | A|B4 Joined oak • Material_74 | A|B4 Joined oak • Material_75 | A|B4 Joined oak • Material_8 | A|B4 Joined oak • Material_80 | A|B4 Joined oak • Material_81 | A|B4 Joined oak • Material_82 | A|B4 Joined oak • Material_83 | A|B4 Joined oak • Material_87 | A|B4 Joined oak • Material_88 | A|B4 Joined oak • Material_91 | A|B4 Joined oak • Material_93 | A|B4 Joined oak • Material_94 | A|B4 Joined oak • Material_97 | A|B4 Joined oak • Material_99 | A|B4 Joined oak • Warm checker paving | A|B4 Joined oak • Wayside huts_Props | A|B4 Joined oak • Wayside huts_TimberFrame,即時渲染轉換，未逐節點驗證視覺等價
+A|B4 • Joints • pegs,0,11,10,無現行材質引用,,
+A|B4 • Lacquer,11,29,35,HVSourceFinishes.hlsl / program 15,A|B4 Lacquer • Material_1 | A|B4 Lacquer • Material_102 | A|B4 Lacquer • Material_36 | A|B4 Lacquer • Material_52 | A|B4 Lacquer • Material_54 | A|B4 Lacquer • Material_64 | A|B4 Lacquer • Material_75 | A|B4 Lacquer • Material_77 | A|B4 Lacquer • Material_78 | A|B4 Lacquer • Material_79 | A|B4 Lacquer • Material_85,即時渲染轉換，未逐節點驗證視覺等價
+A|B4 • Lean • bamboo,0,11,10,無現行材質引用,,
+A|B4 • Lean • coir,0,11,10,無現行材質引用,,
+A|B4 • Lean • lash,0,11,10,無現行材質引用,,
+A|B4 • Lean • lash.001,0,11,10,無現行材質引用,,
+A|B4 • Lean • reed00,0,11,10,無現行材質引用,,
+A|B4 • Lean • reed01,0,11,10,無現行材質引用,,
+A|B4 • Lean • reed02,0,11,10,無現行材質引用,,
+A|B4 • Lean • reed03,0,11,10,無現行材質引用,,
+A|B4 • Lime,3,43,52,HVSourceFinishes.hlsl / program 16,A|B4 Lime • Material_253 | A|B4 Lime • Material_261 | A|B4 Lime • Material_265,即時渲染轉換，未逐節點驗證視覺等價
+A|B4 • Lime local,23,30,36,HVSourceFinishes.hlsl / program 17,A|B4 Lime local • Material_104 | A|B4 Lime local • Material_2 | A|B4 Lime local • Material_253 | A|B4 Lime local • Material_261 | A|B4 Lime local • Material_265 | A|B4 Lime local • Material_31 | A|B4 Lime local • Material_39 | A|B4 Lime local • Material_40 | A|B4 Lime local • Material_47 | A|B4 Lime local • Material_49 | A|B4 Lime local • Material_50 | A|B4 Lime local • Material_508 | A|B4 Lime local • Material_51 | A|B4 Lime local • Material_513 | A|B4 Lime local • Material_514 | A|B4 Lime local • Material_515 | A|B4 Lime local • Material_69 | A|B4 Lime local • Material_75 | A|B4 Lime local • Material_84 | A|B4 Lime local • Material_89 | A|B4 Lime local • Material_90 | A|B4 Lime local • Material_95 | A|B4 Lime local • Warm checker paving,即時渲染轉換，未逐節點驗證視覺等價
+A|B4 • Oak X,13,90,122,HVSourceFinishes.hlsl / program 18,A|B4 Oak X • Material_241 | A|B4 Oak X • Material_242 | A|B4 Oak X • Material_254 | A|B4 Oak X • Material_257 | A|B4 Oak X • Material_260 | A|B4 Oak X • Material_263 | A|B4 Oak X • Material_275 | A|B4 Oak X • Material_467.001 | A|B4 Oak X • Material_468.001 | A|B4 Oak X • Material_473.001 | A|B4 Oak X • Material_476.001 | A|B4 Oak X • Material_477.001 | A|B4 Oak X • Material_479.001,即時渲染轉換，未逐節點驗證視覺等價
+A|B4 • Oak Y,2,90,122,HVSourceFinishes.hlsl / program 19,A|B4 Oak Y • Material_238 | A|B4 Oak Y • Material_466.001,即時渲染轉換，未逐節點驗證視覺等價
+A|B4 • Oak Z,27,90,122,HVSourceFinishes.hlsl / program 20,A|B4 Oak Z • Material_240 | A|B4 Oak Z • Material_254 | A|B4 Oak Z • Material_258 | A|B4 Oak Z • Material_264 | A|B4 Oak Z • Material_273 | A|B4 Oak Z • Material_457.001 | A|B4 Oak Z • Material_458.001 | A|B4 Oak Z • Material_459.001 | A|B4 Oak Z • Material_460.001 | A|B4 Oak Z • Material_462.001 | A|B4 Oak Z • Material_463.001 | A|B4 Oak Z • Material_464.001 | A|B4 Oak Z • Material_465.001 | A|B4 Oak Z • Material_469.001 | A|B4 Oak Z • Material_470.001 | A|B4 Oak Z • Material_472.001 | A|B4 Oak Z • Material_474.001 | A|B4 Oak Z • Material_475.001 | A|B4 Oak Z • Material_478.001 | A|B4 Oak Z • Material_480.001 | A|B4 Oak Z • Material_481.001 | A|B4 Oak Z • Material_482.001 | A|B4 Oak Z • Material_483.001 | A|B4 Oak Z • Material_485.001 | A|B4 Oak Z • Material_487.001 | A|B4 Oak Z • Material_488.001 | A|B4 Oak Z • Material_523.002,即時渲染轉換，未逐節點驗證視覺等價
+A|B4 • Pantile,4,53,63,HVSourceFinishes.hlsl / program 21,A|B4 Pantile • Material_243 | A|B4 Pantile • Material_255 | A|B4 Pantile • Material_262 | A|B4 Pantile • Material_266,即時渲染轉換，未逐節點驗證視覺等價
+A|B4 • Radial,6,43,55,HVSourceFinishes.hlsl / program 22,A|B4 Radial • Material_367 | A|B4 Radial • Material_411.001 | A|B4 Radial • Material_412 | A|B4 Radial • Material_429 | A|B4 Radial • Material_535 | A|B4 Radial • Material_75,即時渲染轉換，未逐節點驗證視覺等價
+A|B4 • Rest • bamboo,0,11,10,無現行材質引用,,
+A|B4 • Rest • coir,0,11,10,無現行材質引用,,
+A|B4 • Rest • lash,0,11,10,無現行材質引用,,
+A|B4 • Rest • lash.001,0,11,10,無現行材質引用,,
+A|B4 • Rest • reed00,0,11,10,無現行材質引用,,
+A|B4 • Rest • reed01,0,11,10,無現行材質引用,,
+A|B4 • Rest • reed02,0,11,10,無現行材質引用,,
+A|B4 • Rest • reed03,0,11,10,無現行材質引用,,
+A|B4 • Ridge • lotus end,0,11,10,無現行材質引用,,
+A|B4 • Ruin,24,57,73,HVSourceFinishes.hlsl / program 23,A|B4 Ruin • Material_122 | A|B4 Ruin • Material_123 | A|B4 Ruin • Material_124 | A|B4 Ruin • Material_128 | A|B4 Ruin • Material_131 | A|B4 Ruin • Material_132 | A|B4 Ruin • Material_135 | A|B4 Ruin • Material_136 | A|B4 Ruin • Material_140 | A|B4 Ruin • Material_142 | A|B4 Ruin • Material_143 | A|B4 Ruin • Material_145 | A|B4 Ruin • Material_146 | A|B4 Ruin • Material_148 | A|B4 Ruin • Material_151 | A|B4 Ruin • Material_152 | A|B4 Ruin • Material_158 | A|B4 Ruin • Material_160 | A|B4 Ruin • Material_162 | A|B4 Ruin • Material_163 | A|B4 Ruin • Material_75 | A|B4 Ruin • Weathered washed campus concrete | A|B4 Ruin • Weathered washed campus concrete.001 | A|B4 Ruin • Weathered washed campus concrete.002,即時渲染轉換，未逐節點驗證視覺等價
+A|B4 • Rust,2,28,34,HVSourceFinishes.hlsl / program 24,A|B4 Rust • Material_125 | A|B4 Rust • Material_129,即時渲染轉換，未逐節點驗證視覺等價
+A|B4 • Slate,2,27,33,HVSourceFinishes.hlsl / program 25,A|B4 Slate • Material_516 | A|B4 Slate • Material_521,即時渲染轉換，未逐節點驗證視覺等價
+A|B4 • Stone,126,41,52,HVSourceFinishes.hlsl / program 26,A|B4 Stone • Basalt plinth | A|B4 Stone • Material_103 | A|B4 Stone • Material_239 | A|B4 Stone • Material_244 | A|B4 Stone • Material_245 | A|B4 Stone • Material_246 | A|B4 Stone • Material_259 | A|B4 Stone • Material_26 | A|B4 Stone • Material_272 | A|B4 Stone • Material_30 | A|B4 Stone • Material_368 | A|B4 Stone • Material_413.001 | A|B4 Stone • Material_414.001 | A|B4 Stone • Material_471.001 | A|B4 Stone • Material_494 | A|B4 Stone • Material_495 | A|B4 Stone • Material_498.002 | A|B4 Stone • Material_498.003 | A|B4 Stone • Material_498.004 | A|B4 Stone • Material_498.005 | A|B4 Stone • Material_498.006 | A|B4 Stone • Material_498.007 | A|B4 Stone • Material_498.008 | A|B4 Stone • Material_498.009 | A|B4 Stone • Material_498.010 | A|B4 Stone • Material_498.011 | A|B4 Stone • Material_498.012 | A|B4 Stone • Material_498.013 | A|B4 Stone • Material_498.014 | A|B4 Stone • Material_498.015 | A|B4 Stone • Material_498.016 | A|B4 Stone • Material_498.017 | A|B4 Stone • Material_498.018 | A|B4 Stone • Material_498.019 | A|B4 Stone • Material_498.020 | A|B4 Stone • Material_498.021 | A|B4 Stone • Material_498.022 | A|B4 Stone • Material_498.023 | A|B4 Stone • Material_498.024 | A|B4 Stone • Material_498.025 | A|B4 Stone • Material_498.026 | A|B4 Stone • Material_498.027 | A|B4 Stone • Material_498.028 | A|B4 Stone • Material_498.029 | A|B4 Stone • Material_498.030 | A|B4 Stone • Material_498.031 | A|B4 Stone • Material_498.032 | A|B4 Stone • Material_498.033 | A|B4 Stone • Material_498.034 | A|B4 Stone • Material_498.035 | A|B4 Stone • Material_498.036 | A|B4 Stone • Material_498.037 | A|B4 Stone • Material_498.038 | A|B4 Stone • Material_498.039 | A|B4 Stone • Material_498.040 | A|B4 Stone • Material_498.041 | A|B4 Stone • Material_498.042 | A|B4 Stone • Material_498.043 | A|B4 Stone • Material_498.044 | A|B4 Stone • Material_498.045 | A|B4 Stone • Material_498.046 | A|B4 Stone • Material_498.047 | A|B4 Stone • Material_498.048 | A|B4 Stone • Material_498.049 | A|B4 Stone • Material_498.050 | A|B4 Stone • Material_498.051 | A|B4 Stone • Material_498.052 | A|B4 Stone • Material_498.053 | A|B4 Stone • Material_498.054 | A|B4 Stone • Material_498.055 | A|B4 Stone • Material_498.056 | A|B4 Stone • Material_498.057 | A|B4 Stone • Material_498.058 | A|B4 Stone • Material_498.059 | A|B4 Stone • Material_498.060 | A|B4 Stone • Material_498.061 | A|B4 Stone • Material_498.062 | A|B4 Stone • Material_498.063 | A|B4 Stone • Material_498.064 | A|B4 Stone • Material_498.065 | A|B4 Stone • Material_498.066 | A|B4 Stone • Material_498.067 | A|B4 Stone • Material_498.068 | A|B4 Stone • Material_498.069 | A|B4 Stone • Material_498.070 | A|B4 Stone • Material_498.071 | A|B4 Stone • Material_498.072 | A|B4 Stone • Material_498.073 | A|B4 Stone • Material_498.074 | A|B4 Stone • Material_498.075 | A|B4 Stone • Material_498.076 | A|B4 Stone • Material_498.077 | A|B4 Stone • Material_498.078 | A|B4 Stone • Material_498.079 | A|B4 Stone • Material_498.080 | A|B4 Stone • Material_498.081 | A|B4 Stone • Material_498.082 | A|B4 Stone • Material_498.083 | A|B4 Stone • Material_498.084 | A|B4 Stone • Material_498.085 | A|B4 Stone • Material_498.086 | A|B4 Stone • Material_498.087 | A|B4 Stone • Material_498.088 | A|B4 Stone • Material_498.089 | A|B4 Stone • Material_499 | A|B4 Stone • Material_500 | A|B4 Stone • Material_501 | A|B4 Stone • Material_505 | A|B4 Stone • Material_512 | A|B4 Stone • Material_517 | A|B4 Stone • Material_523.001 | A|B4 Stone • Material_534 | A|B4 Stone • Material_535 | A|B4 Stone • Material_536 | A|B4 Stone • Material_57 | A|B4 Stone • Material_61 | A|B4 Stone • Material_65 | A|B4 Stone • Material_67 | A|B4 Stone • Material_68 | A|B4 Stone • Material_72 | A|B4 Stone • Material_75 | A|B4 Stone • Oxide red pool coping | A|B4 Stone • Sunlit capstone | A|B4 Stone • Warm checker paving | A|B4 Stone • Wayside huts_Props | A|B4 Stone • Weathered taupe granite,即時渲染轉換，未逐節點驗證視覺等價
+A|B4 • Straw,1,36,47,HVSourceFinishes.hlsl / program 27,A|B4 Straw • Wayside huts_ThatchRoof,即時渲染轉換，未逐節點驗證視覺等價
+A|B4 • Tile,8,45,56,HVSourceFinishes.hlsl / program 28,A|B4 Tile • Material_34 | A|B4 Tile • Material_455 | A|B4 Tile • Material_46 | A|B4 Tile • Material_56 | A|B4 Tile • Material_7 | A|B4 Tile • Material_71 | A|B4 Tile • Material_75 | A|B4 Tile • Material_76,即時渲染轉換，未逐節點驗證視覺等價
+A|B4 • Watch • bamboo,0,11,10,無現行材質引用,,
+A|B4 • Watch • coir,0,11,10,無現行材質引用,,
+A|B4 • Watch • lash,0,11,10,無現行材質引用,,
+A|B4 • Watch • lash.001,0,11,10,無現行材質引用,,
+A|B4 • Watch • reed00,0,11,10,無現行材質引用,,
+A|B4 • Watch • reed01,0,11,10,無現行材質引用,,
+A|B4 • Watch • reed02,0,11,10,無現行材質引用,,
+A|B4 • Watch • reed03,0,11,10,無現行材質引用,,
+A|B4 • Wet oak,1,40,53,HVSourceFinishes.hlsl / program 29,A|B4 Wet oak • Material_75,即時渲染轉換，未逐節點驗證視覺等價
+A|B4 • Wheel • pegs,0,11,10,無現行材質引用,,
+A|B41 • Bark grain,3,45,58,HVSourceFinishes.hlsl / program 30,A|B41 • Continuous fibre 319 18 | A|B41 • Continuous fibre 319 78 | A|B41 • Continuous fibre 323 1,即時渲染轉換，未逐節點驗證視覺等價
+A|B41 • aqueduct hill verge,0,14,15,無現行材質引用,,
+A|B41 • azalea • crown / twig,0,48,66,無現行材質引用,,
+A|B41 • blade • crown / twig,0,20,22,無現行材質引用,,
+A|B41 • ivy • crown / twig,0,58,82,無現行材質引用,,
+A|B41 • laurel • crown / twig,0,138,200,無現行材質引用,,
+A|B41 • pine • crown / twig,0,14,16,無現行材質引用,,
+A|B41 • sedge • crown / twig,0,20,22,無現行材質引用,,
+A|B41 • silver • crown / twig,0,20,22,無現行材質引用,,
+A|B41 • tea0 • crown / twig,0,39,56,無現行材質引用,,
+A|B41 • tea1 • crown / twig,0,39,56,無現行材質引用,,
+A|B41 • tea2 • crown / twig,0,39,56,無現行材質引用,,
+A|B43.00 GS Autumn bush full 01,0,14,19,無現行材質引用,,
+A|B43.01 GS Autumn bush full 02,0,14,19,無現行材質引用,,
+A|B43.02 GS Forest ferns A 01,0,14,19,無現行材質引用,,
+A|B43.03 GS Forest ferns B 01,0,14,19,無現行材質引用,,
+A|B43.04 GS Grass Clump 01,0,14,19,無現行材質引用,,
+A|B43.05 GS Grass Duo 01,0,14,19,無現行材質引用,,
+A|B43.06 GS PaperWhite,0,14,19,無現行材質引用,,
+A|B43.07 GS Rockplain wildflowers 03,0,14,19,無現行材質引用,,
+A|B43.08 GS Weed 01,0,14,19,無現行材質引用,,
+A|B43.09 GS Weed 02,0,14,19,無現行材質引用,,
+A|B43.10 GS type A border,0,14,19,無現行材質引用,,
+A|B43.11 GS type A small,0,14,19,無現行材質引用,,
+A|B43C.00 GS Forest ferns A 01,0,13,19,無現行材質引用,,
+A|B43C.01 GS Forest ferns B 01,0,13,19,無現行材質引用,,
+A|B43C.02 GS Grass Clump 01,0,13,19,無現行材質引用,,
+A|B43C.03 GS Rockplain creeper 01,0,14,19,無現行材質引用,,
+A|B43C.04 GS Rockplain creeper 02,0,14,19,無現行材質引用,,
+A|B43C.05 GS type A border,0,13,19,無現行材質引用,,
+A|B43D.00 GS Grass Wild Clump Dry 01,0,14,19,無現行材質引用,,
+A|B43E.00 GS Dryland meadow 01,0,14,19,無現行材質引用,,
+A|B43E.01 GS Dryland meadow 02,0,14,19,無現行材質引用,,
+A|B43F.00 GS Dryland meadow 01,0,13,19,無現行材質引用,,
+A|B43F.01 GS Dryland meadow 02,0,13,19,無現行材質引用,,
+A|B43F.02 GS Rockplain creeper 01,0,13,19,無現行材質引用,,
+A|B43F.03 GS Rockplain creeper 02,0,13,19,無現行材質引用,,
+A|B43J.00 GS Dryland meadow 01,0,13,19,無現行材質引用,,
+A|B43J.01 GS Dryland meadow 02,0,13,19,無現行材質引用,,
+A|B43J.02 GS Grass Clump 01,0,13,19,無現行材質引用,,
+A|B43J.03 GS PaperWhite,0,13,19,無現行材質引用,,
+A|B43J.04 GS Rockplain creeper 01,0,13,19,無現行材質引用,,
+A|B43J.05 GS Rockplain creeper 02,0,13,19,無現行材質引用,,
+A|B43J.06 GS Rockplain wildflowers 03,0,13,19,無現行材質引用,,
+A|B43J.07 NV42 · azalea_ivyLeaf_0,0,6,5,無現行材質引用,,
+A|B43J.08 NV42 · azalea_ivyLeaf_1,0,6,5,無現行材質引用,,
+A|B43J.09 NV42 · azalea_leaflet_0,0,6,5,無現行材質引用,,
+A|B43J.10 NV42 · azalea_leaflet_1,0,6,5,無現行材質引用,,
+A|B43K.00 GS Grass Clump 01,0,13,19,無現行材質引用,,
+A|B43K.01 GS PaperWhite,0,13,19,無現行材質引用,,
+A|B43K.02 GS Rockplain wildflowers 03,0,13,19,無現行材質引用,,
+A|B43K.03 NV42 · azalea_ivyLeaf_0,0,6,5,無現行材質引用,,
+A|B43K.04 NV42 · azalea_ivyLeaf_1,0,6,5,無現行材質引用,,
+A|B43K.05 NV42 · azalea_leaflet_0,0,6,5,無現行材質引用,,
+A|B43K.06 NV42 · azalea_leaflet_1,0,6,5,無現行材質引用,,
+A|Blade flutter 1,0,11,11,無現行材質引用,,
+A|Blade flutter 2,0,11,11,無現行材質引用,,
+A|Blade flutter 3,0,11,11,無現行材質引用,,
+A|Blade flutter 4,0,11,11,無現行材質引用,,
+A|GN_AW_EaveDrops,0,125,156,無現行材質引用,,
+A|GN_B2_Drip_Drops,0,107,139,無現行材質引用,,
+A|GN_B2_Waterfall_Spray,0,107,139,無現行材質引用,,
+A|GN_B2_Weir_Spray,0,107,139,無現行材質引用,,
+A|GN_Clock_Spray,0,107,139,無現行材質引用,,
+A|GN_Fountain_Spray,0,107,139,無現行材質引用,,
+A|GN_InstanceScatter,0,6,6,無現行材質引用,,
+"A|GN_Meadow • active camera, wind and watershed mask",0,145,181,無現行材質引用,,
+A|GN_Mill_Spray,0,107,139,無現行材質引用,,
+A|GN_Rain_Field,0,197,258,無現行材質引用,,
+A|HV E1 • BroadleafPlantain_Blossoms,0,13,20,無現行材質引用,,
+A|HV E1 • BroadleafPlantain_Stems,0,13,20,無現行材質引用,,
+A|HV E1 • Brookside tea #607847,0,13,20,無現行材質引用,,
+A|HV E1 • Brookside tea #687b45,0,13,20,無現行材質引用,,
+A|HV E1 • Brookside tea #788b4d,0,13,20,無現行材質引用,,
+A|HV E1 • CreepingClover_Blossoms,0,13,20,無現行材質引用,,
+A|HV E1 • CreepingClover_Stems,0,13,20,無現行材質引用,,
+A|HV E1 • Flora distances,0,22,28,無現行材質引用,,
+A|HV E1 • FountainGrass_Blossoms,0,13,20,無現行材質引用,,
+A|HV E1 • FountainGrass_Stems,0,13,20,無現行材質引用,,
+A|HV E1 • GoldenButtercup_Blossoms,0,13,20,無現行材質引用,,
+A|HV E1 • GoldenButtercup_Stems,0,13,20,無現行材質引用,,
+A|HV E1 • Grass tussocks at the retaining walls,0,15,22,無現行材質引用,,
+A|HV E1 • IrisCattail_Blossoms,0,13,20,無現行材質引用,,
+A|HV E1 • IrisCattail_Stems,0,13,20,無現行材質引用,,
+A|HV E1 • Mauve flower spikes 1,0,13,20,無現行材質引用,,
+A|HV E1 • Meadow daisies 1,0,13,20,無現行材質引用,,
+A|HV E1 • Shade ferns and leaf litter 1,0,13,20,無現行材質引用,,
+A|HV E1 • Shore fern colonies,0,13,20,無現行材質引用,,
+A|HV E1 • Silvergrass and seed plumes 1,0,13,20,無現行材質引用,,
+A|HV E1 • Waterline sedge tussocks,0,13,20,無現行材質引用,,
+A|HV E1 • Waterline sedges,0,13,20,無現行材質引用,,
+A|HV E1 • WaysideCosmos_Blossoms,0,13,20,無現行材質引用,,
+A|HV E1 • WaysideCosmos_Stems,0,13,20,無現行材質引用,,
+A|HV E1 • WildAzalea_Blossoms,0,13,20,無現行材質引用,,
+A|HV E1 • WildAzalea_Stems,0,13,20,無現行材質引用,,
+A|HV E1 • WildSalvia_Blossoms,0,13,20,無現行材質引用,,
+A|HV E1 • WildSalvia_Stems,0,13,20,無現行材質引用,,
+A|HV E1 • Wind-leaning common reed panicles,0,13,20,無現行材質引用,,
+A|HV E1 • bamboo spray #557848,0,13,20,無現行材質引用,,
+A|HV E1 • bamboo spray #768e48,0,13,20,無現行材質引用,,
+A|HV E1 • bank reeds #788f4c,0,13,20,無現行材質引用,,
+A|HV E1 • crop row #6e9438,0,13,20,無現行材質引用,,
+A|HV E1 • crop row #91af44,0,13,20,無現行材質引用,,
+A|HV E1 • crop row #b4b951,0,13,20,無現行材質引用,,
+A|HV E1 • crop row #c2a451,0,13,20,無現行材質引用,,
+A|HV E1 • inlet reeds #6e854b,0,13,20,無現行材質引用,,
+A|HV E1 • inlet reeds #889154,0,13,20,無現行材質引用,,
+A|HV E1 • tea hedge #627d40,0,13,20,無現行材質引用,,
+A|HV E1 • tea hedge #6f8940,0,13,20,無現行材質引用,,
+A|HV E1 • tea hedge #778d46,0,13,20,無現行材質引用,,
+A|HV E1 • wetland sedge #72894f,0,13,20,無現行材質引用,,
+Hidden_Village_Derived_LOD|AW4_Wet_Grass.001,1,87,111,HVSurfaceCommon.hlsl / _AWSoak,Hidden_Village_Derived_LOD|B42 · ground · .gs_pl1_img.050,即時渲染轉換，未逐節點驗證視覺等價
+Hidden_Village_Derived_LOD|AW_RainSurface.001,1,35,42,HVSurfaceCommon.hlsl / HVRainRing,Hidden_Village_Derived_LOD|B42 · ground · .gs_pl1_img.050,即時渲染轉換，未逐節點驗證視覺等價
+Hidden_Village_Nature_Bank|.gs_translucency.000,0,9,15,無現行材質引用,,
+Hidden_Village_Nature_Bank|.gs_translucency.001,0,7,11,無現行材質引用,,
+Hidden_Village_Nature_Bank|.gs_translucency.002,0,7,11,無現行材質引用,,
+Hidden_Village_Nature_Bank|.gs_translucency.003,0,9,15,無現行材質引用,,
+Hidden_Village_Nature_Bank|.gs_translucency.004,0,9,15,無現行材質引用,,
+Hidden_Village_Nature_Bank|.gs_translucency.007,0,7,11,無現行材質引用,,
+Hidden_Village_Nature_Bank|.gs_translucency.008,1,7,11,HVSurfaceCommon.hlsl / _HVLeafPass,Hidden_Village_Nature_Bank|.gs_grass__dead_02,即時渲染轉換，未逐節點驗證視覺等價
+Hidden_Village_Nature_Bank|.gs_translucency.009,0,7,11,無現行材質引用,,
+Hidden_Village_Nature_Bank|.gs_translucency.010,0,7,11,無現行材質引用,,
+Hidden_Village_Nature_Bank|.gs_translucency.011,0,7,11,無現行材質引用,,
+Hidden_Village_Nature_Bank|.gs_translucency.012,4,7,11,HVSurfaceCommon.hlsl / _HVLeafPass,Hidden_Village_Nature_Bank|.gs_dandelion_01_leaves.002 | Hidden_Village_Nature_Bank|.gs_paperwhite_leaf | Hidden_Village_Nature_Bank|.gs_weed | Hidden_Village_Nature_Bank|.gs_wild_flower_white.001,即時渲染轉換，未逐節點驗證視覺等價
+Hidden_Village_Nature_Bank|.gs_translucency.016,1,7,11,HVSurfaceCommon.hlsl / _HVLeafPass,Hidden_Village_Nature_Bank|.gs_grass_2,即時渲染轉換，未逐節點驗證視覺等價
+Hidden_Village_Nature_Bank|.gs_translucency.019,0,7,11,無現行材質引用,,
+Hidden_Village_Nature_Bank|.gs_translucency.020,1,7,11,HVSurfaceCommon.hlsl / _HVLeafPass,Hidden_Village_Nature_Bank|.gs_grass__dryland,即時渲染轉換，未逐節點驗證視覺等價
+Hidden_Village_Nature_Bank|.gs_translucency.021,2,8,14,HVSurfaceCommon.hlsl / _HVLeafPass,Hidden_Village_Nature_Bank|.gs_rockplain_clover_creeper_leaves.002 | Hidden_Village_Nature_Bank|.gs_rockplain_clover_creeper_stem.001,即時渲染轉換，未逐節點驗證視覺等價
+Hidden_Village_Nature_Bank|.gs_translucency.022,3,7,11,HVSurfaceCommon.hlsl / _HVLeafPass,Hidden_Village_Nature_Bank|.gs_flower_petal | Hidden_Village_Nature_Bank|.gs_leaf_set | Hidden_Village_Nature_Bank|.gs_rockplain_clover_creeper_stem.002,即時渲染轉換，未逐節點驗證視覺等價
+Hidden_Village_Nature_Bank|.gs_translucency.023,1,7,11,HVSurfaceCommon.hlsl / _HVLeafPass,Hidden_Village_Nature_Bank|.gs_grass__dryland.001,即時渲染轉換，未逐節點驗證視覺等價
+Hidden_Village_Nature_Bank|.gs_translucency.025,0,7,11,無現行材質引用,,
+Hidden_Village_Nature_Bank|.gs_translucency.026,0,7,11,無現行材質引用,,
+Hidden_Village_Nature_Bank|.gs_translucency.027,0,9,15,無現行材質引用,,

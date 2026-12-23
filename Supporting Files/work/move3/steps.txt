@@ -1,0 +1,12 @@
+    public static void Build(){
+        for(int i=0;i<3;i++){
+            Start(80,80);Disk("0a1317",0,0,34);Face(31.8f,"1d3839","0b181c");
+            Ring("ddc58f",33,1.2f);Ring("af9a6777",29.8f,.6f);
+            Ring("b99461",36,.85f,197,146);Gem(0,-36,2.7f,gold);
+            g.RotateTransform(i==0?-90:i==1?180:90);
+            Poly(ivory,0,-18,17,-1,12,4,0,-8,-12,4,-17,-1);
+            Poly(gold,0,-1,13,12,9,16,0,7,-9,16,-13,12);
+            Save(new[]{"StepLeft","StepBack","StepRight"}[i]);
+        }
+    }
+}

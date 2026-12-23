@@ -1,0 +1,16 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!129 &1
+PlayerSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 27
+  productGUID: 5cf077d02cd44be984005f85558e9b9c
+  companyName: Hidden Village
+  productName: Hidden Village E3D
+  defaultScreenWidth: 1600
+  defaultScreenHeight: 900
+  m_ActiveColorSpace: 1
+  activeInputHandler: 0
+  runInBackground: 1
+  applicationIdentifier:
+    Standalone: village.hidden.e3d

@@ -1,0 +1,137 @@
+\documentclass[12pt,letterpaper]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{fontspec}
+\usepackage{xeCJK}
+\setCJKmainfont{Microsoft JhengHei}
+\setmainfont{Times New Roman}
+\usepackage{setspace}
+\doublespacing
+\usepackage{fancyhdr}
+\usepackage[hidelinks]{hyperref}
+\usepackage{xurl}
+\usepackage{indentfirst}
+\setlength{\parindent}{0.5in}
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{MIST JOURNEY}
+\fancyhead[R]{\thepage}
+\renewcommand{\headrulewidth}{0pt}
+\setlength{\headheight}{15pt}
+\begin{document}
+\vspace*{1.6in}
+\begin{center}
+\textbf{Mist Journey：以國立中正大學為靈感的 3D 角色扮演遊戲}
+
+\vspace{0.35in}
+[作者姓名]
+
+國立中正大學
+
+程式設計（一）
+
+[授課教師]
+
+[繳交日期]
+\end{center}
+\clearpage
+\section*{摘要}
+Mist Journey 是一款以國立中正大學為靈感的第三人稱 3D 角色扮演遊戲。主角 Aaron Walter 穿越到一萬年後，在熟悉的校園地景中探索奇幻村落。玩家與飛行夥伴乃蛙同行，透過村民對話尋找回到現代的線索。
+
+本專案以 Blender 製作與整理場景和角色，使用 Unity 與 C\# 整合角色控制、對話、任務、地圖、傳送、存讀檔及音訊。開發後期進一步修正水體、洞穴、草地、光影與效能，完成繁體中文介面及 Windows 獨立執行版。本文說明設計動機、製作流程、系統實作與驗收結果。
+
+\noindent\textit{關鍵字}　角色扮演遊戲、Unity、Blender、C\#、互動敘事
+
+\clearpage
+\section*{專案背景與動機}
+我希望將熟悉的校園轉化為可以探索的遊戲世界。中正大學的寧靜湖、道路、橋梁與建築提供空間配置參考。故事設定在一萬年後，保留部分地標的辨識度，並加入村落、森林與奇幻場景。
+
+製作過程也讓我將程式設計課程的觀念應用於實際作品。角色移動需要讀取輸入並更新狀態，對話需要管理文字進度，存檔則需要保存和恢復資料。這些功能在同一個可操作的環境中整合。
+
+\section*{校園參考與場景建構}
+最初嘗試使用 BlenderGIS 與 OpenStreetMap 資料建立校園模型。部分建築缺少高度資訊，輪廓拉升後也容易互相穿模。後續改以衛星圖和生成的斜俯視底圖規劃地形，再獨立建立場景物件。
+
+Python 腳本協助切圖、格式轉換與拼接。早期使用 Three.js 建立場景雛型，之後在 Blender 分階段整理地形、草地、水系、森林與建築。場景製作由地形與光影開始，逐步加入湖泊、峽谷急流、鈣華池、瀑布、樹木及建築細節。
+
+匯入 Unity 時，資料整理為七包，包含共用資源、植物、地形世界、模型原型與放樣資料、Unity 工具及 Blender 母檔。原始資源包與衍生資源分開保留，方便追蹤來源及修正。植物與部分材質使用 Plant Library、BlenderKit 和 Poly Haven 等外部資源，公開散布時須依各素材授權條件處理。
+
+\section*{角色與開場影片}
+主角 Aaron Walter 的造型包含黑色帽 T、長褲、鞋子與口罩。角色製作先用圖像工具準備不同角度參考，再以 Tripo 生成模型，並在 Blender 調整比例。九名村民包含年輕村民、老村民、中年村民、走山貨郎、草藥師、釀酒師、石匠、巡水員及村長。村民模型經過降面，原始檔另外保留。
+
+角色動作使用 Mixamo 作為來源之一，包含待機、行走、跑步、跳躍、翻滾與其他動作。Unity 依輸入狀態切換動作，並處理移動速度、轉向與碰撞。
+
+開場影片曾使用 Google Flow、Google Colab 與 ComfyUI 測試生成流程，再以 Microsoft Clipchamp 剪輯。主畫面使用靜音循環影片與背景音樂。新遊戲播放開場後，經過短暫黑屏進入對話；繼續旅程與讀取存檔會恢復既有進度。
+
+\section*{Unity 互動與介面}
+玩家使用 WASD 移動、空白鍵跳躍、F 鍵互動。按 P 可召喚並控制飛行夥伴乃蛙，鏡頭跟隨寵物，主角暫停移動。角色控制也包含地面判定、碰撞滑動、踏高與鏡頭避障。
+
+對話使用統一的深青底與雙層金邊頭像框。文字逐字顯示，空白鍵可先顯示完整句子，再按一次進入下一句。選項出現時保留村民最後一句台詞，並以左對齊的編號按鈕呈現。玩家可使用滑鼠、方向鍵或數字鍵選擇。
+
+第 3B 批將標題、存讀檔、設定、行囊、動作、互動提示及劇情轉為繁體中文。遊戲內部仍保留原道具與角色模型識別字，例如 Jade Shard 在畫面顯示為翠玉碎片。內嵌繁中字型支援編輯器與 Windows 執行版。原文來源與執行期共檢查 1,066 個非空白字元，未發現缺字。
+
+\section*{任務、地圖與存檔}
+完成開場與教學後，玩家開始拜訪村民。每次對話更新任務進度和下一個目標；拜訪完成後，村長與湖畔劇情提供序章收尾。共整理十段劇情、24 個選項，並保留舊存檔的拜訪紀錄。
+
+小地圖顯示玩家附近區域，按 M 開啟全村地圖。地圖提供 40 個傳送點，滑鼠移入時顯示中文名稱與高亮。傳送點會調整顯示位置以減少重疊，實際目的地保持不變。開啟全螢幕面板時隱藏底層 HUD，避免文字重疊。
+
+存檔系統提供自動存檔及三個手動欄位。讀檔恢復位置、物品及任務進度。驗收使用獨立的 ScratchSaves，避免覆寫正式存檔。測試也核對了既有翠玉碎片與拜訪紀錄能正確恢復。
+
+\section*{場景效果與音訊}
+水體整合包含反射、折射、岸際濕潤帶、瀑布、噴泉與水霧。開發後期修正淺水透底、重疊水膜與湖底折線，並調整跳水水冠、游泳前緣波及靜止涉水時的下游尾跡。跳水效果依角色實際穿越水面的位置生成。
+
+洞穴補上岩壁缺口，六根石柱分別配置，並改善火芯、地板與接觸陰影。峽谷岩石依支撐面坡度篩選，44 度條件下共剔除 6,174 顆。紅廟及迴廊屋頂也納入遠景保護，減少低畫質時的破孔。
+
+草地修正了遠景地形載入造成的斷崖，以及運河堤坡的缺草。補草依實際堤坡高度與鋪面範圍配置，避免草葉穿出石板、橋面與水面。巨木林加入較明顯的樹皮縱裂與樹冠下方光塵；角色腳底接觸暗影半徑收斂至約 24 公分。
+
+背景音樂依場景隨機選曲，切換時先漸弱並短暫安靜。事件音效包含腳步、落地、介面、振翅與水域聲音。水聲素材來源包括 Freesound 的溪流、落水、瀑布及淺水腳步。
+
+\section*{效能與正式發行}
+大型場景需要平衡畫質與幀率。開發使用模型細節層級、批次繪製、遮擋判斷及載入預熱，避免過度簡化近景花葉。第 3A.5 批在 RTX 5070 Laptop、1600×900 的 High 測試中，洞穴深處平均 98.24 FPS，滿雨市集 58.39 FPS，滿雨湖口 46.77 FPS。滿雨湖口的 1\% Low 為 31.92 FPS，仍有短暫掉幀。
+
+第 3B 批將核心著色器及水花、角色等材質組合納入進村載入期間的繪製預熱。Windows 建置初次出現著色器分支與碰撞網格警告，修正後建置成功，回報 0 錯誤、0 警告。正式執行版驗證另發現水花模型讀取設定問題，修正後重新建置。
+
+編輯器驗收完成十段劇情、24 個選項與傳送測試。Windows 版已確認能顯示繁中標題與存檔選單，並辨識既有存檔及字元。完整獨立版流程仍需以最終實機驗收紀錄確認。測試採靜音及隔離存檔，保留正式存檔與原始資產。
+
+\section*{開發困難與處理方式}
+場景整合曾遇到地面坑洞、樹木卡住、鏡頭穿牆與水面割裂。處理時先找出實際模型與碰撞來源，再調整地面判定、鏡頭避障或水體材質。測試既有進度可減少重播開場的時間，並保留玩家正式存檔。
+
+Shader 冷編譯與大量植物會增加載入和繪製負擔。逐步檢查實際鏡位、記錄硬體與幀時間，有助於區分載入、繪圖及資源問題。測量結果僅代表測試設備與鏡位，無法保證所有硬體在全圖維持相同幀率。
+
+\section*{個人分工與未來展望}
+本專案由我負責規劃、製作與整合，涵蓋場景設計、角色參考與模型調整、影片剪輯、Unity 程式、介面、任務、音訊和測試。AI 工具協助生成與修改部分素材及程式，我負責選擇方案、檢查結果與調整方向。
+
+目前作品以開場與第一個村落任務為主要範圍。未來可延伸完整主線、支線任務、校園彩蛋、收集與寵物互動，也可持續改善不同硬體的載入及渲染表現。公開程式與素材時，需整理操作說明並確認第三方資源的再散布授權。
+
+\clearpage
+\section*{參考文獻}
+Adobe. (n.d.). \textit{Mixamo FAQ}. \url{https://helpx.adobe.com/creative-cloud/faq/mixamo-faq.html}
+
+BD3D. (n.d.). \textit{Plant Library}. \url{https://bd3d.gumroad.com/l/plant-library}
+
+Blender Foundation. (n.d.). \textit{Blender}. \url{https://www.blender.org/}
+
+BlenderKit. (n.d.). \textit{Licenses}. \url{https://www.blendkit.com/docs/licenses/}
+
+Freesound. (n.d.). \textit{Stream river water up close}. \url{https://freesound.org/s/433589/}
+
+Freesound. (n.d.). \textit{Big water splash}. \url{https://freesound.org/s/442773/}
+
+Freesound. (n.d.). \textit{Waterfall 10 sec}. \url{https://freesound.org/s/444245/}
+
+Freesound. (n.d.). \textit{Splashing footsteps shallow water}. \url{https://freesound.org/s/861369/}
+
+Google. (n.d.). \textit{Get started with Google Flow Music}. \url{https://support.google.com/flow/answer/17083868}
+
+Poly Haven. (n.d.). \textit{Brown Mud 03}. \url{https://polyhaven.com/a/brown_mud_03}
+
+Poly Haven. (n.d.). \textit{Cliff Side}. \url{https://polyhaven.com/a/cliff_side}
+
+Poly Haven. (n.d.). \textit{Gravel Floor}. \url{https://polyhaven.com/a/gravel_floor}
+
+Poly Haven. (n.d.). \textit{License}. \url{https://polyhaven.com/license}
+
+The ComfyUI Project. (n.d.). \textit{ComfyUI}. \url{https://github.com/Comfy-Org/ComfyUI}
+
+Tripo AI. (n.d.). \textit{Terms of service}. \url{https://www.tripo3d.ai/terms}
+
+Unity Technologies. (n.d.). \textit{Unity}. \url{https://unity.com/}
+\end{document}

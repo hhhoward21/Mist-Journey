@@ -1,0 +1,30 @@
+PASS loop 0 active 4 delta (0.00, 0.00, 7.65)
+PASS interrupt 0 jumped False
+PASS loop 1 active 5 delta (0.00, 0.00, 25.99)
+PASS interrupt 1 jumped True
+PASS loop 2 active 6 delta (0.00, 0.00, -4.40)
+PASS interrupt 2 jumped False
+PASS loop 3 active 7 delta (0.00, 0.00, 0.00)
+PASS interrupt 3 jumped True
+PASS loop 4 active 8 delta (0.00, 0.00, 0.00)
+PASS interrupt 4 jumped False
+PASS loop 5 active 9 delta (0.00, 0.00, -3.82)
+PASS interrupt 5 jumped True
+PASS right while wheel open
+PASS W speed 6.25 yaw 0
+PASS D speed 6.25 yaw 90
+PASS S speed 6.25 yaw 180
+PASS A speed 6.25 yaw -90
+PASS W+A speed 6.25 yaw -45
+PASS W+D speed 6.25 yaw 45
+PASS S+D speed 6.25 yaw 135
+PASS S+A speed 6.25 yaw -135
+PASS W speed 3.80 yaw 0
+PASS D speed 3.80 yaw 90
+PASS S speed 3.80 yaw 180
+PASS A speed 3.80 yaw -90
+PASS W+A speed 3.80 yaw -45
+PASS W+D speed 3.80 yaw 45
+PASS S+D speed 3.80 yaw 135
+PASS S+A speed 3.80 yaw -135
+COMPLETE 0 failures

@@ -1,0 +1,197 @@
+{
+ "asset": {
+  "version": "2.0",
+  "generator": "Hidden Village B3"
+ },
+ "scene": 0,
+ "scenes": [
+  {
+   "nodes": [
+    0
+   ]
+  }
+ ],
+ "nodes": [
+  {
+   "mesh": 0,
+   "name": "Frame416_LOD0"
+  }
+ ],
+ "meshes": [
+  {
+   "name": "Frame416_LOD0",
+   "primitives": [
+    {
+     "attributes": {
+      "POSITION": 0,
+      "NORMAL": 1,
+      "COLOR_0": 2,
+      "TEXCOORD_0": 3,
+      "TEXCOORD_1": 4,
+      "TEXCOORD_2": 5,
+      "TEXCOORD_3": 6,
+      "TEXCOORD_4": 7
+     },
+     "indices": 8,
+     "material": 0
+    }
+   ]
+  }
+ ],
+ "buffers": [
+  {
+   "uri": "Frame416_LOD0_001.bin",
+   "byteLength": 2646000
+  }
+ ],
+ "accessors": [
+  {
+   "bufferView": 0,
+   "componentType": 5126,
+   "count": 63000,
+   "type": "VEC3",
+   "min": [
+    -110.00048828125,
+    7.367919921875,
+    -107.278564453125
+   ],
+   "max": [
+    110.0712890625,
+    70.133056640625,
+    40.843505859375
+   ]
+  },
+  {
+   "bufferView": 1,
+   "componentType": 5120,
+   "count": 63000,
+   "type": "VEC3",
+   "normalized": true
+  },
+  {
+   "bufferView": 2,
+   "componentType": 5121,
+   "count": 63000,
+   "type": "VEC4",
+   "normalized": true
+  },
+  {
+   "bufferView": 3,
+   "componentType": 5123,
+   "count": 63000,
+   "type": "VEC2",
+   "normalized": true
+  },
+  {
+   "bufferView": 4,
+   "componentType": 5121,
+   "count": 63000,
+   "type": "VEC2",
+   "normalized": true
+  },
+  {
+   "bufferView": 5,
+   "componentType": 5121,
+   "count": 63000,
+   "type": "VEC2",
+   "normalized": true
+  },
+  {
+   "bufferView": 6,
+   "componentType": 5121,
+   "count": 63000,
+   "type": "VEC2",
+   "normalized": true
+  },
+  {
+   "bufferView": 7,
+   "componentType": 5121,
+   "count": 63000,
+   "type": "VEC2",
+   "normalized": true
+  },
+  {
+   "bufferView": 8,
+   "componentType": 5123,
+   "count": 63000,
+   "type": "SCALAR"
+  }
+ ],
+ "bufferViews": [
+  {
+   "buffer": 0,
+   "byteOffset": 0,
+   "byteLength": 756000,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 756000,
+   "byteLength": 252000,
+   "target": 34962,
+   "byteStride": 4
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 1008000,
+   "byteLength": 252000,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 1260000,
+   "byteLength": 252000,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 1512000,
+   "byteLength": 252000,
+   "target": 34962,
+   "byteStride": 4
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 1764000,
+   "byteLength": 252000,
+   "target": 34962,
+   "byteStride": 4
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 2016000,
+   "byteLength": 252000,
+   "target": 34962,
+   "byteStride": 4
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 2268000,
+   "byteLength": 252000,
+   "target": 34962,
+   "byteStride": 4
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 2520000,
+   "byteLength": 126000,
+   "target": 34963
+  }
+ ],
+ "materials": [
+  {
+   "name": "HV_bark_Frame416",
+   "pbrMetallicRoughness": {
+    "metallicFactor": 0,
+    "roughnessFactor": 0.79
+   },
+   "doubleSided": true
+  }
+ ],
+ "extensionsUsed": [
+  "KHR_mesh_quantization"
+ ],
+ "extensionsRequired": [
+  "KHR_mesh_quantization"
+ ]
+}

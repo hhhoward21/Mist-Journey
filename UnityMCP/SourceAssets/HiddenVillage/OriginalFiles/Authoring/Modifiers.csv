@@ -1,0 +1,514 @@
+﻿物件 ID,物件名,修改器,類型,母檔啟用渲染,母檔啟用顯示,節點群,物件用途
+O0036,Amber horn lantern panes,Source instances,NODES,True,True,GN_InstanceScatter,遊戲繪製或放置候選
+O0038,Analemma sidewall course -1 0,Source instances,NODES,True,True,GN_InstanceScatter,遊戲繪製或放置候選
+O0040,Analemma sidewall course -1 1,Source instances,NODES,True,True,GN_InstanceScatter,遊戲繪製或放置候選
+O0042,Analemma sidewall course -1 10,Source instances,NODES,True,True,GN_InstanceScatter,遊戲繪製或放置候選
+O0044,Analemma sidewall course -1 11,Source instances,NODES,True,True,GN_InstanceScatter,遊戲繪製或放置候選
+O0046,Analemma sidewall course -1 2,Source instances,NODES,True,True,GN_InstanceScatter,遊戲繪製或放置候選
+O0048,Analemma sidewall course -1 3,Source instances,NODES,True,True,GN_InstanceScatter,遊戲繪製或放置候選
+O0050,Analemma sidewall course -1 4,Source instances,NODES,True,True,GN_InstanceScatter,遊戲繪製或放置候選
+O0052,Analemma sidewall course -1 5,Source instances,NODES,True,True,GN_InstanceScatter,遊戲繪製或放置候選
+O0054,Analemma sidewall course -1 6,Source instances,NODES,True,True,GN_InstanceScatter,遊戲繪製或放置候選
+O0056,Analemma sidewall course -1 7,Source instances,NODES,True,True,GN_InstanceScatter,遊戲繪製或放置候選
+O0058,Analemma sidewall course -1 8,Source instances,NODES,True,True,GN_InstanceScatter,遊戲繪製或放置候選
+O0060,Analemma sidewall course -1 9,Source instances,NODES,True,True,GN_InstanceScatter,遊戲繪製或放置候選
+O0062,Analemma sidewall course 1 0,Source instances,NODES,True,True,GN_InstanceScatter,遊戲繪製或放置候選
+O0064,Analemma sidewall course 1 1,Source instances,NODES,True,True,GN_InstanceScatter,遊戲繪製或放置候選
+O0066,Analemma sidewall course 1 10,Source instances,NODES,True,True,GN_InstanceScatter,遊戲繪製或放置候選
+O0068,Analemma sidewall course 1 11,Source instances,NODES,True,True,GN_InstanceScatter,遊戲繪製或放置候選
+O0070,Analemma sidewall course 1 2,Source instances,NODES,True,True,GN_InstanceScatter,遊戲繪製或放置候選
+O0072,Analemma sidewall course 1 3,Source instances,NODES,True,True,GN_InstanceScatter,遊戲繪製或放置候選
+O0074,Analemma sidewall course 1 4,Source instances,NODES,True,True,GN_InstanceScatter,遊戲繪製或放置候選
+O0076,Analemma sidewall course 1 5,Source instances,NODES,True,True,GN_InstanceScatter,遊戲繪製或放置候選
+O0078,Analemma sidewall course 1 6,Source instances,NODES,True,True,GN_InstanceScatter,遊戲繪製或放置候選
+O0080,Analemma sidewall course 1 7,Source instances,NODES,True,True,GN_InstanceScatter,遊戲繪製或放置候選
+O0082,Analemma sidewall course 1 8,Source instances,NODES,True,True,GN_InstanceScatter,遊戲繪製或放置候選
+O0084,Analemma sidewall course 1 9,Source instances,NODES,True,True,GN_InstanceScatter,遊戲繪製或放置候選
+O0118,Ash oar shafts,Source instances,NODES,True,True,GN_InstanceScatter,遊戲繪製或放置候選
+O0013,AW_EaveDrops,GN_AW_EaveDrops,NODES,True,False,GN_AW_EaveDrops,條件式特效
+O0122,B2_Drip_Drops,GN_B2_Drip_Drops,NODES,True,False,GN_B2_Drip_Drops,條件式特效
+O0125,B2_Waterfall_Spray,GN_B2_Waterfall_Spray,NODES,True,False,GN_B2_Waterfall_Spray,條件式特效
+O0126,B2_Weir_Spray,GN_B2_Weir_Spray,NODES,True,False,GN_B2_Weir_Spray,條件式特效
+O0133,B3 • bracken,B3 · Linked vegetation,NODES,True,True,B3 • Linked crowns and ground flora,遊戲繪製或放置候選
+O0134,B3 • fern,B3 · Linked vegetation,NODES,True,True,B3 • Linked crowns and ground flora,遊戲繪製或放置候選
+O0135,B3 • grove,B3 · Linked vegetation,NODES,True,True,B3 • Linked crowns and ground flora,遊戲繪製或放置候選
+O0136,B3 • litter,B3 · Linked vegetation,NODES,True,True,B3 • Linked crowns and ground flora,遊戲繪製或放置候選
+O0137,B3 • meadow,B3 · Linked vegetation,NODES,True,True,B3 • Linked crowns and ground flora,遊戲繪製或放置候選
+O0138,B3 • mid,B3 · Linked vegetation,NODES,True,True,B3 • Linked crowns and ground flora,遊戲繪製或放置候選
+O0139,B3 • moss,B3 · Linked vegetation,NODES,True,True,B3 • Linked crowns and ground flora,遊戲繪製或放置候選
+O0140,B3 • sakura,B3 · Linked vegetation,NODES,True,True,B3 • Linked crowns and ground flora,遊戲繪製或放置候選
+O0141,B3 • shore,B3 · Linked vegetation,NODES,True,True,B3 • Linked crowns and ground flora,遊戲繪製或放置候選
+O0142,B3 • shrub,B3 · Linked vegetation,NODES,True,True,B3 • Linked crowns and ground flora,遊戲繪製或放置候選
+O0143,B3 • spray,B3 · Linked vegetation,NODES,True,True,B3 • Linked crowns and ground flora,遊戲繪製或放置候選
+O0144,B3 • stone,B3 · Linked vegetation,NODES,True,True,B3 • Linked crowns and ground flora,遊戲繪製或放置候選
+O0145,B3 • trees,B3 · Linked vegetation,NODES,True,True,B3 • Linked crowns and ground flora,遊戲繪製或放置候選
+O0146,B3 • under,B3 · Linked vegetation,NODES,True,True,B3 • Linked crowns and ground flora,遊戲繪製或放置候選
+O0147,B3 • verge,B3 · Linked vegetation,NODES,True,True,B3 • Linked crowns and ground flora,遊戲繪製或放置候選
+O0631,B4 Ancestral • chestnut,B4 • Ancestral • chestnut,NODES,True,True,B4 • Ancestral • chestnut,遊戲繪製或放置候選
+O0632,B4 Ancestral • goldwood,B4 • Ancestral • goldwood,NODES,True,True,B4 • Ancestral • goldwood,遊戲繪製或放置候選
+O0633,B4 Ancestral • lotus end,B4 • Ancestral • lotus end,NODES,True,True,B4 • Ancestral • lotus end,遊戲繪製或放置候選
+O0634,B4 Ancestral • pegs,B4 • Ancestral • pegs,NODES,True,True,B4 • Ancestral • pegs,遊戲繪製或放置候選
+O0635,B4 Ancestral • rafter,B4 • Ancestral • rafter,NODES,True,True,B4 • Ancestral • rafter,遊戲繪製或放置候選
+O0636,B4 Column • lash,B4 • Column • lash,NODES,True,True,B4 • Column • lash,遊戲繪製或放置候選
+O0637,B4 Houses • entry,B4 • Houses • entry,NODES,True,True,B4 • Houses • entry,遊戲繪製或放置候選
+O0638,B4 Houses • paper screen,B4 • Houses • paper screen,NODES,True,True,B4 • Houses • paper screen,遊戲繪製或放置候選
+O0639,B4 Houses • roof ribs blue,B4 • Houses • roof ribs blue,NODES,True,True,B4 • Houses • roof ribs blue,遊戲繪製或放置候選
+O0640,B4 Houses • roof ribs kiln,B4 • Houses • roof ribs kiln,NODES,True,True,B4 • Houses • roof ribs kiln,遊戲繪製或放置候選
+O0641,B4 Houses • roof ribs pewter,B4 • Houses • roof ribs pewter,NODES,True,True,B4 • Houses • roof ribs pewter,遊戲繪製或放置候選
+O0642,B4 Joints • pegs,B4 • Joints • pegs,NODES,True,True,B4 • Joints • pegs,遊戲繪製或放置候選
+O0643,B4 Lean • bamboo,B4 • Lean • bamboo,NODES,True,True,B4 • Lean • bamboo,遊戲繪製或放置候選
+O0644,B4 Lean • coir,B4 • Lean • coir,NODES,True,True,B4 • Lean • coir,遊戲繪製或放置候選
+O0645,B4 Lean • lash,B4 • Lean • lash,NODES,True,True,B4 • Lean • lash,遊戲繪製或放置候選
+O0646,B4 Lean • lash.001,B4 • Lean • lash,NODES,True,True,B4 • Lean • lash.001,遊戲繪製或放置候選
+O0647,B4 Lean • reed00,B4 • Lean • reed00,NODES,True,True,B4 • Lean • reed00,遊戲繪製或放置候選
+O0648,B4 Lean • reed01,B4 • Lean • reed01,NODES,True,True,B4 • Lean • reed01,遊戲繪製或放置候選
+O0649,B4 Lean • reed02,B4 • Lean • reed02,NODES,True,True,B4 • Lean • reed02,遊戲繪製或放置候選
+O0650,B4 Lean • reed03,B4 • Lean • reed03,NODES,True,True,B4 • Lean • reed03,遊戲繪製或放置候選
+O0651,B4 Rest • bamboo,B4 • Rest • bamboo,NODES,True,True,B4 • Rest • bamboo,遊戲繪製或放置候選
+O0652,B4 Rest • coir,B4 • Rest • coir,NODES,True,True,B4 • Rest • coir,遊戲繪製或放置候選
+O0653,B4 Rest • lash,B4 • Rest • lash,NODES,True,True,B4 • Rest • lash,遊戲繪製或放置候選
+O0654,B4 Rest • lash.001,B4 • Rest • lash,NODES,True,True,B4 • Rest • lash.001,遊戲繪製或放置候選
+O0655,B4 Rest • reed00,B4 • Rest • reed00,NODES,True,True,B4 • Rest • reed00,遊戲繪製或放置候選
+O0656,B4 Rest • reed01,B4 • Rest • reed01,NODES,True,True,B4 • Rest • reed01,遊戲繪製或放置候選
+O0657,B4 Rest • reed02,B4 • Rest • reed02,NODES,True,True,B4 • Rest • reed02,遊戲繪製或放置候選
+O0658,B4 Rest • reed03,B4 • Rest • reed03,NODES,True,True,B4 • Rest • reed03,遊戲繪製或放置候選
+O0659,B4 Ridge • lotus end,B4 • Ridge • lotus end,NODES,True,True,B4 • Ridge • lotus end,遊戲繪製或放置候選
+O0660,B4 Watch • bamboo,B4 • Watch • bamboo,NODES,True,True,B4 • Watch • bamboo,遊戲繪製或放置候選
+O0661,B4 Watch • coir,B4 • Watch • coir,NODES,True,True,B4 • Watch • coir,遊戲繪製或放置候選
+O0662,B4 Watch • lash,B4 • Watch • lash,NODES,True,True,B4 • Watch • lash,遊戲繪製或放置候選
+O0663,B4 Watch • lash.001,B4 • Watch • lash,NODES,True,True,B4 • Watch • lash.001,遊戲繪製或放置候選
+O0664,B4 Watch • reed00,B4 • Watch • reed00,NODES,True,True,B4 • Watch • reed00,遊戲繪製或放置候選
+O0665,B4 Watch • reed01,B4 • Watch • reed01,NODES,True,True,B4 • Watch • reed01,遊戲繪製或放置候選
+O0666,B4 Watch • reed02,B4 • Watch • reed02,NODES,True,True,B4 • Watch • reed02,遊戲繪製或放置候選
+O0667,B4 Watch • reed03,B4 • Watch • reed03,NODES,True,True,B4 • Watch • reed03,遊戲繪製或放置候選
+O0668,B4 Wheel • pegs,B4 • Wheel • pegs,NODES,True,True,B4 • Wheel • pegs,遊戲繪製或放置候選
+O0688,B41 • azalea • fitted sprays,B41 • azalea • crown / twig,NODES,True,True,B41 • azalea • crown / twig,遊戲繪製或放置候選
+O0689,B41 • blade • fitted sprays,B41 • blade • crown / twig,NODES,True,True,B41 • blade • crown / twig,遊戲繪製或放置候選
+O0690,B41 • ivy • fitted sprays,B41 • ivy • crown / twig,NODES,True,True,B41 • ivy • crown / twig,遊戲繪製或放置候選
+O0691,B41 • laurel • fitted sprays,B41 • laurel • crown / twig,NODES,True,True,B41 • laurel • crown / twig,遊戲繪製或放置候選
+O0692,B41 • pine • fitted sprays,B41 • pine • crown / twig,NODES,True,True,B41 • pine • crown / twig,遊戲繪製或放置候選
+O0693,B41 • sedge • fitted sprays,B41 • sedge • crown / twig,NODES,True,True,B41 • sedge • crown / twig,遊戲繪製或放置候選
+O0694,B41 • silver • fitted sprays,B41 • silver • crown / twig,NODES,True,True,B41 • silver • crown / twig,遊戲繪製或放置候選
+O0695,B41 • tea0 • fitted sprays,B41 • tea0 • crown / twig,NODES,True,True,B41 • tea0 • crown / twig,遊戲繪製或放置候選
+O0696,B41 • tea1 • fitted sprays,B41 • tea1 • crown / twig,NODES,True,True,B41 • tea1 • crown / twig,遊戲繪製或放置候選
+O0697,B41 • tea2 • fitted sprays,B41 • tea2 • crown / twig,NODES,True,True,B41 • tea2 • crown / twig,遊戲繪製或放置候選
+O0753,B43.00 GS Autumn bush full 01,B43 • Whole plant instances,NODES,True,True,B43.00 GS Autumn bush full 01,遊戲繪製或放置候選
+O0754,B43.01 GS Autumn bush full 02,B43 • Whole plant instances,NODES,True,True,B43.01 GS Autumn bush full 02,遊戲繪製或放置候選
+O0755,B43.02 GS Forest ferns A 01,B43 • Whole plant instances,NODES,True,True,B43.02 GS Forest ferns A 01,遊戲繪製或放置候選
+O0756,B43.03 GS Forest ferns B 01,B43 • Whole plant instances,NODES,True,True,B43.03 GS Forest ferns B 01,遊戲繪製或放置候選
+O0757,B43.04 GS Grass Clump 01,B43 • Whole plant instances,NODES,True,True,B43.04 GS Grass Clump 01,遊戲繪製或放置候選
+O0758,B43.05 GS Grass Duo 01,B43 • Whole plant instances,NODES,True,True,B43.05 GS Grass Duo 01,遊戲繪製或放置候選
+O0759,B43.06 GS PaperWhite,B43 • Whole plant instances,NODES,True,True,B43.06 GS PaperWhite,遊戲繪製或放置候選
+O0760,B43.07 GS Rockplain wildflowers 03,B43 • Whole plant instances,NODES,True,True,B43.07 GS Rockplain wildflowers 03,遊戲繪製或放置候選
+O0761,B43.08 GS Weed 01,B43 • Whole plant instances,NODES,True,True,B43.08 GS Weed 01,遊戲繪製或放置候選
+O0762,B43.09 GS Weed 02,B43 • Whole plant instances,NODES,True,True,B43.09 GS Weed 02,遊戲繪製或放置候選
+O0763,B43.10 GS type A border,B43 • Whole plant instances,NODES,True,True,B43.10 GS type A border,遊戲繪製或放置候選
+O0764,B43.11 GS type A small,B43 • Whole plant instances,NODES,True,True,B43.11 GS type A small,遊戲繪製或放置候選
+O0765,B43C.00 GS Forest ferns A 01,B43C • Bank specimens,NODES,True,True,B43C.00 GS Forest ferns A 01,遊戲繪製或放置候選
+O0766,B43C.01 GS Forest ferns B 01,B43C • Bank specimens,NODES,True,True,B43C.01 GS Forest ferns B 01,遊戲繪製或放置候選
+O0767,B43C.02 GS Grass Clump 01,B43C • Bank specimens,NODES,True,True,B43C.02 GS Grass Clump 01,遊戲繪製或放置候選
+O0768,B43C.03 GS Rockplain creeper 01,B43C • Bank specimens,NODES,True,True,B43C.03 GS Rockplain creeper 01,遊戲繪製或放置候選
+O0769,B43C.04 GS Rockplain creeper 02,B43C • Bank specimens,NODES,True,True,B43C.04 GS Rockplain creeper 02,遊戲繪製或放置候選
+O0770,B43C.05 GS type A border,B43C • Bank specimens,NODES,True,True,B43C.05 GS type A border,遊戲繪製或放置候選
+O0771,B43D.00 GS Grass Wild Clump Dry 01,B43D • Silvergrass,NODES,True,True,B43D.00 GS Grass Wild Clump Dry 01,遊戲繪製或放置候選
+O0772,B43E.00 GS Dryland meadow 01,B43E • Silvergrass,NODES,True,True,B43E.00 GS Dryland meadow 01,遊戲繪製或放置候選
+O0773,B43E.01 GS Dryland meadow 02,B43E • Silvergrass,NODES,True,True,B43E.01 GS Dryland meadow 02,遊戲繪製或放置候選
+O0774,B43F.00 GS Dryland meadow 01,B43F • Whole plants,NODES,True,True,B43F.00 GS Dryland meadow 01,遊戲繪製或放置候選
+O0775,B43F.01 GS Dryland meadow 02,B43F • Whole plants,NODES,True,True,B43F.01 GS Dryland meadow 02,遊戲繪製或放置候選
+O0776,B43F.02 GS Rockplain creeper 01,B43F • Whole plants,NODES,True,True,B43F.02 GS Rockplain creeper 01,遊戲繪製或放置候選
+O0777,B43F.03 GS Rockplain creeper 02,B43F • Whole plants,NODES,True,True,B43F.03 GS Rockplain creeper 02,遊戲繪製或放置候選
+O0778,B43J.00 GS Dryland meadow 01,B43J • Whole plants,NODES,True,True,B43J.00 GS Dryland meadow 01,遊戲繪製或放置候選
+O0779,B43J.01 GS Dryland meadow 02,B43J • Whole plants,NODES,True,True,B43J.01 GS Dryland meadow 02,遊戲繪製或放置候選
+O0780,B43J.02 GS Grass Clump 01,B43J • Whole plants,NODES,True,True,B43J.02 GS Grass Clump 01,遊戲繪製或放置候選
+O0781,B43J.03 GS PaperWhite,B43J • Whole plants,NODES,True,True,B43J.03 GS PaperWhite,遊戲繪製或放置候選
+O0782,B43J.04 GS Rockplain creeper 01,B43J • Whole plants,NODES,True,True,B43J.04 GS Rockplain creeper 01,遊戲繪製或放置候選
+O0783,B43J.05 GS Rockplain creeper 02,B43J • Whole plants,NODES,True,True,B43J.05 GS Rockplain creeper 02,遊戲繪製或放置候選
+O0784,B43J.06 GS Rockplain wildflowers 03,B43J • Whole plants,NODES,True,True,B43J.06 GS Rockplain wildflowers 03,遊戲繪製或放置候選
+O0785,B43J.07 NV42 · azalea_ivyLeaf_0,B43J • Whole plants,NODES,True,True,B43J.07 NV42 · azalea_ivyLeaf_0,遊戲繪製或放置候選
+O0786,B43J.08 NV42 · azalea_ivyLeaf_1,B43J • Whole plants,NODES,True,True,B43J.08 NV42 · azalea_ivyLeaf_1,遊戲繪製或放置候選
+O0787,B43J.09 NV42 · azalea_leaflet_0,B43J • Whole plants,NODES,True,True,B43J.09 NV42 · azalea_leaflet_0,遊戲繪製或放置候選
+O0788,B43J.10 NV42 · azalea_leaflet_1,B43J • Whole plants,NODES,True,True,B43J.10 NV42 · azalea_leaflet_1,遊戲繪製或放置候選
+O0790,B43K.00 GS Grass Clump 01,B43K • Whole plants,NODES,True,True,B43K.00 GS Grass Clump 01,遊戲繪製或放置候選
+O0791,B43K.01 GS PaperWhite,B43K • Whole plants,NODES,True,True,B43K.01 GS PaperWhite,遊戲繪製或放置候選
+O0792,B43K.02 GS Rockplain wildflowers 03,B43K • Whole plants,NODES,True,True,B43K.02 GS Rockplain wildflowers 03,遊戲繪製或放置候選
+O0793,B43K.03 NV42 · azalea_ivyLeaf_0,B43K • Whole plants,NODES,True,True,B43K.03 NV42 · azalea_ivyLeaf_0,遊戲繪製或放置候選
+O0794,B43K.04 NV42 · azalea_ivyLeaf_1,B43K • Whole plants,NODES,True,True,B43K.04 NV42 · azalea_ivyLeaf_1,遊戲繪製或放置候選
+O0795,B43K.05 NV42 · azalea_leaflet_0,B43K • Whole plants,NODES,True,True,B43K.05 NV42 · azalea_leaflet_0,遊戲繪製或放置候選
+O0796,B43K.06 NV42 · azalea_leaflet_1,B43K • Whole plants,NODES,True,True,B43K.06 NV42 · azalea_leaflet_1,遊戲繪製或放置候選
+O2071,bamboo culm #788555,Source instances,NODES,True,True,GN_InstanceScatter,遊戲繪製或放置候選
+O2073,bamboo spray #557848,Source instances,NODES,True,True,HV E1 • bamboo spray #557848,遊戲繪製或放置候選
+O2074,bamboo spray #768e48,Source instances,NODES,True,True,HV E1 • bamboo spray #768e48,遊戲繪製或放置候選
+O2075,bank reeds #788f4c,Source instances,NODES,True,True,HV E1 • bank reeds #788f4c,遊戲繪製或放置候選
+O0811,Belfry arch and jamb stones,Source instances,NODES,True,True,GN_InstanceScatter,遊戲繪製或放置候選
+O0812,Belfry pale dripstone,Source instances,NODES,True,True,GN_InstanceScatter,遊戲繪製或放置候選
+O0813,Belfry stringcourse,Source instances,NODES,True,True,GN_InstanceScatter,遊戲繪製或放置候選
+O0814,Bell clapper,Source instances,NODES,True,True,GN_InstanceScatter,遊戲繪製或放置候選
+O0815,Bell tower corner dressings,Source instances,NODES,True,True,GN_InstanceScatter,遊戲繪製或放置候選
+O0816,Bell tower shaft,Source instances,NODES,True,True,GN_InstanceScatter,遊戲繪製或放置候選
+O0817,Bell yoke,Source instances,NODES,True,True,GN_InstanceScatter,遊戲繪製或放置候選
+O0819,Boat sheer rails,Source instances,NODES,True,True,GN_InstanceScatter,遊戲繪製或放置候選
+O2078,bough #62503e,Source instances,NODES,True,True,GN_InstanceScatter,母檔停用的散布
+O0846,BroadleafPlantain_Blossoms,Source instances,NODES,True,True,HV E1 • BroadleafPlantain_Blossoms,遊戲繪製或放置候選
+O0847,BroadleafPlantain_Stems,Source instances,NODES,True,True,HV E1 • BroadleafPlantain_Stems,遊戲繪製或放置候選
+O0847,BroadleafPlantain_Stems,B41 • aqueduct hill verge,NODES,True,True,B41 • aqueduct hill verge,遊戲繪製或放置候選
+O0849,Broken dry-stone field boundary 1,Source instances,NODES,True,True,GN_InstanceScatter,遊戲繪製或放置候選
+O0851,Broken gravel at the road shoulder,Source instances,NODES,True,True,GN_InstanceScatter,遊戲繪製或放置候選
+O0860,Brookside tea #607847,Source instances,NODES,True,True,HV E1 • Brookside tea #607847,遊戲繪製或放置候選
+O0861,Brookside tea #687b45,Source instances,NODES,True,True,HV E1 • Brookside tea #687b45,遊戲繪製或放置候選
+O0862,Brookside tea #788b4d,Source instances,NODES,True,True,HV E1 • Brookside tea #788b4d,遊戲繪製或放置候選
+O0948,Camphor canopy #496648,Source instances,NODES,True,True,GN_InstanceScatter,母檔停用的散布
+O0950,Camphor canopy #537451,Source instances,NODES,True,True,GN_InstanceScatter,母檔停用的散布
+O0952,Camphor canopy #647f53,Source instances,NODES,True,True,GN_InstanceScatter,母檔停用的散布
+O0954,Camphor canopy #77945f,Source instances,NODES,True,True,GN_InstanceScatter,母檔停用的散布
+O0957,Camphor foliage #3f6546,Source instances,NODES,True,True,GN_InstanceScatter,母檔停用的散布
+O0959,Camphor foliage #547d51,Source instances,NODES,True,True,GN_InstanceScatter,母檔停用的散布
+O0961,Camphor foliage #70914f,Source instances,NODES,True,True,GN_InstanceScatter,母檔停用的散布
+O0989,Cantilever through-beams,Source instances,NODES,True,True,GN_InstanceScatter,遊戲繪製或放置候選
+O0993,Carved arcade balustrades,B41 • coincident cut edges,WELD,True,True,,遊戲繪製或放置候選
+O0993,Carved arcade balustrades,B41 • inward arris,BEVEL,True,True,,遊戲繪製或放置候選
+O0993,Carved arcade balustrades,B41 • keep planar faces,WEIGHTED_NORMAL,True,True,,遊戲繪製或放置候選
+O0994,Carved bench feet,Source instances,NODES,True,True,GN_InstanceScatter,遊戲繪製或放置候選
+O0995,Carved knee braces,Source instances,NODES,True,True,GN_InstanceScatter,遊戲繪製或放置候選
+O0999,Cavea limestone wedges row 1,Source instances,NODES,True,True,GN_InstanceScatter,遊戲繪製或放置候選
+O1002,Cavea limestone wedges row 1.001,Source instances,NODES,True,True,GN_InstanceScatter,遊戲繪製或放置候選
+O1003,Cavea limestone wedges row 10,Source instances,NODES,True,True,GN_InstanceScatter,遊戲繪製或放置候選
+O1006,Cavea limestone wedges row 10.001,Source instances,NODES,True,True,GN_InstanceScatter,遊戲繪製或放置候選
+O1007,Cavea limestone wedges row 11,Source instances,NODES,True,True,GN_InstanceScatter,遊戲繪製或放置候選
+O1010,Cavea limestone wedges row 11.001,Source instances,NODES,True,True,GN_InstanceScatter,遊戲繪製或放置候選
+O1011,Cavea limestone wedges row 12,Source instances,NODES,True,True,GN_InstanceScatter,遊戲繪製或放置候選
+O1014,Cavea limestone wedges row 12.001,Source instances,NODES,True,True,GN_InstanceScatter,遊戲繪製或放置候選
+O1015,Cavea limestone wedges row 2,Source instances,NODES,True,True,GN_InstanceScatter,遊戲繪製或放置候選
+O1018,Cavea limestone wedges row 2.001,Source instances,NODES,True,True,GN_InstanceScatter,遊戲繪製或放置候選
+O1019,Cavea limestone wedges row 3,Source instances,NODES,True,True,GN_InstanceScatter,遊戲繪製或放置候選
+O1022,Cavea limestone wedges row 3.001,Source instances,NODES,True,True,GN_InstanceScatter,遊戲繪製或放置候選
+O1023,Cavea limestone wedges row 4,Source instances,NODES,True,True,GN_InstanceScatter,遊戲繪製或放置候選
+O1026,Cavea limestone wedges row 4.001,Source instances,NODES,True,True,GN_InstanceScatter,遊戲繪製或放置候選
+O1027,Cavea limestone wedges row 5,Source instances,NODES,True,True,GN_InstanceScatter,遊戲繪製或放置候選
+O1030,Cavea limestone wedges row 5.001,Source instances,NODES,True,True,GN_InstanceScatter,遊戲繪製或放置候選
+O1031,Cavea limestone wedges row 6,Source instances,NODES,True,True,GN_InstanceScatter,遊戲繪製或放置候選
+O1034,Cavea limestone wedges row 6.001,Source instances,NODES,True,True,GN_InstanceScatter,遊戲繪製或放置候選
+O1035,Cavea limestone wedges row 7,Source instances,NODES,True,True,GN_InstanceScatter,遊戲繪製或放置候選
+O1038,Cavea limestone wedges row 7.001,Source instances,NODES,True,True,GN_InstanceScatter,遊戲繪製或放置候選
+O1039,Cavea limestone wedges row 8,Source instances,NODES,True,True,GN_InstanceScatter,遊戲繪製或放置候選
+O1042,Cavea limestone wedges row 8.001,Source instances,NODES,True,True,GN_InstanceScatter,遊戲繪製或放置候選
+O1043,Cavea limestone wedges row 9,Source instances,NODES,True,True,GN_InstanceScatter,遊戲繪製或放置候選
+O1046,Cavea limestone wedges row 9.001,Source instances,NODES,True,True,GN_InstanceScatter,遊戲繪製或放置候選
+O1058,Clock_Spray,GN_Clock_Spray,NODES,True,False,GN_Clock_Spray,條件式特效
+O1060,Clustered needle sprays and alder leaves,Source instances,NODES,True,True,GN_InstanceScatter,母檔停用的散布
+O1062,Columnar hillside cypresses,Source instances,NODES,True,True,GN_InstanceScatter,母檔停用的散布
+O2080,corner post #594133,Source instances,NODES,True,True,GN_InstanceScatter,遊戲繪製或放置候選
+O1071,Courtyard earth wall #ae9b80,Source instances,NODES,True,True,GN_InstanceScatter,遊戲繪製或放置候選
+O1073,Courtyard tile coping #62605a,Source instances,NODES,True,True,GN_InstanceScatter,遊戲繪製或放置候選
+O1088,CreepingClover_Blossoms,Source instances,NODES,True,True,HV E1 • CreepingClover_Blossoms,遊戲繪製或放置候選
+O1089,CreepingClover_Stems,Source instances,NODES,True,True,HV E1 • CreepingClover_Stems,遊戲繪製或放置候選
+O1091,Crooked wild fruit trees 1,Source instances,NODES,True,True,GN_InstanceScatter,母檔停用的散布
+O1093,Crooked wild fruit trees 2,Source instances,NODES,True,True,GN_InstanceScatter,母檔停用的散布
+O2081,crop row #6e9438,Source instances,NODES,True,True,HV E1 • crop row #6e9438,遊戲繪製或放置候選
+O2082,crop row #91af44,Source instances,NODES,True,True,HV E1 • crop row #91af44,遊戲繪製或放置候選
+O2083,crop row #b4b951,Source instances,NODES,True,True,HV E1 • crop row #b4b951,遊戲繪製或放置候選
+O2084,crop row #c2a451,Source instances,NODES,True,True,HV E1 • crop row #c2a451,遊戲繪製或放置候選
+O2085,crown #50713e — court belt,Source instances,NODES,True,True,GN_InstanceScatter,母檔停用的散布
+O2087,crown #50713e — original,Source instances,NODES,True,True,GN_InstanceScatter,母檔停用的散布
+O2089,crown #67844b — court belt,Source instances,NODES,True,True,GN_InstanceScatter,母檔停用的散布
+O2091,crown #67844b — original,Source instances,NODES,True,True,GN_InstanceScatter,母檔停用的散布
+O2093,crown #809453 — court belt,Source instances,NODES,True,True,GN_InstanceScatter,母檔停用的散布
+O2095,crown #809453 — original,Source instances,NODES,True,True,GN_InstanceScatter,母檔停用的散布
+O1095,Cut limestone window surrounds,Source instances,NODES,True,True,GN_InstanceScatter,遊戲繪製或放置候選
+O1096,Cypress outer sprays,Source instances,NODES,True,True,GN_InstanceScatter,母檔停用的散布
+O1097,Cypress trunks,Source instances,NODES,True,True,GN_InstanceScatter,遊戲繪製或放置候選
+O1099,Dark lantern frame,Source instances,NODES,True,True,GN_InstanceScatter,遊戲繪製或放置候選
+O1101,Dark window mullions,Source instances,NODES,True,True,GN_InstanceScatter,遊戲繪製或放置候選
+O1102,Dark window transoms,Source instances,NODES,True,True,GN_InstanceScatter,遊戲繪製或放置候選
+O1103,Deep gallery girders,Source instances,NODES,True,True,GN_InstanceScatter,遊戲繪製或放置候選
+O1107,Displaced column drums,Source instances,NODES,True,True,GN_InstanceScatter,遊戲繪製或放置候選
+O2097,eave fascia #594133,Source instances,NODES,True,True,GN_InstanceScatter,遊戲繪製或放置候選
+O2099,entry step #a69a84,Source instances,NODES,True,True,GN_InstanceScatter,遊戲繪製或放置候選
+O1132,Euripos inset drainage channel,Source instances,NODES,True,True,GN_InstanceScatter,遊戲繪製或放置候選
+O1134,Exposed broken column ends,Source instances,NODES,True,True,GN_InstanceScatter,遊戲繪製或放置候選
+O1136,Exposed dark rafter ends,Source instances,NODES,True,True,GN_InstanceScatter,遊戲繪製或放置候選
+O1137,Exposed eave rafters,Source instances,NODES,True,True,GN_InstanceScatter,遊戲繪製或放置候選
+O1139,Exposed stone beneath nave limewash,Source instances,NODES,True,True,GN_InstanceScatter,遊戲繪製或放置候選
+O2101,fired tile roof #47555b,Source instances,NODES,True,True,GN_InstanceScatter,遊戲繪製或放置候選
+O2103,fired tile roof #586165,Source instances,NODES,True,True,GN_InstanceScatter,遊戲繪製或放置候選
+O2105,fired tile roof #955449,Source instances,NODES,True,True,GN_InstanceScatter,遊戲繪製或放置候選
+O1171,Fountain_Spray,GN_Fountain_Spray,NODES,True,False,GN_Fountain_Spray,條件式特效
+O1166,FountainGrass_Blossoms,Source instances,NODES,True,True,HV E1 • FountainGrass_Blossoms,遊戲繪製或放置候選
+O1167,FountainGrass_Stems,Source instances,NODES,True,True,HV E1 • FountainGrass_Stems,遊戲繪製或放置候選
+O1178,Fractured basalt at springings,Source instances,NODES,True,True,GN_InstanceScatter,遊戲繪製或放置候選
+O2107,gable infill #cbc7b4,Source instances,NODES,True,True,GN_InstanceScatter,遊戲繪製或放置候選
+O2109,gable infill #d9c4a6,Source instances,NODES,True,True,GN_InstanceScatter,遊戲繪製或放置候選
+O2111,gable infill #ded2b8,Source instances,NODES,True,True,GN_InstanceScatter,遊戲繪製或放置候選
+O2113,gable king post #594133,Source instances,NODES,True,True,GN_InstanceScatter,遊戲繪製或放置候選
+O2114,gable tie beam #594133,Source instances,NODES,True,True,GN_InstanceScatter,遊戲繪製或放置候選
+O1201,Gallery baluster #594336,Source instances,NODES,True,True,GN_InstanceScatter,遊戲繪製或放置候選
+O1202,Gallery balusters,Source instances,NODES,True,True,GN_InstanceScatter,遊戲繪製或放置候選
+O1204,Gallery bracket #594336,Source instances,NODES,True,True,GN_InstanceScatter,遊戲繪製或放置候選
+O1205,Gallery decking #987959,Source instances,NODES,True,True,GN_InstanceScatter,遊戲繪製或放置候選
+O1207,Gallery decking #a28664,Source instances,NODES,True,True,GN_InstanceScatter,遊戲繪製或放置候選
+O1209,Gallery eave beam #594336,Source instances,NODES,True,True,GN_InstanceScatter,遊戲繪製或放置候選
+O1211,Gallery post foot #928b77,Source instances,NODES,True,True,GN_InstanceScatter,遊戲繪製或放置候選
+O1212,Gallery railing #594336,Source instances,NODES,True,True,GN_InstanceScatter,遊戲繪製或放置候選
+O1213,Gallery threshold,Source instances,NODES,True,True,GN_InstanceScatter,遊戲繪製或放置候選
+O1215,Gallery timber post #825044,Source instances,NODES,True,True,GN_InstanceScatter,遊戲繪製或放置候選
+O1218,GoldenButtercup_Blossoms,Source instances,NODES,True,True,HV E1 • GoldenButtercup_Blossoms,遊戲繪製或放置候選
+O1219,GoldenButtercup_Stems,Source instances,NODES,True,True,HV E1 • GoldenButtercup_Stems,遊戲繪製或放置候選
+O1226,Grass tussocks at the retaining walls,Source instances,NODES,True,True,HV E1 • Grass tussocks at the retaining walls,遊戲繪製或放置候選
+O1241,Half-open lattice shutters,Source instances,NODES,True,True,GN_InstanceScatter,遊戲繪製或放置候選
+O1243,Hand laid stair treads,Source instances,NODES,True,True,GN_InstanceScatter,遊戲繪製或放置候選
+O1245,Hand-forged door straps,Source instances,NODES,True,True,GN_InstanceScatter,遊戲繪製或放置候選
+O2117,headwater outcrop #687f5d,Source instances,NODES,True,True,GN_InstanceScatter,遊戲繪製或放置候選
+O2119,headwater outcrop #848b7c,Source instances,NODES,True,True,GN_InstanceScatter,遊戲繪製或放置候選
+O1258,Hemp boat painters,Source instances,NODES,True,True,GN_InstanceScatter,遊戲繪製或放置候選
+O2122,inlet reeds #6e854b,Source instances,NODES,True,True,HV E1 • inlet reeds #6e854b,遊戲繪製或放置候選
+O2123,inlet reeds #889154,Source instances,NODES,True,True,HV E1 • inlet reeds #889154,遊戲繪製或放置候選
+O1280,IrisCattail_Blossoms,Source instances,NODES,True,True,HV E1 • IrisCattail_Blossoms,遊戲繪製或放置候選
+O1281,IrisCattail_Stems,Source instances,NODES,True,True,HV E1 • IrisCattail_Stems,遊戲繪製或放置候選
+O1282,Island branching trees,Source instances,NODES,True,True,GN_InstanceScatter,遊戲繪製或放置候選
+O1283,Island low scrub,Source instances,NODES,True,True,GN_InstanceScatter,母檔停用的散布
+O1284,Island tree trunks,Source instances,NODES,True,True,GN_InstanceScatter,遊戲繪製或放置候選
+O1285,Jetty weathered deck planks,Source instances,NODES,True,True,GN_InstanceScatter,遊戲繪製或放置候選
+O1286,Joint spalls and moss pockets,Source instances,NODES,True,True,GN_InstanceScatter,遊戲繪製或放置候選
+O1289,Klimakes half tread 1,Source instances,NODES,True,True,GN_InstanceScatter,遊戲繪製或放置候選
+O1291,Klimakes half tread 10,Source instances,NODES,True,True,GN_InstanceScatter,遊戲繪製或放置候選
+O1293,Klimakes half tread 11,Source instances,NODES,True,True,GN_InstanceScatter,遊戲繪製或放置候選
+O1295,Klimakes half tread 12,Source instances,NODES,True,True,GN_InstanceScatter,遊戲繪製或放置候選
+O1297,Klimakes half tread 13,Source instances,NODES,True,True,GN_InstanceScatter,遊戲繪製或放置候選
+O1299,Klimakes half tread 14,Source instances,NODES,True,True,GN_InstanceScatter,遊戲繪製或放置候選
+O1301,Klimakes half tread 15,Source instances,NODES,True,True,GN_InstanceScatter,遊戲繪製或放置候選
+O1303,Klimakes half tread 16,Source instances,NODES,True,True,GN_InstanceScatter,遊戲繪製或放置候選
+O1305,Klimakes half tread 17,Source instances,NODES,True,True,GN_InstanceScatter,遊戲繪製或放置候選
+O1307,Klimakes half tread 18,Source instances,NODES,True,True,GN_InstanceScatter,遊戲繪製或放置候選
+O1309,Klimakes half tread 19,Source instances,NODES,True,True,GN_InstanceScatter,遊戲繪製或放置候選
+O1311,Klimakes half tread 2,Source instances,NODES,True,True,GN_InstanceScatter,遊戲繪製或放置候選
+O1313,Klimakes half tread 20,Source instances,NODES,True,True,GN_InstanceScatter,遊戲繪製或放置候選
+O1315,Klimakes half tread 21,Source instances,NODES,True,True,GN_InstanceScatter,遊戲繪製或放置候選
+O1317,Klimakes half tread 22,Source instances,NODES,True,True,GN_InstanceScatter,遊戲繪製或放置候選
+O1319,Klimakes half tread 23,Source instances,NODES,True,True,GN_InstanceScatter,遊戲繪製或放置候選
+O1321,Klimakes half tread 24,Source instances,NODES,True,True,GN_InstanceScatter,遊戲繪製或放置候選
+O1323,Klimakes half tread 3,Source instances,NODES,True,True,GN_InstanceScatter,遊戲繪製或放置候選
+O1325,Klimakes half tread 4,Source instances,NODES,True,True,GN_InstanceScatter,遊戲繪製或放置候選
+O1327,Klimakes half tread 5,Source instances,NODES,True,True,GN_InstanceScatter,遊戲繪製或放置候選
+O1329,Klimakes half tread 6,Source instances,NODES,True,True,GN_InstanceScatter,遊戲繪製或放置候選
+O1331,Klimakes half tread 7,Source instances,NODES,True,True,GN_InstanceScatter,遊戲繪製或放置候選
+O1333,Klimakes half tread 8,Source instances,NODES,True,True,GN_InstanceScatter,遊戲繪製或放置候選
+O1335,Klimakes half tread 9,Source instances,NODES,True,True,GN_InstanceScatter,遊戲繪製或放置候選
+O1338,Lake stair landing #968e7c,Source instances,NODES,True,True,GN_InstanceScatter,遊戲繪製或放置候選
+O1341,Lakebed-driven timber piles,Source instances,NODES,True,True,GN_InstanceScatter,遊戲繪製或放置候選
+O1343,Lakeshore granite tread #918d7d,Source instances,NODES,True,True,GN_InstanceScatter,遊戲繪製或放置候選
+O1345,Lakeshore granite tread #968e7c,Source instances,NODES,True,True,GN_InstanceScatter,遊戲繪製或放置候選
+O1346,Lakeshore granite tread #9c947f,Source instances,NODES,True,True,GN_InstanceScatter,遊戲繪製或放置候選
+O1350,Landing end piers,Source instances,NODES,True,True,GN_InstanceScatter,遊戲繪製或放置候選
+O1351,Landing pier crowns,Source instances,NODES,True,True,GN_InstanceScatter,遊戲繪製或放置候選
+O1352,Lantern amber silk,Source instances,NODES,True,True,GN_InstanceScatter,遊戲繪製或放置候選
+O1360,Lantern frames,Source instances,NODES,True,True,GN_InstanceScatter,遊戲繪製或放置候選
+O1362,Lantern posts,Source instances,NODES,True,True,GN_InstanceScatter,遊戲繪製或放置候選
+O1363,Lantern suspension,Source instances,NODES,True,True,GN_InstanceScatter,遊戲繪製或放置候選
+O1366,Layered island tree crowns,Source instances,NODES,True,True,GN_InstanceScatter,母檔停用的散布
+O2130,lime walls #cbc7b4,Source instances,NODES,True,True,GN_InstanceScatter,遊戲繪製或放置候選
+O2132,lime walls #d9c4a6,Source instances,NODES,True,True,GN_InstanceScatter,遊戲繪製或放置候選
+O2134,lime walls #ded2b8,Source instances,NODES,True,True,GN_InstanceScatter,遊戲繪製或放置候選
+O1376,Lintel and carved eave beam,Source instances,NODES,True,True,GN_InstanceScatter,遊戲繪製或放置候選
+O2136,loft screen #594133,Source instances,NODES,True,True,GN_InstanceScatter,遊戲繪製或放置候選
+O2137,loft window lattice #b8a581,Source instances,NODES,True,True,GN_InstanceScatter,遊戲繪製或放置候選
+O2139,loft wooden window #675347,Source instances,NODES,True,True,GN_InstanceScatter,遊戲繪製或放置候選
+O1379,Long slender timber stilts,Source instances,NODES,True,True,GN_InstanceScatter,遊戲繪製或放置候選
+O1381,Longitudinal face stringers,Source instances,NODES,True,True,GN_InstanceScatter,遊戲繪製或放置候選
+O1383,Loose limestone on the hillside,Source instances,NODES,True,True,GN_InstanceScatter,遊戲繪製或放置候選
+O1389,Lower door panels,Source instances,NODES,True,True,GN_InstanceScatter,遊戲繪製或放置候選
+O1428,Mauve flower spikes 1,Source instances,NODES,True,True,HV E1 • Mauve flower spikes 1,遊戲繪製或放置候選
+O1429,Meadow daisies 1,Source instances,NODES,True,True,HV E1 • Meadow daisies 1,遊戲繪製或放置候選
+O1430,Meadow • CampusGround and raised turf,Wind meadow,NODES,True,False,"GN_Meadow • active camera, wind and watershed mask",轉換成衍生資料
+O1436,Mill_Spray,GN_Mill_Spray,NODES,True,False,GN_Mill_Spray,條件式特效
+O1444,Moss-darkened post shoes,Source instances,NODES,True,True,GN_InstanceScatter,遊戲繪製或放置候選
+O1446,Mossy scree and basalt rubble,Source instances,NODES,True,True,GN_InstanceScatter,遊戲繪製或放置候選
+O2142,mossy shore stone #737f59,Source instances,NODES,True,True,GN_InstanceScatter,遊戲繪製或放置候選
+O2144,mossy shore stone #848775,Source instances,NODES,True,True,GN_InstanceScatter,遊戲繪製或放置候選
+O1448,Mossy shoreline stone and shingle,Source instances,NODES,True,True,GN_InstanceScatter,遊戲繪製或放置候選
+O1477,Nave corner quoins,Source instances,NODES,True,True,GN_InstanceScatter,遊戲繪製或放置候選
+O1478,Nave ridge flashing,Source instances,NODES,True,True,GN_InstanceScatter,遊戲繪製或放置候選
+O1501,North woodland and glades canopy and stems 1 — court belt,Source instances,NODES,True,True,GN_InstanceScatter,母檔停用的散布
+O1503,North woodland and glades canopy and stems 1 — original,Source instances,NODES,True,True,GN_InstanceScatter,母檔停用的散布
+O1505,North woodland and glades canopy and stems 2 — court belt,Source instances,NODES,True,True,GN_InstanceScatter,母檔停用的散布
+O1507,North woodland and glades canopy and stems 2 — original,Source instances,NODES,True,True,GN_InstanceScatter,母檔停用的散布
+O1509,North woodland and glades canopy and stems 3 — court belt,Source instances,NODES,True,True,GN_InstanceScatter,母檔停用的散布
+O1511,North woodland and glades canopy and stems 3 — original,Source instances,NODES,True,True,GN_InstanceScatter,母檔停用的散布
+O1513,North woodland and glades canopy and stems 4 — court belt,Source instances,NODES,True,True,GN_InstanceScatter,母檔停用的散布
+O1515,North woodland and glades canopy and stems 4 — original,Source instances,NODES,True,True,GN_InstanceScatter,母檔停用的散布
+O1520,Oak door staves,Source instances,NODES,True,True,GN_InstanceScatter,遊戲繪製或放置候選
+O1522,Oculus leaded tracery,Source instances,NODES,True,True,GN_InstanceScatter,遊戲繪製或放置候選
+O1523,Offering table,Source instances,NODES,True,True,GN_InstanceScatter,遊戲繪製或放置候選
+O1526,Open gallery balustrade,Source instances,NODES,True,True,GN_InstanceScatter,遊戲繪製或放置候選
+O1529,Open spandrels · paired stone uprights,B41 • coincident cut edges,WELD,True,True,,遊戲繪製或放置候選
+O1529,Open spandrels · paired stone uprights,B41 • inward arris,BEVEL,True,True,,遊戲繪製或放置候選
+O1529,Open spandrels · paired stone uprights,B41 • keep planar faces,WEIGHTED_NORMAL,True,True,,遊戲繪製或放置候選
+O1536,Orchestra radial pavers 1,Source instances,NODES,True,True,GN_InstanceScatter,遊戲繪製或放置候選
+O1538,Orchestra radial pavers 10,Source instances,NODES,True,True,GN_InstanceScatter,遊戲繪製或放置候選
+O1540,Orchestra radial pavers 2,Source instances,NODES,True,True,GN_InstanceScatter,遊戲繪製或放置候選
+O1542,Orchestra radial pavers 3,Source instances,NODES,True,True,GN_InstanceScatter,遊戲繪製或放置候選
+O1544,Orchestra radial pavers 4,Source instances,NODES,True,True,GN_InstanceScatter,遊戲繪製或放置候選
+O1546,Orchestra radial pavers 5,Source instances,NODES,True,True,GN_InstanceScatter,遊戲繪製或放置候選
+O1548,Orchestra radial pavers 6,Source instances,NODES,True,True,GN_InstanceScatter,遊戲繪製或放置候選
+O1550,Orchestra radial pavers 7,Source instances,NODES,True,True,GN_InstanceScatter,遊戲繪製或放置候選
+O1552,Orchestra radial pavers 8,Source instances,NODES,True,True,GN_InstanceScatter,遊戲繪製或放置候選
+O1554,Orchestra radial pavers 9,Source instances,NODES,True,True,GN_InstanceScatter,遊戲繪製或放置候選
+O1557,Outer handrail and intermediate rails,Source instances,NODES,True,True,GN_InstanceScatter,遊戲繪製或放置候選
+O1562,Overhead knee braces,Source instances,NODES,True,True,GN_InstanceScatter,遊戲繪製或放置候選
+O1564,Overhead socketed cantilevers,Source instances,NODES,True,True,GN_InstanceScatter,遊戲繪製或放置候選
+O1566,Overlapping coursed slate tiles,Source instances,NODES,True,True,GN_InstanceScatter,遊戲繪製或放置候選
+O1590,Pavilion crossbeams,Source instances,NODES,True,True,GN_InstanceScatter,遊戲繪製或放置候選
+O1592,Pavilion cypress columns,Source instances,NODES,True,True,GN_InstanceScatter,遊戲繪製或放置候選
+O1594,Pavilion floorboards,Source instances,NODES,True,True,GN_InstanceScatter,遊戲繪製或放置候選
+O1596,Pavilion trestle posts,Source instances,NODES,True,True,GN_InstanceScatter,遊戲繪製或放置候選
+O1598,Paving recessed joints,Source instances,NODES,True,True,GN_InstanceScatter,遊戲繪製或放置候選
+O1602,Pier stringers,Source instances,NODES,True,True,GN_InstanceScatter,遊戲繪製或放置候選
+O2149,pine foliage #395b4c — court belt,Source instances,NODES,True,True,GN_InstanceScatter,母檔停用的散布
+O2151,pine foliage #395b4c — original,Source instances,NODES,True,True,GN_InstanceScatter,母檔停用的散布
+O2153,pine foliage #466a51 — court belt,Source instances,NODES,True,True,GN_InstanceScatter,母檔停用的散布
+O2155,pine foliage #466a51 — original,Source instances,NODES,True,True,GN_InstanceScatter,母檔停用的散布
+O2157,pine foliage #547454 — court belt,Source instances,NODES,True,True,GN_InstanceScatter,母檔停用的散布
+O2159,pine foliage #547454 — original,Source instances,NODES,True,True,GN_InstanceScatter,母檔停用的散布
+O1609,Porch arch carved blocks,Source instances,NODES,True,True,GN_InstanceScatter,遊戲繪製或放置候選
+O2161,porch canopy #47555b,Source instances,NODES,True,True,GN_InstanceScatter,遊戲繪製或放置候選
+O2162,porch canopy #586165,Source instances,NODES,True,True,GN_InstanceScatter,遊戲繪製或放置候選
+O2163,porch canopy #955449,Source instances,NODES,True,True,GN_InstanceScatter,遊戲繪製或放置候選
+O1610,Porch return piers,Source instances,NODES,True,True,GN_InstanceScatter,遊戲繪製或放置候選
+O1611,Porch slate hood,Source instances,NODES,True,True,GN_InstanceScatter,遊戲繪製或放置候選
+O1612,Portal arch voussoirs,Source instances,NODES,True,True,GN_InstanceScatter,遊戲繪製或放置候選
+O1613,Pottery slopes and orchards canopy and stems 1,Source instances,NODES,True,True,GN_InstanceScatter,母檔停用的散布
+O1615,Pottery slopes and orchards canopy and stems 2,Source instances,NODES,True,True,GN_InstanceScatter,母檔停用的散布
+O1617,Pottery slopes and orchards canopy and stems 3,Source instances,NODES,True,True,GN_InstanceScatter,母檔停用的散布
+O1619,Pottery slopes and orchards canopy and stems 4,Source instances,NODES,True,True,GN_InstanceScatter,母檔停用的散布
+O1622,Projecting bedrock seats for trestle feet,B41 • coincident cut edges,WELD,True,True,,遊戲繪製或放置候選
+O1622,Projecting bedrock seats for trestle feet,B41 • inward arris,BEVEL,True,True,,遊戲繪製或放置候選
+O1622,Projecting bedrock seats for trestle feet,B41 • keep planar faces,WEIGHTED_NORMAL,True,True,,遊戲繪製或放置候選
+O1626,Radial weathered voussoirs,Source instances,NODES,True,True,GN_InstanceScatter,遊戲繪製或放置候選
+O1630,Rain_Field,GN_Rain_Field,NODES,True,False,GN_Rain_Field,條件式特效
+O1631,Raised ridge cap tiles,Source instances,NODES,True,True,GN_InstanceScatter,遊戲繪製或放置候選
+O1634,Raised verge ridges,Source instances,NODES,True,True,GN_InstanceScatter,遊戲繪製或放置候選
+O1636,Raking cliff braces,Source instances,NODES,True,True,GN_InstanceScatter,遊戲繪製或放置候選
+O1641,Rear wall in shadow,Source instances,NODES,True,True,GN_InstanceScatter,遊戲繪製或放置候選
+O1655,Relay shelter woods canopy and stems 1,Source instances,NODES,True,True,GN_InstanceScatter,母檔停用的散布
+O1657,Relay shelter woods canopy and stems 2,Source instances,NODES,True,True,GN_InstanceScatter,母檔停用的散布
+O1659,Relay shelter woods canopy and stems 3,Source instances,NODES,True,True,GN_InstanceScatter,母檔停用的散布
+O1661,Relay shelter woods canopy and stems 4,Source instances,NODES,True,True,GN_InstanceScatter,母檔停用的散布
+O1665,Retaining wall staggered ashlar,Source instances,NODES,True,True,GN_InstanceScatter,遊戲繪製或放置候選
+O2164,ridge cap #554f48,Source instances,NODES,True,True,GN_InstanceScatter,遊戲繪製或放置候選
+O1667,Riparian willows 1,Source instances,NODES,True,True,GN_InstanceScatter,母檔停用的散布
+O1669,Riparian willows 2,Source instances,NODES,True,True,GN_InstanceScatter,母檔停用的散布
+O1672,Rockfall and gravel bar cobbles,Source instances,NODES,True,True,GN_InstanceScatter,遊戲繪製或放置候選
+O1675,Rockfall and gravel bar cobbles.001,Source instances,NODES,True,True,GN_InstanceScatter,遊戲繪製或放置候選
+O1678,Roof tie beams,Source instances,NODES,True,True,GN_InstanceScatter,遊戲繪製或放置候選
+O1682,Rounded grey cover-tile courses,Source instances,NODES,True,True,GN_InstanceScatter,遊戲繪製或放置候選
+O1684,Rowboat oar blades,Source instances,NODES,True,True,GN_InstanceScatter,遊戲繪製或放置候選
+O1685,Rowboat thwarts,Source instances,NODES,True,True,GN_InstanceScatter,遊戲繪製或放置候選
+O2166,screen lattice #b4a084,Source instances,NODES,True,True,GN_InstanceScatter,遊戲繪製或放置候選
+O1689,Shade ferns and leaf litter 1,Source instances,NODES,True,True,HV E1 • Shade ferns and leaf litter 1,遊戲繪製或放置候選
+O1690,Shadowed mortises in stone,Source instances,NODES,True,True,GN_InstanceScatter,遊戲繪製或放置候選
+O1697,Shore fern colonies,Source instances,NODES,True,True,HV E1 • Shore fern colonies,遊戲繪製或放置候選
+O1699,Short wall-side handrail,Source instances,NODES,True,True,GN_InstanceScatter,遊戲繪製或放置候選
+O2168,shutter #594b40,Source instances,NODES,True,True,GN_InstanceScatter,遊戲繪製或放置候選
+O2170,side wall post #594133,Source instances,NODES,True,True,GN_InstanceScatter,遊戲繪製或放置候選
+O1701,Silk trees 1,Source instances,NODES,True,True,GN_InstanceScatter,母檔停用的散布
+O1703,Silk trees 2,Source instances,NODES,True,True,GN_InstanceScatter,母檔停用的散布
+O1708,Silvergrass and seed plumes 1,Source instances,NODES,True,True,HV E1 • Silvergrass and seed plumes 1,遊戲繪製或放置候選
+O1709,Six fluted columns in weathered drums,Source instances,NODES,True,True,GN_InstanceScatter,遊戲繪製或放置候選
+O1711,"Skene fractured podia, capitals and partial architraves",Source instances,NODES,True,True,GN_InstanceScatter,遊戲繪製或放置候選
+O1714,Slate roof underlay,Source instances,NODES,True,True,GN_InstanceScatter,遊戲繪製或放置候選
+O1718,South avenue windbreak canopy and stems 1,Source instances,NODES,True,True,GN_InstanceScatter,母檔停用的散布
+O1720,South avenue windbreak canopy and stems 2,Source instances,NODES,True,True,GN_InstanceScatter,母檔停用的散布
+O1722,South avenue windbreak canopy and stems 3,Source instances,NODES,True,True,GN_InstanceScatter,母檔停用的散布
+O1724,South avenue windbreak canopy and stems 4,Source instances,NODES,True,True,GN_InstanceScatter,母檔停用的散布
+O1731,Spire gilded finial,Source instances,NODES,True,True,GN_InstanceScatter,遊戲繪製或放置候選
+O1733,Spire patinated metal bands,Source instances,NODES,True,True,GN_InstanceScatter,遊戲繪製或放置候選
+O2172,stacked crates #99714d,Source instances,NODES,True,True,GN_InstanceScatter,遊戲繪製或放置候選
+O1780,Stair cheek stone #817f72,Source instances,NODES,True,True,GN_InstanceScatter,遊戲繪製或放置候選
+O1782,Stair continuous bedding,Source instances,NODES,True,True,GN_InstanceScatter,遊戲繪製或放置候選
+O1783,Stair wall capstones,Source instances,NODES,True,True,GN_InstanceScatter,遊戲繪製或放置候選
+O1786,Stepped timber bracket sets,Source instances,NODES,True,True,GN_InstanceScatter,遊戲繪製或放置候選
+O1789,Stilling basin · three flying buttresses,B41 • coincident cut edges,WELD,True,True,,遊戲繪製或放置候選
+O1789,Stilling basin · three flying buttresses,B41 • inward arris,BEVEL,True,True,,遊戲繪製或放置候選
+O1789,Stilling basin · three flying buttresses,B41 • keep planar faces,WEIGHTED_NORMAL,True,True,,遊戲繪製或放置候選
+O1792,Stone pine branching trunks,Source instances,NODES,True,True,GN_InstanceScatter,遊戲繪製或放置候選
+O2175,stone sill #998e7a,Source instances,NODES,True,True,GN_InstanceScatter,遊戲繪製或放置候選
+O1794,Stone trail and approach steps,B41 • coincident cut edges,WELD,True,True,,遊戲繪製或放置候選
+O1794,Stone trail and approach steps,B41 • inward arris,BEVEL,True,True,,遊戲繪製或放置候選
+O1794,Stone trail and approach steps,B41 • keep planar faces,WEIGHTED_NORMAL,True,True,,遊戲繪製或放置候選
+O2177,stream cobble #858975,Source instances,NODES,True,True,GN_InstanceScatter,遊戲繪製或放置候選
+O1798,Summit coping,Source instances,NODES,True,True,GN_InstanceScatter,遊戲繪製或放置候選
+O1799,Summit iron cross,Source instances,NODES,True,True,GN_InstanceScatter,遊戲繪製或放置候選
+O1805,Surviving stair noses,Source instances,NODES,True,True,GN_InstanceScatter,遊戲繪製或放置候選
+O1812,Sweeping eave fascia,Source instances,NODES,True,True,GN_InstanceScatter,遊戲繪製或放置候選
+O1838,Tea bridge abutment #928b77,Source instances,NODES,True,True,GN_InstanceScatter,遊戲繪製或放置候選
+O1840,Tea bridge bank stair #928b77,Source instances,NODES,True,True,GN_InstanceScatter,遊戲繪製或放置候選
+O1841,Tea bridge ridge #594336,Source instances,NODES,True,True,GN_InstanceScatter,遊戲繪製或放置候選
+O1842,Tea bridge stringer #594336,Source instances,NODES,True,True,GN_InstanceScatter,遊戲繪製或放置候選
+O1844,Tea bridge tiled roof #546166,Source instances,NODES,True,True,GN_InstanceScatter,遊戲繪製或放置候選
+O2179,tea hedge #627d40,Source instances,NODES,True,True,HV E1 • tea hedge #627d40,遊戲繪製或放置候選
+O2180,tea hedge #6f8940,Source instances,NODES,True,True,HV E1 • tea hedge #6f8940,遊戲繪製或放置候選
+O2181,tea hedge #778d46,Source instances,NODES,True,True,HV E1 • tea hedge #778d46,遊戲繪製或放置候選
+O1847,Terrace dry stone #817d69,Source instances,NODES,True,True,GN_InstanceScatter,遊戲繪製或放置候選
+O1849,Terrace dry stone #8c8873,Source instances,NODES,True,True,GN_InstanceScatter,遊戲繪製或放置候選
+O1851,Terrace dry stone #94907a,Source instances,NODES,True,True,GN_InstanceScatter,遊戲繪製或放置候選
+O1854,Terrace stone bench seats,Source instances,NODES,True,True,GN_InstanceScatter,遊戲繪製或放置候選
+O1856,Thirty-six walkable stair noses,Source instances,NODES,True,True,GN_InstanceScatter,遊戲繪製或放置候選
+O1870,Thymele • central acoustic stone,Source instances,NODES,True,True,GN_InstanceScatter,遊戲繪製或放置候選
+O2182,tile course #47555b,Source instances,NODES,True,True,GN_InstanceScatter,遊戲繪製或放置候選
+O2184,tile course #586165,Source instances,NODES,True,True,GN_InstanceScatter,遊戲繪製或放置候選
+O2186,tile course #955449,Source instances,NODES,True,True,GN_InstanceScatter,遊戲繪製或放置候選
+O2189,timber door #594133,Source instances,NODES,True,True,GN_InstanceScatter,遊戲繪製或放置候選
+O2192,tree trunk #62503e — court belt,Source instances,NODES,True,True,GN_InstanceScatter,母檔停用的散布
+O2194,tree trunk #62503e — original,Source instances,NODES,True,True,GN_InstanceScatter,母檔停用的散布
+O1894,Tuft 1,Leaf tip flex,NODES,True,False,Blade flutter 1,遊戲繪製或放置候選
+O1895,Tuft 2,Leaf tip flex,NODES,True,False,Blade flutter 2,遊戲繪製或放置候選
+O1896,Tuft 3,Leaf tip flex,NODES,True,False,Blade flutter 3,遊戲繪製或放置候選
+O1897,Tuft 4,Leaf tip flex,NODES,True,False,Blade flutter 4,遊戲繪製或放置候選
+O1898,Tuft B41 1,Blade flutter 1,NODES,True,True,Blade flutter 1,遊戲繪製或放置候選
+O1899,Tuft B41 2,Blade flutter 2,NODES,True,True,Blade flutter 2,遊戲繪製或放置候選
+O1900,Tuft B41 3,Blade flutter 3,NODES,True,True,Blade flutter 3,遊戲繪製或放置候選
+O1901,Tuft B41 4,Blade flutter 4,NODES,True,True,Blade flutter 4,遊戲繪製或放置候選
+O1902,Turned ridge ends,Source instances,NODES,True,True,GN_InstanceScatter,遊戲繪製或放置候選
+O1921,Upper promenade capstones,Source instances,NODES,True,True,GN_InstanceScatter,遊戲繪製或放置候選
+O2196,upper storey beam #594133,Source instances,NODES,True,True,GN_InstanceScatter,遊戲繪製或放置候選
+O1924,Upright cypress foliage,Source instances,NODES,True,True,GN_InstanceScatter,母檔停用的散布
+O2238,veranda post #594133,Source instances,NODES,True,True,GN_InstanceScatter,遊戲繪製或放置候選
+O1942,Walkable limestone orchestra kerb,Source instances,NODES,True,True,GN_InstanceScatter,遊戲繪製或放置候選
+O2240,watercourse crossing plank #907958,Source instances,NODES,True,True,GN_InstanceScatter,遊戲繪製或放置候選
+O2242,watercourse crossing plank #9c8665,Source instances,NODES,True,True,GN_InstanceScatter,遊戲繪製或放置候選
+O1953,Waterline sedge tussocks,Source instances,NODES,True,True,HV E1 • Waterline sedge tussocks,遊戲繪製或放置候選
+O1954,Waterline sedges,Source instances,NODES,True,True,HV E1 • Waterline sedges,遊戲繪製或放置候選
+O1958,WaysideCosmos_Blossoms,Source instances,NODES,True,True,HV E1 • WaysideCosmos_Blossoms,遊戲繪製或放置候選
+O1959,WaysideCosmos_Stems,Source instances,NODES,True,True,HV E1 • WaysideCosmos_Stems,遊戲繪製或放置候選
+O1960,Weathered asymmetric outcrops 1,Source instances,NODES,True,True,GN_InstanceScatter,遊戲繪製或放置候選
+O1962,Weathered asymmetric outcrops 2,Source instances,NODES,True,True,GN_InstanceScatter,遊戲繪製或放置候選
+O1970,Weathered cross-laid planks,B41 • coincident cut edges,WELD,True,True,,遊戲繪製或放置候選
+O1970,Weathered cross-laid planks,B41 • inward arris,BEVEL,True,True,,遊戲繪製或放置候選
+O1970,Weathered cross-laid planks,B41 • keep planar faces,WEIGHTED_NORMAL,True,True,,遊戲繪製或放置候選
+O1972,Weathered stair balustrades,Source instances,NODES,True,True,GN_InstanceScatter,遊戲繪製或放置候選
+O2244,well canopy #5c6662,Source instances,NODES,True,True,GN_InstanceScatter,遊戲繪製或放置候選
+O2246,well curb #96907b,Source instances,NODES,True,True,GN_InstanceScatter,遊戲繪製或放置候選
+O2248,well post #5b4635,Source instances,NODES,True,True,GN_InstanceScatter,遊戲繪製或放置候選
+O1977,West extension pine ridge canopy and stems 1,Source instances,NODES,True,True,GN_InstanceScatter,母檔停用的散布
+O1979,West extension pine ridge canopy and stems 2,Source instances,NODES,True,True,GN_InstanceScatter,母檔停用的散布
+O1981,West extension pine ridge canopy and stems 3,Source instances,NODES,True,True,GN_InstanceScatter,母檔停用的散布
+O1983,West extension pine ridge canopy and stems 4,Source instances,NODES,True,True,GN_InstanceScatter,母檔停用的散布
+O2250,wetland boulder #919481,Source instances,NODES,True,True,GN_InstanceScatter,遊戲繪製或放置候選
+O2252,wetland sedge #72894f,Source instances,NODES,True,True,HV E1 • wetland sedge #72894f,遊戲繪製或放置候選
+O1995,Wheel spray droplets,Source instances,NODES,True,True,GN_InstanceScatter,遊戲繪製或放置候選
+O1998,WildAzalea_Blossoms,Source instances,NODES,True,True,HV E1 • WildAzalea_Blossoms,遊戲繪製或放置候選
+O1999,WildAzalea_Stems,Source instances,NODES,True,True,HV E1 • WildAzalea_Stems,遊戲繪製或放置候選
+O2000,WildSalvia_Blossoms,Source instances,NODES,True,True,HV E1 • WildSalvia_Blossoms,遊戲繪製或放置候選
+O2001,WildSalvia_Stems,Source instances,NODES,True,True,HV E1 • WildSalvia_Stems,遊戲繪製或放置候選
+O2002,Willow scrub on inner gravel bars,Source instances,NODES,True,True,GN_InstanceScatter,母檔停用的散布
+O2004,Wind-leaning common reed panicles,Source instances,NODES,True,True,HV E1 • Wind-leaning common reed panicles,遊戲繪製或放置候選
+O2008,Wind-shaped stone pine crowns,Source instances,NODES,True,True,GN_InstanceScatter,母檔停用的散布
+O2253,winding beam #775d40,Source instances,NODES,True,True,GN_InstanceScatter,遊戲繪製或放置候選
+O2011,Woodland edge shrubs 1,Source instances,NODES,True,True,GN_InstanceScatter,母檔停用的散布
+O2013,Woodland edge shrubs 2,Source instances,NODES,True,True,GN_InstanceScatter,母檔停用的散布
+O2017,Zelkova foliage #557542,Source instances,NODES,True,True,GN_InstanceScatter,遊戲繪製或放置候選
+O2019,Zelkova foliage #719445,Source instances,NODES,True,True,GN_InstanceScatter,遊戲繪製或放置候選
+O2021,Zelkova foliage #91a854,Source instances,NODES,True,True,GN_InstanceScatter,遊戲繪製或放置候選
+O2023,Zelkova fork #675644,Source instances,NODES,True,True,GN_InstanceScatter,遊戲繪製或放置候選
+O2256,全村飛沫與天坑滴泉,Source instances,NODES,True,True,GN_InstanceScatter,遊戲繪製或放置候選
+O0253,B3.Field1612.L0,Edge wear,BEVEL,True,True,,遊戲繪製或放置候選
+O0256,B3.Field1613.L0,Edge wear,BEVEL,True,True,,遊戲繪製或放置候選
+O0268,B3.Field1617.L0,Edge wear,BEVEL,True,True,,遊戲繪製或放置候選

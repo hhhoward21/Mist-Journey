@@ -1,0 +1,19 @@
+import struct
+data=open('UnityMCP/Assets/TitleScreen/Art/MenuSerif.ttf','rb').read()
+def h(i):return struct.unpack_from('>H',data,i)[0]
+def I(i):return struct.unpack_from('>I',data,i)[0]
+cmap=next(I(p+8) for p in range(12,12+h(4)*16,16) if data[p:p+4]==b'cmap')
+for i in range(h(cmap+2)):
+    a=cmap+I(cmap+8+8*i); print('format',h(a))
+    if h(a)!=4: continue
+    n=h(a+6)//2
+    def has(code):
+        for j in range(n):
+            e=a+14+2*j
+            if h(e+2*n+2)<=code<=h(e):
+                delta=h(e+4*n+2); r=e+6*n+2
+                if h(r)==0:return (code+delta)%65536
+                return h(r+h(r)+2*(code-h(e+2*n+2)))
+        return 0
+    print('missing', ''.join(c for c in '移動滑鼠轉動視角按住Alt顯示游標滑鼠點擊畫面回到遊戲控制鏡頭恢復視角放開鍵盤左鍵轉向視野操作點一下切換方向Esc自由' if not has(ord(c))))
+

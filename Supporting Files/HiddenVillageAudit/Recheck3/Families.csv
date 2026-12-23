@@ -1,0 +1,532 @@
+﻿家族鍵,種類,物件,放置筆數,距離切換設定,LOD 模型,測試可選層次,自動花草 LOD 開關影響
+O0036-0,Arch_and_Rock,Paving recessed joints • prototype,2,,O1599 | O1599 | O1599,0 | 1 | 2,否
+O0038-0,Arch_and_Rock,Analemma sidewall course -1 0 • prototype,2,,O0039 | O0039 | O0039,0 | 1 | 2,否
+O0040-0,Arch_and_Rock,Analemma sidewall course -1 1 • prototype,3,,O0041 | O0041 | O0041,0 | 1 | 2,否
+O0042-0,Arch_and_Rock,Analemma sidewall course -1 10 • prototype,13,,O0043 | O0043 | O0043,0 | 1 | 2,否
+O0044-0,Arch_and_Rock,Analemma sidewall course -1 11 • prototype,14,,O0045 | O0045 | O0045,0 | 1 | 2,否
+O0046-0,Arch_and_Rock,Analemma sidewall course -1 2 • prototype,4,,O0047 | O0047 | O0047,0 | 1 | 2,否
+O0048-0,Arch_and_Rock,Analemma sidewall course -1 3 • prototype,5,,O0049 | O0049 | O0049,0 | 1 | 2,否
+O0050-0,Arch_and_Rock,Analemma sidewall course -1 4 • prototype,6,,O0051 | O0051 | O0051,0 | 1 | 2,否
+O0052-0,Arch_and_Rock,Analemma sidewall course -1 5 • prototype,7,,O0053 | O0053 | O0053,0 | 1 | 2,否
+O0054-0,Arch_and_Rock,Analemma sidewall course -1 6 • prototype,9,,O0055 | O0055 | O0055,0 | 1 | 2,否
+O0056-0,Arch_and_Rock,Analemma sidewall course -1 7 • prototype,10,,O0057 | O0057 | O0057,0 | 1 | 2,否
+O0058-0,Arch_and_Rock,Analemma sidewall course -1 8 • prototype,11,,O0059 | O0059 | O0059,0 | 1 | 2,否
+O0060-0,Arch_and_Rock,Analemma sidewall course -1 9 • prototype,12,,O0061 | O0061 | O0061,0 | 1 | 2,否
+O0062-0,Arch_and_Rock,Analemma sidewall course 1 0 • prototype,2,,O0063 | O0063 | O0063,0 | 1 | 2,否
+O0064-0,Arch_and_Rock,Analemma sidewall course 1 1 • prototype,3,,O0065 | O0065 | O0065,0 | 1 | 2,否
+O0066-0,Arch_and_Rock,Analemma sidewall course 1 10 • prototype,13,,O0067 | O0067 | O0067,0 | 1 | 2,否
+O0068-0,Arch_and_Rock,Analemma sidewall course 1 11 • prototype,14,,O0069 | O0069 | O0069,0 | 1 | 2,否
+O0070-0,Arch_and_Rock,Analemma sidewall course 1 2 • prototype,4,,O0071 | O0071 | O0071,0 | 1 | 2,否
+O0072-0,Arch_and_Rock,Analemma sidewall course 1 3 • prototype,5,,O0073 | O0073 | O0073,0 | 1 | 2,否
+O0074-0,Arch_and_Rock,Analemma sidewall course 1 4 • prototype,6,,O0075 | O0075 | O0075,0 | 1 | 2,否
+O0076-0,Arch_and_Rock,Analemma sidewall course 1 5 • prototype,7,,O0077 | O0077 | O0077,0 | 1 | 2,否
+O0078-0,Arch_and_Rock,Analemma sidewall course 1 6 • prototype,9,,O0079 | O0079 | O0079,0 | 1 | 2,否
+O0080-0,Arch_and_Rock,Analemma sidewall course 1 7 • prototype,10,,O0081 | O0081 | O0081,0 | 1 | 2,否
+O0082-0,Arch_and_Rock,Analemma sidewall course 1 8 • prototype,11,,O0083 | O0083 | O0083,0 | 1 | 2,否
+O0084-0,Arch_and_Rock,Analemma sidewall course 1 9 • prototype,12,,O0085 | O0085 | O0085,0 | 1 | 2,否
+O0118-0,Arch_and_Rock,Lakebed-driven timber piles • prototype,2,,O1342 | O1342 | O1342,0 | 1 | 2,否
+O0133-0,Flora,GS33,797,,O0433 | O0434 | O0435,0 | 1 | 2,否
+O0133-1,Flora,GS34,775,,O0436 | O0437 | O0438,0 | 1 | 2,否
+O0134-0,Flora,GS33,1867,,O0433 | O0434 | O0435,0 | 1 | 2,否
+O0134-1,Flora,GS31,1805,,O0430 | O0431 | O0432,0 | 1 | 2,否
+O0134-2,Flora,GS34,1833,,O0436 | O0437 | O0438,0 | 1 | 2,否
+O0135-0,Tree,Grove_5C,420,,O0508 | O0509 | O0510,0 | 1 | 2,否
+O0135-1,Tree,Grove_5A,84,,O0502 | O0503 | O0504,0 | 1 | 2,否
+O0135-10,Tree,Grove_2A,208,,O0475 | O0476 | O0477,0 | 1 | 2,否
+O0135-11,Tree,Grove_3C,483,,O0490 | O0491 | O0492,0 | 1 | 2,否
+O0135-12,Tree,Grove_2B,182,,O0478 | O0479 | O0480,0 | 1 | 2,否
+O0135-13,Tree,Grove_1B,26,,O0469 | O0470 | O0471,0 | 1 | 2,否
+O0135-14,Tree,Grove_1C,39,,O0472 | O0473 | O0474,0 | 1 | 2,否
+O0135-15,Tree,Grove_1A,27,,O0466 | O0467 | O0468,0 | 1 | 2,否
+O0135-2,Tree,Grove_5B,84,,O0505 | O0506 | O0507,0 | 1 | 2,否
+O0135-3,Tree,Leaf_Crown,52,,O0520 | O0521 | O0522,0 | 1 | 2,否
+O0135-4,Tree,Grove_3A,641,,O0484 | O0485 | O0486,0 | 1 | 2,否
+O0135-5,Tree,Grove_3B,548,,O0487 | O0488 | O0489,0 | 1 | 2,否
+O0135-6,Tree,Grove_2C,200,,O0481 | O0482 | O0483,0 | 1 | 2,否
+O0135-7,Tree,Grove_4B,173,,O0496 | O0497 | O0498,0 | 1 | 2,否
+O0135-8,Tree,Grove_4A,234,,O0493 | O0494 | O0495,0 | 1 | 2,否
+O0135-9,Tree,Grove_4C,224,,O0499 | O0500 | O0501,0 | 1 | 2,否
+O0136-0,Flora,GS26,809,,O0421 | O0422 | O0423,0 | 1 | 2,否
+O0136-1,Flora,GS27,934,,O0424 | O0425 | O0426,0 | 1 | 2,否
+O0136-2,Flora,GS25,868,,O0418 | O0419 | O0420,0 | 1 | 2,否
+O0136-3,Flora,GS38,878,,O0445 | O0446 | O0447,0 | 1 | 2,否
+O0136-4,Flora,GS29,909,,O0427 | O0428 | O0429,0 | 1 | 2,否
+O0137-0,Flora,GS22,475,,O0412 | O0413 | O0414,0 | 1 | 2,否
+O0137-1,Flora,GS08,474,,O0406 | O0407 | O0408,0 | 1 | 2,否
+O0137-2,Flora,GS46,467,,O0454 | O0455 | O0456,0 | 1 | 2,否
+O0137-3,Flora,GS23,457,,O0415 | O0416 | O0417,0 | 1 | 2,否
+O0138-0,Tree,Canopy_C,42,,O0175 | O0176 | O0177,0 | 1 | 2,否
+O0138-1,Tree,Canopy_A,33,,O0169 | O0170 | O0171,0 | 1 | 2,否
+O0138-2,Tree,Cedar_C,40,,O0184 | O0185 | O0186,0 | 1 | 2,否
+O0138-3,Tree,Zelkova_B,32,,O0625 | O0626 | O0627,0 | 1 | 2,否
+O0138-4,Tree,Hackberry_C,47,,O0517 | O0518 | O0519,0 | 1 | 2,否
+O0138-5,Tree,Oak_A,35,,O0544 | O0545 | O0546,0 | 1 | 2,否
+O0138-6,Tree,Fir_B,30,,O0337 | O0338 | O0339,0 | 1 | 2,否
+O0139-0,Flora,GS35,1653,,O0439 | O0440 | O0441,0 | 1 | 2,否
+O0139-1,Arch_and_Rock,GS37,1626,,O0442 | O0443 | O0444,0 | 1 | 2,否
+O0140-0,Tree,Cherry_J,15,,O0214 | O0215 | O0216,0 | 1 | 2,否
+O0140-1,Tree,Cherry_G,15,,O0205 | O0206 | O0207,0 | 1 | 2,否
+O0140-2,Tree,Cherry_H,15,,O0208 | O0209 | O0210,0 | 1 | 2,否
+O0140-3,Tree,Cherry_I,15,,O0211 | O0212 | O0213,0 | 1 | 2,否
+O0140-4,Tree,Cherry_F,15,,O0202 | O0203 | O0204,0 | 1 | 2,否
+O0140-5,Tree,Cherry_A,15,,O0187 | O0188 | O0189,0 | 1 | 2,否
+O0140-6,Tree,Cherry_B,15,,O0190 | O0191 | O0192,0 | 1 | 2,否
+O0140-7,Tree,Cherry_E,15,,O0199 | O0200 | O0201,0 | 1 | 2,否
+O0140-8,Tree,Cherry_C,15,,O0193 | O0194 | O0195,0 | 1 | 2,否
+O0140-9,Tree,Cherry_D,15,,O0196 | O0197 | O0198,0 | 1 | 2,否
+O0141-0,Tree,Willow_B,1,,O0616 | O0617 | O0618,0 | 1 | 2,否
+O0141-1,Tree,Willow_A,1,,O0613 | O0614 | O0615,0 | 1 | 2,否
+O0142-0,Flora,Shrub_A,696,,O0595 | O0596 | O0597,0 | 1 | 2,否
+O0142-1,Flora,Shrub_B,696,,O0598 | O0599 | O0600,0 | 1 | 2,否
+O0143-0,Tree,Camphor_Crown,461,,O0166 | O0167 | O0168,0 | 1 | 2,否
+O0143-1,Tree,SedgeWillow_Crown,48198,,O0592 | O0593 | O0594,0 | 1 | 2,否
+O0143-2,Tree,Needle_Crown,414,,O0541 | O0542 | O0543,0 | 1 | 2,否
+O0143-3,Tree,Fir_Crown,36,,O0343 | O0344 | O0345,0 | 1 | 2,否
+O0143-4,Tree,TinyPine_Crown,56,,O0610 | O0611 | O0612,0 | 1 | 2,否
+O0143-5,Tree,Leaf_Crown,90,,O0520 | O0521 | O0522,0 | 1 | 2,否
+O0143-6,Tree,Scrub_Crown,151,,O0589 | O0590 | O0591,0 | 1 | 2,否
+O0144-0,Arch_and_Rock,GS18,793,,O0409 | O0410 | O0411,0 | 1 | 2,否
+O0144-1,Arch_and_Rock,GS37,755,,O0442 | O0443 | O0444,0 | 1 | 2,否
+O0145-0,Tree,Pine_B,63,,O0574 | O0575 | O0576,0 | 1 | 2,否
+O0145-1,Tree,Fir_A,28,,O0334 | O0335 | O0336,0 | 1 | 2,否
+O0145-10,Tree,Cedar_B,20,,O0181 | O0182 | O0183,0 | 1 | 2,否
+O0145-11,Tree,Cypress_C,28,,O0223 | O0224 | O0225,0 | 1 | 2,否
+O0145-12,Tree,Banyan_A,48,,O0157 | O0158 | O0159,0 | 1 | 2,否
+O0145-13,Tree,Almond_C,39,,O0154 | O0155 | O0156,0 | 1 | 2,否
+O0145-14,Tree,Almond_B,39,,O0151 | O0152 | O0153,0 | 1 | 2,否
+O0145-15,Tree,Canopy_B,145,,O0172 | O0173 | O0174,0 | 1 | 2,否
+O0145-16,Tree,Banyan_C,45,,O0163 | O0164 | O0165,0 | 1 | 2,否
+O0145-17,Tree,Zelkova_A,78,,O0622 | O0623 | O0624,0 | 1 | 2,否
+O0145-18,Tree,Zelkova_B,77,,O0625 | O0626 | O0627,0 | 1 | 2,否
+O0145-19,Tree,Zelkova_C,76,,O0628 | O0629 | O0630,0 | 1 | 2,否
+O0145-2,Tree,Pine_A,63,,O0571 | O0572 | O0573,0 | 1 | 2,否
+O0145-20,Tree,Oak_C,85,,O0550 | O0551 | O0552,0 | 1 | 2,否
+O0145-21,Tree,Canopy_C,142,,O0175 | O0176 | O0177,0 | 1 | 2,否
+O0145-22,Tree,Canopy_A,147,,O0169 | O0170 | O0171,0 | 1 | 2,否
+O0145-23,Tree,Oak_B,87,,O0547 | O0548 | O0549,0 | 1 | 2,否
+O0145-24,Tree,Hackberry_A,66,,O0511 | O0512 | O0513,0 | 1 | 2,否
+O0145-25,Tree,Almond_A,41,,O0148 | O0149 | O0150,0 | 1 | 2,否
+O0145-26,Tree,Hackberry_C,61,,O0517 | O0518 | O0519,0 | 1 | 2,否
+O0145-27,Tree,Hackberry_B,63,,O0514 | O0515 | O0516,0 | 1 | 2,否
+O0145-28,Tree,Oak_A,87,,O0544 | O0545 | O0546,0 | 1 | 2,否
+O0145-29,Tree,Banyan_B,47,,O0160 | O0161 | O0162,0 | 1 | 2,否
+O0145-3,Tree,Pine_C,60,,O0577 | O0578 | O0579,0 | 1 | 2,否
+O0145-30,Tree,Maple_B,10,,O0535 | O0536 | O0537,0 | 1 | 2,否
+O0145-31,Tree,Maple_C,9,,O0538 | O0539 | O0540,0 | 1 | 2,否
+O0145-32,Tree,Maple_A,11,,O0532 | O0533 | O0534,0 | 1 | 2,否
+O0145-33,Tree,Plum_A,53,,O0580 | O0581 | O0582,0 | 1 | 2,否
+O0145-34,Tree,Persimmon_A,41,,O0562 | O0563 | O0564,0 | 1 | 2,否
+O0145-35,Tree,Plum_C,51,,O0586 | O0587 | O0588,0 | 1 | 2,否
+O0145-36,Tree,Fruit_A,124,,O0397 | O0398 | O0399,0 | 1 | 2,否
+O0145-37,Tree,Longan_B,54,,O0526 | O0527 | O0528,0 | 1 | 2,否
+O0145-38,Tree,Longan_A,55,,O0523 | O0524 | O0525,0 | 1 | 2,否
+O0145-39,Tree,Longan_C,52,,O0529 | O0530 | O0531,0 | 1 | 2,否
+O0145-4,Tree,Cedar_A,21,,O0178 | O0179 | O0180,0 | 1 | 2,否
+O0145-40,Tree,Pear_B,47,,O0556 | O0557 | O0558,0 | 1 | 2,否
+O0145-41,Tree,Pear_A,49,,O0553 | O0554 | O0555,0 | 1 | 2,否
+O0145-42,Tree,Fruit_C,124,,O0403 | O0404 | O0405,0 | 1 | 2,否
+O0145-43,Tree,Pear_C,47,,O0559 | O0560 | O0561,0 | 1 | 2,否
+O0145-44,Tree,Plum_B,51,,O0583 | O0584 | O0585,0 | 1 | 2,否
+O0145-45,Tree,Persimmon_B,41,,O0565 | O0566 | O0567,0 | 1 | 2,否
+O0145-46,Tree,Fruit_B,124,,O0400 | O0401 | O0402,0 | 1 | 2,否
+O0145-47,Tree,Persimmon_C,40,,O0568 | O0569 | O0570,0 | 1 | 2,否
+O0145-48,Tree,Ginkgo_A,20,,O0457 | O0458 | O0459,0 | 1 | 2,否
+O0145-49,Tree,Ginkgo_C,19,,O0463 | O0464 | O0465,0 | 1 | 2,否
+O0145-5,Tree,Cypress_A,30,,O0217 | O0218 | O0219,0 | 1 | 2,否
+O0145-50,Tree,Ginkgo_B,19,,O0460 | O0461 | O0462,0 | 1 | 2,否
+O0145-51,Tree,Silk_C,211,,O0607 | O0608 | O0609,0 | 1 | 2,否
+O0145-52,Tree,Silk_B,213,,O0604 | O0605 | O0606,0 | 1 | 2,否
+O0145-53,Tree,Silk_A,213,,O0601 | O0602 | O0603,0 | 1 | 2,否
+O0145-54,Tree,Willow_B,21,,O0616 | O0617 | O0618,0 | 1 | 2,否
+O0145-55,Tree,Willow_C,19,,O0619 | O0620 | O0621,0 | 1 | 2,否
+O0145-56,Tree,Willow_A,21,,O0613 | O0614 | O0615,0 | 1 | 2,否
+O0145-6,Tree,Cypress_B,29,,O0220 | O0221 | O0222,0 | 1 | 2,否
+O0145-7,Tree,Fir_C,27,,O0340 | O0341 | O0342,0 | 1 | 2,否
+O0145-8,Tree,Cedar_C,20,,O0184 | O0185 | O0186,0 | 1 | 2,否
+O0145-9,Tree,Fir_B,28,,O0337 | O0338 | O0339,0 | 1 | 2,否
+O0146-0,Flora,Shrub_B,575,,O0598 | O0599 | O0600,0 | 1 | 2,否
+O0146-1,Flora,Shrub_A,540,,O0595 | O0596 | O0597,0 | 1 | 2,否
+O0146-2,Flora,GS41,530,,O0448 | O0449 | O0450,0 | 1 | 2,否
+O0146-3,Flora,GS43,555,,O0451 | O0452 | O0453,0 | 1 | 2,否
+O0147-0,Arch_and_Rock,GS37,62,,O0442 | O0443 | O0444,0 | 1 | 2,否
+O0147-1,Flora,GS33,72,,O0433 | O0434 | O0435,0 | 1 | 2,否
+O0147-2,Flora,GS31,56,,O0430 | O0431 | O0432,0 | 1 | 2,否
+O0147-3,Flora,GS34,50,,O0436 | O0437 | O0438,0 | 1 | 2,否
+O0631-0,Arch_and_Rock,B4 form • chestnut,32,,O0670 | O0670 | O0670,0 | 1,否
+O0632-0,Arch_and_Rock,B4 form • goldwood,28,,O0673 | O0673 | O0673,0 | 1,否
+O0633-0,Arch_and_Rock,B4 form • lotus end,396,,O0676 | O0676 | O0676,0 | 1,否
+O0634-0,Arch_and_Rock,B4 form • pegs,28,,O0678 | O0678 | O0678,0 | 1,否
+O0635-0,Arch_and_Rock,B4 form • rafter,196,,O0679 | O0679 | O0679,0 | 1,否
+O0636-0,Arch_and_Rock,B4 form • lash,28,,O0675 | O0675 | O0675,0 | 1,否
+O0637-0,Arch_and_Rock,B4 form • entry,128,,O0672 | O0672 | O0672,0,否
+O0638-0,Arch_and_Rock,B4 form • paper screen,512,,O0677 | O0677 | O0677,0,否
+O0639-0,Arch_and_Rock,B4 form • roof ribs blue,36,,O0684 | O0684 | O0684,0,否
+O0640-0,Arch_and_Rock,B4 form • roof ribs kiln,39,,O0685 | O0685 | O0685,0,否
+O0641-0,Arch_and_Rock,B4 form • roof ribs pewter,53,,O0686 | O0686 | O0686,0,否
+O0642-0,Arch_and_Rock,B4 form • pegs,2734,,O0678 | O0678 | O0678,0,否
+O0643-0,Arch_and_Rock,B4 form • bamboo,12,,O0669 | O0669 | O0669,0,否
+O0644-0,Arch_and_Rock,B4 form • coir,36,,O0671 | O0671 | O0671,0,否
+O0645-0,Arch_and_Rock,B4 form • lash,72,,O0675 | O0675 | O0675,0,否
+O0646-0,Arch_and_Rock,B4 form • lash,63,,O0675 | O0675 | O0675,0,否
+O0647-0,Arch_and_Rock,B4 form • reed00,93,,O0680 | O0680 | O0680,0,否
+O0648-0,Arch_and_Rock,B4 form • reed01,97,,O0681 | O0681 | O0681,0,否
+O0649-0,Arch_and_Rock,B4 form • reed02,84,,O0682 | O0682 | O0682,0,否
+O0650-0,Arch_and_Rock,B4 form • reed03,95,,O0683 | O0683 | O0683,0,否
+O0651-0,Arch_and_Rock,B4 form • bamboo,36,,O0669 | O0669 | O0669,0,否
+O0652-0,Arch_and_Rock,B4 form • coir,144,,O0671 | O0671 | O0671,0,否
+O0653-0,Arch_and_Rock,B4 form • lash,288,,O0675 | O0675 | O0675,0,否
+O0654-0,Arch_and_Rock,B4 form • lash,63,,O0675 | O0675 | O0675,0,否
+O0655-0,Arch_and_Rock,B4 form • reed00,320,,O0680 | O0680 | O0680,0,否
+O0656-0,Arch_and_Rock,B4 form • reed01,381,,O0681 | O0681 | O0681,0,否
+O0657-0,Arch_and_Rock,B4 form • reed02,344,,O0682 | O0682 | O0682,0,否
+O0658-0,Arch_and_Rock,B4 form • reed03,365,,O0683 | O0683 | O0683,0,否
+O0659-0,Arch_and_Rock,B4 form • lotus end,167,,O0676 | O0676 | O0676,0 | 1,否
+O0660-0,Arch_and_Rock,B4 form • bamboo,18,,O0669 | O0669 | O0669,0,否
+O0661-0,Arch_and_Rock,B4 form • coir,72,,O0671 | O0671 | O0671,0,否
+O0662-0,Arch_and_Rock,B4 form • lash,144,,O0675 | O0675 | O0675,0,否
+O0663-0,Arch_and_Rock,B4 form • lash,63,,O0675 | O0675 | O0675,0,否
+O0664-0,Arch_and_Rock,B4 form • reed00,188,,O0680 | O0680 | O0680,0,否
+O0665-0,Arch_and_Rock,B4 form • reed01,187,,O0681 | O0681 | O0681,0,否
+O0666-0,Arch_and_Rock,B4 form • reed02,173,,O0682 | O0682 | O0682,0,否
+O0667-0,Arch_and_Rock,B4 form • reed03,190,,O0683 | O0683 | O0683,0,否
+O0668-0,Arch_and_Rock,B4 form • pegs,20,,O0678 | O0678 | O0678,0,否
+O0688-0,Flora,NV42 · azalea_leaflet_0,891,,O1453 | O1454 | O1454,0 | 1 | 2,否
+O0688-1,Flora,NV42 · azalea_ivyLeaf_0,1056,,O1451 | O1452 | O1452,0 | 1 | 2,否
+O0688-2,Flora,NV42 · azalea_edge_0,587,,O1449 | O1449 | O1449,0 | 1 | 2,否
+O0689-0,Flora,NV42 · blade_blade_0,261,,O1455 | O1456 | O1456,0 | 1 | 2,否
+O0690-0,Flora,NV42 · ivy_sprawl_0,45,,O1463 | O1463 | O1463,0 | 1 | 2,否
+O0690-1,Flora,NV42 · ivy_moss_0,209,,O1461 | O1461 | O1461,0 | 1 | 2,否
+O0690-2,Flora,NV42 · ivy_herbs_0,131,,O1459 | O1459 | O1459,0 | 1 | 2,否
+O0690-3,Flora,NV42 · ivy_creeper_0,340,,O1457 | O1457 | O1457,0 | 1 | 2,否
+O0691-0,Flora,NV42 · laurel_tuftbush_0,737,,O1465 | O1465 | O1465,0 | 1 | 2,否
+O0691-1,Tree,B41.laurel.0,1499,,O0706 | O0707 | O0707,0 | 1 | 2,否
+O0692-0,Tree,B41.pine.0,1186,,O0717 | O0718 | O0718,0 | 1 | 2,否
+O0692-1,Tree,B41.pine.0,16,,O0717 | O0718 | O0718,0 | 1 | 2,否
+O0693-0,Flora,NV42 · sedge_sedge_0,216,,O1467 | O1468 | O1468,0 | 1 | 2,否
+O0694-0,Flora,NV42 · silver_silver_0,147,,O1469 | O1470 | O1470,0 | 1 | 2,否
+O0695-0,Flora,NV42 · tea0_tea0_1,168,"[40, 120]",O1471 | X1240 | X1241,0 | 1 | 2,是
+O0696-0,Flora,NV42 · tea1_tea1_1,168,"[40, 120]",O1473 | X1242 | X1243,0 | 1 | 2,是
+O0697-0,Flora,NV42 · tea2_tea2_1,168,"[40, 120]",O1475 | X1244 | X1245,0 | 1 | 2,是
+O0753-0,Flora,GS Autumn bush full 01,130,"[40, 210]",X1537 | X1538 | X1539,0 | 1 | 2,是
+O0754-0,Flora,GS Autumn bush full 02,65,"[40, 210]",X1540 | X1541 | X1542,0 | 1 | 2,是
+O0755-0,Flora,GS Forest ferns A 01,80,"[28, 85]",X1582 | X1583 | X1584,0 | 1 | 2,是
+O0756-0,Flora,GS Forest ferns B 01,100,"[28, 85]",X1588 | X1589 | X1590,0 | 1 | 2,是
+O0757-0,Flora,GS Grass Clump 01,304,"[28, 85]",X1618 | X1619 | X1620,0 | 1 | 2,是
+O0758-0,Flora,GS Grass Duo 01,3300,"[28, 85]",X1624 | X1624 | X1626,0 | 1 | 2,是
+O0759-0,Flora,GS PaperWhite,260,"[28, 85]",X1642 | X1643 | X1644,0 | 1 | 2,是
+O0760-0,Flora,GS Rockplain wildflowers 03,45,"[28, 175]",X1669 | X1670 | X1671,0 | 1 | 2,是
+O0761-0,Flora,GS Weed 01,16,"[28, 85]",X1696 | X1696 | X1698,0 | 1 | 2,是
+O0762-0,Flora,GS Weed 02,32,"[28, 85]",X1699 | X1699 | X1701,0 | 1 | 2,是
+O0763-0,Flora,GS type A border,399,"[28, 85]",X1675 | X1676 | X1677,0 | 1 | 2,是
+O0764-0,Flora,GS type A small,710,"[28, 85]",X1678 | X1678 | X1680,0 | 1 | 2,是
+O0765-0,Flora,GS Forest ferns A 01,12,"[28, 85]",X1582 | X1583 | X1584,0 | 1 | 2,是
+O0766-0,Flora,GS Forest ferns B 01,8,"[28, 85]",X1588 | X1589 | X1590,0 | 1 | 2,是
+O0767-0,Flora,GS Grass Clump 01,10,"[28, 85]",X1618 | X1619 | X1620,0 | 1 | 2,是
+O0768-0,Flora,GS Rockplain creeper 01,5,"[28, 175]",X1651 | X1652 | X1653,0 | 1 | 2,是
+O0769-0,Flora,GS Rockplain creeper 02,1,"[28, 175]",X1654 | X1655 | X1656,0 | 1 | 2,是
+O0770-0,Flora,GS type A border,40,"[28, 85]",X1675 | X1676 | X1677,0 | 1 | 2,是
+O0771-0,Flora,GS Grass Wild Clump Dry 01,75,"[28, 175]",X1633 | X1634 | X1635,0 | 1 | 2,是
+O0772-0,Flora,GS Dryland meadow 01,14,"[28, 175]",X1561 | X1562 | X1563,0 | 1 | 2,是
+O0773-0,Flora,GS Dryland meadow 02,15,"[28, 85]",X1564 | X1565 | X1566,0 | 1 | 2,是
+O0774-0,Flora,GS Dryland meadow 01,12,"[28, 175]",X1561 | X1562 | X1563,0 | 1 | 2,是
+O0775-0,Flora,GS Dryland meadow 02,5,"[28, 85]",X1564 | X1565 | X1566,0 | 1 | 2,是
+O0776-0,Flora,GS Rockplain creeper 01,31,"[28, 175]",X1651 | X1652 | X1653,0 | 1 | 2,是
+O0777-0,Flora,GS Rockplain creeper 02,13,"[28, 175]",X1654 | X1655 | X1656,0 | 1 | 2,是
+O0778-0,Flora,GS Dryland meadow 01,8,"[28, 175]",X1561 | X1562 | X1563,0 | 1 | 2,是
+O0779-0,Flora,GS Dryland meadow 02,3,"[28, 85]",X1564 | X1565 | X1566,0 | 1 | 2,是
+O0780-0,Flora,GS Grass Clump 01,36,"[28, 85]",X1618 | X1619 | X1620,0 | 1 | 2,是
+O0781-0,Flora,GS PaperWhite,3,"[28, 85]",X1642 | X1643 | X1644,0 | 1 | 2,是
+O0782-0,Flora,GS Rockplain creeper 01,3,"[28, 175]",X1651 | X1652 | X1653,0 | 1 | 2,是
+O0783-0,Flora,GS Rockplain creeper 02,2,"[28, 175]",X1654 | X1655 | X1656,0 | 1 | 2,是
+O0784-0,Flora,GS Rockplain wildflowers 03,16,"[28, 175]",X1669 | X1670 | X1671,0 | 1 | 2,是
+O0785-0,Flora,NV42 · azalea_ivyLeaf_0,611,,O1451 | O1451 | O1451,0 | 1 | 2,否
+O0786-0,Flora,NV42 · azalea_ivyLeaf_1,119,,O1452 | O1452 | O1452,0 | 1 | 2,否
+O0787-0,Flora,NV42 · azalea_leaflet_0,928,,O1453 | O1453 | O1453,0 | 1 | 2,否
+O0788-0,Flora,NV42 · azalea_leaflet_1,329,,O1454 | O1454 | O1454,0 | 1 | 2,否
+O0790-0,Flora,GS Grass Clump 01,3,"[28, 85]",X1618 | X1619 | X1620,0 | 1 | 2,是
+O0791-0,Flora,GS PaperWhite,2,"[28, 85]",X1642 | X1643 | X1644,0 | 1 | 2,是
+O0792-0,Flora,GS Rockplain wildflowers 03,2,"[28, 175]",X1669 | X1670 | X1671,0 | 1 | 2,是
+O0793-0,Flora,NV42 · azalea_ivyLeaf_0,1150,,O1451 | O1451 | O1451,0 | 1 | 2,否
+O0794-0,Flora,NV42 · azalea_ivyLeaf_1,1124,,O1452 | O1452 | O1452,0 | 1 | 2,否
+O0795-0,Flora,NV42 · azalea_leaflet_0,2382,,O1453 | O1453 | O1453,0 | 1 | 2,否
+O0796-0,Flora,NV42 · azalea_leaflet_1,1387,,O1454 | O1454 | O1454,0 | 1 | 2,否
+O0811-0,Arch_and_Rock,Retaining wall staggered ashlar • prototype,76,,O1666 | O1666 | O1666,0 | 1 | 2,否
+O0812-0,Arch_and_Rock,Retaining wall staggered ashlar • prototype,4,,O1666 | O1666 | O1666,0 | 1 | 2,否
+O0813-0,Arch_and_Rock,Retaining wall staggered ashlar • prototype,4,,O1666 | O1666 | O1666,0 | 1 | 2,否
+O0814-0,Arch_and_Rock,Lakebed-driven timber piles • prototype,1,,O1342 | O1342 | O1342,0 | 1 | 2,否
+O0815-0,Arch_and_Rock,Retaining wall staggered ashlar • prototype,60,,O1666 | O1666 | O1666,0 | 1 | 2,否
+O0816-0,Arch_and_Rock,Retaining wall staggered ashlar • prototype,1,,O1666 | O1666 | O1666,0 | 1 | 2,否
+O0817-0,Arch_and_Rock,Lakebed-driven timber piles • prototype,1,,O1342 | O1342 | O1342,0 | 1 | 2,否
+O0819-0,Arch_and_Rock,Lakebed-driven timber piles • prototype,56,,O1342 | O1342 | O1342,0 | 1 | 2,否
+O0846-0,Flora,B3.Field1627.L0,4914,"[28, 85]",O0298 | X1252 | X1253,0 | 1 | 2,是
+O0847-0,Flora,B41.plantain.1626,4913,"[28, 85]",O0719 | X1254 | X1255,0 | 1 | 2,是
+O0849-0,Arch_and_Rock,Field1617,40,,O0268 | O0269 | O0270,0 | 1 | 2,否
+O0851-0,Arch_and_Rock,Field1634,3116,,O0319 | O0320 | O0321,0 | 1 | 2,否
+O0860-0,Flora,B41.laurel.459,25,"[40, 120]",O0710 | X1256 | X1257,0 | 1 | 2,是
+O0861-0,Flora,B41.laurel.457,36,"[40, 120]",O0708 | X1258 | X1259,0 | 1 | 2,是
+O0862-0,Flora,B41.laurel.458,25,"[40, 120]",O0709 | X1260 | X1261,0 | 1 | 2,是
+O0989-0,Arch_and_Rock,Cantilever through-beams • prototype,54,,O0990 | O0990 | O0990,0 | 1 | 2,否
+O0994-0,Arch_and_Rock,Retaining wall staggered ashlar • prototype,4,,O1666 | O1666 | O1666,0 | 1 | 2,否
+O0995-0,Arch_and_Rock,Carved knee braces • prototype,16,,O0996 | O0996 | O0996,0 | 1 | 2,否
+O0999-0,Arch_and_Rock,Cavea limestone wedges row 1 • prototype,6,,O1000 | O1000 | O1000,0 | 1 | 2,否
+O1002-0,Arch_and_Rock,Cavea limestone wedges row 1 • prototype.001,24,,O1001 | O1001 | O1001,0 | 1 | 2,否
+O1003-0,Arch_and_Rock,Cavea limestone wedges row 10 • prototype,8,,O1004 | O1004 | O1004,0 | 1 | 2,否
+O1006-0,Arch_and_Rock,Cavea limestone wedges row 10 • prototype.001,32,,O1005 | O1005 | O1005,0 | 1 | 2,否
+O1007-0,Arch_and_Rock,Cavea limestone wedges row 11 • prototype,10,,O1008 | O1008 | O1008,0 | 1 | 2,否
+O1010-0,Arch_and_Rock,Cavea limestone wedges row 11 • prototype.001,36,,O1009 | O1009 | O1009,0 | 1 | 2,否
+O1011-0,Arch_and_Rock,Cavea limestone wedges row 12 • prototype,8,,O1012 | O1012 | O1012,0 | 1 | 2,否
+O1014-0,Arch_and_Rock,Cavea limestone wedges row 12 • prototype.001,36,,O1013 | O1013 | O1013,0 | 1 | 2,否
+O1015-0,Arch_and_Rock,Cavea limestone wedges row 2 • prototype,6,,O1016 | O1016 | O1016,0 | 1 | 2,否
+O1018-0,Arch_and_Rock,Cavea limestone wedges row 2 • prototype.001,24,,O1017 | O1017 | O1017,0 | 1 | 2,否
+O1019-0,Arch_and_Rock,Cavea limestone wedges row 3 • prototype,6,,O1020 | O1020 | O1020,0 | 1 | 2,否
+O1022-0,Arch_and_Rock,Cavea limestone wedges row 3 • prototype.001,24,,O1021 | O1021 | O1021,0 | 1 | 2,否
+O1023-0,Arch_and_Rock,Cavea limestone wedges row 4 • prototype,6,,O1024 | O1024 | O1024,0 | 1 | 2,否
+O1026-0,Arch_and_Rock,Cavea limestone wedges row 4 • prototype.001,24,,O1025 | O1025 | O1025,0 | 1 | 2,否
+O1027-0,Arch_and_Rock,Cavea limestone wedges row 5 • prototype,8,,O1028 | O1028 | O1028,0 | 1 | 2,否
+O1030-0,Arch_and_Rock,Cavea limestone wedges row 5 • prototype.001,28,,O1029 | O1029 | O1029,0 | 1 | 2,否
+O1031-0,Arch_and_Rock,Cavea limestone wedges row 6 • prototype,6,,O1032 | O1032 | O1032,0 | 1 | 2,否
+O1034-0,Arch_and_Rock,Cavea limestone wedges row 6 • prototype.001,28,,O1033 | O1033 | O1033,0 | 1 | 2,否
+O1035-0,Arch_and_Rock,Cavea limestone wedges row 7 • prototype,8,,O1036 | O1036 | O1036,0 | 1 | 2,否
+O1038-0,Arch_and_Rock,Cavea limestone wedges row 7 • prototype.001,32,,O1037 | O1037 | O1037,0 | 1 | 2,否
+O1039-0,Arch_and_Rock,Cavea limestone wedges row 8 • prototype,8,,O1040 | O1040 | O1040,0 | 1 | 2,否
+O1042-0,Arch_and_Rock,Cavea limestone wedges row 8 • prototype.001,28,,O1041 | O1041 | O1041,0 | 1 | 2,否
+O1043-0,Arch_and_Rock,Cavea limestone wedges row 9 • prototype,8,,O1044 | O1044 | O1044,0 | 1 | 2,否
+O1046-0,Arch_and_Rock,Cavea limestone wedges row 9 • prototype.001,32,,O1045 | O1045 | O1045,0 | 1 | 2,否
+O1071-0,Arch_and_Rock,Courtyard earth wall #ae9b80 • prototype,24,,O1072 | O1072 | O1072,0 | 1 | 2,否
+O1073-0,Arch_and_Rock,Courtyard tile coping #62605a • prototype,24,,O1074 | O1074 | O1074,0 | 1 | 2,否
+O1088-0,Flora,B3.Field1619.L0,13656,"[28, 85]",O0274 | X1262 | X1263,0 | 1 | 2,是
+O1089-0,Flora,B3.Field1618.L0,13656,"[28, 85]",O0271 | X1264 | X1265,0 | 1 | 2,是
+O1095-0,Arch_and_Rock,Retaining wall staggered ashlar • prototype,114,,O1666 | O1666 | O1666,0 | 1 | 2,否
+O1097-0,Tree,Cypress trunks,7,,O1098 | O1098 | O1098,0 | 1 | 2,否
+O1099-0,Arch_and_Rock,Paving recessed joints • prototype,12,,O1599 | O1599 | O1599,0 | 1 | 2,否
+O1101-0,Arch_and_Rock,Paving recessed joints • prototype,6,,O1599 | O1599 | O1599,0 | 1 | 2,否
+O1102-0,Arch_and_Rock,Paving recessed joints • prototype,12,,O1599 | O1599 | O1599,0 | 1 | 2,否
+O1103-0,Arch_and_Rock,Deep gallery girders • prototype,2,,O1104 | O1104 | O1104,0 | 1 | 2,否
+O1107-0,Arch_and_Rock,Six fluted columns in weathered drums • prototype,3,,O1710 | O1710 | O1710,0 | 1 | 2,否
+O1132-0,Arch_and_Rock,Euripos inset drainage channel • prototype,76,,O1133 | O1133 | O1133,0 | 1 | 2,否
+O1134-0,Arch_and_Rock,Exposed broken column ends • prototype,3,,O1135 | O1135 | O1135,0 | 1 | 2,否
+O1136-0,Arch_and_Rock,Paving recessed joints • prototype,32,,O1599 | O1599 | O1599,0 | 1 | 2,否
+O1137-0,Arch_and_Rock,Exposed eave rafters • prototype,594,,O1138 | O1138 | O1138,0 | 1 | 2,否
+O1139-0,Arch_and_Rock,Retaining wall staggered ashlar • prototype,18,,O1666 | O1666 | O1666,0 | 1 | 2,否
+O1166-0,Flora,B3.Field1631.L0,1354,"[28, 85]",O0310 | X1274 | X1275,0 | 1 | 2,是
+O1167-0,Flora,B3.Field1630.L0,1354,"[28, 85]",O0307 | X1276 | X1277,0 | 1 | 2,是
+O1178-0,Arch_and_Rock,Fractured basalt at springings • prototype,114,,O1179 | O1179 | O1179,0 | 1 | 2,否
+O1201-0,Arch_and_Rock,Tea bridge stringer #594336 • prototype,30,,O1843 | O1843 | O1843,0 | 1 | 2,否
+O1202-0,Arch_and_Rock,Gallery balusters • prototype,28,,O1203 | O1203 | O1203,0 | 1 | 2,否
+O1204-0,Arch_and_Rock,Tea bridge stringer #594336 • prototype,8,,O1843 | O1843 | O1843,0 | 1 | 2,否
+O1205-0,Arch_and_Rock,Gallery decking #987959 • prototype,30,,O1206 | O1206 | O1206,0 | 1 | 2,否
+O1207-0,Arch_and_Rock,Gallery decking #a28664 • prototype,10,,O1208 | O1208 | O1208,0 | 1 | 2,否
+O1209-0,Arch_and_Rock,Tea bridge stringer #594336 • prototype,2,,O1843 | O1843 | O1843,0 | 1 | 2,否
+O1211-0,Arch_and_Rock,Tea bridge abutment #928b77 • prototype,8,,O1839 | O1839 | O1839,0 | 1 | 2,否
+O1212-0,Arch_and_Rock,Tea bridge stringer #594336 • prototype,2,,O1843 | O1843 | O1843,0 | 1 | 2,否
+O1213-0,Arch_and_Rock,Gallery threshold • prototype,1,,O1214 | O1214 | O1214,0 | 1 | 2,否
+O1215-0,Arch_and_Rock,Gallery timber post #825044 • prototype,8,,O1216 | O1216 | O1216,0 | 1 | 2,否
+O1218-0,Flora,B3.Field1621.L0,6173,"[28, 85]",O0280 | X1278 | X1279,0 | 1 | 2,是
+O1219-0,Flora,B3.Field1620.L0,6173,"[28, 85]",O0277 | X1280 | X1281,0 | 1 | 2,是
+O1226-0,Flora,B41.blade.1507,355,"[28, 85]",O0701 | X1282 | X1283,0 | 1 | 2,是
+O1241-0,Arch_and_Rock,Half-open lattice shutters • prototype,84,,O1242 | O1242 | O1242,0 | 1 | 2,否
+O1243-0,Arch_and_Rock,Hand laid stair treads • prototype,536,,O1244 | O1244 | O1244,0 | 1 | 2,否
+O1245-0,Arch_and_Rock,Paving recessed joints • prototype,4,,O1599 | O1599 | O1599,0 | 1 | 2,否
+O1258-0,Arch_and_Rock,Lakebed-driven timber piles • prototype,4,,O1342 | O1342 | O1342,0 | 1 | 2,否
+O1280-0,Flora,B3.Field1629.L0,407,"[28, 85]",O0304 | X1288 | X1289,0 | 1 | 2,是
+O1281-0,Flora,B3.Field1628.L0,407,"[28, 85]",O0301 | X1290 | X1291,0 | 1 | 2,是
+O1282-0,Tree,Island branching trees,90,,O1342 | O1342 | O1342,0 | 1 | 2,否
+O1284-0,Tree,Island tree trunks,18,,O1342 | O1342 | O1342,0 | 1 | 2,否
+O1285-0,Arch_and_Rock,Paving recessed joints • prototype,19,,O1599 | O1599 | O1599,0 | 1 | 2,否
+O1286-0,Arch_and_Rock,Joint spalls and moss pockets • prototype,195,,O1287 | O1287 | O1287,0 | 1 | 2,否
+O1289-0,Arch_and_Rock,Klimakes half tread 1 • prototype,5,,O1290 | O1290 | O1290,0 | 1 | 2,否
+O1291-0,Arch_and_Rock,Klimakes half tread 10 • prototype,5,,O1292 | O1292 | O1292,0 | 1 | 2,否
+O1293-0,Arch_and_Rock,Klimakes half tread 11 • prototype,5,,O1294 | O1294 | O1294,0 | 1 | 2,否
+O1295-0,Arch_and_Rock,Klimakes half tread 12 • prototype,5,,O1296 | O1296 | O1296,0 | 1 | 2,否
+O1297-0,Arch_and_Rock,Klimakes half tread 13 • prototype,5,,O1298 | O1298 | O1298,0 | 1 | 2,否
+O1299-0,Arch_and_Rock,Klimakes half tread 14 • prototype,5,,O1300 | O1300 | O1300,0 | 1 | 2,否
+O1301-0,Arch_and_Rock,Klimakes half tread 15 • prototype,5,,O1302 | O1302 | O1302,0 | 1 | 2,否
+O1303-0,Arch_and_Rock,Klimakes half tread 16 • prototype,5,,O1304 | O1304 | O1304,0 | 1 | 2,否
+O1305-0,Arch_and_Rock,Klimakes half tread 17 • prototype,5,,O1306 | O1306 | O1306,0 | 1 | 2,否
+O1307-0,Arch_and_Rock,Klimakes half tread 18 • prototype,5,,O1308 | O1308 | O1308,0 | 1 | 2,否
+O1309-0,Arch_and_Rock,Klimakes half tread 19 • prototype,5,,O1310 | O1310 | O1310,0 | 1 | 2,否
+O1311-0,Arch_and_Rock,Klimakes half tread 2 • prototype,5,,O1312 | O1312 | O1312,0 | 1 | 2,否
+O1313-0,Arch_and_Rock,Klimakes half tread 20 • prototype,5,,O1314 | O1314 | O1314,0 | 1 | 2,否
+O1315-0,Arch_and_Rock,Klimakes half tread 21 • prototype,5,,O1316 | O1316 | O1316,0 | 1 | 2,否
+O1317-0,Arch_and_Rock,Klimakes half tread 22 • prototype,5,,O1318 | O1318 | O1318,0 | 1 | 2,否
+O1319-0,Arch_and_Rock,Klimakes half tread 23 • prototype,5,,O1320 | O1320 | O1320,0 | 1 | 2,否
+O1321-0,Arch_and_Rock,Klimakes half tread 24 • prototype,5,,O1322 | O1322 | O1322,0 | 1 | 2,否
+O1323-0,Arch_and_Rock,Klimakes half tread 3 • prototype,5,,O1324 | O1324 | O1324,0 | 1 | 2,否
+O1325-0,Arch_and_Rock,Klimakes half tread 4 • prototype,5,,O1326 | O1326 | O1326,0 | 1 | 2,否
+O1327-0,Arch_and_Rock,Klimakes half tread 5 • prototype,5,,O1328 | O1328 | O1328,0 | 1 | 2,否
+O1329-0,Arch_and_Rock,Klimakes half tread 6 • prototype,5,,O1330 | O1330 | O1330,0 | 1 | 2,否
+O1331-0,Arch_and_Rock,Klimakes half tread 7 • prototype,5,,O1332 | O1332 | O1332,0 | 1 | 2,否
+O1333-0,Arch_and_Rock,Klimakes half tread 8 • prototype,5,,O1334 | O1334 | O1334,0 | 1 | 2,否
+O1335-0,Arch_and_Rock,Klimakes half tread 9 • prototype,5,,O1336 | O1336 | O1336,0 | 1 | 2,否
+O1338-0,Arch_and_Rock,Lake stair landing #968e7c • prototype,20,,O1339 | O1339 | O1339,0 | 1 | 2,否
+O1341-0,Arch_and_Rock,Lakebed-driven timber piles • prototype,6,,O1342 | O1342 | O1342,0 | 1 | 2,否
+O1343-0,Arch_and_Rock,Lakeshore granite tread #918d7d • prototype,45,,O1344 | O1344 | O1344,0 | 1 | 2,否
+O1345-0,Arch_and_Rock,Lake stair landing #968e7c • prototype,46,,O1339 | O1339 | O1339,0 | 1 | 2,否
+O1346-0,Arch_and_Rock,Lakeshore granite tread #9c947f • prototype,45,,O1347 | O1347 | O1347,0 | 1 | 2,否
+O1350-0,Arch_and_Rock,Retaining wall staggered ashlar • prototype,8,,O1666 | O1666 | O1666,0 | 1 | 2,否
+O1351-0,Arch_and_Rock,Retaining wall staggered ashlar • prototype,8,,O1666 | O1666 | O1666,0 | 1 | 2,否
+O1352-0,Arch_and_Rock,Lantern amber silk • prototype,2,,O1353 | O1353 | O1353,0 | 1 | 2,否
+O1360-0,Arch_and_Rock,Lantern frames • prototype,12,,O1361 | O1361 | O1361,0 | 1 | 2,否
+O1362-0,Arch_and_Rock,Paving recessed joints • prototype,2,,O1599 | O1599 | O1599,0 | 1 | 2,否
+O1363-0,Arch_and_Rock,Lantern suspension • prototype,2,,O1364 | O1364 | O1364,0 | 1 | 2,否
+O1376-0,Arch_and_Rock,Lintel and carved eave beam • prototype,2,,O1377 | O1377 | O1377,0 | 1 | 2,否
+O1379-0,Arch_and_Rock,Long slender timber stilts • prototype,27,,O1380 | O1380 | O1380,0 | 1 | 2,否
+O1381-0,Arch_and_Rock,Longitudinal face stringers • prototype,284,,O1382 | O1382 | O1382,0 | 1 | 2,否
+O1383-0,Arch_and_Rock,Loose limestone on the hillside • prototype,21,,O1384 | O1384 | O1384,0 | 1 | 2,否
+O1389-0,Arch_and_Rock,Lower door panels • prototype,42,,O1390 | O1390 | O1390,0 | 1 | 2,否
+O1428-0,Flora,B3.Field1614.L0,1662,"[28, 85]",O0259 | X1292 | X1293,0 | 1 | 2,是
+O1429-0,Flora,B3.Field1616.L0,3935,"[28, 85]",O0265 | X1294 | X1295,0 | 1 | 2,是
+O1444-0,Arch_and_Rock,Moss-darkened post shoes • prototype,8,,O1445 | O1445 | O1445,0 | 1 | 2,否
+O1446-0,Arch_and_Rock,Field1291,660,,O0226 | O0227 | O0228,0 | 1 | 2,否
+O1448-0,Arch_and_Rock,Field1599,122,,O0244 | O0245 | O0246,0 | 1 | 2,否
+O1477-0,Arch_and_Rock,Retaining wall staggered ashlar • prototype,40,,O1666 | O1666 | O1666,0 | 1 | 2,否
+O1478-0,Arch_and_Rock,Paving recessed joints • prototype,1,,O1599 | O1599 | O1599,0 | 1 | 2,否
+O1520-0,Arch_and_Rock,Paving recessed joints • prototype,10,,O1599 | O1599 | O1599,0 | 1 | 2,否
+O1522-0,Arch_and_Rock,Paving recessed joints • prototype,2,,O1599 | O1599 | O1599,0 | 1 | 2,否
+O1523-0,Arch_and_Rock,Offering table • prototype,5,,O1524 | O1524 | O1524,0 | 1 | 2,否
+O1526-0,Arch_and_Rock,Open gallery balustrade • prototype,6,,O1527 | O1527 | O1527,0 | 1 | 2,否
+O1536-0,Arch_and_Rock,Orchestra radial pavers 1 • prototype,7,,O1537 | O1537 | O1537,0 | 1 | 2,否
+O1538-0,Arch_and_Rock,Orchestra radial pavers 10 • prototype,50,,O1539 | O1539 | O1539,0 | 1 | 2,否
+O1540-0,Arch_and_Rock,Orchestra radial pavers 2 • prototype,12,,O1541 | O1541 | O1541,0 | 1 | 2,否
+O1542-0,Arch_and_Rock,Orchestra radial pavers 3 • prototype,16,,O1543 | O1543 | O1543,0 | 1 | 2,否
+O1544-0,Arch_and_Rock,Orchestra radial pavers 4 • prototype,21,,O1545 | O1545 | O1545,0 | 1 | 2,否
+O1546-0,Arch_and_Rock,Orchestra radial pavers 5 • prototype,26,,O1547 | O1547 | O1547,0 | 1 | 2,否
+O1548-0,Arch_and_Rock,Orchestra radial pavers 6 • prototype,31,,O1549 | O1549 | O1549,0 | 1 | 2,否
+O1550-0,Arch_and_Rock,Orchestra radial pavers 7 • prototype,35,,O1551 | O1551 | O1551,0 | 1 | 2,否
+O1552-0,Arch_and_Rock,Orchestra radial pavers 8 • prototype,40,,O1553 | O1553 | O1553,0 | 1 | 2,否
+O1554-0,Arch_and_Rock,Orchestra radial pavers 9 • prototype,45,,O1555 | O1555 | O1555,0 | 1 | 2,否
+O1557-0,Arch_and_Rock,Outer handrail and intermediate rails • prototype,1298,,O1558 | O1558 | O1558,0 | 1 | 2,否
+O1562-0,Arch_and_Rock,Overhead knee braces • prototype,7,,O1563 | O1563 | O1563,0 | 1 | 2,否
+O1564-0,Arch_and_Rock,Overhead socketed cantilevers • prototype,7,,O1565 | O1565 | O1565,0 | 1 | 2,否
+O1566-0,Arch_and_Rock,Paving recessed joints • prototype,420,,O1599 | O1599 | O1599,0 | 1 | 2,否
+O1590-0,Arch_and_Rock,Pavilion crossbeams • prototype,4,,O1591 | O1591 | O1591,0 | 1 | 2,否
+O1592-0,Arch_and_Rock,Pavilion cypress columns • prototype,8,,O1593 | O1593 | O1593,0 | 1 | 2,否
+O1594-0,Arch_and_Rock,Pavilion floorboards • prototype,58,,O1595 | O1595 | O1595,0 | 1 | 2,否
+O1596-0,Arch_and_Rock,Pavilion trestle posts • prototype,8,,O1597 | O1597 | O1597,0 | 1 | 2,否
+O1598-0,Arch_and_Rock,Paving recessed joints • prototype,165,,O1599 | O1599 | O1599,0 | 1 | 2,否
+O1602-0,Arch_and_Rock,Paving recessed joints • prototype,3,,O1599 | O1599 | O1599,0 | 1 | 2,否
+O1609-0,Arch_and_Rock,Retaining wall staggered ashlar • prototype,19,,O1666 | O1666 | O1666,0 | 1 | 2,否
+O1610-0,Arch_and_Rock,Retaining wall staggered ashlar • prototype,2,,O1666 | O1666 | O1666,0 | 1 | 2,否
+O1611-0,Arch_and_Rock,Paving recessed joints • prototype,2,,O1599 | O1599 | O1599,0 | 1 | 2,否
+O1612-0,Arch_and_Rock,Retaining wall staggered ashlar • prototype,19,,O1666 | O1666 | O1666,0 | 1 | 2,否
+O1626-0,Arch_and_Rock,Radial weathered voussoirs • prototype,93,,O1627 | O1627 | O1627,0 | 1 | 2,否
+O1631-0,Arch_and_Rock,Raised ridge cap tiles • prototype,34,,O1632 | O1632 | O1632,0 | 1 | 2,否
+O1634-0,Arch_and_Rock,Raised verge ridges • prototype,48,,O1635 | O1635 | O1635,0 | 1 | 2,否
+O1636-0,Arch_and_Rock,Raking cliff braces • prototype,54,,O1637 | O1637 | O1637,0 | 1 | 2,否
+O1641-0,Arch_and_Rock,Rear wall in shadow • prototype,3,,O1642 | O1642 | O1642,0 | 1 | 2,否
+O1665-0,Arch_and_Rock,Retaining wall staggered ashlar • prototype,352,,O1666 | O1666 | O1666,0 | 1 | 2,否
+O1672-0,Arch_and_Rock,Field1304,14487,,O0238 | O0239 | O0240,0 | 1 | 2,否
+O1675-0,Arch_and_Rock,Field1305,13652,,O0241 | O0242 | O0243,0 | 1 | 2,否
+O1678-0,Arch_and_Rock,Roof tie beams • prototype,4,,O1679 | O1679 | O1679,0 | 1 | 2,否
+O1682-0,Arch_and_Rock,Rounded grey cover-tile courses • prototype,1188,,O1683 | O1683 | O1683,0 | 1 | 2,否
+O1684-0,Arch_and_Rock,Paving recessed joints • prototype,2,,O1599 | O1599 | O1599,0 | 1 | 2,否
+O1685-0,Arch_and_Rock,Paving recessed joints • prototype,6,,O1599 | O1599 | O1599,0 | 1 | 2,否
+O1689-0,Flora,B3.Field1609.L0,1604,"[28, 85]",O0250 | X1296 | X1297,0 | 1 | 2,是
+O1690-0,Arch_and_Rock,Shadowed mortises in stone • prototype,65,,O1691 | O1691 | O1691,0 | 1 | 2,否
+O1697-0,Flora,B3.Field1294.L0,110,"[28, 85]",O0229 | X1298 | X1299,0 | 1 | 2,是
+O1699-0,Arch_and_Rock,Short wall-side handrail • prototype,404,,O1700 | O1700 | O1700,0 | 1 | 2,否
+O1708-0,Flora,B3.Field1615.L0,3057,"[28, 85]",O0262 | X1300 | X1301,0 | 1 | 2,是
+O1709-0,Arch_and_Rock,Six fluted columns in weathered drums • prototype,49,,O1710 | O1710 | O1710,0 | 1 | 2,否
+O1711-0,Arch_and_Rock,"Skene fractured podia, capitals and partial architraves • pro",36,,O1712 | O1712 | O1712,0 | 1 | 2,否
+O1714-0,Arch_and_Rock,Paving recessed joints • prototype,2,,O1599 | O1599 | O1599,0 | 1 | 2,否
+O1731-0,Arch_and_Rock,Spire gilded finial • prototype,1,,O1732 | O1732 | O1732,0 | 1 | 2,否
+O1733-0,Arch_and_Rock,Lakebed-driven timber piles • prototype,3,,O1342 | O1342 | O1342,0 | 1 | 2,否
+O1780-0,Arch_and_Rock,Stair cheek stone #817f72 • prototype,68,,O1781 | O1781 | O1781,0 | 1 | 2,否
+O1782-0,Arch_and_Rock,Retaining wall staggered ashlar • prototype,36,,O1666 | O1666 | O1666,0 | 1 | 2,否
+O1783-0,Arch_and_Rock,Retaining wall staggered ashlar • prototype,72,,O1666 | O1666 | O1666,0 | 1 | 2,否
+O1786-0,Arch_and_Rock,Stepped timber bracket sets • prototype,24,,O1787 | O1787 | O1787,0 | 1 | 2,否
+O1792-0,Arch_and_Rock,Stone pine branching trunks • prototype,28,,O1793 | O1793 | O1793,0 | 1 | 2,否
+O1798-0,Arch_and_Rock,Retaining wall staggered ashlar • prototype,43,,O1666 | O1666 | O1666,0 | 1 | 2,否
+O1799-0,Arch_and_Rock,Paving recessed joints • prototype,2,,O1599 | O1599 | O1599,0 | 1 | 2,否
+O1805-0,Arch_and_Rock,Surviving stair noses • prototype,1072,,O1806 | O1806 | O1806,0 | 1 | 2,否
+O1812-0,Arch_and_Rock,Sweeping eave fascia • prototype,132,,O1813 | O1813 | O1813,0 | 1 | 2,否
+O1838-0,Arch_and_Rock,Tea bridge abutment #928b77 • prototype,4,,O1839 | O1839 | O1839,0 | 1 | 2,否
+O1840-0,Arch_and_Rock,Tea bridge abutment #928b77 • prototype,20,,O1839 | O1839 | O1839,0 | 1 | 2,否
+O1841-0,Arch_and_Rock,Tea bridge stringer #594336 • prototype,1,,O1843 | O1843 | O1843,0 | 1 | 2,否
+O1842-0,Arch_and_Rock,Tea bridge stringer #594336 • prototype,2,,O1843 | O1843 | O1843,0 | 1 | 2,否
+O1844-0,Arch_and_Rock,Tea bridge tiled roof #546166 • prototype,1,,O1845 | O1845 | O1845,0 | 1 | 2,否
+O1847-0,Arch_and_Rock,Terrace dry stone #817d69 • prototype,50,,O1848 | O1848 | O1848,0 | 1 | 2,否
+O1849-0,Arch_and_Rock,Terrace dry stone #8c8873 • prototype,48,,O1850 | O1850 | O1850,0 | 1 | 2,否
+O1851-0,Arch_and_Rock,Terrace dry stone #94907a • prototype,50,,O1852 | O1852 | O1852,0 | 1 | 2,否
+O1854-0,Arch_and_Rock,Retaining wall staggered ashlar • prototype,2,,O1666 | O1666 | O1666,0 | 1 | 2,否
+O1856-0,Arch_and_Rock,Retaining wall staggered ashlar • prototype,72,,O1666 | O1666 | O1666,0 | 1 | 2,否
+O1870-0,Arch_and_Rock,Thymele • central acoustic stone • prototype,1,,O1871 | O1871 | O1871,0 | 1 | 2,否
+O1902-0,Arch_and_Rock,Turned ridge ends • prototype,2,,O1903 | O1903 | O1903,0 | 1 | 2,否
+O1921-0,Arch_and_Rock,Upper promenade capstones • prototype,76,,O1922 | O1922 | O1922,0 | 1 | 2,否
+O1942-0,Arch_and_Rock,Walkable limestone orchestra kerb • prototype,84,,O1943 | O1943 | O1943,0 | 1 | 2,否
+O1953-0,Flora,B3.Field1298.L0,763,"[28, 85]",O0235 | X1308 | X1309,0 | 1 | 2,是
+O1954-0,Flora,B41.sedge.1601,94,"[28, 85]",O0720 | X1310 | X1311,0 | 1 | 2,是
+O1958-0,Flora,B3.Field1625.L0,5760,"[28, 85]",O0292 | X1312 | X1313,0 | 1 | 2,是
+O1959-0,Flora,B3.Field1624.L0,5760,"[28, 85]",O0289 | X1314 | X1315,0 | 1 | 2,是
+O1960-0,Arch_and_Rock,Field1612,839,,O0253 | O0254 | O0255,0 | 1 | 2,否
+O1962-0,Arch_and_Rock,Field1613,836,,O0256 | O0257 | O0258,0 | 1 | 2,否
+O1972-0,Arch_and_Rock,Retaining wall staggered ashlar • prototype,72,,O1666 | O1666 | O1666,0 | 1 | 2,否
+O1995-0,Arch_and_Rock,Wheel spray droplets • prototype,28,,O1996 | O1996 | O1996,0 | 1 | 2,否
+O1998-0,Flora,B3.Field1633.L0,787,"[40, 120]",O0316 | X1318 | X1319,0 | 1 | 2,是
+O1999-0,Flora,B41.Azalea • eight open sprays,787,"[40, 120]",O0698 | X1320 | X1321,0 | 1 | 2,是
+O2000-0,Flora,B3.Field1623.L0,5750,"[28, 85]",O0286 | X1322 | X1323,0 | 1 | 2,是
+O2001-0,Flora,B3.Field1622.L0,5750,"[28, 85]",O0283 | X1324 | X1325,0 | 1 | 2,是
+O2004-0,Flora,B3.Field1297.L0,871,"[28, 85]",O0232 | X1326 | X1327,0 | 1 | 2,是
+O2017-0,Tree,B41.laurel.571,20,,O0714 | O0714 | O0714,0 | 1 | 2,否
+O2019-0,Tree,B41.laurel.572,20,,O0715 | O0715 | O0715,0 | 1 | 2,否
+O2021-0,Tree,B41.laurel.573,10,,O0716 | O0716 | O0716,0 | 1 | 2,否
+O2023-0,Tree,Zelkova fork #675644,40,,O2024 | O2024 | O2024,0 | 1 | 2,否
+O2071-0,Flora,bamboo culm #788555 • prototype,124,,O2072 | O2072 | O2072,0 | 1 | 2,否
+O2073-0,Flora,B41.bamboo.568,248,"[28, 85]",O0699 | X1246 | X1247,0 | 1 | 2,是
+O2074-0,Flora,B41.bamboo.569,124,"[28, 85]",O0700 | X1248 | X1249,0 | 1 | 2,是
+O2075-0,Flora,B41.sedge.564,366,"[28, 85]",O0724 | X1250 | X1251,0 | 1 | 2,是
+O2080-0,Arch_and_Rock,eave fascia #594133 • prototype,512,,O2098 | O2098 | O2098,0 | 1 | 2,否
+O2081-0,Flora,B41.blade.563,289,"[28, 85]",O0703 | X1266 | X1267,0 | 1 | 2,是
+O2082-0,Flora,B41.blade.562,806,"[28, 85]",O0702 | X1268 | X1269,0 | 1 | 2,是
+O2083-0,Flora,B41.grain.560,1923,"[28, 85]",O0704 | X1270 | X1271,0 | 1 | 2,是
+O2084-0,Flora,B41.grain.561,799,"[28, 85]",O0705 | X1272 | X1273,0 | 1 | 2,是
+O2097-0,Arch_and_Rock,eave fascia #594133 • prototype,128,,O2098 | O2098 | O2098,0 | 1 | 2,否
+O2099-0,Arch_and_Rock,entry step #a69a84 • prototype,384,,O2100 | O2100 | O2100,0 | 1 | 2,否
+O2101-0,Arch_and_Rock,fired tile roof #47555b • prototype,36,,O2102 | O2102 | O2102,0 | 1 | 2,否
+O2103-0,Arch_and_Rock,fired tile roof #586165 • prototype,53,,O2104 | O2104 | O2104,0 | 1 | 2,否
+O2105-0,Arch_and_Rock,fired tile roof #955449 • prototype,39,,O2106 | O2106 | O2106,0 | 1 | 2,否
+O2107-0,Arch_and_Rock,gable infill #cbc7b4 • prototype,106,,O2108 | O2108 | O2108,0 | 1 | 2,否
+O2109-0,Arch_and_Rock,gable infill #d9c4a6 • prototype,78,,O2110 | O2110 | O2110,0 | 1 | 2,否
+O2111-0,Arch_and_Rock,gable infill #ded2b8 • prototype,72,,O2112 | O2112 | O2112,0 | 1 | 2,否
+O2113-0,Arch_and_Rock,eave fascia #594133 • prototype,256,,O2098 | O2098 | O2098,0 | 1 | 2,否
+O2114-0,Arch_and_Rock,eave fascia #594133 • prototype,256,,O2098 | O2098 | O2098,0 | 1 | 2,否
+O2117-0,Arch_and_Rock,headwater outcrop #687f5d • prototype,3,,O2118 | O2118 | O2118,0 | 1 | 2,否
+O2119-0,Arch_and_Rock,headwater outcrop #848b7c • prototype,5,,O2120 | O2120 | O2120,0 | 1 | 2,否
+O2122-0,Flora,B41.sedge.554,368,"[28, 85]",O0722 | X1284 | X1285,0 | 1 | 2,是
+O2123-0,Flora,B41.sedge.553,368,"[28, 85]",O0721 | X1286 | X1287,0 | 1 | 2,是
+O2130-0,Arch_and_Rock,lime walls #cbc7b4 • prototype,53,,O2131 | O2131 | O2131,0 | 1 | 2,否
+O2132-0,Arch_and_Rock,lime walls #d9c4a6 • prototype,39,,O2133 | O2133 | O2133,0 | 1 | 2,否
+O2134-0,Arch_and_Rock,lime walls #ded2b8 • prototype,36,,O2135 | O2135 | O2135,0 | 1 | 2,否
+O2136-0,Arch_and_Rock,eave fascia #594133 • prototype,106,,O2098 | O2098 | O2098,0 | 1 | 2,否
+O2137-0,Arch_and_Rock,loft window lattice #b8a581 • prototype,558,,O2138 | O2138 | O2138,0 | 1 | 2,否
+O2139-0,Arch_and_Rock,loft wooden window #675347 • prototype,186,,O2140 | O2140 | O2140,0 | 1 | 2,否
+O2142-0,Arch_and_Rock,mossy shore stone #737f59 • prototype,5,,O2143 | O2143 | O2143,0 | 1 | 2,否
+O2144-0,Arch_and_Rock,mossy shore stone #848775 • prototype,15,,O2145 | O2145 | O2145,0 | 1 | 2,否
+O2161-0,Arch_and_Rock,tile course #47555b • prototype,36,,O2183 | O2183 | O2183,0 | 1 | 2,否
+O2162-0,Arch_and_Rock,tile course #586165 • prototype,53,,O2185 | O2185 | O2185,0 | 1 | 2,否
+O2163-0,Arch_and_Rock,tile course #955449 • prototype,39,,O2187 | O2187 | O2187,0 | 1 | 2,否
+O2164-0,Arch_and_Rock,ridge cap #554f48 • prototype,128,,O2165 | O2165 | O2165,0 | 1 | 2,否
+O2166-0,Arch_and_Rock,screen lattice #b4a084 • prototype,1536,,O2167 | O2167 | O2167,0 | 1 | 2,否
+O2168-0,Arch_and_Rock,shutter #594b40 • prototype,512,,O2169 | O2169 | O2169,0 | 1 | 2,否
+O2170-0,Arch_and_Rock,eave fascia #594133 • prototype,256,,O2098 | O2098 | O2098,0 | 1 | 2,否
+O2172-0,Arch_and_Rock,stacked crates #99714d • prototype,117,,O2173 | O2173 | O2173,0 | 1 | 2,否
+O2175-0,Arch_and_Rock,stone sill #998e7a • prototype,128,,O2176 | O2176 | O2176,0 | 1 | 2,否
+O2177-0,Arch_and_Rock,stream cobble #858975 • prototype,35,,O2178 | O2178 | O2178,0 | 1 | 2,否
+O2179-0,Flora,B41.laurel.516,139,"[40, 120]",O0711 | X1302 | X1303,0 | 1 | 2,是
+O2180-0,Flora,B41.laurel.517,141,"[40, 120]",O0712 | X1304 | X1305,0 | 1 | 2,是
+O2181-0,Flora,B41.laurel.518,149,"[40, 120]",O0713 | X1306 | X1307,0 | 1 | 2,是
+O2182-0,Arch_and_Rock,tile course #47555b • prototype,504,,O2183 | O2183 | O2183,0 | 1 | 2,否
+O2184-0,Arch_and_Rock,tile course #586165 • prototype,742,,O2185 | O2185 | O2185,0 | 1 | 2,否
+O2186-0,Arch_and_Rock,tile course #955449 • prototype,546,,O2187 | O2187 | O2187,0 | 1 | 2,否
+O2189-0,Arch_and_Rock,eave fascia #594133 • prototype,128,,O2098 | O2098 | O2098,0 | 1 | 2,否
+O2196-0,Arch_and_Rock,eave fascia #594133 • prototype,62,,O2098 | O2098 | O2098,0 | 1 | 2,否
+O2238-0,Arch_and_Rock,veranda post #594133 • prototype,256,,O2239 | O2239 | O2239,0 | 1 | 2,否
+O2240-0,Arch_and_Rock,watercourse crossing plank #907958 • prototype,66,,O2241 | O2241 | O2241,0 | 1 | 2,否
+O2242-0,Arch_and_Rock,watercourse crossing plank #9c8665 • prototype,36,,O2243 | O2243 | O2243,0 | 1 | 2,否
+O2244-0,Arch_and_Rock,well canopy #5c6662 • prototype,1,,O2245 | O2245 | O2245,0 | 1 | 2,否
+O2246-0,Arch_and_Rock,well curb #96907b • prototype,24,,O2247 | O2247 | O2247,0 | 1 | 2,否
+O2248-0,Arch_and_Rock,well post #5b4635 • prototype,2,,O2249 | O2249 | O2249,0 | 1 | 2,否
+O2250-0,Arch_and_Rock,wetland boulder #919481 • prototype,20,,O2251 | O2251 | O2251,0 | 1 | 2,否
+O2252-0,Flora,B41.sedge.556,35,"[28, 85]",O0723 | X1316 | X1317,0 | 1 | 2,是
+O2253-0,Arch_and_Rock,winding beam #775d40 • prototype,1,,O2254 | O2254 | O2254,0 | 1 | 2,否
+O2256-0,Arch_and_Rock,全村飛沫與天坑滴泉 • prototype,312,,O2257 | O2257 | O2257,0 | 1 | 2,否

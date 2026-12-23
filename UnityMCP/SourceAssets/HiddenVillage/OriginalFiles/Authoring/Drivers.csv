@@ -1,0 +1,657 @@
+﻿原檔,類型,名稱,驅動位置,欄位,序號,運算,用途
+Hidden_Village_Scene_Light.blend,materials,B2 · cave,treeDrivers,"nodes[""Mapping""].inputs[1].default_value",1,-frame*0.1615/24,見 Materials
+Hidden_Village_Scene_Light.blend,materials,B2 · cave,treeDrivers,"nodes[""Mapping.001""].inputs[1].default_value",1,-frame*0.374/24,見 Materials
+Hidden_Village_Scene_Light.blend,materials,B2 · estuary,treeDrivers,"nodes[""Mapping""].inputs[1].default_value",1,-frame*0.1615/24,見 Materials
+Hidden_Village_Scene_Light.blend,materials,B2 · estuary,treeDrivers,"nodes[""Mapping.001""].inputs[1].default_value",1,-frame*0.374/24,見 Materials
+Hidden_Village_Scene_Light.blend,materials,B2 · foam,treeDrivers,"nodes[""Mapping""].inputs[1].default_value",1,-frame*0.0228/24,見 Materials
+Hidden_Village_Scene_Light.blend,materials,B2 · foam,treeDrivers,"nodes[""Mapping.001""].inputs[1].default_value",1,-frame*0.0528/24,見 Materials
+Hidden_Village_Scene_Light.blend,materials,B2 · foam.001,treeDrivers,"nodes[""Mapping""].inputs[1].default_value",1,-frame*0.0228/24,見 Materials
+Hidden_Village_Scene_Light.blend,materials,B2 · foam.001,treeDrivers,"nodes[""Mapping.001""].inputs[1].default_value",1,-frame*0.0528/24,見 Materials
+Hidden_Village_Scene_Light.blend,materials,B2 · forebay,treeDrivers,"nodes[""Mapping""].inputs[1].default_value",1,-frame*0.1615/24,見 Materials
+Hidden_Village_Scene_Light.blend,materials,B2 · forebay,treeDrivers,"nodes[""Mapping.001""].inputs[1].default_value",1,-frame*0.374/24,見 Materials
+Hidden_Village_Scene_Light.blend,materials,B2 · glint,treeDrivers,"nodes[""Mapping""].inputs[1].default_value",1,-frame*0.0228/24,見 Materials
+Hidden_Village_Scene_Light.blend,materials,B2 · glint,treeDrivers,"nodes[""Mapping.001""].inputs[1].default_value",1,-frame*0.0528/24,見 Materials
+Hidden_Village_Scene_Light.blend,materials,B2 · indigo,treeDrivers,"nodes[""Mapping""].inputs[1].default_value",1,-frame*0.0228/24,見 Materials
+Hidden_Village_Scene_Light.blend,materials,B2 · indigo,treeDrivers,"nodes[""Mapping.001""].inputs[1].default_value",1,-frame*0.0528/24,見 Materials
+Hidden_Village_Scene_Light.blend,materials,B2 · indigo,treeDrivers,"nodes[""Value""].outputs[0].default_value",0,-frame/11,見 Materials
+Hidden_Village_Scene_Light.blend,materials,B2 · lace,treeDrivers,"nodes[""Mapping""].inputs[1].default_value",1,-frame*0.532/24,見 Materials
+Hidden_Village_Scene_Light.blend,materials,B2 · lace,treeDrivers,"nodes[""Mapping.001""].inputs[1].default_value",1,-frame*1.232/24,見 Materials
+Hidden_Village_Scene_Light.blend,materials,B2 · lake,treeDrivers,"nodes[""Mapping""].inputs[1].default_value",1,-frame*0.0228/24,見 Materials
+Hidden_Village_Scene_Light.blend,materials,B2 · lake,treeDrivers,"nodes[""Mapping.001""].inputs[1].default_value",1,-frame*0.0528/24,見 Materials
+Hidden_Village_Scene_Light.blend,materials,B2 · lake,treeDrivers,"nodes[""Mapping.002""].inputs[1].default_value",1,-frame*0.014/24,見 Materials
+Hidden_Village_Scene_Light.blend,materials,B2 · leat,treeDrivers,"nodes[""Mapping""].inputs[1].default_value",1,-frame*0.1615/24,見 Materials
+Hidden_Village_Scene_Light.blend,materials,B2 · leat,treeDrivers,"nodes[""Mapping.001""].inputs[1].default_value",1,-frame*0.374/24,見 Materials
+Hidden_Village_Scene_Light.blend,materials,B2 · mineral,treeDrivers,"nodes[""Mapping""].inputs[1].default_value",1,-frame*0.0228/24,見 Materials
+Hidden_Village_Scene_Light.blend,materials,B2 · mineral,treeDrivers,"nodes[""Mapping.001""].inputs[1].default_value",1,-frame*0.0528/24,見 Materials
+Hidden_Village_Scene_Light.blend,materials,B2 · paddy,treeDrivers,"nodes[""Mapping""].inputs[1].default_value",1,-frame*0.0228/24,見 Materials
+Hidden_Village_Scene_Light.blend,materials,B2 · paddy,treeDrivers,"nodes[""Mapping.001""].inputs[1].default_value",1,-frame*0.0528/24,見 Materials
+Hidden_Village_Scene_Light.blend,materials,B2 · plunge,treeDrivers,"nodes[""Mapping""].inputs[1].default_value",1,-frame*0.0228/24,見 Materials
+Hidden_Village_Scene_Light.blend,materials,B2 · plunge,treeDrivers,"nodes[""Mapping.001""].inputs[1].default_value",1,-frame*0.0528/24,見 Materials
+Hidden_Village_Scene_Light.blend,materials,B2 · pond,treeDrivers,"nodes[""Mapping""].inputs[1].default_value",1,-frame*0.0228/24,見 Materials
+Hidden_Village_Scene_Light.blend,materials,B2 · pond,treeDrivers,"nodes[""Mapping.001""].inputs[1].default_value",1,-frame*0.0528/24,見 Materials
+Hidden_Village_Scene_Light.blend,materials,B2 · pond.001,treeDrivers,"nodes[""Mapping""].inputs[1].default_value",1,-frame*0.0228/24,見 Materials
+Hidden_Village_Scene_Light.blend,materials,B2 · pond.001,treeDrivers,"nodes[""Mapping.001""].inputs[1].default_value",1,-frame*0.0528/24,見 Materials
+Hidden_Village_Scene_Light.blend,materials,B2 · pool,treeDrivers,"nodes[""Mapping""].inputs[1].default_value",1,-frame*0.0228/24,見 Materials
+Hidden_Village_Scene_Light.blend,materials,B2 · pool,treeDrivers,"nodes[""Mapping.001""].inputs[1].default_value",1,-frame*0.0528/24,見 Materials
+Hidden_Village_Scene_Light.blend,materials,B2 · pool.001,treeDrivers,"nodes[""Mapping""].inputs[1].default_value",1,-frame*0.0228/24,見 Materials
+Hidden_Village_Scene_Light.blend,materials,B2 · pool.001,treeDrivers,"nodes[""Mapping.001""].inputs[1].default_value",1,-frame*0.0528/24,見 Materials
+Hidden_Village_Scene_Light.blend,materials,B2 · river,treeDrivers,"nodes[""Mapping""].inputs[1].default_value",1,-frame*0.1615/24,見 Materials
+Hidden_Village_Scene_Light.blend,materials,B2 · river,treeDrivers,"nodes[""Mapping.001""].inputs[1].default_value",1,-frame*0.374/24,見 Materials
+Hidden_Village_Scene_Light.blend,materials,B2 · river,treeDrivers,"nodes[""Mapping.002""].inputs[1].default_value",1,-frame*0.11/24,見 Materials
+Hidden_Village_Scene_Light.blend,materials,B2 · spill,treeDrivers,"nodes[""Mapping""].inputs[1].default_value",1,-frame*0.532/24,見 Materials
+Hidden_Village_Scene_Light.blend,materials,B2 · spill,treeDrivers,"nodes[""Mapping.001""].inputs[1].default_value",1,-frame*1.232/24,見 Materials
+Hidden_Village_Scene_Light.blend,materials,B2 · stream,treeDrivers,"nodes[""Mapping""].inputs[1].default_value",1,-frame*0.1615/24,見 Materials
+Hidden_Village_Scene_Light.blend,materials,B2 · stream,treeDrivers,"nodes[""Mapping.001""].inputs[1].default_value",1,-frame*0.374/24,見 Materials
+Hidden_Village_Scene_Light.blend,materials,B2 · stream,treeDrivers,"nodes[""Mapping.002""].inputs[1].default_value",1,-frame*0.44/24,見 Materials
+Hidden_Village_Scene_Light.blend,materials,B2 · stream,treeDrivers,"nodes[""Mapping.003""].inputs[1].default_value",1,-frame*0.29/24,見 Materials
+Hidden_Village_Scene_Light.blend,materials,B2 · stream.001,treeDrivers,"nodes[""Mapping""].inputs[1].default_value",1,-frame*0.1615/24,見 Materials
+Hidden_Village_Scene_Light.blend,materials,B2 · stream.001,treeDrivers,"nodes[""Mapping.001""].inputs[1].default_value",1,-frame*0.374/24,見 Materials
+Hidden_Village_Scene_Light.blend,materials,B2 · tarn,treeDrivers,"nodes[""Mapping""].inputs[1].default_value",1,-frame*0.0228/24,見 Materials
+Hidden_Village_Scene_Light.blend,materials,B2 · tarn,treeDrivers,"nodes[""Mapping.001""].inputs[1].default_value",1,-frame*0.0528/24,見 Materials
+Hidden_Village_Scene_Light.blend,materials,B2 · waterfall,treeDrivers,"nodes[""Mapping""].inputs[1].default_value",1,-frame*0.532/24,見 Materials
+Hidden_Village_Scene_Light.blend,materials,B2 · waterfall,treeDrivers,"nodes[""Mapping.001""].inputs[1].default_value",1,-frame*1.232/24,見 Materials
+Hidden_Village_Scene_Light.blend,materials,B2 · weir,treeDrivers,"nodes[""Mapping""].inputs[1].default_value",1,-frame*0.532/24,見 Materials
+Hidden_Village_Scene_Light.blend,materials,B2 · weir,treeDrivers,"nodes[""Mapping.001""].inputs[1].default_value",1,-frame*1.232/24,見 Materials
+Hidden_Village_Scene_Light.blend,materials,B2 · weir,treeDrivers,"nodes[""Mapping.002""].inputs[1].default_value",1,-frame*0.91/24,見 Materials
+Hidden_Village_Scene_Light.blend,materials,B2 · 潭面水氣,treeDrivers,"nodes[""Mapping""].inputs[1].default_value",1,-frame*0.032/24,見 Materials
+Hidden_Village_Scene_Light.blend,materials,B2 · 潭面水氣,treeDrivers,"nodes[""Mist""].outputs[0].default_value",0,level,見 Materials
+Hidden_Village_Scene_Light.blend,materials,Mat_Waterfall_B2_Drip_Rings_Rings,treeDrivers,"nodes[""秒數""].outputs[0].default_value",0,frame*(0.041666666667),見 Materials
+Hidden_Village_Scene_Light.blend,materials,Mat_Waterfall_B2_Waterfall_Impact_Rings,treeDrivers,"nodes[""秒數""].outputs[0].default_value",0,frame*(0.041666666667),見 Materials
+Hidden_Village_Scene_Light.blend,materials,Mat_Waterfall_Clock_Lift,treeDrivers,"nodes[""長波""].inputs[1].default_value",1,frame*level*(-0.100000000000),見 Materials
+Hidden_Village_Scene_Light.blend,materials,Mat_Waterfall_Clock_Lift,treeDrivers,"nodes[""短波""].inputs[1].default_value",1,frame*level*(-0.215000000000),見 Materials
+Hidden_Village_Scene_Light.blend,materials,Mat_Waterfall_Clock_Lift,treeDrivers,"nodes[""Curtain""].outputs[0].default_value",0,level,見 Materials
+Hidden_Village_Scene_Light.blend,materials,Mat_Waterfall_Clock_Lift,treeDrivers,"nodes[""Weir""].outputs[0].default_value",0,level,見 Materials
+Hidden_Village_Scene_Light.blend,materials,Mat_Waterfall_Clock_Lift,treeDrivers,"nodes[""Style""].outputs[0].default_value",0,level,見 Materials
+Hidden_Village_Scene_Light.blend,materials,Mat_Waterfall_Clock_Wake_Rings,treeDrivers,"nodes[""秒數""].outputs[0].default_value",0,frame*(0.041666666667),見 Materials
+Hidden_Village_Scene_Light.blend,materials,Mat_Waterfall_Fountain_RadialJets_Silk,treeDrivers,"nodes[""長波""].inputs[1].default_value",1,frame*level*(-0.100000000000),見 Materials
+Hidden_Village_Scene_Light.blend,materials,Mat_Waterfall_Fountain_RadialJets_Silk,treeDrivers,"nodes[""短波""].inputs[1].default_value",1,frame*level*(-0.215000000000),見 Materials
+Hidden_Village_Scene_Light.blend,materials,Mat_Waterfall_Fountain_RadialJets_Silk,treeDrivers,"nodes[""Curtain""].outputs[0].default_value",0,level,見 Materials
+Hidden_Village_Scene_Light.blend,materials,Mat_Waterfall_Fountain_RadialJets_Silk,treeDrivers,"nodes[""Weir""].outputs[0].default_value",0,level,見 Materials
+Hidden_Village_Scene_Light.blend,materials,Mat_Waterfall_Fountain_RadialJets_Silk,treeDrivers,"nodes[""Style""].outputs[0].default_value",0,level,見 Materials
+Hidden_Village_Scene_Light.blend,materials,Mat_Waterfall_Fountain_Ripples_Rings,treeDrivers,"nodes[""秒數""].outputs[0].default_value",0,frame*(0.041666666667),見 Materials
+Hidden_Village_Scene_Light.blend,materials,Mat_Waterfall_Mill_Lift,treeDrivers,"nodes[""長波""].inputs[1].default_value",1,frame*level*(-0.100000000000),見 Materials
+Hidden_Village_Scene_Light.blend,materials,Mat_Waterfall_Mill_Lift,treeDrivers,"nodes[""短波""].inputs[1].default_value",1,frame*level*(-0.215000000000),見 Materials
+Hidden_Village_Scene_Light.blend,materials,Mat_Waterfall_Mill_Lift,treeDrivers,"nodes[""Curtain""].outputs[0].default_value",0,level,見 Materials
+Hidden_Village_Scene_Light.blend,materials,Mat_Waterfall_Mill_Lift,treeDrivers,"nodes[""Weir""].outputs[0].default_value",0,level,見 Materials
+Hidden_Village_Scene_Light.blend,materials,Mat_Waterfall_Mill_Lift,treeDrivers,"nodes[""Style""].outputs[0].default_value",0,level,見 Materials
+Hidden_Village_Scene_Light.blend,materials,Mat_Waterfall_Mill_Wake_Rings,treeDrivers,"nodes[""秒數""].outputs[0].default_value",0,frame*(0.041666666667),見 Materials
+Hidden_Village_Scene_Light.blend,node_groups,AW4_Optics_cave,drivers,"nodes[""Foam""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,AW4_Optics_cave,treeDrivers,"nodes[""Foam""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,AW4_Optics_estuary,drivers,"nodes[""Foam""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,AW4_Optics_estuary,treeDrivers,"nodes[""Foam""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,AW4_Optics_foam,drivers,"nodes[""Foam""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,AW4_Optics_foam,treeDrivers,"nodes[""Foam""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,AW4_Optics_forebay,drivers,"nodes[""Foam""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,AW4_Optics_forebay,treeDrivers,"nodes[""Foam""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,AW4_Optics_glint,drivers,"nodes[""Foam""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,AW4_Optics_glint,treeDrivers,"nodes[""Foam""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,AW4_Optics_indigo,drivers,"nodes[""Foam""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,AW4_Optics_indigo,treeDrivers,"nodes[""Foam""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,AW4_Optics_lace,drivers,"nodes[""Foam""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,AW4_Optics_lace,drivers,"nodes[""Curtain""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,AW4_Optics_lace,treeDrivers,"nodes[""Foam""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,AW4_Optics_lace,treeDrivers,"nodes[""Curtain""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,AW4_Optics_lake,drivers,"nodes[""Reflection""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,AW4_Optics_lake,drivers,"nodes[""Foam""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,AW4_Optics_lake,treeDrivers,"nodes[""Reflection""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,AW4_Optics_lake,treeDrivers,"nodes[""Foam""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,AW4_Optics_leat,drivers,"nodes[""Foam""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,AW4_Optics_leat,treeDrivers,"nodes[""Foam""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,AW4_Optics_mineral,drivers,"nodes[""Foam""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,AW4_Optics_mineral,treeDrivers,"nodes[""Foam""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,AW4_Optics_mouth,drivers,"nodes[""Foam""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,AW4_Optics_mouth,treeDrivers,"nodes[""Foam""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,AW4_Optics_paddy,drivers,"nodes[""Foam""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,AW4_Optics_paddy,treeDrivers,"nodes[""Foam""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,AW4_Optics_plunge,drivers,"nodes[""Foam""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,AW4_Optics_plunge,treeDrivers,"nodes[""Foam""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,AW4_Optics_pond,drivers,"nodes[""Foam""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,AW4_Optics_pond,treeDrivers,"nodes[""Foam""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,AW4_Optics_pool,drivers,"nodes[""Foam""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,AW4_Optics_pool,treeDrivers,"nodes[""Foam""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,AW4_Optics_river,drivers,"nodes[""Reflection""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,AW4_Optics_river,drivers,"nodes[""Foam""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,AW4_Optics_river,treeDrivers,"nodes[""Reflection""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,AW4_Optics_river,treeDrivers,"nodes[""Foam""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,AW4_Optics_spill,drivers,"nodes[""Foam""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,AW4_Optics_spill,drivers,"nodes[""Curtain""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,AW4_Optics_spill,treeDrivers,"nodes[""Foam""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,AW4_Optics_spill,treeDrivers,"nodes[""Curtain""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,AW4_Optics_stream,drivers,"nodes[""Foam""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,AW4_Optics_stream,treeDrivers,"nodes[""Foam""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,AW4_Optics_tarn,drivers,"nodes[""Reflection""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,AW4_Optics_tarn,drivers,"nodes[""Foam""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,AW4_Optics_tarn,treeDrivers,"nodes[""Reflection""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,AW4_Optics_tarn,treeDrivers,"nodes[""Foam""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,AW4_Optics_waterfall,drivers,"nodes[""Foam""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,AW4_Optics_waterfall,drivers,"nodes[""Curtain""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,AW4_Optics_waterfall,treeDrivers,"nodes[""Foam""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,AW4_Optics_waterfall,treeDrivers,"nodes[""Curtain""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,AW4_Optics_weir,drivers,"nodes[""Foam""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,AW4_Optics_weir,drivers,"nodes[""Curtain""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,AW4_Optics_weir,treeDrivers,"nodes[""Foam""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,AW4_Optics_weir,treeDrivers,"nodes[""Curtain""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,AW4_SunGlints,drivers,"nodes[""太陽世界旋角 X""].outputs[0].default_value",0,rot,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,AW4_SunGlints,drivers,"nodes[""太陽世界旋角 Y""].outputs[0].default_value",0,rot,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,AW4_SunGlints,drivers,"nodes[""太陽世界旋角 Z""].outputs[0].default_value",0,rot,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,AW4_SunGlints,drivers,"nodes[""SparkleSize""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,AW4_SunGlints,drivers,"nodes[""動畫秒數""].outputs[0].default_value",0,frame*(0.041666666667),見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,AW4_SunGlints,drivers,"nodes[""SparkleSpeed""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,AW4_SunGlints,drivers,"nodes[""SparkleDensity""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,AW4_SunGlints,drivers,"nodes[""Rain""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,AW4_SunGlints,drivers,"nodes[""SparkleEnabled""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,AW4_SunGlints,drivers,"nodes[""SparkleStrength""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,AW4_SunGlints,treeDrivers,"nodes[""太陽世界旋角 X""].outputs[0].default_value",0,rot,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,AW4_SunGlints,treeDrivers,"nodes[""太陽世界旋角 Y""].outputs[0].default_value",0,rot,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,AW4_SunGlints,treeDrivers,"nodes[""太陽世界旋角 Z""].outputs[0].default_value",0,rot,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,AW4_SunGlints,treeDrivers,"nodes[""SparkleSize""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,AW4_SunGlints,treeDrivers,"nodes[""動畫秒數""].outputs[0].default_value",0,frame*(0.041666666667),見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,AW4_SunGlints,treeDrivers,"nodes[""SparkleSpeed""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,AW4_SunGlints,treeDrivers,"nodes[""SparkleDensity""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,AW4_SunGlints,treeDrivers,"nodes[""Rain""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,AW4_SunGlints,treeDrivers,"nodes[""SparkleEnabled""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,AW4_SunGlints,treeDrivers,"nodes[""SparkleStrength""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,AW4_Waves_Channel,drivers,"nodes[""FlowSpeed""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,AW4_Waves_Channel,drivers,"nodes[""動畫秒數""].outputs[0].default_value",0,frame*(0.041666666667),見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,AW4_Waves_Channel,drivers,"nodes[""WaveScale""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,AW4_Waves_Channel,drivers,"nodes[""Channel""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,AW4_Waves_Channel,drivers,"nodes[""Style""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,AW4_Waves_Channel,treeDrivers,"nodes[""FlowSpeed""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,AW4_Waves_Channel,treeDrivers,"nodes[""動畫秒數""].outputs[0].default_value",0,frame*(0.041666666667),見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,AW4_Waves_Channel,treeDrivers,"nodes[""WaveScale""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,AW4_Waves_Channel,treeDrivers,"nodes[""Channel""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,AW4_Waves_Channel,treeDrivers,"nodes[""Style""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,AW4_Waves_Foam,drivers,"nodes[""FlowSpeed""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,AW4_Waves_Foam,drivers,"nodes[""動畫秒數""].outputs[0].default_value",0,frame*(0.041666666667),見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,AW4_Waves_Foam,drivers,"nodes[""WaveScale""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,AW4_Waves_Foam,drivers,"nodes[""Foam""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,AW4_Waves_Foam,drivers,"nodes[""Style""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,AW4_Waves_Foam,treeDrivers,"nodes[""FlowSpeed""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,AW4_Waves_Foam,treeDrivers,"nodes[""動畫秒數""].outputs[0].default_value",0,frame*(0.041666666667),見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,AW4_Waves_Foam,treeDrivers,"nodes[""WaveScale""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,AW4_Waves_Foam,treeDrivers,"nodes[""Foam""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,AW4_Waves_Foam,treeDrivers,"nodes[""Style""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,AW4_Waves_Indigo,drivers,"nodes[""WindWave""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,AW4_Waves_Indigo,drivers,"nodes[""動畫秒數""].outputs[0].default_value",0,frame*(0.041666666667),見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,AW4_Waves_Indigo,drivers,"nodes[""WaveScale""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,AW4_Waves_Indigo,drivers,"nodes[""Indigo""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,AW4_Waves_Indigo,drivers,"nodes[""Style""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,AW4_Waves_Indigo,treeDrivers,"nodes[""WindWave""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,AW4_Waves_Indigo,treeDrivers,"nodes[""動畫秒數""].outputs[0].default_value",0,frame*(0.041666666667),見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,AW4_Waves_Indigo,treeDrivers,"nodes[""WaveScale""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,AW4_Waves_Indigo,treeDrivers,"nodes[""Indigo""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,AW4_Waves_Indigo,treeDrivers,"nodes[""Style""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,AW4_Waves_Lake,drivers,"nodes[""WindWave""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,AW4_Waves_Lake,drivers,"nodes[""動畫秒數""].outputs[0].default_value",0,frame*(0.041666666667),見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,AW4_Waves_Lake,drivers,"nodes[""WaveScale""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,AW4_Waves_Lake,drivers,"nodes[""Lake""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,AW4_Waves_Lake,drivers,"nodes[""Style""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,AW4_Waves_Lake,treeDrivers,"nodes[""WindWave""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,AW4_Waves_Lake,treeDrivers,"nodes[""動畫秒數""].outputs[0].default_value",0,frame*(0.041666666667),見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,AW4_Waves_Lake,treeDrivers,"nodes[""WaveScale""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,AW4_Waves_Lake,treeDrivers,"nodes[""Lake""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,AW4_Waves_Lake,treeDrivers,"nodes[""Style""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,AW4_Waves_Pond,drivers,"nodes[""WindWave""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,AW4_Waves_Pond,drivers,"nodes[""動畫秒數""].outputs[0].default_value",0,frame*(0.041666666667),見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,AW4_Waves_Pond,drivers,"nodes[""WaveScale""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,AW4_Waves_Pond,drivers,"nodes[""Pond""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,AW4_Waves_Pond,drivers,"nodes[""Style""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,AW4_Waves_Pond,treeDrivers,"nodes[""WindWave""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,AW4_Waves_Pond,treeDrivers,"nodes[""動畫秒數""].outputs[0].default_value",0,frame*(0.041666666667),見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,AW4_Waves_Pond,treeDrivers,"nodes[""WaveScale""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,AW4_Waves_Pond,treeDrivers,"nodes[""Pond""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,AW4_Waves_Pond,treeDrivers,"nodes[""Style""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,AW4_Waves_River,drivers,"nodes[""FlowSpeed""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,AW4_Waves_River,drivers,"nodes[""動畫秒數""].outputs[0].default_value",0,frame*(0.041666666667),見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,AW4_Waves_River,drivers,"nodes[""WaveScale""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,AW4_Waves_River,drivers,"nodes[""River""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,AW4_Waves_River,drivers,"nodes[""Style""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,AW4_Waves_River,treeDrivers,"nodes[""FlowSpeed""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,AW4_Waves_River,treeDrivers,"nodes[""動畫秒數""].outputs[0].default_value",0,frame*(0.041666666667),見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,AW4_Waves_River,treeDrivers,"nodes[""WaveScale""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,AW4_Waves_River,treeDrivers,"nodes[""River""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,AW4_Waves_River,treeDrivers,"nodes[""Style""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,AW4_Waves_Stream,drivers,"nodes[""FlowSpeed""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,AW4_Waves_Stream,drivers,"nodes[""動畫秒數""].outputs[0].default_value",0,frame*(0.041666666667),見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,AW4_Waves_Stream,drivers,"nodes[""WaveScale""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,AW4_Waves_Stream,drivers,"nodes[""Stream""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,AW4_Waves_Stream,drivers,"nodes[""Style""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,AW4_Waves_Stream,treeDrivers,"nodes[""FlowSpeed""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,AW4_Waves_Stream,treeDrivers,"nodes[""動畫秒數""].outputs[0].default_value",0,frame*(0.041666666667),見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,AW4_Waves_Stream,treeDrivers,"nodes[""WaveScale""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,AW4_Waves_Stream,treeDrivers,"nodes[""Stream""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,AW4_Waves_Stream,treeDrivers,"nodes[""Style""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,AW4_Waves_Tarn,drivers,"nodes[""WindWave""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,AW4_Waves_Tarn,drivers,"nodes[""動畫秒數""].outputs[0].default_value",0,frame*(0.041666666667),見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,AW4_Waves_Tarn,drivers,"nodes[""WaveScale""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,AW4_Waves_Tarn,drivers,"nodes[""Tarn""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,AW4_Waves_Tarn,drivers,"nodes[""Style""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,AW4_Waves_Tarn,treeDrivers,"nodes[""WindWave""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,AW4_Waves_Tarn,treeDrivers,"nodes[""動畫秒數""].outputs[0].default_value",0,frame*(0.041666666667),見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,AW4_Waves_Tarn,treeDrivers,"nodes[""WaveScale""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,AW4_Waves_Tarn,treeDrivers,"nodes[""Tarn""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,AW4_Waves_Tarn,treeDrivers,"nodes[""Style""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,AW4_Waves_Travertine,drivers,"nodes[""WindWave""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,AW4_Waves_Travertine,drivers,"nodes[""動畫秒數""].outputs[0].default_value",0,frame*(0.041666666667),見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,AW4_Waves_Travertine,drivers,"nodes[""WaveScale""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,AW4_Waves_Travertine,drivers,"nodes[""Travertine""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,AW4_Waves_Travertine,drivers,"nodes[""Style""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,AW4_Waves_Travertine,treeDrivers,"nodes[""WindWave""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,AW4_Waves_Travertine,treeDrivers,"nodes[""動畫秒數""].outputs[0].default_value",0,frame*(0.041666666667),見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,AW4_Waves_Travertine,treeDrivers,"nodes[""WaveScale""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,AW4_Waves_Travertine,treeDrivers,"nodes[""Travertine""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,AW4_Waves_Travertine,treeDrivers,"nodes[""Style""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,AW4_Waves_Waterfall,drivers,"nodes[""FallSpeed""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,AW4_Waves_Waterfall,drivers,"nodes[""動畫秒數""].outputs[0].default_value",0,frame*(0.041666666667),見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,AW4_Waves_Waterfall,drivers,"nodes[""WaveScale""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,AW4_Waves_Waterfall,drivers,"nodes[""Waterfall""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,AW4_Waves_Waterfall,drivers,"nodes[""Style""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,AW4_Waves_Waterfall,treeDrivers,"nodes[""FallSpeed""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,AW4_Waves_Waterfall,treeDrivers,"nodes[""動畫秒數""].outputs[0].default_value",0,frame*(0.041666666667),見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,AW4_Waves_Waterfall,treeDrivers,"nodes[""WaveScale""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,AW4_Waves_Waterfall,treeDrivers,"nodes[""Waterfall""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,AW4_Waves_Waterfall,treeDrivers,"nodes[""Style""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,AW4_Waves_Weir,drivers,"nodes[""FallSpeed""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,AW4_Waves_Weir,drivers,"nodes[""動畫秒數""].outputs[0].default_value",0,frame*(0.041666666667),見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,AW4_Waves_Weir,drivers,"nodes[""WaveScale""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,AW4_Waves_Weir,drivers,"nodes[""Weir""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,AW4_Waves_Weir,drivers,"nodes[""Style""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,AW4_Waves_Weir,treeDrivers,"nodes[""FallSpeed""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,AW4_Waves_Weir,treeDrivers,"nodes[""動畫秒數""].outputs[0].default_value",0,frame*(0.041666666667),見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,AW4_Waves_Weir,treeDrivers,"nodes[""WaveScale""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,AW4_Waves_Weir,treeDrivers,"nodes[""Weir""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,AW4_Waves_Weir,treeDrivers,"nodes[""Style""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,AW4_Wet_Grass,drivers,"nodes[""DryingSpeed""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,AW4_Wet_Grass,drivers,"nodes[""DryStart""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,AW4_Wet_Grass,drivers,"nodes[""動畫秒數""].outputs[0].default_value",0,frame*(0.041666666667),見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,AW4_Wet_Grass,drivers,"nodes[""Residual""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,AW4_Wet_Grass,drivers,"nodes[""Rain""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,AW4_Wet_Grass,drivers,"nodes[""Wetness""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,AW4_Wet_Grass,drivers,"nodes[""PuddleDuration""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,AW4_Wet_Grass,drivers,"nodes[""動畫秒數.001""].outputs[0].default_value",0,frame*(0.041666666667),見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,AW4_Wet_Grass,drivers,"nodes[""PuddleAmount""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,AW4_Wet_Grass,drivers,"nodes[""PuddleReflection""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,AW4_Wet_Grass,treeDrivers,"nodes[""DryingSpeed""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,AW4_Wet_Grass,treeDrivers,"nodes[""DryStart""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,AW4_Wet_Grass,treeDrivers,"nodes[""動畫秒數""].outputs[0].default_value",0,frame*(0.041666666667),見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,AW4_Wet_Grass,treeDrivers,"nodes[""Residual""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,AW4_Wet_Grass,treeDrivers,"nodes[""Rain""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,AW4_Wet_Grass,treeDrivers,"nodes[""Wetness""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,AW4_Wet_Grass,treeDrivers,"nodes[""PuddleDuration""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,AW4_Wet_Grass,treeDrivers,"nodes[""動畫秒數.001""].outputs[0].default_value",0,frame*(0.041666666667),見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,AW4_Wet_Grass,treeDrivers,"nodes[""PuddleAmount""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,AW4_Wet_Grass,treeDrivers,"nodes[""PuddleReflection""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,AW4_Wet_Road,drivers,"nodes[""DryingSpeed""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,AW4_Wet_Road,drivers,"nodes[""DryStart""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,AW4_Wet_Road,drivers,"nodes[""動畫秒數""].outputs[0].default_value",0,frame*(0.041666666667),見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,AW4_Wet_Road,drivers,"nodes[""Residual""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,AW4_Wet_Road,drivers,"nodes[""Rain""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,AW4_Wet_Road,drivers,"nodes[""Wetness""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,AW4_Wet_Road,drivers,"nodes[""PuddleDuration""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,AW4_Wet_Road,drivers,"nodes[""動畫秒數.001""].outputs[0].default_value",0,frame*(0.041666666667),見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,AW4_Wet_Road,drivers,"nodes[""PuddleAmount""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,AW4_Wet_Road,drivers,"nodes[""PuddleReflection""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,AW4_Wet_Road,treeDrivers,"nodes[""DryingSpeed""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,AW4_Wet_Road,treeDrivers,"nodes[""DryStart""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,AW4_Wet_Road,treeDrivers,"nodes[""動畫秒數""].outputs[0].default_value",0,frame*(0.041666666667),見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,AW4_Wet_Road,treeDrivers,"nodes[""Residual""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,AW4_Wet_Road,treeDrivers,"nodes[""Rain""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,AW4_Wet_Road,treeDrivers,"nodes[""Wetness""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,AW4_Wet_Road,treeDrivers,"nodes[""PuddleDuration""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,AW4_Wet_Road,treeDrivers,"nodes[""動畫秒數.001""].outputs[0].default_value",0,frame*(0.041666666667),見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,AW4_Wet_Road,treeDrivers,"nodes[""PuddleAmount""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,AW4_Wet_Road,treeDrivers,"nodes[""PuddleReflection""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,AW4_Wet_Rock,drivers,"nodes[""DryingSpeed""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,AW4_Wet_Rock,drivers,"nodes[""DryStart""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,AW4_Wet_Rock,drivers,"nodes[""動畫秒數""].outputs[0].default_value",0,frame*(0.041666666667),見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,AW4_Wet_Rock,drivers,"nodes[""Residual""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,AW4_Wet_Rock,drivers,"nodes[""Rain""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,AW4_Wet_Rock,drivers,"nodes[""Wetness""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,AW4_Wet_Rock,drivers,"nodes[""PuddleDuration""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,AW4_Wet_Rock,drivers,"nodes[""動畫秒數.001""].outputs[0].default_value",0,frame*(0.041666666667),見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,AW4_Wet_Rock,drivers,"nodes[""PuddleAmount""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,AW4_Wet_Rock,drivers,"nodes[""PuddleReflection""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,AW4_Wet_Rock,treeDrivers,"nodes[""DryingSpeed""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,AW4_Wet_Rock,treeDrivers,"nodes[""DryStart""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,AW4_Wet_Rock,treeDrivers,"nodes[""動畫秒數""].outputs[0].default_value",0,frame*(0.041666666667),見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,AW4_Wet_Rock,treeDrivers,"nodes[""Residual""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,AW4_Wet_Rock,treeDrivers,"nodes[""Rain""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,AW4_Wet_Rock,treeDrivers,"nodes[""Wetness""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,AW4_Wet_Rock,treeDrivers,"nodes[""PuddleDuration""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,AW4_Wet_Rock,treeDrivers,"nodes[""動畫秒數.001""].outputs[0].default_value",0,frame*(0.041666666667),見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,AW4_Wet_Rock,treeDrivers,"nodes[""PuddleAmount""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,AW4_Wet_Rock,treeDrivers,"nodes[""PuddleReflection""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,AW4_Wet_Stone,drivers,"nodes[""DryingSpeed""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,AW4_Wet_Stone,drivers,"nodes[""DryStart""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,AW4_Wet_Stone,drivers,"nodes[""動畫秒數""].outputs[0].default_value",0,frame*(0.041666666667),見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,AW4_Wet_Stone,drivers,"nodes[""Residual""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,AW4_Wet_Stone,drivers,"nodes[""Rain""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,AW4_Wet_Stone,drivers,"nodes[""Wetness""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,AW4_Wet_Stone,drivers,"nodes[""PuddleDuration""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,AW4_Wet_Stone,drivers,"nodes[""動畫秒數.001""].outputs[0].default_value",0,frame*(0.041666666667),見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,AW4_Wet_Stone,drivers,"nodes[""PuddleAmount""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,AW4_Wet_Stone,drivers,"nodes[""PuddleReflection""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,AW4_Wet_Stone,treeDrivers,"nodes[""DryingSpeed""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,AW4_Wet_Stone,treeDrivers,"nodes[""DryStart""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,AW4_Wet_Stone,treeDrivers,"nodes[""動畫秒數""].outputs[0].default_value",0,frame*(0.041666666667),見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,AW4_Wet_Stone,treeDrivers,"nodes[""Residual""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,AW4_Wet_Stone,treeDrivers,"nodes[""Rain""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,AW4_Wet_Stone,treeDrivers,"nodes[""Wetness""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,AW4_Wet_Stone,treeDrivers,"nodes[""PuddleDuration""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,AW4_Wet_Stone,treeDrivers,"nodes[""動畫秒數.001""].outputs[0].default_value",0,frame*(0.041666666667),見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,AW4_Wet_Stone,treeDrivers,"nodes[""PuddleAmount""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,AW4_Wet_Stone,treeDrivers,"nodes[""PuddleReflection""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,AW4_Wet_Tile,drivers,"nodes[""DryingSpeed""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,AW4_Wet_Tile,drivers,"nodes[""DryStart""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,AW4_Wet_Tile,drivers,"nodes[""動畫秒數""].outputs[0].default_value",0,frame*(0.041666666667),見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,AW4_Wet_Tile,drivers,"nodes[""Residual""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,AW4_Wet_Tile,drivers,"nodes[""Rain""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,AW4_Wet_Tile,drivers,"nodes[""Wetness""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,AW4_Wet_Tile,drivers,"nodes[""PuddleDuration""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,AW4_Wet_Tile,drivers,"nodes[""動畫秒數.001""].outputs[0].default_value",0,frame*(0.041666666667),見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,AW4_Wet_Tile,drivers,"nodes[""PuddleAmount""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,AW4_Wet_Tile,drivers,"nodes[""動畫秒數.002""].outputs[0].default_value",0,frame*(0.041666666667),見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,AW4_Wet_Tile,drivers,"nodes[""PuddleReflection""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,AW4_Wet_Tile,treeDrivers,"nodes[""DryingSpeed""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,AW4_Wet_Tile,treeDrivers,"nodes[""DryStart""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,AW4_Wet_Tile,treeDrivers,"nodes[""動畫秒數""].outputs[0].default_value",0,frame*(0.041666666667),見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,AW4_Wet_Tile,treeDrivers,"nodes[""Residual""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,AW4_Wet_Tile,treeDrivers,"nodes[""Rain""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,AW4_Wet_Tile,treeDrivers,"nodes[""Wetness""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,AW4_Wet_Tile,treeDrivers,"nodes[""PuddleDuration""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,AW4_Wet_Tile,treeDrivers,"nodes[""動畫秒數.001""].outputs[0].default_value",0,frame*(0.041666666667),見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,AW4_Wet_Tile,treeDrivers,"nodes[""PuddleAmount""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,AW4_Wet_Tile,treeDrivers,"nodes[""動畫秒數.002""].outputs[0].default_value",0,frame*(0.041666666667),見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,AW4_Wet_Tile,treeDrivers,"nodes[""PuddleReflection""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,AW4_Wet_Wood,drivers,"nodes[""DryingSpeed""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,AW4_Wet_Wood,drivers,"nodes[""DryStart""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,AW4_Wet_Wood,drivers,"nodes[""動畫秒數""].outputs[0].default_value",0,frame*(0.041666666667),見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,AW4_Wet_Wood,drivers,"nodes[""Residual""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,AW4_Wet_Wood,drivers,"nodes[""Rain""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,AW4_Wet_Wood,drivers,"nodes[""Wetness""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,AW4_Wet_Wood,drivers,"nodes[""PuddleDuration""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,AW4_Wet_Wood,drivers,"nodes[""動畫秒數.001""].outputs[0].default_value",0,frame*(0.041666666667),見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,AW4_Wet_Wood,drivers,"nodes[""PuddleAmount""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,AW4_Wet_Wood,drivers,"nodes[""PuddleReflection""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,AW4_Wet_Wood,treeDrivers,"nodes[""DryingSpeed""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,AW4_Wet_Wood,treeDrivers,"nodes[""DryStart""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,AW4_Wet_Wood,treeDrivers,"nodes[""動畫秒數""].outputs[0].default_value",0,frame*(0.041666666667),見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,AW4_Wet_Wood,treeDrivers,"nodes[""Residual""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,AW4_Wet_Wood,treeDrivers,"nodes[""Rain""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,AW4_Wet_Wood,treeDrivers,"nodes[""Wetness""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,AW4_Wet_Wood,treeDrivers,"nodes[""PuddleDuration""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,AW4_Wet_Wood,treeDrivers,"nodes[""動畫秒數.001""].outputs[0].default_value",0,frame*(0.041666666667),見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,AW4_Wet_Wood,treeDrivers,"nodes[""PuddleAmount""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,AW4_Wet_Wood,treeDrivers,"nodes[""PuddleReflection""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,AW_RainSurface,drivers,"nodes[""全場雨量""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,AW_RainSurface,drivers,"nodes[""動畫秒數""].outputs[0].default_value",0,frame*(0.041666666667),見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,AW_RainSurface,drivers,"nodes[""RippleLife""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,AW_RainSurface,drivers,"nodes[""DryStart""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,AW_RainSurface,drivers,"nodes[""動畫秒數.001""].outputs[0].default_value",0,frame*(0.041666666667),見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,AW_RainSurface,drivers,"nodes[""Residual""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,AW_RainSurface,drivers,"nodes[""Rain""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,AW_RainSurface,treeDrivers,"nodes[""全場雨量""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,AW_RainSurface,treeDrivers,"nodes[""動畫秒數""].outputs[0].default_value",0,frame*(0.041666666667),見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,AW_RainSurface,treeDrivers,"nodes[""RippleLife""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,AW_RainSurface,treeDrivers,"nodes[""DryStart""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,AW_RainSurface,treeDrivers,"nodes[""動畫秒數.001""].outputs[0].default_value",0,frame*(0.041666666667),見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,AW_RainSurface,treeDrivers,"nodes[""Residual""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,AW_RainSurface,treeDrivers,"nodes[""Rain""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,B2 河口 · 溪湖共用水紋,drivers,"nodes[""Mapping""].inputs[1].default_value",1,-frame*0.1615/24,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,B2 河口 · 溪湖共用水紋,drivers,"nodes[""Mapping.001""].inputs[1].default_value",1,-frame*0.374/24,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,B2 河口 · 溪湖共用水紋,drivers,"nodes[""Mapping.002""].inputs[1].default_value",1,-frame*0.36/24,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,B2 河口 · 溪湖共用水紋,treeDrivers,"nodes[""Mapping""].inputs[1].default_value",1,-frame*0.1615/24,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,B2 河口 · 溪湖共用水紋,treeDrivers,"nodes[""Mapping.001""].inputs[1].default_value",1,-frame*0.374/24,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,B2 河口 · 溪湖共用水紋,treeDrivers,"nodes[""Mapping.002""].inputs[1].default_value",1,-frame*0.36/24,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,B24_Dream_indigo,drivers,"nodes[""Style""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,B24_Dream_indigo,drivers,"nodes[""公尺流速""].inputs[1].default_value",1,frame*(-0.00125333333),見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,B24_Dream_indigo,drivers,"nodes[""公尺流速""].inputs[1].default_value",2,frame*(0.00666666667),見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,B24_Dream_indigo,drivers,"nodes[""DreamPools""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,B24_Dream_indigo,drivers,"nodes[""Rain""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,B24_Dream_indigo,treeDrivers,"nodes[""Style""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,B24_Dream_indigo,treeDrivers,"nodes[""公尺流速""].inputs[1].default_value",1,frame*(-0.00125333333),見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,B24_Dream_indigo,treeDrivers,"nodes[""公尺流速""].inputs[1].default_value",2,frame*(0.00666666667),見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,B24_Dream_indigo,treeDrivers,"nodes[""DreamPools""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,B24_Dream_indigo,treeDrivers,"nodes[""Rain""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,B24_Dream_lake,drivers,"nodes[""Style""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,B24_Dream_lake,drivers,"nodes[""公尺流速""].inputs[1].default_value",1,frame*(-0.00125333333),見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,B24_Dream_lake,drivers,"nodes[""公尺流速""].inputs[1].default_value",2,frame*(0.00666666667),見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,B24_Dream_lake,drivers,"nodes[""DreamLake""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,B24_Dream_lake,drivers,"nodes[""Rain""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,B24_Dream_lake,drivers,"nodes[""動畫秒數""].outputs[0].default_value",0,frame*(0.041666666667),見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,B24_Dream_lake,drivers,"nodes[""SparkleSpeed""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,B24_Dream_lake,drivers,"nodes[""SparkleDensity""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,B24_Dream_lake,drivers,"nodes[""SparkleSize""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,B24_Dream_lake,drivers,"nodes[""太陽世界旋角 X""].outputs[0].default_value",0,rot,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,B24_Dream_lake,drivers,"nodes[""太陽世界旋角 Y""].outputs[0].default_value",0,rot,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,B24_Dream_lake,drivers,"nodes[""太陽世界旋角 Z""].outputs[0].default_value",0,rot,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,B24_Dream_lake,drivers,"nodes[""DreamGlint""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,B24_Dream_lake,drivers,"nodes[""SparkleEnabled""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,B24_Dream_lake,drivers,"nodes[""SparkleStrength""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,B24_Dream_lake,drivers,"nodes[""DreamSoft""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,B24_Dream_lake,treeDrivers,"nodes[""Style""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,B24_Dream_lake,treeDrivers,"nodes[""公尺流速""].inputs[1].default_value",1,frame*(-0.00125333333),見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,B24_Dream_lake,treeDrivers,"nodes[""公尺流速""].inputs[1].default_value",2,frame*(0.00666666667),見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,B24_Dream_lake,treeDrivers,"nodes[""DreamLake""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,B24_Dream_lake,treeDrivers,"nodes[""Rain""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,B24_Dream_lake,treeDrivers,"nodes[""動畫秒數""].outputs[0].default_value",0,frame*(0.041666666667),見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,B24_Dream_lake,treeDrivers,"nodes[""SparkleSpeed""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,B24_Dream_lake,treeDrivers,"nodes[""SparkleDensity""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,B24_Dream_lake,treeDrivers,"nodes[""SparkleSize""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,B24_Dream_lake,treeDrivers,"nodes[""太陽世界旋角 X""].outputs[0].default_value",0,rot,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,B24_Dream_lake,treeDrivers,"nodes[""太陽世界旋角 Y""].outputs[0].default_value",0,rot,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,B24_Dream_lake,treeDrivers,"nodes[""太陽世界旋角 Z""].outputs[0].default_value",0,rot,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,B24_Dream_lake,treeDrivers,"nodes[""DreamGlint""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,B24_Dream_lake,treeDrivers,"nodes[""SparkleEnabled""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,B24_Dream_lake,treeDrivers,"nodes[""SparkleStrength""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,B24_Dream_lake,treeDrivers,"nodes[""DreamSoft""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,B24_Dream_mineral,drivers,"nodes[""Style""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,B24_Dream_mineral,drivers,"nodes[""公尺流速""].inputs[1].default_value",1,frame*(-0.00125333333),見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,B24_Dream_mineral,drivers,"nodes[""公尺流速""].inputs[1].default_value",2,frame*(0.00666666667),見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,B24_Dream_mineral,drivers,"nodes[""DreamPools""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,B24_Dream_mineral,drivers,"nodes[""Rain""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,B24_Dream_mineral,treeDrivers,"nodes[""Style""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,B24_Dream_mineral,treeDrivers,"nodes[""公尺流速""].inputs[1].default_value",1,frame*(-0.00125333333),見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,B24_Dream_mineral,treeDrivers,"nodes[""公尺流速""].inputs[1].default_value",2,frame*(0.00666666667),見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,B24_Dream_mineral,treeDrivers,"nodes[""DreamPools""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,B24_Dream_mineral,treeDrivers,"nodes[""Rain""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,B24_Dream_tarn,drivers,"nodes[""Style""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,B24_Dream_tarn,drivers,"nodes[""動畫秒數""].outputs[0].default_value",0,frame*(0.041666666667),見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,B24_Dream_tarn,drivers,"nodes[""SparkleSpeed""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,B24_Dream_tarn,drivers,"nodes[""SparkleDensity""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,B24_Dream_tarn,drivers,"nodes[""SparkleSize""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,B24_Dream_tarn,drivers,"nodes[""太陽世界旋角 X""].outputs[0].default_value",0,rot,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,B24_Dream_tarn,drivers,"nodes[""太陽世界旋角 Y""].outputs[0].default_value",0,rot,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,B24_Dream_tarn,drivers,"nodes[""太陽世界旋角 Z""].outputs[0].default_value",0,rot,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,B24_Dream_tarn,drivers,"nodes[""DreamTarn""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,B24_Dream_tarn,drivers,"nodes[""SparkleEnabled""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,B24_Dream_tarn,drivers,"nodes[""SparkleStrength""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,B24_Dream_tarn,drivers,"nodes[""Rain""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,B24_Dream_tarn,drivers,"nodes[""DreamSoft""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,B24_Dream_tarn,treeDrivers,"nodes[""Style""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,B24_Dream_tarn,treeDrivers,"nodes[""動畫秒數""].outputs[0].default_value",0,frame*(0.041666666667),見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,B24_Dream_tarn,treeDrivers,"nodes[""SparkleSpeed""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,B24_Dream_tarn,treeDrivers,"nodes[""SparkleDensity""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,B24_Dream_tarn,treeDrivers,"nodes[""SparkleSize""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,B24_Dream_tarn,treeDrivers,"nodes[""太陽世界旋角 X""].outputs[0].default_value",0,rot,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,B24_Dream_tarn,treeDrivers,"nodes[""太陽世界旋角 Y""].outputs[0].default_value",0,rot,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,B24_Dream_tarn,treeDrivers,"nodes[""太陽世界旋角 Z""].outputs[0].default_value",0,rot,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,B24_Dream_tarn,treeDrivers,"nodes[""DreamTarn""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,B24_Dream_tarn,treeDrivers,"nodes[""SparkleEnabled""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,B24_Dream_tarn,treeDrivers,"nodes[""SparkleStrength""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,B24_Dream_tarn,treeDrivers,"nodes[""Rain""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,B24_Dream_tarn,treeDrivers,"nodes[""DreamSoft""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,B4 • Aqueduct,drivers,"nodes[""Value""].outputs[0].default_value",0,"w*max(r, q*max(0,1-(frame-a)*s/4800) if 0<=a<=frame else 0)",見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,B4 • Aqueduct,treeDrivers,"nodes[""Value""].outputs[0].default_value",0,"w*max(r, q*max(0,1-(frame-a)*s/4800) if 0<=a<=frame else 0)",見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,B4 • Bamboo,drivers,"nodes[""Value""].outputs[0].default_value",0,"w*max(r, q*max(0,1-(frame-a)*s/4800) if 0<=a<=frame else 0)",見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,B4 • Bamboo,treeDrivers,"nodes[""Value""].outputs[0].default_value",0,"w*max(r, q*max(0,1-(frame-a)*s/4800) if 0<=a<=frame else 0)",見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,B4 • Bark,drivers,"nodes[""Value""].outputs[0].default_value",0,"w*max(r, q*max(0,1-(frame-a)*s/4800) if 0<=a<=frame else 0)",見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,B4 • Bark,treeDrivers,"nodes[""Value""].outputs[0].default_value",0,"w*max(r, q*max(0,1-(frame-a)*s/4800) if 0<=a<=frame else 0)",見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,B4 • Block,drivers,"nodes[""Value""].outputs[0].default_value",0,"w*max(r, q*max(0,1-(frame-a)*s/4800) if 0<=a<=frame else 0)",見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,B4 • Block,treeDrivers,"nodes[""Value""].outputs[0].default_value",0,"w*max(r, q*max(0,1-(frame-a)*s/4800) if 0<=a<=frame else 0)",見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,B4 • Bronze,drivers,"nodes[""Value""].outputs[0].default_value",0,"w*max(r, q*max(0,1-(frame-a)*s/4800) if 0<=a<=frame else 0)",見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,B4 • Bronze,treeDrivers,"nodes[""Value""].outputs[0].default_value",0,"w*max(r, q*max(0,1-(frame-a)*s/4800) if 0<=a<=frame else 0)",見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,B4 • Calcite,drivers,"nodes[""Value""].outputs[0].default_value",0,"w*max(r, q*max(0,1-(frame-a)*s/4800) if 0<=a<=frame else 0)",見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,B4 • Calcite,treeDrivers,"nodes[""Value""].outputs[0].default_value",0,"w*max(r, q*max(0,1-(frame-a)*s/4800) if 0<=a<=frame else 0)",見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,B4 • Ceramic,drivers,"nodes[""Value""].outputs[0].default_value",0,"w*max(r, q*max(0,1-(frame-a)*s/4800) if 0<=a<=frame else 0)",見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,B4 • Ceramic,treeDrivers,"nodes[""Value""].outputs[0].default_value",0,"w*max(r, q*max(0,1-(frame-a)*s/4800) if 0<=a<=frame else 0)",見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,B4 • Daub,drivers,"nodes[""Value""].outputs[0].default_value",0,"w*max(r, q*max(0,1-(frame-a)*s/4800) if 0<=a<=frame else 0)",見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,B4 • Daub,treeDrivers,"nodes[""Value""].outputs[0].default_value",0,"w*max(r, q*max(0,1-(frame-a)*s/4800) if 0<=a<=frame else 0)",見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,B4 • Earth,drivers,"nodes[""Value""].outputs[0].default_value",0,"w*max(r, q*max(0,1-(frame-a)*s/4800) if 0<=a<=frame else 0)",見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,B4 • Earth,treeDrivers,"nodes[""Value""].outputs[0].default_value",0,"w*max(r, q*max(0,1-(frame-a)*s/4800) if 0<=a<=frame else 0)",見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,B4 • Floor,drivers,"nodes[""Value""].outputs[0].default_value",0,"w*max(r, q*max(0,1-(frame-a)*s/4800) if 0<=a<=frame else 0)",見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,B4 • Floor,treeDrivers,"nodes[""Value""].outputs[0].default_value",0,"w*max(r, q*max(0,1-(frame-a)*s/4800) if 0<=a<=frame else 0)",見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,B4 • Glass,drivers,"nodes[""Value""].outputs[0].default_value",0,"w*max(r, q*max(0,1-(frame-a)*s/4800) if 0<=a<=frame else 0)",見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,B4 • Glass,treeDrivers,"nodes[""Value""].outputs[0].default_value",0,"w*max(r, q*max(0,1-(frame-a)*s/4800) if 0<=a<=frame else 0)",見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,B4 • Hemp,drivers,"nodes[""Value""].outputs[0].default_value",0,"w*max(r, q*max(0,1-(frame-a)*s/4800) if 0<=a<=frame else 0)",見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,B4 • Hemp,treeDrivers,"nodes[""Value""].outputs[0].default_value",0,"w*max(r, q*max(0,1-(frame-a)*s/4800) if 0<=a<=frame else 0)",見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,B4 • Iron,drivers,"nodes[""Value""].outputs[0].default_value",0,"w*max(r, q*max(0,1-(frame-a)*s/4800) if 0<=a<=frame else 0)",見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,B4 • Iron,treeDrivers,"nodes[""Value""].outputs[0].default_value",0,"w*max(r, q*max(0,1-(frame-a)*s/4800) if 0<=a<=frame else 0)",見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,B4 • Joined oak,drivers,"nodes[""Value""].outputs[0].default_value",0,"w*max(r, q*max(0,1-(frame-a)*s/4800) if 0<=a<=frame else 0)",見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,B4 • Joined oak,treeDrivers,"nodes[""Value""].outputs[0].default_value",0,"w*max(r, q*max(0,1-(frame-a)*s/4800) if 0<=a<=frame else 0)",見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,B4 • Lacquer,drivers,"nodes[""Value""].outputs[0].default_value",0,"w*max(r, q*max(0,1-(frame-a)*s/4800) if 0<=a<=frame else 0)",見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,B4 • Lacquer,treeDrivers,"nodes[""Value""].outputs[0].default_value",0,"w*max(r, q*max(0,1-(frame-a)*s/4800) if 0<=a<=frame else 0)",見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,B4 • Lime,drivers,"nodes[""Value""].outputs[0].default_value",0,"w*max(r, q*max(0,1-(frame-a)*s/4800) if 0<=a<=frame else 0)",見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,B4 • Lime,treeDrivers,"nodes[""Value""].outputs[0].default_value",0,"w*max(r, q*max(0,1-(frame-a)*s/4800) if 0<=a<=frame else 0)",見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,B4 • Lime local,drivers,"nodes[""Value""].outputs[0].default_value",0,"w*max(r, q*max(0,1-(frame-a)*s/4800) if 0<=a<=frame else 0)",見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,B4 • Lime local,treeDrivers,"nodes[""Value""].outputs[0].default_value",0,"w*max(r, q*max(0,1-(frame-a)*s/4800) if 0<=a<=frame else 0)",見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,B4 • Oak X,drivers,"nodes[""Value""].outputs[0].default_value",0,"w*max(r, q*max(0,1-(frame-a)*s/4800) if 0<=a<=frame else 0)",見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,B4 • Oak X,treeDrivers,"nodes[""Value""].outputs[0].default_value",0,"w*max(r, q*max(0,1-(frame-a)*s/4800) if 0<=a<=frame else 0)",見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,B4 • Oak Y,drivers,"nodes[""Value""].outputs[0].default_value",0,"w*max(r, q*max(0,1-(frame-a)*s/4800) if 0<=a<=frame else 0)",見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,B4 • Oak Y,treeDrivers,"nodes[""Value""].outputs[0].default_value",0,"w*max(r, q*max(0,1-(frame-a)*s/4800) if 0<=a<=frame else 0)",見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,B4 • Oak Z,drivers,"nodes[""Value""].outputs[0].default_value",0,"w*max(r, q*max(0,1-(frame-a)*s/4800) if 0<=a<=frame else 0)",見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,B4 • Oak Z,treeDrivers,"nodes[""Value""].outputs[0].default_value",0,"w*max(r, q*max(0,1-(frame-a)*s/4800) if 0<=a<=frame else 0)",見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,B4 • Pantile,drivers,"nodes[""Value""].outputs[0].default_value",0,"w*max(r, q*max(0,1-(frame-a)*s/4800) if 0<=a<=frame else 0)",見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,B4 • Pantile,treeDrivers,"nodes[""Value""].outputs[0].default_value",0,"w*max(r, q*max(0,1-(frame-a)*s/4800) if 0<=a<=frame else 0)",見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,B4 • Radial,drivers,"nodes[""Value""].outputs[0].default_value",0,"w*max(r, q*max(0,1-(frame-a)*s/4800) if 0<=a<=frame else 0)",見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,B4 • Radial,treeDrivers,"nodes[""Value""].outputs[0].default_value",0,"w*max(r, q*max(0,1-(frame-a)*s/4800) if 0<=a<=frame else 0)",見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,B4 • Ruin,drivers,"nodes[""Value""].outputs[0].default_value",0,"w*max(r, q*max(0,1-(frame-a)*s/4800) if 0<=a<=frame else 0)",見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,B4 • Ruin,treeDrivers,"nodes[""Value""].outputs[0].default_value",0,"w*max(r, q*max(0,1-(frame-a)*s/4800) if 0<=a<=frame else 0)",見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,B4 • Rust,drivers,"nodes[""Value""].outputs[0].default_value",0,"w*max(r, q*max(0,1-(frame-a)*s/4800) if 0<=a<=frame else 0)",見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,B4 • Rust,treeDrivers,"nodes[""Value""].outputs[0].default_value",0,"w*max(r, q*max(0,1-(frame-a)*s/4800) if 0<=a<=frame else 0)",見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,B4 • Slate,drivers,"nodes[""Value""].outputs[0].default_value",0,"w*max(r, q*max(0,1-(frame-a)*s/4800) if 0<=a<=frame else 0)",見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,B4 • Slate,treeDrivers,"nodes[""Value""].outputs[0].default_value",0,"w*max(r, q*max(0,1-(frame-a)*s/4800) if 0<=a<=frame else 0)",見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,B4 • Stone,drivers,"nodes[""Value""].outputs[0].default_value",0,"w*max(r, q*max(0,1-(frame-a)*s/4800) if 0<=a<=frame else 0)",見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,B4 • Stone,treeDrivers,"nodes[""Value""].outputs[0].default_value",0,"w*max(r, q*max(0,1-(frame-a)*s/4800) if 0<=a<=frame else 0)",見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,B4 • Straw,drivers,"nodes[""Value""].outputs[0].default_value",0,"w*max(r, q*max(0,1-(frame-a)*s/4800) if 0<=a<=frame else 0)",見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,B4 • Straw,treeDrivers,"nodes[""Value""].outputs[0].default_value",0,"w*max(r, q*max(0,1-(frame-a)*s/4800) if 0<=a<=frame else 0)",見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,B4 • Tile,drivers,"nodes[""Value""].outputs[0].default_value",0,"w*max(r, q*max(0,1-(frame-a)*s/4800) if 0<=a<=frame else 0)",見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,B4 • Tile,treeDrivers,"nodes[""Value""].outputs[0].default_value",0,"w*max(r, q*max(0,1-(frame-a)*s/4800) if 0<=a<=frame else 0)",見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,B4 • Wet oak,drivers,"nodes[""Value""].outputs[0].default_value",0,"w*max(r, q*max(0,1-(frame-a)*s/4800) if 0<=a<=frame else 0)",見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,B4 • Wet oak,treeDrivers,"nodes[""Value""].outputs[0].default_value",0,"w*max(r, q*max(0,1-(frame-a)*s/4800) if 0<=a<=frame else 0)",見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,B41 • Bark grain,drivers,"nodes[""Value""].outputs[0].default_value",0,"w*max(r, q*max(0,1-(frame-a)*s/4800) if 0<=a<=frame else 0)",見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,B41 • Bark grain,treeDrivers,"nodes[""Value""].outputs[0].default_value",0,"w*max(r, q*max(0,1-(frame-a)*s/4800) if 0<=a<=frame else 0)",見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,Compositing Nodetree,drivers,"nodes[""Mix.002""].inputs[0].default_value",0,"min(1,max(0,(elevation-200)/650))",見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,Compositing Nodetree,treeDrivers,"nodes[""Mix.002""].inputs[0].default_value",0,"min(1,max(0,(elevation-200)/650))",見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,GN_AW_EaveDrops,drivers,"nodes[""WindX""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,GN_AW_EaveDrops,drivers,"nodes[""WindY""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,GN_AW_EaveDrops,drivers,"nodes[""DropSize""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,GN_AW_EaveDrops,drivers,"nodes[""FadeEnd""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,GN_AW_EaveDrops,drivers,"nodes[""Quality""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,GN_AW_EaveDrops,drivers,"nodes[""Spray""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,GN_AW_EaveDrops,drivers,"nodes[""EaveDuration""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,GN_AW_EaveDrops,drivers,"nodes[""DryStart""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,GN_AW_EaveDrops,drivers,"nodes[""動畫秒數""].outputs[0].default_value",0,frame*(0.041666666667),見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,GN_AW_EaveDrops,drivers,"nodes[""Residual""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,GN_AW_EaveDrops,drivers,"nodes[""Rain""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,GN_AW_EaveDrops,drivers,"nodes[""Eaves""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,GN_AW_EaveDrops,treeDrivers,"nodes[""WindX""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,GN_AW_EaveDrops,treeDrivers,"nodes[""WindY""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,GN_AW_EaveDrops,treeDrivers,"nodes[""DropSize""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,GN_AW_EaveDrops,treeDrivers,"nodes[""FadeEnd""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,GN_AW_EaveDrops,treeDrivers,"nodes[""Quality""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,GN_AW_EaveDrops,treeDrivers,"nodes[""Spray""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,GN_AW_EaveDrops,treeDrivers,"nodes[""EaveDuration""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,GN_AW_EaveDrops,treeDrivers,"nodes[""DryStart""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,GN_AW_EaveDrops,treeDrivers,"nodes[""動畫秒數""].outputs[0].default_value",0,frame*(0.041666666667),見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,GN_AW_EaveDrops,treeDrivers,"nodes[""Residual""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,GN_AW_EaveDrops,treeDrivers,"nodes[""Rain""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,GN_AW_EaveDrops,treeDrivers,"nodes[""Eaves""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,GN_B2_Drip_Drops,drivers,"nodes[""DropSize""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,GN_B2_Drip_Drops,drivers,"nodes[""FadeEnd""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,GN_B2_Drip_Drops,drivers,"nodes[""Quality""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,GN_B2_Drip_Drops,drivers,"nodes[""Spray""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,GN_B2_Drip_Drops,treeDrivers,"nodes[""DropSize""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,GN_B2_Drip_Drops,treeDrivers,"nodes[""FadeEnd""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,GN_B2_Drip_Drops,treeDrivers,"nodes[""Quality""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,GN_B2_Drip_Drops,treeDrivers,"nodes[""Spray""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,GN_B2_Waterfall_Spray,drivers,"nodes[""DropSize""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,GN_B2_Waterfall_Spray,drivers,"nodes[""FadeEnd""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,GN_B2_Waterfall_Spray,drivers,"nodes[""Quality""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,GN_B2_Waterfall_Spray,drivers,"nodes[""Spray""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,GN_B2_Waterfall_Spray,treeDrivers,"nodes[""DropSize""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,GN_B2_Waterfall_Spray,treeDrivers,"nodes[""FadeEnd""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,GN_B2_Waterfall_Spray,treeDrivers,"nodes[""Quality""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,GN_B2_Waterfall_Spray,treeDrivers,"nodes[""Spray""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,GN_B2_Weir_Spray,drivers,"nodes[""DropSize""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,GN_B2_Weir_Spray,drivers,"nodes[""FadeEnd""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,GN_B2_Weir_Spray,drivers,"nodes[""Quality""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,GN_B2_Weir_Spray,drivers,"nodes[""Spray""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,GN_B2_Weir_Spray,treeDrivers,"nodes[""DropSize""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,GN_B2_Weir_Spray,treeDrivers,"nodes[""FadeEnd""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,GN_B2_Weir_Spray,treeDrivers,"nodes[""Quality""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,GN_B2_Weir_Spray,treeDrivers,"nodes[""Spray""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,GN_Clock_Spray,drivers,"nodes[""DropSize""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,GN_Clock_Spray,drivers,"nodes[""FadeEnd""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,GN_Clock_Spray,drivers,"nodes[""Quality""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,GN_Clock_Spray,drivers,"nodes[""Spray""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,GN_Clock_Spray,treeDrivers,"nodes[""DropSize""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,GN_Clock_Spray,treeDrivers,"nodes[""FadeEnd""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,GN_Clock_Spray,treeDrivers,"nodes[""Quality""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,GN_Clock_Spray,treeDrivers,"nodes[""Spray""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,GN_Fountain_Spray,drivers,"nodes[""DropSize""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,GN_Fountain_Spray,drivers,"nodes[""FadeEnd""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,GN_Fountain_Spray,drivers,"nodes[""Quality""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,GN_Fountain_Spray,drivers,"nodes[""Spray""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,GN_Fountain_Spray,treeDrivers,"nodes[""DropSize""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,GN_Fountain_Spray,treeDrivers,"nodes[""FadeEnd""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,GN_Fountain_Spray,treeDrivers,"nodes[""Quality""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,GN_Fountain_Spray,treeDrivers,"nodes[""Spray""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,"GN_Meadow • active camera, wind and watershed mask",drivers,"nodes[""Value""].outputs[0].default_value",0,sensor/(2*lens),見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,"GN_Meadow • active camera, wind and watershed mask",drivers,"nodes[""Value.001""].outputs[0].default_value",0,y*py/(x*px),見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,"GN_Meadow • active camera, wind and watershed mask",treeDrivers,"nodes[""Value""].outputs[0].default_value",0,sensor/(2*lens),見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,"GN_Meadow • active camera, wind and watershed mask",treeDrivers,"nodes[""Value.001""].outputs[0].default_value",0,y*py/(x*px),見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,GN_Mill_Spray,drivers,"nodes[""DropSize""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,GN_Mill_Spray,drivers,"nodes[""FadeEnd""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,GN_Mill_Spray,drivers,"nodes[""Quality""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,GN_Mill_Spray,drivers,"nodes[""Spray""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,GN_Mill_Spray,treeDrivers,"nodes[""DropSize""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,GN_Mill_Spray,treeDrivers,"nodes[""FadeEnd""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,GN_Mill_Spray,treeDrivers,"nodes[""Quality""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,GN_Mill_Spray,treeDrivers,"nodes[""Spray""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,GN_Rain_Field,drivers,"nodes[""WindX""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,GN_Rain_Field,drivers,"nodes[""WindY""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,GN_Rain_Field,drivers,"nodes[""FadeEnd""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,GN_Rain_Field,drivers,"nodes[""Shelter""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,GN_Rain_Field,drivers,"nodes[""DropSize""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,GN_Rain_Field,drivers,"nodes[""Quality""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,GN_Rain_Field,drivers,"nodes[""Spray""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,GN_Rain_Field,drivers,"nodes[""DryStart""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,GN_Rain_Field,drivers,"nodes[""動畫秒數""].outputs[0].default_value",0,frame*(0.041666666667),見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,GN_Rain_Field,drivers,"nodes[""Residual""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,GN_Rain_Field,drivers,"nodes[""Rain""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,GN_Rain_Field,drivers,"nodes[""動畫秒數.001""].outputs[0].default_value",0,frame*(0.041666666667),見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,GN_Rain_Field,treeDrivers,"nodes[""WindX""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,GN_Rain_Field,treeDrivers,"nodes[""WindY""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,GN_Rain_Field,treeDrivers,"nodes[""FadeEnd""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,GN_Rain_Field,treeDrivers,"nodes[""Shelter""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,GN_Rain_Field,treeDrivers,"nodes[""DropSize""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,GN_Rain_Field,treeDrivers,"nodes[""Quality""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,GN_Rain_Field,treeDrivers,"nodes[""Spray""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,GN_Rain_Field,treeDrivers,"nodes[""DryStart""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,GN_Rain_Field,treeDrivers,"nodes[""動畫秒數""].outputs[0].default_value",0,frame*(0.041666666667),見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,GN_Rain_Field,treeDrivers,"nodes[""Residual""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,GN_Rain_Field,treeDrivers,"nodes[""Rain""].outputs[0].default_value",0,level,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,GN_Rain_Field,treeDrivers,"nodes[""動畫秒數.001""].outputs[0].default_value",0,frame*(0.041666666667),見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,HV E1 • Flora distances,drivers,"nodes[""Value""].outputs[0].default_value",0,0.0,見 NodeTrees
+Hidden_Village_Scene_Light.blend,node_groups,HV E1 • Flora distances,treeDrivers,"nodes[""Value""].outputs[0].default_value",0,0.0,見 NodeTrees
+Hidden_Village_Scene_Light.blend,objects,AW4_Plane_Canyon,drivers,hide_render,0,not probe or quality < 1,原設定關閉
+Hidden_Village_Scene_Light.blend,objects,AW4_Plane_Canyon,drivers,hide_viewport,0,not probe or quality < 1,原設定關閉
+Hidden_Village_Scene_Light.blend,objects,AW4_Plane_Lake,drivers,hide_render,0,not probe or quality < 1,原設定關閉
+Hidden_Village_Scene_Light.blend,objects,AW4_Plane_Lake,drivers,hide_viewport,0,not probe or quality < 1,原設定關閉
+Hidden_Village_Scene_Light.blend,objects,AW4_Plane_Summit,drivers,hide_render,0,not probe or quality < 1,原設定關閉
+Hidden_Village_Scene_Light.blend,objects,AW4_Plane_Summit,drivers,hide_viewport,0,not probe or quality < 1,原設定關閉
+Hidden_Village_Scene_Light.blend,objects,Clock_Lift,drivers,delta_scale,2,0.61+0.52*sin(frame*0.3100000000),條件式特效
+Hidden_Village_Scene_Light.blend,objects,Double oak waterwheel with scoops and iron straps,drivers,delta_rotation_euler,1,-(frame-1)*0.01291666667,遊戲繪製或放置候選
+Hidden_Village_Scene_Light.blend,objects,LowerReachWaterwheel,drivers,delta_rotation_euler,0,-(frame-1)*0.01090830782,遊戲繪製或放置候選
+Hidden_Village_Scene_Light.blend,objects,Mill_Lift,drivers,delta_scale,2,0.61+0.52*sin(frame*0.3054326191),條件式特效

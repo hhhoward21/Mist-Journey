@@ -1,0 +1,17 @@
+C:\Users\TUF\Documents\Codex\2026-12-12\new-chat\outputs\UnityMCP\SourceAssets\HiddenVillage\Tests\bin\Release\net10.0\VillageAudit.exe
+C:\Users\TUF\Documents\Codex\2026-12-12\new-chat\outputs\UnityMCP\SourceAssets\HiddenVillage\Tests\bin\Release\net10.0\VillageAudit.deps.json
+C:\Users\TUF\Documents\Codex\2026-12-12\new-chat\outputs\UnityMCP\SourceAssets\HiddenVillage\Tests\bin\Release\net10.0\VillageAudit.runtimeconfig.json
+C:\Users\TUF\Documents\Codex\2026-12-12\new-chat\outputs\UnityMCP\SourceAssets\HiddenVillage\Tests\bin\Release\net10.0\VillageAudit.dll
+C:\Users\TUF\Documents\Codex\2026-12-12\new-chat\outputs\UnityMCP\SourceAssets\HiddenVillage\Tests\bin\Release\net10.0\VillageAudit.pdb
+C:\Users\TUF\Documents\Codex\2026-12-12\new-chat\outputs\UnityMCP\SourceAssets\HiddenVillage\Tests\bin\Release\net10.0\Newtonsoft.Json.dll
+C:\Users\TUF\Documents\Codex\2026-12-12\new-chat\outputs\UnityMCP\SourceAssets\HiddenVillage\Tests\obj\Release\net10.0\VillageAudit.csproj.AssemblyReference.cache
+C:\Users\TUF\Documents\Codex\2026-12-12\new-chat\outputs\UnityMCP\SourceAssets\HiddenVillage\Tests\obj\Release\net10.0\VillageAudit.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\TUF\Documents\Codex\2026-12-12\new-chat\outputs\UnityMCP\SourceAssets\HiddenVillage\Tests\obj\Release\net10.0\VillageAudit.AssemblyInfoInputs.cache
+C:\Users\TUF\Documents\Codex\2026-12-12\new-chat\outputs\UnityMCP\SourceAssets\HiddenVillage\Tests\obj\Release\net10.0\VillageAudit.AssemblyInfo.cs
+C:\Users\TUF\Documents\Codex\2026-12-12\new-chat\outputs\UnityMCP\SourceAssets\HiddenVillage\Tests\obj\Release\net10.0\VillageAudit.csproj.CoreCompileInputs.cache
+C:\Users\TUF\Documents\Codex\2026-12-12\new-chat\outputs\UnityMCP\SourceAssets\HiddenVillage\Tests\obj\Release\net10.0\VillageA.79EE228A.Up2Date
+C:\Users\TUF\Documents\Codex\2026-12-12\new-chat\outputs\UnityMCP\SourceAssets\HiddenVillage\Tests\obj\Release\net10.0\VillageAudit.dll
+C:\Users\TUF\Documents\Codex\2026-12-12\new-chat\outputs\UnityMCP\SourceAssets\HiddenVillage\Tests\obj\Release\net10.0\refint\VillageAudit.dll
+C:\Users\TUF\Documents\Codex\2026-12-12\new-chat\outputs\UnityMCP\SourceAssets\HiddenVillage\Tests\obj\Release\net10.0\VillageAudit.pdb
+C:\Users\TUF\Documents\Codex\2026-12-12\new-chat\outputs\UnityMCP\SourceAssets\HiddenVillage\Tests\obj\Release\net10.0\VillageAudit.genruntimeconfig.cache
+C:\Users\TUF\Documents\Codex\2026-12-12\new-chat\outputs\UnityMCP\SourceAssets\HiddenVillage\Tests\obj\Release\net10.0\ref\VillageAudit.dll

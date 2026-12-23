@@ -1,0 +1,645 @@
+﻿Blender file,material,image,file,group,node,linked,muted
+Hidden_Village_Scene_Light.blend,West falls limestone • Color,cliff_side_disp_2k.png,,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Scene_Light.blend,West falls limestone • Color,cliff_side_diff_2k.jpg,,Shader Nodetree,Image Texture.001,True,False
+Hidden_Village_Scene_Light.blend,West falls limestone • Color,cliff_side_disp_2k.png,,Shader Nodetree,Image Texture.002,True,False
+Hidden_Village_Scene_Light.blend,West falls limestone • Color,cliff_side_diff_2k.jpg,,Shader Nodetree,Image Texture.003,True,False
+Hidden_Village_Scene_Light.blend,West falls limestone • Color,cliff_side_disp_2k.png,,Shader Nodetree,Image Texture.004,True,False
+Hidden_Village_Scene_Light.blend,Weathered washed campus concrete.002,Image_3,,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Scene_Light.blend,Weathered washed campus concrete.001,Image_3,,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Scene_Light.blend,Weathered washed campus concrete,Image_3,,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Scene_Light.blend,Village water / pool.004,Image_7,,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Scene_Light.blend,Village water / pond.002,Image_7,,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Scene_Light.blend,Village water / lake,Image_21,,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Scene_Light.blend,Village water / lake,Image_7,,Shader Nodetree,Image Texture.001,True,False
+Hidden_Village_Scene_Light.blend,Sandstone • Color,gravel_floor_diff_2k.jpg,,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Scene_Light.blend,Sandstone • Color,gravel_floor_rough_2k.jpg,,Shader Nodetree,Image Texture.001,True,False
+Hidden_Village_Scene_Light.blend,Sandstone • Color,gravel_floor_disp_2k.png,,Shader Nodetree,Image Texture.002,True,False
+Hidden_Village_Scene_Light.blend,Sandstone • Color,cliff_side_diff_2k.jpg,,Shader Nodetree,Image Texture.003,True,False
+Hidden_Village_Scene_Light.blend,Sandstone • Color,cliff_side_rough_2k.jpg,,Shader Nodetree,Image Texture.004,True,False
+Hidden_Village_Scene_Light.blend,Sandstone • Color,cliff_side_disp_2k.png,,Shader Nodetree,Image Texture.005,True,False
+Hidden_Village_Scene_Light.blend,Sandstone • Color,cliff_side_disp_2k.png,,Shader Nodetree,Image Texture.006,True,False
+Hidden_Village_Scene_Light.blend,Sandstone • Color,cliff_side_diff_2k.jpg,,Shader Nodetree,Image Texture.007,True,False
+Hidden_Village_Scene_Light.blend,Material_531,Image_20,,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Scene_Light.blend,Material_530,Image_19,,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Scene_Light.blend,Material_522.001,Image_17,,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Scene_Light.blend,Material_498.090,Image_17,,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Scene_Light.blend,Material_498.089,Image_17,,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Scene_Light.blend,Material_498.088,Image_17,,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Scene_Light.blend,Material_498.087,Image_17,,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Scene_Light.blend,Material_498.086,Image_17,,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Scene_Light.blend,Material_498.085,Image_17,,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Scene_Light.blend,Material_498.084,Image_17,,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Scene_Light.blend,Material_498.083,Image_17,,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Scene_Light.blend,Material_498.082,Image_17,,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Scene_Light.blend,Material_498.081,Image_17,,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Scene_Light.blend,Material_498.080,Image_17,,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Scene_Light.blend,Material_498.079,Image_17,,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Scene_Light.blend,Material_498.078,Image_17,,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Scene_Light.blend,Material_498.077,Image_17,,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Scene_Light.blend,Material_498.076,Image_17,,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Scene_Light.blend,Material_498.075,Image_17,,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Scene_Light.blend,Material_498.074,Image_17,,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Scene_Light.blend,Material_498.073,Image_17,,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Scene_Light.blend,Material_498.072,Image_17,,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Scene_Light.blend,Material_498.071,Image_17,,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Scene_Light.blend,Material_498.070,Image_17,,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Scene_Light.blend,Material_498.069,Image_17,,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Scene_Light.blend,Material_498.068,Image_17,,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Scene_Light.blend,Material_498.067,Image_17,,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Scene_Light.blend,Material_498.066,Image_17,,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Scene_Light.blend,Material_498.065,Image_17,,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Scene_Light.blend,Material_498.064,Image_17,,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Scene_Light.blend,Material_498.063,Image_17,,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Scene_Light.blend,Material_498.062,Image_17,,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Scene_Light.blend,Material_498.061,Image_17,,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Scene_Light.blend,Material_498.060,Image_17,,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Scene_Light.blend,Material_498.059,Image_17,,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Scene_Light.blend,Material_498.058,Image_17,,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Scene_Light.blend,Material_498.057,Image_17,,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Scene_Light.blend,Material_498.056,Image_17,,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Scene_Light.blend,Material_498.055,Image_17,,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Scene_Light.blend,Material_498.054,Image_17,,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Scene_Light.blend,Material_498.053,Image_17,,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Scene_Light.blend,Material_498.052,Image_17,,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Scene_Light.blend,Material_498.051,Image_17,,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Scene_Light.blend,Material_498.050,Image_17,,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Scene_Light.blend,Material_498.049,Image_17,,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Scene_Light.blend,Material_498.048,Image_17,,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Scene_Light.blend,Material_498.047,Image_17,,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Scene_Light.blend,Material_498.046,Image_17,,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Scene_Light.blend,Material_498.045,Image_17,,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Scene_Light.blend,Material_498.044,Image_17,,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Scene_Light.blend,Material_498.043,Image_17,,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Scene_Light.blend,Material_498.042,Image_17,,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Scene_Light.blend,Material_498.041,Image_17,,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Scene_Light.blend,Material_498.040,Image_17,,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Scene_Light.blend,Material_498.039,Image_17,,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Scene_Light.blend,Material_498.038,Image_17,,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Scene_Light.blend,Material_498.037,Image_17,,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Scene_Light.blend,Material_498.036,Image_17,,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Scene_Light.blend,Material_498.035,Image_17,,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Scene_Light.blend,Material_498.034,Image_17,,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Scene_Light.blend,Material_498.033,Image_17,,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Scene_Light.blend,Material_498.032,Image_17,,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Scene_Light.blend,Material_498.031,Image_17,,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Scene_Light.blend,Material_498.030,Image_17,,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Scene_Light.blend,Material_498.029,Image_17,,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Scene_Light.blend,Material_498.028,Image_17,,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Scene_Light.blend,Material_498.027,Image_17,,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Scene_Light.blend,Material_498.026,Image_17,,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Scene_Light.blend,Material_498.025,Image_17,,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Scene_Light.blend,Material_498.024,Image_17,,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Scene_Light.blend,Material_498.023,Image_17,,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Scene_Light.blend,Material_498.022,Image_17,,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Scene_Light.blend,Material_498.021,Image_17,,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Scene_Light.blend,Material_498.020,Image_17,,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Scene_Light.blend,Material_498.019,Image_17,,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Scene_Light.blend,Material_498.018,Image_17,,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Scene_Light.blend,Material_498.017,Image_17,,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Scene_Light.blend,Material_498.016,Image_17,,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Scene_Light.blend,Material_498.015,Image_17,,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Scene_Light.blend,Material_498.014,Image_17,,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Scene_Light.blend,Material_498.013,Image_17,,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Scene_Light.blend,Material_498.012,Image_17,,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Scene_Light.blend,Material_498.011,Image_17,,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Scene_Light.blend,Material_498.010,Image_17,,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Scene_Light.blend,Material_498.009,Image_17,,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Scene_Light.blend,Material_498.008,Image_17,,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Scene_Light.blend,Material_498.007,Image_17,,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Scene_Light.blend,Material_498.006,Image_17,,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Scene_Light.blend,Material_498.005,Image_17,,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Scene_Light.blend,Material_498.004,Image_17,,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Scene_Light.blend,Material_498.003,Image_17,,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Scene_Light.blend,Material_498.002,Image_17,,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Scene_Light.blend,Material_498.001,Image_17,,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Scene_Light.blend,Material_496,CampusGround_Albedo.png,,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Scene_Light.blend,Material_493,Image_16,,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Scene_Light.blend,Material_488.001,Image_16,,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Scene_Light.blend,Material_487.001,Image_16,,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Scene_Light.blend,Material_485.001,Image_16,,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Scene_Light.blend,Material_483.001,Image_16,,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Scene_Light.blend,Material_482.001,Image_16,,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Scene_Light.blend,Material_481.001,Image_16,,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Scene_Light.blend,Material_480.001,Image_16,,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Scene_Light.blend,Material_479.001,Image_16,,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Scene_Light.blend,Material_478.001,Image_16,,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Scene_Light.blend,Material_477.001,Image_16,,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Scene_Light.blend,Material_476.001,Image_16,,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Scene_Light.blend,Material_475.001,Image_16,,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Scene_Light.blend,Material_474.001,Image_16,,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Scene_Light.blend,Material_473.001,Image_16,,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Scene_Light.blend,Material_472.001,Image_16,,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Scene_Light.blend,Material_470.001,Image_16,,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Scene_Light.blend,Material_469.001,Image_16,,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Scene_Light.blend,Material_468.001,Image_16,,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Scene_Light.blend,Material_467.001,Image_16,,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Scene_Light.blend,Material_466.001,Image_16,,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Scene_Light.blend,Material_465.001,Image_16,,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Scene_Light.blend,Material_464.001,Image_16,,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Scene_Light.blend,Material_463.001,Image_16,,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Scene_Light.blend,Material_462.001,Image_16,,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Scene_Light.blend,Material_460.001,Image_16,,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Scene_Light.blend,Material_459.001,Image_16,,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Scene_Light.blend,Material_458.001,Image_16,,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Scene_Light.blend,Material_457.001,Image_16,,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Scene_Light.blend,Material_456,Image_15,,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Scene_Light.blend,Material_454,Image_15,,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Scene_Light.blend,Material_452,Image_14,,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Scene_Light.blend,Material_451,Image_14,,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Scene_Light.blend,Material_450,Image_14,,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Scene_Light.blend,Material_449,Image_14,,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Scene_Light.blend,Material_448,Image_14,,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Scene_Light.blend,Material_447,Image_14,,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Scene_Light.blend,Material_446,Image_14,,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Scene_Light.blend,Material_445,Image_14,,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Scene_Light.blend,Material_444,Image_14,,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Scene_Light.blend,Material_438,Image_14,,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Scene_Light.blend,Material_437,Image_14,,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Scene_Light.blend,Material_436,Image_14,,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Scene_Light.blend,Material_434,Image_14,,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Scene_Light.blend,Material_433,Image_14,,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Scene_Light.blend,Material_432,Image_14,,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Scene_Light.blend,Material_431,Image_14,,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Scene_Light.blend,Material_430,Image_14,,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Scene_Light.blend,Material_429,Image_14,,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Scene_Light.blend,Material_427,Image_13,,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Scene_Light.blend,Material_419,Image_11,,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Scene_Light.blend,Material_417.001,Image_10,,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Scene_Light.blend,Material_414.001,Image_10,,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Scene_Light.blend,Material_411.001,Image_10,,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Scene_Light.blend,Material_409,Image_9,,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Scene_Light.blend,Material_397,Image_1,,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Scene_Light.blend,Material_394,Image_1,,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Scene_Light.blend,Material_389,Image_5,,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Scene_Light.blend,Material_379,Image_5,,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Scene_Light.blend,Material_378,Image_1,,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Scene_Light.blend,Material_368,Image_1,,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Scene_Light.blend,Material_367,Image_1,,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Scene_Light.blend,CampusGround • roadbed and meadow loam,CampusGround_Albedo.png,,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Scene_Light.blend,CampusGround • roadbed and meadow loam,GrassMask_Clearance.png,,Shader Nodetree,Image Texture.001,True,False
+Hidden_Village_Scene_Light.blend,CampusGround • roadbed and meadow loam,RoadWheelTracks.png,,Shader Nodetree,Image Texture.002,True,False
+Hidden_Village_Scene_Light.blend,CampusGround • roadbed and meadow loam,RoadSoilCoverage.png,,Shader Nodetree,Image Texture.003,True,False
+Hidden_Village_Scene_Light.blend,CampusGround • roadbed and meadow loam,brown_mud_03_diff_2k.jpg,,Shader Nodetree,Image Texture.004,True,False
+Hidden_Village_Scene_Light.blend,CampusGround • roadbed and meadow loam,brown_mud_03_rough_2k.jpg,,Shader Nodetree,Image Texture.005,True,False
+Hidden_Village_Scene_Light.blend,CampusGround • roadbed and meadow loam,brown_mud_03_disp_2k.png,,Shader Nodetree,Image Texture.006,True,False
+Hidden_Village_Scene_Light.blend,CampusGround • roadbed and meadow loam,gravel_floor_diff_2k.jpg,,Shader Nodetree,Image Texture.007,True,False
+Hidden_Village_Scene_Light.blend,CampusGround • roadbed and meadow loam,gravel_floor_disp_2k.png,,Shader Nodetree,Image Texture.008,True,False
+Hidden_Village_Scene_Light.blend,CampusGround • roadbed and meadow loam,brown_mud_03_disp_2k.png,,Shader Nodetree,Image Texture.009,True,False
+Hidden_Village_Scene_Light.blend,B42 · thicket · .gs_pl1_img.227,.gs_pl1_img.227,,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Scene_Light.blend,B42 · thicket · .gs_pl1_img.203,.gs_pl1_img.203,HV_bc4993722a882331ff9c66bc.png,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Scene_Light.blend,B42 · thicket · .gs_pl1_img.154,.gs_pl1_img.154,,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Scene_Light.blend,B42 · tea · .gs_pl1_img.102,.gs_pl1_img.102,,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Scene_Light.blend,B42 · reed · .gs_pl1_img.169,.gs_pl1_img.169,,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Scene_Light.blend,B42 · reed · .gs_pl1_img.156,.gs_pl1_img.156,HV_2038339370a384f7e3fcfd55.png,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Scene_Light.blend,B42 · plume · .gs_pl1_img.159,.gs_pl1_img.159,HV_4e43fc9446974aeb79d53da2.png,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Scene_Light.blend,B42 · moss · .gs_pl1_img.007,.gs_pl1_img.007,,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Scene_Light.blend,B42 · ivy · .gs_pl1_img.002,.gs_pl1_img.002,HV_9e71b18658f9e33f437d63b8.png,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Scene_Light.blend,B42 · herb · .gs_pl1_img.227,.gs_pl1_img.227,,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Scene_Light.blend,B42 · ground · .gs_pl1_img.050,CampusGround_Albedo.png,,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Scene_Light.blend,B42 · ground · .gs_pl1_img.050,.gs_pl1_img.003,HV_67ce48a80657ed18dd2d00c9.jpg,Shader Nodetree,Image Texture.001,True,False
+Hidden_Village_Scene_Light.blend,B42 · grain · .gs_pl1_img.171,.gs_pl1_img.171,,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Scene_Light.blend,B42 · fern · .gs_pl1_img.203,.gs_pl1_img.203,HV_bc4993722a882331ff9c66bc.png,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Scene_Light.blend,B42 · crop · .gs_pl1_img.178,.gs_pl1_img.178,,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Scene_Light.blend,B42 · crop · .gs_pl1_img.032,.gs_pl1_img.004,,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Scene_Light.blend,B42 · bush · .gs_pl1_img.002,.gs_pl1_img.002,HV_9e71b18658f9e33f437d63b8.png,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Scene_Light.blend,B42 · bamboo · .gs_pl1_img.032,.gs_pl1_img.004,,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Scene_Light.blend,B41 • Continuous fibre 323 1,6818963650e4a2b3.png,HV_6818963650e4a2b3575471d4.png,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Scene_Light.blend,B41 • Continuous fibre 319 78,6818963650e4a2b3.png,HV_6818963650e4a2b3575471d4.png,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Scene_Light.blend,B4 Stone • Material_498.089,Image_17,,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Scene_Light.blend,B4 Stone • Material_498.088,Image_17,,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Scene_Light.blend,B4 Stone • Material_498.087,Image_17,,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Scene_Light.blend,B4 Stone • Material_498.086,Image_17,,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Scene_Light.blend,B4 Stone • Material_498.085,Image_17,,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Scene_Light.blend,B4 Stone • Material_498.084,Image_17,,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Scene_Light.blend,B4 Stone • Material_498.083,Image_17,,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Scene_Light.blend,B4 Stone • Material_498.082,Image_17,,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Scene_Light.blend,B4 Stone • Material_498.081,Image_17,,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Scene_Light.blend,B4 Stone • Material_498.080,Image_17,,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Scene_Light.blend,B4 Stone • Material_498.079,Image_17,,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Scene_Light.blend,B4 Stone • Material_498.078,Image_17,,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Scene_Light.blend,B4 Stone • Material_498.077,Image_17,,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Scene_Light.blend,B4 Stone • Material_498.076,Image_17,,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Scene_Light.blend,B4 Stone • Material_498.075,Image_17,,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Scene_Light.blend,B4 Stone • Material_498.074,Image_17,,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Scene_Light.blend,B4 Stone • Material_498.073,Image_17,,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Scene_Light.blend,B4 Stone • Material_498.072,Image_17,,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Scene_Light.blend,B4 Stone • Material_498.071,Image_17,,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Scene_Light.blend,B4 Stone • Material_498.070,Image_17,,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Scene_Light.blend,B4 Stone • Material_498.069,Image_17,,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Scene_Light.blend,B4 Stone • Material_498.068,Image_17,,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Scene_Light.blend,B4 Stone • Material_498.067,Image_17,,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Scene_Light.blend,B4 Stone • Material_498.066,Image_17,,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Scene_Light.blend,B4 Stone • Material_498.065,Image_17,,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Scene_Light.blend,B4 Stone • Material_498.064,Image_17,,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Scene_Light.blend,B4 Stone • Material_498.063,Image_17,,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Scene_Light.blend,B4 Stone • Material_498.062,Image_17,,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Scene_Light.blend,B4 Stone • Material_498.061,Image_17,,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Scene_Light.blend,B4 Stone • Material_498.060,Image_17,,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Scene_Light.blend,B4 Stone • Material_498.059,Image_17,,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Scene_Light.blend,B4 Stone • Material_498.058,Image_17,,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Scene_Light.blend,B4 Stone • Material_498.057,Image_17,,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Scene_Light.blend,B4 Stone • Material_498.056,Image_17,,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Scene_Light.blend,B4 Stone • Material_498.055,Image_17,,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Scene_Light.blend,B4 Stone • Material_498.054,Image_17,,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Scene_Light.blend,B4 Stone • Material_498.053,Image_17,,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Scene_Light.blend,B4 Stone • Material_498.052,Image_17,,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Scene_Light.blend,B4 Stone • Material_498.051,Image_17,,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Scene_Light.blend,B4 Stone • Material_498.050,Image_17,,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Scene_Light.blend,B4 Stone • Material_498.049,Image_17,,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Scene_Light.blend,B4 Stone • Material_498.048,Image_17,,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Scene_Light.blend,B4 Stone • Material_498.047,Image_17,,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Scene_Light.blend,B4 Stone • Material_498.046,Image_17,,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Scene_Light.blend,B4 Stone • Material_498.045,Image_17,,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Scene_Light.blend,B4 Stone • Material_498.044,Image_17,,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Scene_Light.blend,B4 Stone • Material_498.043,Image_17,,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Scene_Light.blend,B4 Stone • Material_498.042,Image_17,,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Scene_Light.blend,B4 Stone • Material_498.041,Image_17,,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Scene_Light.blend,B4 Stone • Material_498.040,Image_17,,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Scene_Light.blend,B4 Stone • Material_498.039,Image_17,,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Scene_Light.blend,B4 Stone • Material_498.038,Image_17,,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Scene_Light.blend,B4 Stone • Material_498.037,Image_17,,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Scene_Light.blend,B4 Stone • Material_498.036,Image_17,,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Scene_Light.blend,B4 Stone • Material_498.035,Image_17,,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Scene_Light.blend,B4 Stone • Material_498.034,Image_17,,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Scene_Light.blend,B4 Stone • Material_498.033,Image_17,,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Scene_Light.blend,B4 Stone • Material_498.032,Image_17,,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Scene_Light.blend,B4 Stone • Material_498.031,Image_17,,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Scene_Light.blend,B4 Stone • Material_498.030,Image_17,,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Scene_Light.blend,B4 Stone • Material_498.029,Image_17,,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Scene_Light.blend,B4 Stone • Material_498.028,Image_17,,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Scene_Light.blend,B4 Stone • Material_498.027,Image_17,,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Scene_Light.blend,B4 Stone • Material_498.026,Image_17,,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Scene_Light.blend,B4 Stone • Material_498.025,Image_17,,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Scene_Light.blend,B4 Stone • Material_498.024,Image_17,,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Scene_Light.blend,B4 Stone • Material_498.023,Image_17,,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Scene_Light.blend,B4 Stone • Material_498.022,Image_17,,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Scene_Light.blend,B4 Stone • Material_498.021,Image_17,,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Scene_Light.blend,B4 Stone • Material_498.020,Image_17,,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Scene_Light.blend,B4 Stone • Material_498.019,Image_17,,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Scene_Light.blend,B4 Stone • Material_498.018,Image_17,,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Scene_Light.blend,B4 Stone • Material_498.017,Image_17,,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Scene_Light.blend,B4 Stone • Material_498.016,Image_17,,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Scene_Light.blend,B4 Stone • Material_498.015,Image_17,,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Scene_Light.blend,B4 Stone • Material_498.014,Image_17,,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Scene_Light.blend,B4 Stone • Material_498.013,Image_17,,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Scene_Light.blend,B4 Stone • Material_498.012,Image_17,,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Scene_Light.blend,B4 Stone • Material_498.011,Image_17,,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Scene_Light.blend,B4 Stone • Material_498.010,Image_17,,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Scene_Light.blend,B4 Stone • Material_498.009,Image_17,,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Scene_Light.blend,B4 Stone • Material_498.008,Image_17,,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Scene_Light.blend,B4 Stone • Material_498.007,Image_17,,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Scene_Light.blend,B4 Stone • Material_498.006,Image_17,,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Scene_Light.blend,B4 Stone • Material_498.005,Image_17,,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Scene_Light.blend,B4 Stone • Material_498.004,Image_17,,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Scene_Light.blend,B4 Stone • Material_498.003,Image_17,,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Scene_Light.blend,B4 Stone • Material_498.002,Image_17,,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Scene_Light.blend,B4 Stone • Material_414.001,Image_10,,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Scene_Light.blend,B4 Stone • Material_368,Image_1,,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Scene_Light.blend,B4 Ruin • Weathered washed campus concrete.002,Image_3,,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Scene_Light.blend,B4 Ruin • Weathered washed campus concrete.001,Image_3,,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Scene_Light.blend,B4 Ruin • Weathered washed campus concrete,Image_3,,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Scene_Light.blend,B4 Radial • Material_429,Image_14,,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Scene_Light.blend,B4 Radial • Material_411.001,Image_10,,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Scene_Light.blend,B4 Radial • Material_367,Image_1,,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Scene_Light.blend,B4 Oak Z • Material_488.001,Image_16,,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Scene_Light.blend,B4 Oak Z • Material_487.001,Image_16,,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Scene_Light.blend,B4 Oak Z • Material_485.001,Image_16,,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Scene_Light.blend,B4 Oak Z • Material_483.001,Image_16,,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Scene_Light.blend,B4 Oak Z • Material_482.001,Image_16,,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Scene_Light.blend,B4 Oak Z • Material_481.001,Image_16,,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Scene_Light.blend,B4 Oak Z • Material_480.001,Image_16,,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Scene_Light.blend,B4 Oak Z • Material_478.001,Image_16,,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Scene_Light.blend,B4 Oak Z • Material_475.001,Image_16,,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Scene_Light.blend,B4 Oak Z • Material_474.001,Image_16,,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Scene_Light.blend,B4 Oak Z • Material_472.001,Image_16,,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Scene_Light.blend,B4 Oak Z • Material_470.001,Image_16,,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Scene_Light.blend,B4 Oak Z • Material_469.001,Image_16,,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Scene_Light.blend,B4 Oak Z • Material_465.001,Image_16,,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Scene_Light.blend,B4 Oak Z • Material_464.001,Image_16,,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Scene_Light.blend,B4 Oak Z • Material_463.001,Image_16,,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Scene_Light.blend,B4 Oak Z • Material_462.001,Image_16,,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Scene_Light.blend,B4 Oak Z • Material_460.001,Image_16,,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Scene_Light.blend,B4 Oak Z • Material_459.001,Image_16,,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Scene_Light.blend,B4 Oak Z • Material_458.001,Image_16,,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Scene_Light.blend,B4 Oak Z • Material_457.001,Image_16,,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Scene_Light.blend,B4 Oak Y • Material_466.001,Image_16,,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Scene_Light.blend,B4 Oak X • Material_479.001,Image_16,,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Scene_Light.blend,B4 Oak X • Material_477.001,Image_16,,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Scene_Light.blend,B4 Oak X • Material_476.001,Image_16,,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Scene_Light.blend,B4 Oak X • Material_473.001,Image_16,,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Scene_Light.blend,B4 Oak X • Material_468.001,Image_16,,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Scene_Light.blend,B4 Oak X • Material_467.001,Image_16,,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Scene_Light.blend,B4 Joined oak • Material_493,Image_16,,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Scene_Light.blend,B4 Floor • Material_436,Image_14,,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Scene_Light.blend,B4 Bronze • Material_389,Image_5,,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Scene_Light.blend,B4 Bronze • Material_379,Image_5,,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Scene_Light.blend,B4 Block • Material_522.001,Image_17,,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Scene_Light.blend,B4 Block • Material_454,Image_15,,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Scene_Light.blend,B4 Block • Material_378,Image_1,,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Scene_Light.blend,B4 Bark • B3 bark old,6818963650e4a2b3.png,HV_6818963650e4a2b3575471d4.png,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Scene_Light.blend,B4 Aqueduct • Sandstone • Color,gravel_floor_diff_2k.jpg,,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Scene_Light.blend,B4 Aqueduct • Sandstone • Color,gravel_floor_rough_2k.jpg,,Shader Nodetree,Image Texture.001,True,False
+Hidden_Village_Scene_Light.blend,B4 Aqueduct • Sandstone • Color,gravel_floor_disp_2k.png,,Shader Nodetree,Image Texture.002,True,False
+Hidden_Village_Scene_Light.blend,B4 Aqueduct • Sandstone • Color,cliff_side_diff_2k.jpg,,Shader Nodetree,Image Texture.003,True,False
+Hidden_Village_Scene_Light.blend,B4 Aqueduct • Sandstone • Color,cliff_side_rough_2k.jpg,,Shader Nodetree,Image Texture.004,True,False
+Hidden_Village_Scene_Light.blend,B4 Aqueduct • Sandstone • Color,cliff_side_disp_2k.png,,Shader Nodetree,Image Texture.005,True,False
+Hidden_Village_Scene_Light.blend,B4 Aqueduct • Sandstone • Color,cliff_side_disp_2k.png,,Shader Nodetree,Image Texture.006,True,False
+Hidden_Village_Scene_Light.blend,B4 Aqueduct • Sandstone • Color,cliff_side_diff_2k.jpg,,Shader Nodetree,Image Texture.007,True,False
+Hidden_Village_Scene_Light.blend,B4 Aqueduct • Material_448,Image_14,,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Scene_Light.blend,B4 Aqueduct • Material_447,Image_14,,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Scene_Light.blend,B4 Aqueduct • Material_438,Image_14,,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Scene_Light.blend,B4 Aqueduct • Material_437,Image_14,,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Scene_Light.blend,B4 Aqueduct • Material_434,Image_14,,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Scene_Light.blend,B4 Aqueduct • Material_433,Image_14,,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Scene_Light.blend,B4 Aqueduct • Material_432,Image_14,,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Scene_Light.blend,B4 Aqueduct • Material_431,Image_14,,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Scene_Light.blend,B4 Aqueduct • Material_430,Image_14,,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Scene_Light.blend,B4 Aqueduct • Material_397,Image_1,,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Scene_Light.blend,B3 Weathering Waterworn rock shoulders and planted ,Image_10,,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Scene_Light.blend,B3 Weathering Sandstone cliffs and alluvial banks,gravel_floor_diff_2k.jpg,,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Scene_Light.blend,B3 Weathering Sandstone cliffs and alluvial banks,gravel_floor_rough_2k.jpg,,Shader Nodetree,Image Texture.001,True,False
+Hidden_Village_Scene_Light.blend,B3 Weathering Sandstone cliffs and alluvial banks,gravel_floor_disp_2k.png,,Shader Nodetree,Image Texture.002,True,False
+Hidden_Village_Scene_Light.blend,B3 Weathering Sandstone cliffs and alluvial banks,cliff_side_diff_2k.jpg,,Shader Nodetree,Image Texture.003,True,False
+Hidden_Village_Scene_Light.blend,B3 Weathering Sandstone cliffs and alluvial banks,cliff_side_rough_2k.jpg,,Shader Nodetree,Image Texture.004,True,False
+Hidden_Village_Scene_Light.blend,B3 Weathering Sandstone cliffs and alluvial banks,cliff_side_disp_2k.png,,Shader Nodetree,Image Texture.005,True,False
+Hidden_Village_Scene_Light.blend,B3 Weathering Sandstone cliffs and alluvial banks,cliff_side_disp_2k.png,,Shader Nodetree,Image Texture.006,True,False
+Hidden_Village_Scene_Light.blend,B3 Weathering Sandstone cliffs and alluvial banks,cliff_side_diff_2k.jpg,,Shader Nodetree,Image Texture.007,True,False
+Hidden_Village_Scene_Light.blend,B3 Weathering Rockfall and gravel bar cobbles • pro,gravel_floor_diff_2k.jpg,,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Scene_Light.blend,B3 Weathering Rockfall and gravel bar cobbles • pro,gravel_floor_rough_2k.jpg,,Shader Nodetree,Image Texture.001,True,False
+Hidden_Village_Scene_Light.blend,B3 Weathering Rockfall and gravel bar cobbles • pro,gravel_floor_disp_2k.png,,Shader Nodetree,Image Texture.002,True,False
+Hidden_Village_Scene_Light.blend,B3 Weathering Bedded rock spur 6,gravel_floor_diff_2k.jpg,,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Scene_Light.blend,B3 Weathering Bedded rock spur 6,gravel_floor_rough_2k.jpg,,Shader Nodetree,Image Texture.001,True,False
+Hidden_Village_Scene_Light.blend,B3 Weathering Bedded rock spur 6,gravel_floor_disp_2k.png,,Shader Nodetree,Image Texture.002,True,False
+Hidden_Village_Scene_Light.blend,B3 Weathering Bedded rock spur 6,cliff_side_diff_2k.jpg,,Shader Nodetree,Image Texture.003,True,False
+Hidden_Village_Scene_Light.blend,B3 Weathering Bedded rock spur 6,cliff_side_rough_2k.jpg,,Shader Nodetree,Image Texture.004,True,False
+Hidden_Village_Scene_Light.blend,B3 Weathering Bedded rock spur 6,cliff_side_disp_2k.png,,Shader Nodetree,Image Texture.005,True,False
+Hidden_Village_Scene_Light.blend,B3 Weathering Bedded rock spur 6,cliff_side_disp_2k.png,,Shader Nodetree,Image Texture.006,True,False
+Hidden_Village_Scene_Light.blend,B3 Weathering Bedded rock spur 6,cliff_side_diff_2k.jpg,,Shader Nodetree,Image Texture.007,True,False
+Hidden_Village_Scene_Light.blend,B3 Weathering Bedded rock spur 5,gravel_floor_diff_2k.jpg,,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Scene_Light.blend,B3 Weathering Bedded rock spur 5,gravel_floor_rough_2k.jpg,,Shader Nodetree,Image Texture.001,True,False
+Hidden_Village_Scene_Light.blend,B3 Weathering Bedded rock spur 5,gravel_floor_disp_2k.png,,Shader Nodetree,Image Texture.002,True,False
+Hidden_Village_Scene_Light.blend,B3 Weathering Bedded rock spur 5,cliff_side_diff_2k.jpg,,Shader Nodetree,Image Texture.003,True,False
+Hidden_Village_Scene_Light.blend,B3 Weathering Bedded rock spur 5,cliff_side_rough_2k.jpg,,Shader Nodetree,Image Texture.004,True,False
+Hidden_Village_Scene_Light.blend,B3 Weathering Bedded rock spur 5,cliff_side_disp_2k.png,,Shader Nodetree,Image Texture.005,True,False
+Hidden_Village_Scene_Light.blend,B3 Weathering Bedded rock spur 5,cliff_side_disp_2k.png,,Shader Nodetree,Image Texture.006,True,False
+Hidden_Village_Scene_Light.blend,B3 Weathering Bedded rock spur 5,cliff_side_diff_2k.jpg,,Shader Nodetree,Image Texture.007,True,False
+Hidden_Village_Scene_Light.blend,B3 Weathering Bedded rock spur 4,gravel_floor_diff_2k.jpg,,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Scene_Light.blend,B3 Weathering Bedded rock spur 4,gravel_floor_rough_2k.jpg,,Shader Nodetree,Image Texture.001,True,False
+Hidden_Village_Scene_Light.blend,B3 Weathering Bedded rock spur 4,gravel_floor_disp_2k.png,,Shader Nodetree,Image Texture.002,True,False
+Hidden_Village_Scene_Light.blend,B3 Weathering Bedded rock spur 4,cliff_side_diff_2k.jpg,,Shader Nodetree,Image Texture.003,True,False
+Hidden_Village_Scene_Light.blend,B3 Weathering Bedded rock spur 4,cliff_side_rough_2k.jpg,,Shader Nodetree,Image Texture.004,True,False
+Hidden_Village_Scene_Light.blend,B3 Weathering Bedded rock spur 4,cliff_side_disp_2k.png,,Shader Nodetree,Image Texture.005,True,False
+Hidden_Village_Scene_Light.blend,B3 Weathering Bedded rock spur 4,cliff_side_disp_2k.png,,Shader Nodetree,Image Texture.006,True,False
+Hidden_Village_Scene_Light.blend,B3 Weathering Bedded rock spur 4,cliff_side_diff_2k.jpg,,Shader Nodetree,Image Texture.007,True,False
+Hidden_Village_Scene_Light.blend,B3 Weathering Bedded rock spur 3,gravel_floor_diff_2k.jpg,,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Scene_Light.blend,B3 Weathering Bedded rock spur 3,gravel_floor_rough_2k.jpg,,Shader Nodetree,Image Texture.001,True,False
+Hidden_Village_Scene_Light.blend,B3 Weathering Bedded rock spur 3,gravel_floor_disp_2k.png,,Shader Nodetree,Image Texture.002,True,False
+Hidden_Village_Scene_Light.blend,B3 Weathering Bedded rock spur 3,cliff_side_diff_2k.jpg,,Shader Nodetree,Image Texture.003,True,False
+Hidden_Village_Scene_Light.blend,B3 Weathering Bedded rock spur 3,cliff_side_rough_2k.jpg,,Shader Nodetree,Image Texture.004,True,False
+Hidden_Village_Scene_Light.blend,B3 Weathering Bedded rock spur 3,cliff_side_disp_2k.png,,Shader Nodetree,Image Texture.005,True,False
+Hidden_Village_Scene_Light.blend,B3 Weathering Bedded rock spur 3,cliff_side_disp_2k.png,,Shader Nodetree,Image Texture.006,True,False
+Hidden_Village_Scene_Light.blend,B3 Weathering Bedded rock spur 3,cliff_side_diff_2k.jpg,,Shader Nodetree,Image Texture.007,True,False
+Hidden_Village_Scene_Light.blend,B3 Weathering Bedded rock spur 2,gravel_floor_diff_2k.jpg,,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Scene_Light.blend,B3 Weathering Bedded rock spur 2,gravel_floor_rough_2k.jpg,,Shader Nodetree,Image Texture.001,True,False
+Hidden_Village_Scene_Light.blend,B3 Weathering Bedded rock spur 2,gravel_floor_disp_2k.png,,Shader Nodetree,Image Texture.002,True,False
+Hidden_Village_Scene_Light.blend,B3 Weathering Bedded rock spur 2,cliff_side_diff_2k.jpg,,Shader Nodetree,Image Texture.003,True,False
+Hidden_Village_Scene_Light.blend,B3 Weathering Bedded rock spur 2,cliff_side_rough_2k.jpg,,Shader Nodetree,Image Texture.004,True,False
+Hidden_Village_Scene_Light.blend,B3 Weathering Bedded rock spur 2,cliff_side_disp_2k.png,,Shader Nodetree,Image Texture.005,True,False
+Hidden_Village_Scene_Light.blend,B3 Weathering Bedded rock spur 2,cliff_side_disp_2k.png,,Shader Nodetree,Image Texture.006,True,False
+Hidden_Village_Scene_Light.blend,B3 Weathering Bedded rock spur 2,cliff_side_diff_2k.jpg,,Shader Nodetree,Image Texture.007,True,False
+Hidden_Village_Scene_Light.blend,B3 Weathering Bedded rock spur 1,gravel_floor_diff_2k.jpg,,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Scene_Light.blend,B3 Weathering Bedded rock spur 1,gravel_floor_rough_2k.jpg,,Shader Nodetree,Image Texture.001,True,False
+Hidden_Village_Scene_Light.blend,B3 Weathering Bedded rock spur 1,gravel_floor_disp_2k.png,,Shader Nodetree,Image Texture.002,True,False
+Hidden_Village_Scene_Light.blend,B3 Weathering Bedded rock spur 1,cliff_side_diff_2k.jpg,,Shader Nodetree,Image Texture.003,True,False
+Hidden_Village_Scene_Light.blend,B3 Weathering Bedded rock spur 1,cliff_side_rough_2k.jpg,,Shader Nodetree,Image Texture.004,True,False
+Hidden_Village_Scene_Light.blend,B3 Weathering Bedded rock spur 1,cliff_side_disp_2k.png,,Shader Nodetree,Image Texture.005,True,False
+Hidden_Village_Scene_Light.blend,B3 Weathering Bedded rock spur 1,cliff_side_disp_2k.png,,Shader Nodetree,Image Texture.006,True,False
+Hidden_Village_Scene_Light.blend,B3 Weathering Bedded rock spur 1,cliff_side_diff_2k.jpg,,Shader Nodetree,Image Texture.007,True,False
+Hidden_Village_Scene_Light.blend,B2 · lake,Image_21,,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Scene_Light.blend,B2 wet · West falls limestone • Color,cliff_side_disp_2k.png,,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Scene_Light.blend,B2 wet · West falls limestone • Color,cliff_side_diff_2k.jpg,,Shader Nodetree,Image Texture.001,True,False
+Hidden_Village_Scene_Light.blend,B2 wet · West falls limestone • Color,cliff_side_disp_2k.png,,Shader Nodetree,Image Texture.002,True,False
+Hidden_Village_Scene_Light.blend,B2 wet · West falls limestone • Color,cliff_side_diff_2k.jpg,,Shader Nodetree,Image Texture.003,True,False
+Hidden_Village_Scene_Light.blend,B2 wet · West falls limestone • Color,cliff_side_disp_2k.png,,Shader Nodetree,Image Texture.004,True,False
+Hidden_Village_Scene_Light.blend,B2 wet · Material_444,Image_14,,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Scene_Light.blend,B2 wet · Material_394,Image_1,,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Scene_Light.blend,Alluvial gravel • mineral.001,gravel_floor_diff_2k.jpg,,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Scene_Light.blend,Alluvial gravel • mineral.001,gravel_floor_rough_2k.jpg,,Shader Nodetree,Image Texture.001,True,False
+Hidden_Village_Scene_Light.blend,Alluvial gravel • mineral.001,gravel_floor_disp_2k.png,,Shader Nodetree,Image Texture.002,True,False
+Hidden_Village_Scene_Light.blend,.gs_wild_flower_white.001,.gs_pl1_img.145,,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Scene_Light.blend,.gs_rockplain_clover_creeper_leaves.002,.gs_pl1_img.002,HV_9e71b18658f9e33f437d63b8.png,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Scene_Light.blend,.gs_paperwhite_leaf,.gs_pl1_img.205,,Shader Nodetree,Image Texture.001,True,False
+Hidden_Village_Scene_Light.blend,.gs_paperwhite_leaf,.gs_pl1_img.004,,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Scene_Light.blend,.gs_leaf_set,.gs_pl1_img.206,,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Scene_Light.blend,.gs_grass__dryland.001,.gs_pl1_img.156,HV_2038339370a384f7e3fcfd55.png,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Scene_Light.blend,.gs_grass__dead_02,.gs_pl1_img.156,HV_2038339370a384f7e3fcfd55.png,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Scene_Light.blend,.gs_grass_01.002,.gs_pl1_img.003,HV_67ce48a80657ed18dd2d00c9.jpg,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Scene_Light.blend,.gs_forest_ferns_a.001,.gs_pl1_img.001,HV_d5c3a2f019f498de15ed5234.png,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Scene_Light.blend,.gs_flower_petal,.gs_pl1_img.005,HV_697fa0b96ca354ee07e45f09.png,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Scene_Light.blend,.gs_dandelion_01_leaves.002,.gs_pl1_img.041,,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Scene_Light.blend,.gs_bark_autumn.001,.gs_pl1_img.088,,Shader Nodetree,Image Texture.005,True,False
+Hidden_Village_Scene_Light.blend,.gs_bark_autumn.001,.gs_pl1_img.094,,Shader Nodetree,Image Texture.006,True,False
+Hidden_Village_Scene_Light.blend,.gs_bark_autumn.001,.gs_pl1_img.082,,Shader Nodetree,Image Texture.004,True,False
+Hidden_Village_Scene_Light.blend,.gs_bark_autumn.001,.gs_pl1_img.009,,Shader Nodetree,Image Texture.003,True,False
+Hidden_Village_Scene_Light.blend,.gs_autumn_dead_leaves_03.001,.gs_pl1_img.213,,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Derived_LOD.blend,B42 · tea · .gs_pl1_img.102,.gs_pl1_img.001,HV_a13dea4d2d175f5fc10a93d6.png,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Derived_LOD.blend,B42 · silver · .gs_pl1_img.156,.gs_pl1_img.156,HV_2038339370a384f7e3fcfd55.png,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Derived_LOD.blend,B42 · reed · .gs_pl1_img.169,.gs_pl1_img.003,HV_783da899750ff1b8f24c4c5c.jpg,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Derived_LOD.blend,B42 · reed · .gs_pl1_img.156,.gs_pl1_img.156,HV_2038339370a384f7e3fcfd55.png,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Derived_LOD.blend,B42 · reed · .gs_pl1_img.050,.gs_pl1_img.005,HV_67ce48a80657ed18dd2d00c9.jpg,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Derived_LOD.blend,B42 · plume · .gs_pl1_img.156,.gs_pl1_img.156,HV_2038339370a384f7e3fcfd55.png,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Derived_LOD.blend,B42 · herb · .gs_pl1_img.227,.gs_pl1_img.013,HV_3f20e7b7d6b4b63316e7bb65.jpg,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Derived_LOD.blend,B42 · herb · .gs_pl1_img.203,.gs_pl1_img.203,HV_bc4993722a882331ff9c66bc.png,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Derived_LOD.blend,B42 · herb · .gs_pl1_img.156,.gs_pl1_img.156,HV_2038339370a384f7e3fcfd55.png,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Derived_LOD.blend,B42 · herb · .gs_pl1_img.050,.gs_pl1_img.005,HV_67ce48a80657ed18dd2d00c9.jpg,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Derived_LOD.blend,B42 · herb · .gs_pl1_img.036,.gs_pl1_img.036,HV_b4b759a4c949098e990f8a87.png,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Derived_LOD.blend,B42 · herb · .gs_pl1_img.002,.gs_pl1_img.010,HV_9e71b18658f9e33f437d63b8.png,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Derived_LOD.blend,B42 · ground · .gs_pl1_img.050,CampusGround_Albedo.png.001,HV_68bfe687d33aa7e821afb8d5.png,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Derived_LOD.blend,B42 · ground · .gs_pl1_img.050,.gs_pl1_img.005,HV_67ce48a80657ed18dd2d00c9.jpg,Shader Nodetree,Image Texture.001,True,False
+Hidden_Village_Derived_LOD.blend,B42 · grain · .gs_pl1_img.171,.gs_pl1_img.008,HV_58bb6cabb4b4b660840e67ca.jpg,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Derived_LOD.blend,B42 · grain · .gs_pl1_img.156,.gs_pl1_img.156,HV_2038339370a384f7e3fcfd55.png,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Derived_LOD.blend,B42 · flower · .gs_pl1_img.159,.gs_pl1_img.159,HV_4e43fc9446974aeb79d53da2.png,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Derived_LOD.blend,B42 · flower · .gs_pl1_img.149,.gs_pl1_img.011,HV_697fa0b96ca354ee07e45f09.png,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Derived_LOD.blend,B42 · fern · .gs_pl1_img.141,.gs_pl1_img.012,HV_d5c3a2f019f498de15ed5234.png,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Derived_LOD.blend,B42 · crop · .gs_pl1_img.178,.gs_pl1_img.006,HV_759d68c20ed79b93cac8967a.jpg,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Derived_LOD.blend,B42 · crop · .gs_pl1_img.032,.gs_pl1_img.002,HV_c09be13fcd38af5028b044e5.png,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Derived_LOD.blend,B42 · bamboo · .gs_pl1_img.032,.gs_pl1_img.002,HV_c09be13fcd38af5028b044e5.png,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Nature_Bank.blend,NV2 · Ortho 2,NV2_Alpha_2,HV_b0f3d9a3e1391a5cc60a5c6e.png,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Nature_Bank.blend,NV2 · Ortho 1,NV2_Alpha_1,HV_908b0e2215d5169d20e14762.png,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Nature_Bank.blend,NV2 · Ortho 0,NV2_Alpha_0,HV_33a50025fe48347ff8f5165c.png,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Nature_Bank.blend,GS Ground 10,.gs_pl1_img.200,HV_a9af50bab87586520158250e.jpg,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Nature_Bank.blend,GS Ground 10,.gs_pl1_img.201,HV_b3dc4bbfe75b15c4dee3a763.jpg,Shader Nodetree,Image Texture.001,True,False
+Hidden_Village_Nature_Bank.blend,GS Ground 07,.gs_pl1_img.189,HV_69d2394374cc104ab7f59232.jpg,Shader Nodetree,Image Texture.002,True,False
+Hidden_Village_Nature_Bank.blend,GS Ground 07,.gs_pl1_img.191,HV_319f8071d7f30be60433bbbd.jpg,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Nature_Bank.blend,GS Ground 06,.gs_pl1_img.244,HV_5f567f61a7e139101441a120.jpg,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Nature_Bank.blend,GS Ground 06,.gs_pl1_img.245,HV_b2cc46b8497f1c4a1e9cd518.jpg,Shader Nodetree,Image Texture.001,True,False
+Hidden_Village_Nature_Bank.blend,GS Ground 05,.gs_pl1_img.151,HV_aa23fa930c6303490f842f7c.jpg,Shader Nodetree,Image Texture.001,True,False
+Hidden_Village_Nature_Bank.blend,GS Ground 05,.gs_pl1_img.150,HV_e4d557ff61a0b42712a58e8a.jpg,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Nature_Bank.blend,GS Ground 04,.gs_pl1_img.248,HV_aa4b314c8e488c2d3d0db399.jpg,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Nature_Bank.blend,GS Ground 04,.gs_pl1_img.249,HV_a0ab0d6bde9f05204ef8cbf0.png,Shader Nodetree,Image Texture.001,True,False
+Hidden_Village_Nature_Bank.blend,GS Ground 03,.gs_pl1_img.161,HV_9f3a023ec4752bd941208f88.png,Shader Nodetree,Image Texture.001,True,False
+Hidden_Village_Nature_Bank.blend,GS Ground 03,.gs_pl1_img.160,HV_e6b353085d0fc0062832e70c.jpg,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Nature_Bank.blend,GS Ground 02,.gs_pl1_img.246,HV_7ec0569830ba28559beb0bf6.jpg,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Nature_Bank.blend,GS Ground 02,.gs_pl1_img.247,HV_ca50195303c53203a1bcbfe8.png,Shader Nodetree,Image Texture.001,True,False
+Hidden_Village_Nature_Bank.blend,.gs_wild_flower_white.001,.gs_pl1_img.145,HV_153f796664eade81fbeac3e1.png,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Nature_Bank.blend,.gs_weed_leaf,.gs_pl1_img.240,HV_34bb5d20172d66c7d97840ad.png,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Nature_Bank.blend,.gs_weed,.gs_pl1_img.205,HV_49897fd28cef4cc2a15c8ba4.png,Shader Nodetree,Image Texture.001,True,False
+Hidden_Village_Nature_Bank.blend,.gs_weed,.gs_pl1_img.032,HV_c09be13fcd38af5028b044e5.png,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Nature_Bank.blend,.gs_type_f.002,.gs_pl1_img.169,HV_783da899750ff1b8f24c4c5c.jpg,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Nature_Bank.blend,.gs_type_e.001,.gs_pl1_img.166,HV_d62e0394146d0fbca8267f85.jpg,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Nature_Bank.blend,.gs_type_a_weed_.001,.gs_pl1_img.216,HV_6361ea2201a8932979c42188.jpg,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Nature_Bank.blend,.gs_tropical_leaves,.gs_pl1_img.235,HV_257a0fda095e05718a2568e3.png,Shader Nodetree,Image Texture.001,True,False
+Hidden_Village_Nature_Bank.blend,.gs_tropical_leaves,.gs_pl1_img.234,HV_0ea72d2c8a2da69a5c01c32e.png,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Nature_Bank.blend,.gs_tropical_bark,.gs_pl1_img.080,HV_a2a93f6dd26633f22e1920ed.png,Shader Nodetree,Image Texture.003,True,False
+Hidden_Village_Nature_Bank.blend,.gs_tropical_bark,.gs_pl1_img.050,HV_67ce48a80657ed18dd2d00c9.jpg,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Nature_Bank.blend,.gs_seedling_02_stem,.gs_pl1_img.227,HV_3f20e7b7d6b4b63316e7bb65.jpg,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Nature_Bank.blend,.gs_seedling_02,.gs_pl1_img.203,HV_bc4993722a882331ff9c66bc.png,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Nature_Bank.blend,.gs_seedling_01,.gs_pl1_img.203,HV_bc4993722a882331ff9c66bc.png,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Nature_Bank.blend,.gs_rockplain_moss_medium.001,.gs_pl1_img.177,HV_93981443a5d1947121feb1b7.jpg,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Nature_Bank.blend,.gs_rockplain_fuchsia_stem.002,.gs_pl1_img.227,HV_3f20e7b7d6b4b63316e7bb65.jpg,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Nature_Bank.blend,.gs_rockplain_fuchsia_leaves.002,.gs_pl1_img.154,HV_2a18898011ea9c2bc43a76b4.png,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Nature_Bank.blend,.gs_rockplain_fuchsia_leaves.002,.gs_pl1_img.153,HV_ce96b70cbc9437c4784d511f.png,Shader Nodetree,Image Texture.001,True,False
+Hidden_Village_Nature_Bank.blend,.gs_rockplain_fuchsia_flower.001,.gs_pl1_img.183,HV_68bd36245c0b071e6d14efa7.jpg,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Nature_Bank.blend,.gs_rockplain_clover_creeper_leaves.002,.gs_pl1_img.002,HV_9e71b18658f9e33f437d63b8.png,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Nature_Bank.blend,.gs_rockplain_clover_creeper_leaves.001,.gs_pl1_img.002,HV_9e71b18658f9e33f437d63b8.png,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Nature_Bank.blend,.gs_rock_big_mossy,.gs_pl1_img.009,HV_dd9f5fedf836a3a88047f70f.jpg,Shader Nodetree,Image Texture.001,True,False
+Hidden_Village_Nature_Bank.blend,.gs_rock_big_mossy,.gs_pl1_img.105,HV_cdfb4f78bff74fb526f96ba1.jpg,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Nature_Bank.blend,.gs_rock_big,.gs_pl1_img.105,HV_cdfb4f78bff74fb526f96ba1.jpg,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Nature_Bank.blend,.gs_r3_mossy,.gs_pl1_img.009,HV_dd9f5fedf836a3a88047f70f.jpg,Shader Nodetree,Image Texture.001,True,False
+Hidden_Village_Nature_Bank.blend,.gs_r3_mossy,.gs_pl1_img.005,HV_b346e90b4717d6f20a9e3ab0.jpg,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Nature_Bank.blend,.gs_r3,.gs_pl1_img.005,HV_b346e90b4717d6f20a9e3ab0.jpg,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Nature_Bank.blend,.gs_r2_mossy,.gs_pl1_img.009,HV_dd9f5fedf836a3a88047f70f.jpg,Shader Nodetree,Image Texture.001,True,False
+Hidden_Village_Nature_Bank.blend,.gs_r2_mossy,.gs_pl1_img.192,HV_78d65872e06e8525042c11e8.jpg,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Nature_Bank.blend,.gs_r2.002,.gs_pl1_img.192,HV_78d65872e06e8525042c11e8.jpg,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Nature_Bank.blend,.gs_r2.001,.gs_pl1_img.192,HV_78d65872e06e8525042c11e8.jpg,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Nature_Bank.blend,.gs_r2,.gs_pl1_img.192,HV_78d65872e06e8525042c11e8.jpg,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Nature_Bank.blend,.gs_r1_mossy,.gs_pl1_img.009,HV_dd9f5fedf836a3a88047f70f.jpg,Shader Nodetree,Image Texture.001,True,False
+Hidden_Village_Nature_Bank.blend,.gs_r1_mossy,.gs_pl1_img.192,HV_78d65872e06e8525042c11e8.jpg,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Nature_Bank.blend,.gs_r1.001,.gs_pl1_img.192,HV_78d65872e06e8525042c11e8.jpg,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Nature_Bank.blend,.gs_r1,.gs_pl1_img.192,HV_78d65872e06e8525042c11e8.jpg,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Nature_Bank.blend,.gs_paperwhite_leaf,.gs_pl1_img.205,HV_49897fd28cef4cc2a15c8ba4.png,Shader Nodetree,Image Texture.001,True,False
+Hidden_Village_Nature_Bank.blend,.gs_paperwhite_leaf,.gs_pl1_img.032,HV_c09be13fcd38af5028b044e5.png,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Nature_Bank.blend,.gs_nettle_stem.001,.gs_pl1_img.067,HV_010d37cbd3ca30099d2c0654.jpg,Shader Nodetree,Image Texture.001,True,False
+Hidden_Village_Nature_Bank.blend,.gs_nettle_stem.001,.gs_pl1_img.041,HV_a504ee00962d5c9cf0eb786d.jpg,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Nature_Bank.blend,.gs_nettle-basecolor.001,.gs_pl1_img.023,HV_39fd7371a0dac701095b4c83.png,Shader Nodetree,Image Texture.002,True,False
+Hidden_Village_Nature_Bank.blend,.gs_nettle-basecolor.001,.gs_pl1_img.025,HV_9f18e0409d7b25f8eeb307c2.png,Shader Nodetree,Image Texture.001,True,False
+Hidden_Village_Nature_Bank.blend,.gs_moss_2.001,.gs_pl1_img.007,HV_ef06f3a5dba9e434b1231630.png,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Nature_Bank.blend,.gs_moss_2,.gs_pl1_img.007,HV_ef06f3a5dba9e434b1231630.png,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Nature_Bank.blend,.gs_leaf_set,.gs_pl1_img.206,HV_3bf6d68b259855ef9ee3408e.png,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Nature_Bank.blend,.gs_grass_flower,.gs_pl1_img.159,HV_4e43fc9446974aeb79d53da2.png,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Nature_Bank.blend,.gs_grass_duo.001,.gs_pl1_img.050,HV_67ce48a80657ed18dd2d00c9.jpg,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Nature_Bank.blend,.gs_grass__dryland.001,.gs_pl1_img.156,HV_2038339370a384f7e3fcfd55.png,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Nature_Bank.blend,.gs_grass__dryland,.gs_pl1_img.156,HV_2038339370a384f7e3fcfd55.png,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Nature_Bank.blend,.gs_grass__dead_02,.gs_pl1_img.156,HV_2038339370a384f7e3fcfd55.png,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Nature_Bank.blend,.gs_grass__06,.gs_pl1_img.156,HV_2038339370a384f7e3fcfd55.png,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Nature_Bank.blend,.gs_grass_2,.gs_pl1_img.155,HV_cc820e6253c9700ace370ffc.png,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Nature_Bank.blend,.gs_grass_01.002,.gs_pl1_img.050,HV_67ce48a80657ed18dd2d00c9.jpg,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Nature_Bank.blend,.gs_forest_young_stem.001,.gs_pl1_img.080,HV_a2a93f6dd26633f22e1920ed.png,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Nature_Bank.blend,.gs_forest_young_a_leaves.001,.gs_pl1_img.001,HV_324ada5b06015ab762636803.png,Shader Nodetree,Image Texture.001,True,False
+Hidden_Village_Nature_Bank.blend,.gs_forest_ferns_b.001,.gs_pl1_img.141,HV_d5c3a2f019f498de15ed5234.png,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Nature_Bank.blend,.gs_forest_ferns_a.001,.gs_pl1_img.141,HV_d5c3a2f019f498de15ed5234.png,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Nature_Bank.blend,.gs_forest_dead_leaves.001,.gs_pl1_img.211,HV_4d82436f3c131004d272e861.png,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Nature_Bank.blend,.gs_forest_clover.001,.gs_pl1_img.202,HV_0d7d85bd94f54cb8aad50a62.jpg,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Nature_Bank.blend,.gs_forest_clover.001,.gs_pl1_img.108,HV_19326ad64b1bcd07684ef2b4.png,Shader Nodetree,Image Texture.001,True,False
+Hidden_Village_Nature_Bank.blend,.gs_flower_petal,.gs_pl1_img.149,HV_697fa0b96ca354ee07e45f09.png,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Nature_Bank.blend,.gs_dryland_thin.002,.gs_pl1_img.169,HV_783da899750ff1b8f24c4c5c.jpg,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Nature_Bank.blend,.gs_dryland_field.001,.gs_pl1_img.171,HV_58bb6cabb4b4b660840e67ca.jpg,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Nature_Bank.blend,.gs_dryland_clump_bush.001,.gs_pl1_img.178,HV_759d68c20ed79b93cac8967a.jpg,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Nature_Bank.blend,.gs_dry_leaves,.gs_pl1_img.033,HV_7e99fcfb23ab447bd2bf015e.png,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Nature_Bank.blend,.gs_deciduous_bush_a_leaves.002,.gs_pl1_img.102,HV_a13dea4d2d175f5fc10a93d6.png,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Nature_Bank.blend,.gs_dead_leaves.001,.gs_pl1_img.059,HV_79d3015a2830e807ec8cfd67.jpg,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Nature_Bank.blend,.gs_dandelion_01_leaves.002,.gs_pl1_img.041,HV_a504ee00962d5c9cf0eb786d.jpg,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Nature_Bank.blend,.gs_dandelion_01_leaves.001,.gs_pl1_img.041,HV_a504ee00962d5c9cf0eb786d.jpg,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Nature_Bank.blend,.gs_conifer_bush_02.003,.gs_pl1_img.131,HV_eb60e014a80057d0c502deb1.png,Shader Nodetree,Image Texture.004,True,False
+Hidden_Village_Nature_Bank.blend,.gs_conifer_bush_02.003,.gs_pl1_img.125,HV_8dc3b5c40c99eeae039e7b46.png,Shader Nodetree,Image Texture.003,True,False
+Hidden_Village_Nature_Bank.blend,.gs_conifer_bush_02.003,.gs_pl1_img.119,HV_43e289b1c76526bc63ab9a83.png,Shader Nodetree,Image Texture.001,True,False
+Hidden_Village_Nature_Bank.blend,.gs_conifer_bush_02.003,.gs_pl1_img.113,HV_1f6d5faa972d1b2800947427.png,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Nature_Bank.blend,.gs_conifer_bush_01.001,.gs_pl1_img.131,HV_eb60e014a80057d0c502deb1.png,Shader Nodetree,Image Texture.004,True,False
+Hidden_Village_Nature_Bank.blend,.gs_conifer_bush_01.001,.gs_pl1_img.119,HV_43e289b1c76526bc63ab9a83.png,Shader Nodetree,Image Texture.001,True,False
+Hidden_Village_Nature_Bank.blend,.gs_conifer_bush_01.001,.gs_pl1_img.125,HV_8dc3b5c40c99eeae039e7b46.png,Shader Nodetree,Image Texture.003,True,False
+Hidden_Village_Nature_Bank.blend,.gs_conifer_bush_01.001,.gs_pl1_img.113,HV_1f6d5faa972d1b2800947427.png,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Nature_Bank.blend,.gs_conifer_branch.006,.gs_pl1_img.119,HV_43e289b1c76526bc63ab9a83.png,Shader Nodetree,Image Texture.008,True,False
+Hidden_Village_Nature_Bank.blend,.gs_conifer_branch.006,.gs_pl1_img.125,HV_8dc3b5c40c99eeae039e7b46.png,Shader Nodetree,Image Texture.009,True,False
+Hidden_Village_Nature_Bank.blend,.gs_conifer_branch.006,.gs_pl1_img.131,HV_eb60e014a80057d0c502deb1.png,Shader Nodetree,Image Texture.006,True,False
+Hidden_Village_Nature_Bank.blend,.gs_conifer_branch.006,.gs_pl1_img.113,HV_1f6d5faa972d1b2800947427.png,Shader Nodetree,Image Texture.005,True,False
+Hidden_Village_Nature_Bank.blend,.gs_clover_leave_01.001,.gs_pl1_img.036,HV_b4b759a4c949098e990f8a87.png,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Nature_Bank.blend,.gs_bush_leaf.001,.gs_pl1_img.030,HV_421c6161548e77e9bf50f54a.png,Shader Nodetree,Image Texture.004,True,False
+Hidden_Village_Nature_Bank.blend,.gs_bush_leaf.001,.gs_pl1_img.029,HV_313193b5df5f6df0d40a2094.png,Shader Nodetree,Image Texture.003,True,False
+Hidden_Village_Nature_Bank.blend,.gs_bush_leaf.001,.gs_pl1_img.031,HV_2a1cb02467a2165a515cdb5c.png,Shader Nodetree,Image Texture.002,True,False
+Hidden_Village_Nature_Bank.blend,.gs_bush_leaf.001,.gs_pl1_img.028,HV_b32b7da6610af6344eacfeb0.png,Shader Nodetree,Image Texture.001,True,False
+Hidden_Village_Nature_Bank.blend,.gs_bush_leaf.001,.gs_pl1_img.027,HV_1c3db7aac7d131d83d17cb98.png,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Nature_Bank.blend,.gs_bark_bush,.gs_pl1_img.088,HV_776dbd1b09b0742aa01e7b21.png,Shader Nodetree,Image Texture.005,True,False
+Hidden_Village_Nature_Bank.blend,.gs_bark_bush,.gs_pl1_img.094,HV_8bf7fd48d99aa2a689111231.png,Shader Nodetree,Image Texture.006,True,False
+Hidden_Village_Nature_Bank.blend,.gs_bark_bush,.gs_pl1_img.082,HV_5d45d5360470fa439f7e17dc.png,Shader Nodetree,Image Texture.004,True,False
+Hidden_Village_Nature_Bank.blend,.gs_bark_bush,.gs_pl1_img.009,HV_dd9f5fedf836a3a88047f70f.jpg,Shader Nodetree,Image Texture.003,True,False
+Hidden_Village_Nature_Bank.blend,.gs_bark_autumn.001,.gs_pl1_img.088,HV_776dbd1b09b0742aa01e7b21.png,Shader Nodetree,Image Texture.005,True,False
+Hidden_Village_Nature_Bank.blend,.gs_bark_autumn.001,.gs_pl1_img.094,HV_8bf7fd48d99aa2a689111231.png,Shader Nodetree,Image Texture.006,True,False
+Hidden_Village_Nature_Bank.blend,.gs_bark_autumn.001,.gs_pl1_img.082,HV_5d45d5360470fa439f7e17dc.png,Shader Nodetree,Image Texture.004,True,False
+Hidden_Village_Nature_Bank.blend,.gs_bark_autumn.001,.gs_pl1_img.009,HV_dd9f5fedf836a3a88047f70f.jpg,Shader Nodetree,Image Texture.003,True,False
+Hidden_Village_Nature_Bank.blend,.gs_bark_autumn,.gs_pl1_img.088,HV_776dbd1b09b0742aa01e7b21.png,Shader Nodetree,Image Texture.005,True,False
+Hidden_Village_Nature_Bank.blend,.gs_bark_autumn,.gs_pl1_img.094,HV_8bf7fd48d99aa2a689111231.png,Shader Nodetree,Image Texture.006,True,False
+Hidden_Village_Nature_Bank.blend,.gs_bark_autumn,.gs_pl1_img.082,HV_5d45d5360470fa439f7e17dc.png,Shader Nodetree,Image Texture.004,True,False
+Hidden_Village_Nature_Bank.blend,.gs_bark_autumn,.gs_pl1_img.009,HV_dd9f5fedf836a3a88047f70f.jpg,Shader Nodetree,Image Texture.003,True,False
+Hidden_Village_Nature_Bank.blend,.gs_bark_02.001,.gs_pl1_img.088,HV_776dbd1b09b0742aa01e7b21.png,Shader Nodetree,Image Texture.005,True,False
+Hidden_Village_Nature_Bank.blend,.gs_bark_02.001,.gs_pl1_img.094,HV_8bf7fd48d99aa2a689111231.png,Shader Nodetree,Image Texture.006,True,False
+Hidden_Village_Nature_Bank.blend,.gs_bark_02.001,.gs_pl1_img.082,HV_5d45d5360470fa439f7e17dc.png,Shader Nodetree,Image Texture.004,True,False
+Hidden_Village_Nature_Bank.blend,.gs_bark_02.001,.gs_pl1_img.009,HV_dd9f5fedf836a3a88047f70f.jpg,Shader Nodetree,Image Texture.003,True,False
+Hidden_Village_Nature_Bank.blend,.gs_bark_02,.gs_pl1_img.076,HV_30c1a7243e589c21160381fc.png,Shader Nodetree,Image Texture.002,True,False
+Hidden_Village_Nature_Bank.blend,.gs_bark_02,.gs_pl1_img.072,HV_7dbd5a3edc5971a3459fd4c4.png,Shader Nodetree,Image Texture.001,True,False
+Hidden_Village_Nature_Bank.blend,.gs_bark_02,.gs_pl1_img.068,HV_fee6efbb864d23a38b620e2b.png,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Nature_Bank.blend,.gs_autumn_plant_a_petal.001,.gs_pl1_img.238,HV_4694083c6013e3636da4277e.png,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Nature_Bank.blend,.gs_autumn_plant_a_branch.001,.gs_pl1_img.148,HV_cee0c1ef833fdf3b987e354d.png,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Nature_Bank.blend,.gs_autumn_leaves,.gs_pl1_img.033,HV_7e99fcfb23ab447bd2bf015e.png,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Nature_Bank.blend,.gs_autumn_dead_leaves_03.001,.gs_pl1_img.213,HV_f20e273d2e7a9826de5f7f8a.png,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Nature_Bank.blend,.gs_autumn_dead_leaves_02.001,.gs_pl1_img.213,HV_f20e273d2e7a9826de5f7f8a.png,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Nature_Bank.blend,.gs_autumn_dead_leaves_01.001,.gs_pl1_img.213,HV_f20e273d2e7a9826de5f7f8a.png,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Trees_Bank.blend,B42 · silver · .gs_pl1_img.156,.gs_pl1_img.156,HV_2038339370a384f7e3fcfd55.png,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Trees_Bank.blend,B42 · reed · .gs_pl1_img.050,.gs_pl1_img.003,HV_67ce48a80657ed18dd2d00c9.jpg,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Trees_Bank.blend,B42 · plume · .gs_pl1_img.156,.gs_pl1_img.156,HV_2038339370a384f7e3fcfd55.png,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Trees_Bank.blend,B42 · herb · .gs_pl1_img.203,.gs_pl1_img.203,HV_bc4993722a882331ff9c66bc.png,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Trees_Bank.blend,B42 · herb · .gs_pl1_img.156,.gs_pl1_img.156,HV_2038339370a384f7e3fcfd55.png,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Trees_Bank.blend,B42 · herb · .gs_pl1_img.050,.gs_pl1_img.003,HV_67ce48a80657ed18dd2d00c9.jpg,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Trees_Bank.blend,B42 · herb · .gs_pl1_img.036,.gs_pl1_img.036,HV_b4b759a4c949098e990f8a87.png,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Trees_Bank.blend,B42 · herb · .gs_pl1_img.002,.gs_pl1_img.002,HV_9e71b18658f9e33f437d63b8.png,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Trees_Bank.blend,B42 · grain · .gs_pl1_img.156,.gs_pl1_img.156,HV_2038339370a384f7e3fcfd55.png,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Trees_Bank.blend,B42 · flower · .gs_pl1_img.159,.gs_pl1_img.159,HV_4e43fc9446974aeb79d53da2.png,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Trees_Bank.blend,B42 · flower · .gs_pl1_img.149,.gs_pl1_img.005,HV_697fa0b96ca354ee07e45f09.png,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Trees_Bank.blend,B42 · fern · .gs_pl1_img.141,.gs_pl1_img.001,HV_d5c3a2f019f498de15ed5234.png,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Trees_Bank.blend,B3 wood willow,cd14fec5749a0600.png,HV_cd14fec5749a060067c6f0ef.png,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Trees_Bank.blend,B3 wood willow,ced3023d8f5148f3.png,HV_ced3023d8f5148f3f6049e1a.png,Shader Nodetree,Image Texture.001,True,False
+Hidden_Village_Trees_Bank.blend,B3 wood plum,107965d51b13d0ca.png,HV_107965d51b13d0caae3ef091.png,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Trees_Bank.blend,B3 wood plum,ced3023d8f5148f3.png,HV_ced3023d8f5148f3f6049e1a.png,Shader Nodetree,Image Texture.001,True,False
+Hidden_Village_Trees_Bank.blend,B3 wood pine,2b3299d31d5ba7ff.png,HV_2b3299d31d5ba7ff70d5ae05.png,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Trees_Bank.blend,B3 wood pine,ced3023d8f5148f3.png,HV_ced3023d8f5148f3f6049e1a.png,Shader Nodetree,Image Texture.001,True,False
+Hidden_Village_Trees_Bank.blend,B3 wood old,e6bd0531d64b69c2.png,HV_e6bd0531d64b69c20f5391b5.png,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Trees_Bank.blend,B3 wood old,ced3023d8f5148f3.png,HV_ced3023d8f5148f3f6049e1a.png,Shader Nodetree,Image Texture.001,True,False
+Hidden_Village_Trees_Bank.blend,B3 natrock ef06f3a,ef06f3a5dba9e434.png,HV_62492bc348cb7a61261707a7.png,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Trees_Bank.blend,B3 natrock dd9f5fe,dd9f5fedf836a3a8.jpg,HV_aa9b16f0c205529ac1e45ea5.jpg,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Trees_Bank.blend,B3 natrock cdfb4f7,cdfb4f78bff74fb5.jpg,HV_33422b1927b1ae9eb69e1eee.jpg,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Trees_Bank.blend,B3 natrock 78d6587,78d65872e06e8525.jpg,HV_5163c3c28f4ba897c234864e.jpg,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Trees_Bank.blend,B3 natplant ef06f3a,ef06f3a5dba9e434.png,HV_62492bc348cb7a61261707a7.png,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Trees_Bank.blend,B3 natplant d5c3a2f,d5c3a2f019f498de.png,HV_245fe5826c1a030eccfe05d2.png,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Trees_Bank.blend,B3 natplant bc49937,bc4993722a882331.png,HV_1e4fa97f0aa4a138d35c18d3.png,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Trees_Bank.blend,B3 natplant b4b759a,b4b759a4c949098e.png,HV_dc59630371bf205e87e4d0c5.png,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Trees_Bank.blend,B3 natplant a2a93f6,a2a93f6dd26633f2.jpg,HV_fac56fd3c75447526255d491.jpg,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Trees_Bank.blend,B3 natplant 67ce48a,67ce48a80657ed18.jpg,HV_05fdffa3d62befe6ed53aeb8.jpg,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Trees_Bank.blend,B3 natplant 4e43fc9,4e43fc9446974aeb.png,HV_9341e505555f3fba1de5e30c.png,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Trees_Bank.blend,B3 natplant 324ada5,324ada5b06015ab7.png,HV_fd9007e8628dd437822908b5.png,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Trees_Bank.blend,B3 natplant 257a0fd,257a0fda095e0571.jpg,HV_f97315ec6cdd26f744b7125c.jpg,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Trees_Bank.blend,B3 natplant 2038339,2038339370a384f7.png,HV_6a00a2a9eee427508986c8af.png,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Trees_Bank.blend,B3 natplant 0d7d85b,0d7d85bd94f54cb8.jpg,HV_265b637335223557b04fd84b.jpg,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Trees_Bank.blend,B3 natlitter 5d45d53,5d45d5360470fa43.jpg,HV_ac0b0c31e99fae166a52841a.jpg,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Trees_Bank.blend,B3 natlitter 4d82436,4d82436f3c131004.png,HV_22c1b2c2a3e3e29514e8fa06.png,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Trees_Bank.blend,B3 leaf f873188,f873188ef879bcc5.png,HV_f873188ef879bcc5ddbec9fb.png,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Trees_Bank.blend,B3 leaf b2c0f99,b2c0f9995d909443.png,HV_b2c0f9995d90944324448fa6.png,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Trees_Bank.blend,B3 leaf a3d08ec,a3d08ecd55f1629b.png,HV_a3d08ecd55f1629b20c436ce.png,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Trees_Bank.blend,B3 leaf 7e36460,7e3646030319a6a0.png,HV_7e3646030319a6a0d8951236.png,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Trees_Bank.blend,B3 leaf 74ea515,74ea5154383e5b20.png,HV_74ea5154383e5b204c643dfa.png,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Trees_Bank.blend,B3 leaf 6790209,6790209a83c7ab8a.png,HV_6790209a83c7ab8acbdea1ea.png,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Trees_Bank.blend,B3 leaf 45df50b,45df50b97a8d81ce.png,HV_45df50b97a8d81ce5da7c2a1.png,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Trees_Bank.blend,B3 leaf 27fc191,27fc191a8f143a05.png,HV_27fc191a8f143a0559754105.png,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Trees_Bank.blend,B3 leaf 1257553,12575539ad7b7eb4.png,HV_12575539ad7b7eb4a42b7c7f.png,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Trees_Bank.blend,B3 leaf 1257553,d8ef3f4de824fd2c.png,HV_d8ef3f4de824fd2c373ec325.png,Shader Nodetree,Image Texture.001,True,False
+Hidden_Village_Trees_Bank.blend,B3 leaf 0ba2972,0ba29721cae148fd.png,HV_0ba29721cae148fd07401657.png,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Trees_Bank.blend,B3 bark pine,2a161699a2b94761.png,HV_2a161699a2b947613f1e4a72.png,Shader Nodetree,Image Texture,True,False
+Hidden_Village_Trees_Bank.blend,B3 bark old,6818963650e4a2b3.png,HV_6818963650e4a2b3575471d4.png,Shader Nodetree,Image Texture,True,False

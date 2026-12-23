@@ -1,0 +1,5 @@
+trial -1 head in 46.7 to 85.3 percent, camera height 1.73, player max y 1.06
+trial 5 head in 45.8 to 88.1 percent, camera height 1.53, player max y 1.18
+trial 6 head in 43.2 to 87.2 percent, camera height 0.92, player max y 0.41
+trial 7 head in 44.3 to 83.8 percent, camera height 0.47, player max y 0.02
+zoom=-0.30 dist=7.436 head=5.51% pixels=49.6 vertical=54.5-60.0% floor=0.2

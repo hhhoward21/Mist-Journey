@@ -1,0 +1,19 @@
+{
+ "proxies": "Validation/B3_Collider_Registry.json",
+ "sourceSpace": "Local Blender XYZ. Convert proxy segment coordinates (x,y,z) to Unity (-x,z,-y) prior to instance transform.",
+ "physics": false,
+ "bending": false,
+ "sway": false,
+ "wetness": "UV4.y response, no live weather. UV3.x locks roots.",
+ "canopy": "Owner id in grove row suffix, indexed from 0; -1 Mother, -2 pioneer. Crown bounds available in glTF POSITION min/max.",
+ "sourceAttributes": "Wind/Channels.json",
+ "doNotSolidify": [
+  "leaves",
+  "litter",
+  "flowers",
+  "shrubs",
+  "moss",
+  "ferns"
+ ],
+ "deck": "Frame1261"
+}

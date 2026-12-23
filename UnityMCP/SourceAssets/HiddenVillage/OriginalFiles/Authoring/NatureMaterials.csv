@@ -1,0 +1,335 @@
+﻿原 ID,自然素材,LOD,原材質,遊戲材質用途,貼圖鍵
+X1543,GS Autumn plant A 01,0,Hidden_Village_Nature_Bank|.gs_autumn_plant_a_stem.001,未用備用材質,
+X1543,GS Autumn plant A 01,0,Hidden_Village_Nature_Bank|.gs_autumn_plant_a_petal.001,未用備用材質,Hidden_Village_Nature_Bank|.gs_pl1_img.238
+X1543,GS Autumn plant A 01,0,Hidden_Village_Nature_Bank|.gs_autumn_plant_a_branch.001,未用備用材質,Hidden_Village_Nature_Bank|.gs_pl1_img.148
+X1544,GS Autumn plant A 01,1,Hidden_Village_Nature_Bank|.gs_autumn_plant_a_stem.001,未用備用材質,
+X1544,GS Autumn plant A 01,1,Hidden_Village_Nature_Bank|.gs_autumn_plant_a_petal.001,未用備用材質,Hidden_Village_Nature_Bank|.gs_pl1_img.238
+X1544,GS Autumn plant A 01,1,Hidden_Village_Nature_Bank|.gs_autumn_plant_a_branch.001,未用備用材質,Hidden_Village_Nature_Bank|.gs_pl1_img.148
+X1545,GS Autumn plant A 01,2,Hidden_Village_Nature_Bank|.gs_autumn_plant_a_stem.001,未用備用材質,
+X1545,GS Autumn plant A 01,2,Hidden_Village_Nature_Bank|.gs_autumn_plant_a_petal.001,未用備用材質,Hidden_Village_Nature_Bank|.gs_pl1_img.238
+X1545,GS Autumn plant A 01,2,Hidden_Village_Nature_Bank|.gs_autumn_plant_a_branch.001,未用備用材質,Hidden_Village_Nature_Bank|.gs_pl1_img.148
+X1546,GS Autumn plant A 03,0,Hidden_Village_Nature_Bank|.gs_autumn_plant_a_stem.001,未用備用材質,
+X1546,GS Autumn plant A 03,0,Hidden_Village_Nature_Bank|.gs_autumn_plant_a_petal.001,未用備用材質,Hidden_Village_Nature_Bank|.gs_pl1_img.238
+X1546,GS Autumn plant A 03,0,Hidden_Village_Nature_Bank|.gs_autumn_plant_a_branch.001,未用備用材質,Hidden_Village_Nature_Bank|.gs_pl1_img.148
+X1547,GS Autumn plant A 03,1,Hidden_Village_Nature_Bank|.gs_autumn_plant_a_stem.001,未用備用材質,
+X1547,GS Autumn plant A 03,1,Hidden_Village_Nature_Bank|.gs_autumn_plant_a_petal.001,未用備用材質,Hidden_Village_Nature_Bank|.gs_pl1_img.238
+X1547,GS Autumn plant A 03,1,Hidden_Village_Nature_Bank|.gs_autumn_plant_a_branch.001,未用備用材質,Hidden_Village_Nature_Bank|.gs_pl1_img.148
+X1548,GS Autumn plant A 03,2,Hidden_Village_Nature_Bank|.gs_autumn_plant_a_stem.001,未用備用材質,
+X1548,GS Autumn plant A 03,2,Hidden_Village_Nature_Bank|.gs_autumn_plant_a_petal.001,未用備用材質,Hidden_Village_Nature_Bank|.gs_pl1_img.238
+X1548,GS Autumn plant A 03,2,Hidden_Village_Nature_Bank|.gs_autumn_plant_a_branch.001,未用備用材質,Hidden_Village_Nature_Bank|.gs_pl1_img.148
+X1549,GS Clovers 01,0,Hidden_Village_Nature_Bank|.gs_clover_leave_01.001,未用備用材質,Hidden_Village_Nature_Bank|.gs_pl1_img.036
+X1549,GS Clovers 01,0,Hidden_Village_Nature_Bank|.gs_stem_01,未用備用材質,
+X1550,GS Clovers 01,1,Hidden_Village_Nature_Bank|.gs_clover_leave_01.001,未用備用材質,Hidden_Village_Nature_Bank|.gs_pl1_img.036
+X1550,GS Clovers 01,1,Hidden_Village_Nature_Bank|.gs_stem_01,未用備用材質,
+X1551,GS Clovers 01,2,Hidden_Village_Nature_Bank|NV2 · Ortho 0,遊戲網格,Hidden_Village_Nature_Bank|NV2_Alpha_0
+X1551,GS Clovers 01,2,Hidden_Village_Nature_Bank|NV2 · Ortho 1,遊戲網格,Hidden_Village_Nature_Bank|NV2_Alpha_1
+X1551,GS Clovers 01,2,Hidden_Village_Nature_Bank|NV2 · Ortho 2,遊戲網格,Hidden_Village_Nature_Bank|NV2_Alpha_2
+X1552,GS Clovers 02,0,Hidden_Village_Nature_Bank|.gs_clover_leave_01.001,未用備用材質,Hidden_Village_Nature_Bank|.gs_pl1_img.036
+X1552,GS Clovers 02,0,Hidden_Village_Nature_Bank|.gs_stem_01,未用備用材質,
+X1553,GS Clovers 02,1,Hidden_Village_Nature_Bank|.gs_clover_leave_01.001,未用備用材質,Hidden_Village_Nature_Bank|.gs_pl1_img.036
+X1553,GS Clovers 02,1,Hidden_Village_Nature_Bank|.gs_stem_01,未用備用材質,
+X1554,GS Clovers 02,2,Hidden_Village_Nature_Bank|NV2 · Ortho 0,遊戲網格,Hidden_Village_Nature_Bank|NV2_Alpha_0
+X1554,GS Clovers 02,2,Hidden_Village_Nature_Bank|NV2 · Ortho 1,遊戲網格,Hidden_Village_Nature_Bank|NV2_Alpha_1
+X1554,GS Clovers 02,2,Hidden_Village_Nature_Bank|NV2 · Ortho 2,遊戲網格,Hidden_Village_Nature_Bank|NV2_Alpha_2
+X1555,GS Daisies,0,Hidden_Village_Nature_Bank|.gs_flowers_01_petal.001,未用備用材質,
+X1555,GS Daisies,0,Hidden_Village_Nature_Bank|.gs_stem_01.001,未用備用材質,
+X1555,GS Daisies,0,Hidden_Village_Nature_Bank|.gs_flowers_01_pollen,未用備用材質,
+X1556,GS Daisies,1,Hidden_Village_Nature_Bank|.gs_flowers_01_petal.001,未用備用材質,
+X1556,GS Daisies,1,Hidden_Village_Nature_Bank|.gs_stem_01.001,未用備用材質,
+X1556,GS Daisies,1,Hidden_Village_Nature_Bank|.gs_flowers_01_pollen,未用備用材質,
+X1557,GS Daisies,2,Hidden_Village_Nature_Bank|NV2 · Ortho 0,遊戲網格,Hidden_Village_Nature_Bank|NV2_Alpha_0
+X1557,GS Daisies,2,Hidden_Village_Nature_Bank|NV2 · Ortho 1,遊戲網格,Hidden_Village_Nature_Bank|NV2_Alpha_1
+X1557,GS Daisies,2,Hidden_Village_Nature_Bank|NV2 · Ortho 2,遊戲網格,Hidden_Village_Nature_Bank|NV2_Alpha_2
+X1558,GS Dandelion 03,0,Hidden_Village_Nature_Bank|.gs_dandelion_01_leaves.001,未用備用材質,Hidden_Village_Nature_Bank|.gs_pl1_img.041
+X1558,GS Dandelion 03,0,Hidden_Village_Nature_Bank|.gs_dandelion_01_pollen.001,未用備用材質,
+X1558,GS Dandelion 03,0,Hidden_Village_Nature_Bank|.gs_dandelion_01_head_yellow.001,未用備用材質,
+X1559,GS Dandelion 03,1,Hidden_Village_Nature_Bank|.gs_dandelion_01_leaves.001,未用備用材質,Hidden_Village_Nature_Bank|.gs_pl1_img.041
+X1559,GS Dandelion 03,1,Hidden_Village_Nature_Bank|.gs_dandelion_01_pollen.001,未用備用材質,
+X1559,GS Dandelion 03,1,Hidden_Village_Nature_Bank|.gs_dandelion_01_head_yellow.001,未用備用材質,
+X1560,GS Dandelion 03,2,Hidden_Village_Nature_Bank|NV2 · Ortho 0,遊戲網格,Hidden_Village_Nature_Bank|NV2_Alpha_0
+X1560,GS Dandelion 03,2,Hidden_Village_Nature_Bank|NV2 · Ortho 1,遊戲網格,Hidden_Village_Nature_Bank|NV2_Alpha_1
+X1560,GS Dandelion 03,2,Hidden_Village_Nature_Bank|NV2 · Ortho 2,遊戲網格,Hidden_Village_Nature_Bank|NV2_Alpha_2
+X1567,GS Dryland meadow flower 01,0,Hidden_Village_Nature_Bank|.gs_grass__dryland,遊戲網格,Hidden_Village_Nature_Bank|.gs_pl1_img.156
+X1567,GS Dryland meadow flower 01,0,Hidden_Village_Nature_Bank|.gs_grass_flower,未用備用材質,Hidden_Village_Nature_Bank|.gs_pl1_img.159
+X1568,GS Dryland meadow flower 01,1,Hidden_Village_Nature_Bank|.gs_grass__dryland,遊戲網格,Hidden_Village_Nature_Bank|.gs_pl1_img.156
+X1568,GS Dryland meadow flower 01,1,Hidden_Village_Nature_Bank|.gs_grass_flower,未用備用材質,Hidden_Village_Nature_Bank|.gs_pl1_img.159
+X1569,GS Dryland meadow flower 01,2,Hidden_Village_Nature_Bank|.gs_grass__dryland,遊戲網格,Hidden_Village_Nature_Bank|.gs_pl1_img.156
+X1569,GS Dryland meadow flower 01,2,Hidden_Village_Nature_Bank|.gs_grass_flower,未用備用材質,Hidden_Village_Nature_Bank|.gs_pl1_img.159
+X1570,GS Dryland meadow flower 02,0,Hidden_Village_Nature_Bank|.gs_grass__dryland,遊戲網格,Hidden_Village_Nature_Bank|.gs_pl1_img.156
+X1570,GS Dryland meadow flower 02,0,Hidden_Village_Nature_Bank|.gs_grass_flower,未用備用材質,Hidden_Village_Nature_Bank|.gs_pl1_img.159
+X1571,GS Dryland meadow flower 02,1,Hidden_Village_Nature_Bank|.gs_grass__dryland,遊戲網格,Hidden_Village_Nature_Bank|.gs_pl1_img.156
+X1571,GS Dryland meadow flower 02,1,Hidden_Village_Nature_Bank|.gs_grass_flower,未用備用材質,Hidden_Village_Nature_Bank|.gs_pl1_img.159
+X1572,GS Dryland meadow flower 02,2,Hidden_Village_Nature_Bank|.gs_grass__dryland,遊戲網格,Hidden_Village_Nature_Bank|.gs_pl1_img.156
+X1572,GS Dryland meadow flower 02,2,Hidden_Village_Nature_Bank|.gs_grass_flower,未用備用材質,Hidden_Village_Nature_Bank|.gs_pl1_img.159
+X1573,GS Dryland thin 02,0,Hidden_Village_Nature_Bank|.gs_dryland_thin.002,未用備用材質,Hidden_Village_Nature_Bank|.gs_pl1_img.169
+X1574,GS Dryland thin 02,1,Hidden_Village_Nature_Bank|.gs_dryland_thin.002,未用備用材質,Hidden_Village_Nature_Bank|.gs_pl1_img.169
+X1575,GS Dryland thin 02,2,Hidden_Village_Nature_Bank|NV2 · Ortho 0,遊戲網格,Hidden_Village_Nature_Bank|NV2_Alpha_0
+X1575,GS Dryland thin 02,2,Hidden_Village_Nature_Bank|NV2 · Ortho 1,遊戲網格,Hidden_Village_Nature_Bank|NV2_Alpha_1
+X1575,GS Dryland thin 02,2,Hidden_Village_Nature_Bank|NV2 · Ortho 2,遊戲網格,Hidden_Village_Nature_Bank|NV2_Alpha_2
+X1576,GS Forest clover 01,0,Hidden_Village_Nature_Bank|.gs_forest_clover.001,未用備用材質,Hidden_Village_Nature_Bank|.gs_pl1_img.108 | Hidden_Village_Nature_Bank|.gs_pl1_img.202
+X1577,GS Forest clover 01,1,Hidden_Village_Nature_Bank|.gs_forest_clover.001,未用備用材質,Hidden_Village_Nature_Bank|.gs_pl1_img.108 | Hidden_Village_Nature_Bank|.gs_pl1_img.202
+X1578,GS Forest clover 01,2,Hidden_Village_Nature_Bank|.gs_forest_clover.001,未用備用材質,Hidden_Village_Nature_Bank|.gs_pl1_img.108 | Hidden_Village_Nature_Bank|.gs_pl1_img.202
+X1579,GS Forest clover 02,0,Hidden_Village_Nature_Bank|.gs_forest_clover.001,未用備用材質,Hidden_Village_Nature_Bank|.gs_pl1_img.108 | Hidden_Village_Nature_Bank|.gs_pl1_img.202
+X1580,GS Forest clover 02,1,Hidden_Village_Nature_Bank|.gs_forest_clover.001,未用備用材質,Hidden_Village_Nature_Bank|.gs_pl1_img.108 | Hidden_Village_Nature_Bank|.gs_pl1_img.202
+X1581,GS Forest clover 02,2,Hidden_Village_Nature_Bank|.gs_forest_clover.001,未用備用材質,Hidden_Village_Nature_Bank|.gs_pl1_img.108 | Hidden_Village_Nature_Bank|.gs_pl1_img.202
+X1585,GS Forest ferns A 02,0,Hidden_Village_Nature_Bank|.gs_forest_ferns_a.001,遊戲網格,Hidden_Village_Nature_Bank|.gs_pl1_img.141
+X1586,GS Forest ferns A 02,1,Hidden_Village_Nature_Bank|.gs_forest_ferns_a.001,遊戲網格,Hidden_Village_Nature_Bank|.gs_pl1_img.141
+X1587,GS Forest ferns A 02,2,Hidden_Village_Nature_Bank|.gs_forest_ferns_a.001,遊戲網格,Hidden_Village_Nature_Bank|.gs_pl1_img.141
+X1591,GS Forest ferns B 02,0,Hidden_Village_Nature_Bank|.gs_forest_ferns_b.001,遊戲網格,Hidden_Village_Nature_Bank|.gs_pl1_img.141
+X1592,GS Forest ferns B 02,1,Hidden_Village_Nature_Bank|.gs_forest_ferns_b.001,遊戲網格,Hidden_Village_Nature_Bank|.gs_pl1_img.141
+X1593,GS Forest ferns B 02,2,Hidden_Village_Nature_Bank|.gs_forest_ferns_b.001,遊戲網格,Hidden_Village_Nature_Bank|.gs_pl1_img.141
+X1594,GS Forest moss 01,0,Hidden_Village_Nature_Bank|.gs_moss_2,未用備用材質,Hidden_Village_Nature_Bank|.gs_pl1_img.007
+X1595,GS Forest moss 01,1,Hidden_Village_Nature_Bank|.gs_moss_2,未用備用材質,Hidden_Village_Nature_Bank|.gs_pl1_img.007
+X1596,GS Forest moss 01,2,Hidden_Village_Nature_Bank|NV2 · Ortho 0,遊戲網格,Hidden_Village_Nature_Bank|NV2_Alpha_0
+X1596,GS Forest moss 01,2,Hidden_Village_Nature_Bank|NV2 · Ortho 1,遊戲網格,Hidden_Village_Nature_Bank|NV2_Alpha_1
+X1596,GS Forest moss 01,2,Hidden_Village_Nature_Bank|NV2 · Ortho 2,遊戲網格,Hidden_Village_Nature_Bank|NV2_Alpha_2
+X1597,GS Forest moss 02,0,Hidden_Village_Nature_Bank|.gs_moss_2,未用備用材質,Hidden_Village_Nature_Bank|.gs_pl1_img.007
+X1598,GS Forest moss 02,1,Hidden_Village_Nature_Bank|.gs_moss_2,未用備用材質,Hidden_Village_Nature_Bank|.gs_pl1_img.007
+X1599,GS Forest moss 02,2,Hidden_Village_Nature_Bank|NV2 · Ortho 0,遊戲網格,Hidden_Village_Nature_Bank|NV2_Alpha_0
+X1599,GS Forest moss 02,2,Hidden_Village_Nature_Bank|NV2 · Ortho 1,遊戲網格,Hidden_Village_Nature_Bank|NV2_Alpha_1
+X1599,GS Forest moss 02,2,Hidden_Village_Nature_Bank|NV2 · Ortho 2,遊戲網格,Hidden_Village_Nature_Bank|NV2_Alpha_2
+X1600,GS Forest seedlings 01,0,Hidden_Village_Nature_Bank|.gs_seedling_01_stem,未用備用材質,
+X1600,GS Forest seedlings 01,0,Hidden_Village_Nature_Bank|.gs_seedling_01,未用備用材質,Hidden_Village_Nature_Bank|.gs_pl1_img.203
+X1601,GS Forest seedlings 01,1,Hidden_Village_Nature_Bank|.gs_seedling_01_stem,未用備用材質,
+X1601,GS Forest seedlings 01,1,Hidden_Village_Nature_Bank|.gs_seedling_01,未用備用材質,Hidden_Village_Nature_Bank|.gs_pl1_img.203
+X1602,GS Forest seedlings 01,2,Hidden_Village_Nature_Bank|.gs_seedling_01_stem,未用備用材質,
+X1602,GS Forest seedlings 01,2,Hidden_Village_Nature_Bank|.gs_seedling_01,未用備用材質,Hidden_Village_Nature_Bank|.gs_pl1_img.203
+X1603,GS Forest seedlings 02,0,Hidden_Village_Nature_Bank|.gs_seedling_02_stem,未用備用材質,Hidden_Village_Nature_Bank|.gs_pl1_img.227
+X1603,GS Forest seedlings 02,0,Hidden_Village_Nature_Bank|.gs_seedling_02,未用備用材質,Hidden_Village_Nature_Bank|.gs_pl1_img.203
+X1604,GS Forest seedlings 02,1,Hidden_Village_Nature_Bank|.gs_seedling_02_stem,未用備用材質,Hidden_Village_Nature_Bank|.gs_pl1_img.227
+X1604,GS Forest seedlings 02,1,Hidden_Village_Nature_Bank|.gs_seedling_02,未用備用材質,Hidden_Village_Nature_Bank|.gs_pl1_img.203
+X1605,GS Forest seedlings 02,2,Hidden_Village_Nature_Bank|.gs_seedling_02_stem,未用備用材質,Hidden_Village_Nature_Bank|.gs_pl1_img.227
+X1605,GS Forest seedlings 02,2,Hidden_Village_Nature_Bank|.gs_seedling_02,未用備用材質,Hidden_Village_Nature_Bank|.gs_pl1_img.203
+X1606,GS Forest seedlings 03,0,Hidden_Village_Nature_Bank|.gs_seedling_01_stem,未用備用材質,
+X1606,GS Forest seedlings 03,0,Hidden_Village_Nature_Bank|.gs_seedling_01,未用備用材質,Hidden_Village_Nature_Bank|.gs_pl1_img.203
+X1607,GS Forest seedlings 03,1,Hidden_Village_Nature_Bank|.gs_seedling_01_stem,未用備用材質,
+X1607,GS Forest seedlings 03,1,Hidden_Village_Nature_Bank|.gs_seedling_01,未用備用材質,Hidden_Village_Nature_Bank|.gs_pl1_img.203
+X1608,GS Forest seedlings 03,2,Hidden_Village_Nature_Bank|.gs_seedling_01_stem,未用備用材質,
+X1608,GS Forest seedlings 03,2,Hidden_Village_Nature_Bank|.gs_seedling_01,未用備用材質,Hidden_Village_Nature_Bank|.gs_pl1_img.203
+X1609,GS Forest young A 01,0,Hidden_Village_Nature_Bank|.gs_forest_young_a_leaves.001,未用備用材質,Hidden_Village_Nature_Bank|.gs_pl1_img.001
+X1609,GS Forest young A 01,0,Hidden_Village_Nature_Bank|.gs_forest_young_stem.001,未用備用材質,Hidden_Village_Nature_Bank|.gs_pl1_img.080
+X1610,GS Forest young A 01,1,Hidden_Village_Nature_Bank|.gs_forest_young_a_leaves.001,未用備用材質,Hidden_Village_Nature_Bank|.gs_pl1_img.001
+X1610,GS Forest young A 01,1,Hidden_Village_Nature_Bank|.gs_forest_young_stem.001,未用備用材質,Hidden_Village_Nature_Bank|.gs_pl1_img.080
+X1611,GS Forest young A 01,2,Hidden_Village_Nature_Bank|.gs_forest_young_a_leaves.001,未用備用材質,Hidden_Village_Nature_Bank|.gs_pl1_img.001
+X1611,GS Forest young A 01,2,Hidden_Village_Nature_Bank|.gs_forest_young_stem.001,未用備用材質,Hidden_Village_Nature_Bank|.gs_pl1_img.080
+X1612,GS Forest young A 02,0,Hidden_Village_Nature_Bank|.gs_forest_young_a_leaves.001,未用備用材質,Hidden_Village_Nature_Bank|.gs_pl1_img.001
+X1612,GS Forest young A 02,0,Hidden_Village_Nature_Bank|.gs_forest_young_stem.001,未用備用材質,Hidden_Village_Nature_Bank|.gs_pl1_img.080
+X1613,GS Forest young A 02,1,Hidden_Village_Nature_Bank|.gs_forest_young_a_leaves.001,未用備用材質,Hidden_Village_Nature_Bank|.gs_pl1_img.001
+X1613,GS Forest young A 02,1,Hidden_Village_Nature_Bank|.gs_forest_young_stem.001,未用備用材質,Hidden_Village_Nature_Bank|.gs_pl1_img.080
+X1614,GS Forest young A 02,2,Hidden_Village_Nature_Bank|NV2 · Ortho 0,遊戲網格,Hidden_Village_Nature_Bank|NV2_Alpha_0
+X1614,GS Forest young A 02,2,Hidden_Village_Nature_Bank|NV2 · Ortho 1,遊戲網格,Hidden_Village_Nature_Bank|NV2_Alpha_1
+X1614,GS Forest young A 02,2,Hidden_Village_Nature_Bank|NV2 · Ortho 2,遊戲網格,Hidden_Village_Nature_Bank|NV2_Alpha_2
+X1615,GS Forest young B 01,0,Hidden_Village_Nature_Bank|.gs_tropical_bark,未用備用材質,Hidden_Village_Nature_Bank|.gs_pl1_img.050 | Hidden_Village_Nature_Bank|.gs_pl1_img.080
+X1615,GS Forest young B 01,0,Hidden_Village_Nature_Bank|.gs_tropical_leaves,未用備用材質,Hidden_Village_Nature_Bank|.gs_pl1_img.234 | Hidden_Village_Nature_Bank|.gs_pl1_img.235
+X1616,GS Forest young B 01,1,Hidden_Village_Nature_Bank|.gs_tropical_bark,未用備用材質,Hidden_Village_Nature_Bank|.gs_pl1_img.050 | Hidden_Village_Nature_Bank|.gs_pl1_img.080
+X1616,GS Forest young B 01,1,Hidden_Village_Nature_Bank|.gs_tropical_leaves,未用備用材質,Hidden_Village_Nature_Bank|.gs_pl1_img.234 | Hidden_Village_Nature_Bank|.gs_pl1_img.235
+X1617,GS Forest young B 01,2,Hidden_Village_Nature_Bank|.gs_tropical_bark,未用備用材質,Hidden_Village_Nature_Bank|.gs_pl1_img.050 | Hidden_Village_Nature_Bank|.gs_pl1_img.080
+X1617,GS Forest young B 01,2,Hidden_Village_Nature_Bank|.gs_tropical_leaves,未用備用材質,Hidden_Village_Nature_Bank|.gs_pl1_img.234 | Hidden_Village_Nature_Bank|.gs_pl1_img.235
+X1621,GS Grass Clump 03,0,Hidden_Village_Nature_Bank|.gs_grass_01.002,遊戲網格,Hidden_Village_Nature_Bank|.gs_pl1_img.050
+X1622,GS Grass Clump 03,1,Hidden_Village_Nature_Bank|.gs_grass_01.002,遊戲網格,Hidden_Village_Nature_Bank|.gs_pl1_img.050
+X1623,GS Grass Clump 03,2,Hidden_Village_Nature_Bank|NV2 · Ortho 0,遊戲網格,Hidden_Village_Nature_Bank|NV2_Alpha_0
+X1623,GS Grass Clump 03,2,Hidden_Village_Nature_Bank|NV2 · Ortho 1,遊戲網格,Hidden_Village_Nature_Bank|NV2_Alpha_1
+X1623,GS Grass Clump 03,2,Hidden_Village_Nature_Bank|NV2 · Ortho 2,遊戲網格,Hidden_Village_Nature_Bank|NV2_Alpha_2
+X1627,GS Grass Duo 02,0,Hidden_Village_Nature_Bank|.gs_grass_duo.001,遊戲網格,Hidden_Village_Nature_Bank|.gs_pl1_img.050
+X1628,GS Grass Duo 02,1,Hidden_Village_Nature_Bank|.gs_grass_duo.001,遊戲網格,Hidden_Village_Nature_Bank|.gs_pl1_img.050
+X1629,GS Grass Duo 02,2,Hidden_Village_Nature_Bank|.gs_grass_duo.001,遊戲網格,Hidden_Village_Nature_Bank|.gs_pl1_img.050
+X1630,GS Grass Wild Clump 02,0,Hidden_Village_Nature_Bank|.gs_grass__06,未用備用材質,Hidden_Village_Nature_Bank|.gs_pl1_img.156
+X1631,GS Grass Wild Clump 02,1,Hidden_Village_Nature_Bank|.gs_grass__06,未用備用材質,Hidden_Village_Nature_Bank|.gs_pl1_img.156
+X1632,GS Grass Wild Clump 02,2,Hidden_Village_Nature_Bank|NV2 · Ortho 0,遊戲網格,Hidden_Village_Nature_Bank|NV2_Alpha_0
+X1632,GS Grass Wild Clump 02,2,Hidden_Village_Nature_Bank|NV2 · Ortho 1,遊戲網格,Hidden_Village_Nature_Bank|NV2_Alpha_1
+X1632,GS Grass Wild Clump 02,2,Hidden_Village_Nature_Bank|NV2 · Ortho 2,遊戲網格,Hidden_Village_Nature_Bank|NV2_Alpha_2
+X1636,GS Nettle 01,0,Hidden_Village_Nature_Bank|.gs_nettle_stem.001,未用備用材質,Hidden_Village_Nature_Bank|.gs_pl1_img.041 | Hidden_Village_Nature_Bank|.gs_pl1_img.067
+X1636,GS Nettle 01,0,Hidden_Village_Nature_Bank|.gs_nettle-basecolor.001,未用備用材質,Hidden_Village_Nature_Bank|.gs_pl1_img.023 | Hidden_Village_Nature_Bank|.gs_pl1_img.025
+X1637,GS Nettle 01,1,Hidden_Village_Nature_Bank|.gs_nettle_stem.001,未用備用材質,Hidden_Village_Nature_Bank|.gs_pl1_img.041 | Hidden_Village_Nature_Bank|.gs_pl1_img.067
+X1637,GS Nettle 01,1,Hidden_Village_Nature_Bank|.gs_nettle-basecolor.001,未用備用材質,Hidden_Village_Nature_Bank|.gs_pl1_img.023 | Hidden_Village_Nature_Bank|.gs_pl1_img.025
+X1638,GS Nettle 01,2,Hidden_Village_Nature_Bank|.gs_nettle_stem.001,未用備用材質,Hidden_Village_Nature_Bank|.gs_pl1_img.041 | Hidden_Village_Nature_Bank|.gs_pl1_img.067
+X1638,GS Nettle 01,2,Hidden_Village_Nature_Bank|.gs_nettle-basecolor.001,未用備用材質,Hidden_Village_Nature_Bank|.gs_pl1_img.023 | Hidden_Village_Nature_Bank|.gs_pl1_img.025
+X1639,GS Nettle 02,0,Hidden_Village_Nature_Bank|.gs_nettle_stem.001,未用備用材質,Hidden_Village_Nature_Bank|.gs_pl1_img.041 | Hidden_Village_Nature_Bank|.gs_pl1_img.067
+X1639,GS Nettle 02,0,Hidden_Village_Nature_Bank|.gs_nettle-basecolor.001,未用備用材質,Hidden_Village_Nature_Bank|.gs_pl1_img.023 | Hidden_Village_Nature_Bank|.gs_pl1_img.025
+X1640,GS Nettle 02,1,Hidden_Village_Nature_Bank|.gs_nettle_stem.001,未用備用材質,Hidden_Village_Nature_Bank|.gs_pl1_img.041 | Hidden_Village_Nature_Bank|.gs_pl1_img.067
+X1640,GS Nettle 02,1,Hidden_Village_Nature_Bank|.gs_nettle-basecolor.001,未用備用材質,Hidden_Village_Nature_Bank|.gs_pl1_img.023 | Hidden_Village_Nature_Bank|.gs_pl1_img.025
+X1641,GS Nettle 02,2,Hidden_Village_Nature_Bank|.gs_nettle_stem.001,未用備用材質,Hidden_Village_Nature_Bank|.gs_pl1_img.041 | Hidden_Village_Nature_Bank|.gs_pl1_img.067
+X1641,GS Nettle 02,2,Hidden_Village_Nature_Bank|.gs_nettle-basecolor.001,未用備用材質,Hidden_Village_Nature_Bank|.gs_pl1_img.023 | Hidden_Village_Nature_Bank|.gs_pl1_img.025
+X1645,GS Rockplain clover creeper 01,0,Hidden_Village_Nature_Bank|.gs_rockplain_clover_creeper_stem.001,遊戲網格,
+X1645,GS Rockplain clover creeper 01,0,Hidden_Village_Nature_Bank|.gs_rockplain_clover_creeper_leaves.001,未用備用材質,Hidden_Village_Nature_Bank|.gs_pl1_img.002
+X1646,GS Rockplain clover creeper 01,1,Hidden_Village_Nature_Bank|.gs_rockplain_clover_creeper_stem.001,遊戲網格,
+X1646,GS Rockplain clover creeper 01,1,Hidden_Village_Nature_Bank|.gs_rockplain_clover_creeper_leaves.001,未用備用材質,Hidden_Village_Nature_Bank|.gs_pl1_img.002
+X1647,GS Rockplain clover creeper 01,2,Hidden_Village_Nature_Bank|.gs_rockplain_clover_creeper_stem.001,遊戲網格,
+X1647,GS Rockplain clover creeper 01,2,Hidden_Village_Nature_Bank|.gs_rockplain_clover_creeper_leaves.001,未用備用材質,Hidden_Village_Nature_Bank|.gs_pl1_img.002
+X1648,GS Rockplain clover creeper 03,0,Hidden_Village_Nature_Bank|.gs_rockplain_clover_creeper_stem.001,遊戲網格,
+X1648,GS Rockplain clover creeper 03,0,Hidden_Village_Nature_Bank|.gs_rockplain_clover_creeper_leaves.001,未用備用材質,Hidden_Village_Nature_Bank|.gs_pl1_img.002
+X1649,GS Rockplain clover creeper 03,1,Hidden_Village_Nature_Bank|.gs_rockplain_clover_creeper_stem.001,遊戲網格,
+X1649,GS Rockplain clover creeper 03,1,Hidden_Village_Nature_Bank|.gs_rockplain_clover_creeper_leaves.001,未用備用材質,Hidden_Village_Nature_Bank|.gs_pl1_img.002
+X1650,GS Rockplain clover creeper 03,2,Hidden_Village_Nature_Bank|.gs_rockplain_clover_creeper_stem.001,遊戲網格,
+X1650,GS Rockplain clover creeper 03,2,Hidden_Village_Nature_Bank|.gs_rockplain_clover_creeper_leaves.001,未用備用材質,Hidden_Village_Nature_Bank|.gs_pl1_img.002
+X1657,GS Rockplain fuchsia 01,0,Hidden_Village_Nature_Bank|.gs_rockplain_fuchsia_stem.002,未用備用材質,Hidden_Village_Nature_Bank|.gs_pl1_img.227
+X1657,GS Rockplain fuchsia 01,0,Hidden_Village_Nature_Bank|.gs_rockplain_fuchsia_leaves.002,未用備用材質,Hidden_Village_Nature_Bank|.gs_pl1_img.153 | Hidden_Village_Nature_Bank|.gs_pl1_img.154
+X1657,GS Rockplain fuchsia 01,0,Hidden_Village_Nature_Bank|.gs_rockplain_fuchsia_flower.001,未用備用材質,Hidden_Village_Nature_Bank|.gs_pl1_img.183
+X1658,GS Rockplain fuchsia 01,1,Hidden_Village_Nature_Bank|.gs_rockplain_fuchsia_stem.002,未用備用材質,Hidden_Village_Nature_Bank|.gs_pl1_img.227
+X1658,GS Rockplain fuchsia 01,1,Hidden_Village_Nature_Bank|.gs_rockplain_fuchsia_leaves.002,未用備用材質,Hidden_Village_Nature_Bank|.gs_pl1_img.153 | Hidden_Village_Nature_Bank|.gs_pl1_img.154
+X1658,GS Rockplain fuchsia 01,1,Hidden_Village_Nature_Bank|.gs_rockplain_fuchsia_flower.001,未用備用材質,Hidden_Village_Nature_Bank|.gs_pl1_img.183
+X1659,GS Rockplain fuchsia 01,2,Hidden_Village_Nature_Bank|NV2 · Ortho 0,遊戲網格,Hidden_Village_Nature_Bank|NV2_Alpha_0
+X1659,GS Rockplain fuchsia 01,2,Hidden_Village_Nature_Bank|NV2 · Ortho 1,遊戲網格,Hidden_Village_Nature_Bank|NV2_Alpha_1
+X1659,GS Rockplain fuchsia 01,2,Hidden_Village_Nature_Bank|NV2 · Ortho 2,遊戲網格,Hidden_Village_Nature_Bank|NV2_Alpha_2
+X1660,GS Rockplain moss medium,0,Hidden_Village_Nature_Bank|.gs_rockplain_moss_medium.001,未用備用材質,Hidden_Village_Nature_Bank|.gs_pl1_img.177
+X1661,GS Rockplain moss medium,1,Hidden_Village_Nature_Bank|.gs_rockplain_moss_medium.001,未用備用材質,Hidden_Village_Nature_Bank|.gs_pl1_img.177
+X1662,GS Rockplain moss medium,2,Hidden_Village_Nature_Bank|NV2 · Ortho 0,遊戲網格,Hidden_Village_Nature_Bank|NV2_Alpha_0
+X1662,GS Rockplain moss medium,2,Hidden_Village_Nature_Bank|NV2 · Ortho 1,遊戲網格,Hidden_Village_Nature_Bank|NV2_Alpha_1
+X1662,GS Rockplain moss medium,2,Hidden_Village_Nature_Bank|NV2 · Ortho 2,遊戲網格,Hidden_Village_Nature_Bank|NV2_Alpha_2
+X1663,GS Rockplain wildflowers 01,0,Hidden_Village_Nature_Bank|.gs_rockplain_clover_creeper_stem.002,遊戲網格,
+X1663,GS Rockplain wildflowers 01,0,Hidden_Village_Nature_Bank|.gs_leaf_set,遊戲網格,Hidden_Village_Nature_Bank|.gs_pl1_img.206
+X1664,GS Rockplain wildflowers 01,1,Hidden_Village_Nature_Bank|.gs_rockplain_clover_creeper_stem.002,遊戲網格,
+X1664,GS Rockplain wildflowers 01,1,Hidden_Village_Nature_Bank|.gs_leaf_set,遊戲網格,Hidden_Village_Nature_Bank|.gs_pl1_img.206
+X1665,GS Rockplain wildflowers 01,2,Hidden_Village_Nature_Bank|NV2 · Ortho 0,遊戲網格,Hidden_Village_Nature_Bank|NV2_Alpha_0
+X1665,GS Rockplain wildflowers 01,2,Hidden_Village_Nature_Bank|NV2 · Ortho 1,遊戲網格,Hidden_Village_Nature_Bank|NV2_Alpha_1
+X1665,GS Rockplain wildflowers 01,2,Hidden_Village_Nature_Bank|NV2 · Ortho 2,遊戲網格,Hidden_Village_Nature_Bank|NV2_Alpha_2
+X1666,GS Rockplain wildflowers 02,0,Hidden_Village_Nature_Bank|.gs_rockplain_clover_creeper_stem.002,遊戲網格,
+X1666,GS Rockplain wildflowers 02,0,Hidden_Village_Nature_Bank|.gs_leaf_set,遊戲網格,Hidden_Village_Nature_Bank|.gs_pl1_img.206
+X1667,GS Rockplain wildflowers 02,1,Hidden_Village_Nature_Bank|.gs_rockplain_clover_creeper_stem.002,遊戲網格,
+X1667,GS Rockplain wildflowers 02,1,Hidden_Village_Nature_Bank|.gs_leaf_set,遊戲網格,Hidden_Village_Nature_Bank|.gs_pl1_img.206
+X1668,GS Rockplain wildflowers 02,2,Hidden_Village_Nature_Bank|NV2 · Ortho 0,遊戲網格,Hidden_Village_Nature_Bank|NV2_Alpha_0
+X1668,GS Rockplain wildflowers 02,2,Hidden_Village_Nature_Bank|NV2 · Ortho 1,遊戲網格,Hidden_Village_Nature_Bank|NV2_Alpha_1
+X1668,GS Rockplain wildflowers 02,2,Hidden_Village_Nature_Bank|NV2 · Ortho 2,遊戲網格,Hidden_Village_Nature_Bank|NV2_Alpha_2
+X1672,GS Rosemary 1,0,Hidden_Village_Nature_Bank|.gs_rosemary_1_bark.001,未用備用材質,
+X1672,GS Rosemary 1,0,Hidden_Village_Nature_Bank|.gs_bush_leaf.001,未用備用材質,Hidden_Village_Nature_Bank|.gs_pl1_img.027 | Hidden_Village_Nature_Bank|.gs_pl1_img.028 | Hidden_Village_Nature_Bank|.gs_pl1_img.029 | Hidden_Village_Nature_Bank|.gs_pl1_img.030 | Hidden_Village_Nature_Bank|.gs_pl1_img.031
+X1673,GS Rosemary 1,1,Hidden_Village_Nature_Bank|.gs_rosemary_1_bark.001,未用備用材質,
+X1673,GS Rosemary 1,1,Hidden_Village_Nature_Bank|.gs_bush_leaf.001,未用備用材質,Hidden_Village_Nature_Bank|.gs_pl1_img.027 | Hidden_Village_Nature_Bank|.gs_pl1_img.028 | Hidden_Village_Nature_Bank|.gs_pl1_img.029 | Hidden_Village_Nature_Bank|.gs_pl1_img.030 | Hidden_Village_Nature_Bank|.gs_pl1_img.031
+X1674,GS Rosemary 1,2,Hidden_Village_Nature_Bank|NV2 · Ortho 0,遊戲網格,Hidden_Village_Nature_Bank|NV2_Alpha_0
+X1674,GS Rosemary 1,2,Hidden_Village_Nature_Bank|NV2 · Ortho 1,遊戲網格,Hidden_Village_Nature_Bank|NV2_Alpha_1
+X1674,GS Rosemary 1,2,Hidden_Village_Nature_Bank|NV2 · Ortho 2,遊戲網格,Hidden_Village_Nature_Bank|NV2_Alpha_2
+X1681,GS type A weed 01,0,Hidden_Village_Nature_Bank|.gs_type_a_weed_.001,未用備用材質,Hidden_Village_Nature_Bank|.gs_pl1_img.216
+X1682,GS type A weed 01,1,Hidden_Village_Nature_Bank|.gs_type_a_weed_.001,未用備用材質,Hidden_Village_Nature_Bank|.gs_pl1_img.216
+X1683,GS type A weed 01,2,Hidden_Village_Nature_Bank|.gs_type_a_weed_.001,未用備用材質,Hidden_Village_Nature_Bank|.gs_pl1_img.216
+X1684,GS type A weed 02,0,Hidden_Village_Nature_Bank|.gs_type_a_weed_.001,未用備用材質,Hidden_Village_Nature_Bank|.gs_pl1_img.216
+X1685,GS type A weed 02,1,Hidden_Village_Nature_Bank|.gs_type_a_weed_.001,未用備用材質,Hidden_Village_Nature_Bank|.gs_pl1_img.216
+X1686,GS type A weed 02,2,Hidden_Village_Nature_Bank|.gs_type_a_weed_.001,未用備用材質,Hidden_Village_Nature_Bank|.gs_pl1_img.216
+X1687,GS type C weed,0,Hidden_Village_Nature_Bank|.gs_weed_leaf,未用備用材質,Hidden_Village_Nature_Bank|.gs_pl1_img.240
+X1688,GS type C weed,1,Hidden_Village_Nature_Bank|.gs_weed_leaf,未用備用材質,Hidden_Village_Nature_Bank|.gs_pl1_img.240
+X1689,GS type C weed,2,Hidden_Village_Nature_Bank|.gs_weed_leaf,未用備用材質,Hidden_Village_Nature_Bank|.gs_pl1_img.240
+X1690,GS type E border,0,Hidden_Village_Nature_Bank|.gs_type_e.001,未用備用材質,Hidden_Village_Nature_Bank|.gs_pl1_img.166
+X1691,GS type E border,1,Hidden_Village_Nature_Bank|.gs_type_e.001,未用備用材質,Hidden_Village_Nature_Bank|.gs_pl1_img.166
+X1692,GS type E border,2,Hidden_Village_Nature_Bank|.gs_type_e.001,未用備用材質,Hidden_Village_Nature_Bank|.gs_pl1_img.166
+X1693,GS type F clover flower,0,Hidden_Village_Nature_Bank|.gs_type_f.002,未用備用材質,Hidden_Village_Nature_Bank|.gs_pl1_img.169
+X1694,GS type F clover flower,1,Hidden_Village_Nature_Bank|.gs_type_f.002,未用備用材質,Hidden_Village_Nature_Bank|.gs_pl1_img.169
+X1695,GS type F clover flower,2,Hidden_Village_Nature_Bank|.gs_type_f.002,未用備用材質,Hidden_Village_Nature_Bank|.gs_pl1_img.169
+X1702,GS Autumn branches 01,0,Hidden_Village_Nature_Bank|.gs_bark_autumn,未用備用材質,Hidden_Village_Nature_Bank|.gs_pl1_img.009 | Hidden_Village_Nature_Bank|.gs_pl1_img.082 | Hidden_Village_Nature_Bank|.gs_pl1_img.088 | Hidden_Village_Nature_Bank|.gs_pl1_img.094
+X1703,GS Autumn branches 01,1,Hidden_Village_Nature_Bank|.gs_bark_autumn,未用備用材質,Hidden_Village_Nature_Bank|.gs_pl1_img.009 | Hidden_Village_Nature_Bank|.gs_pl1_img.082 | Hidden_Village_Nature_Bank|.gs_pl1_img.088 | Hidden_Village_Nature_Bank|.gs_pl1_img.094
+X1704,GS Autumn branches 01,2,Hidden_Village_Nature_Bank|.gs_bark_autumn,未用備用材質,Hidden_Village_Nature_Bank|.gs_pl1_img.009 | Hidden_Village_Nature_Bank|.gs_pl1_img.082 | Hidden_Village_Nature_Bank|.gs_pl1_img.088 | Hidden_Village_Nature_Bank|.gs_pl1_img.094
+X1705,GS Autumn branches 02,0,Hidden_Village_Nature_Bank|.gs_bark_autumn,未用備用材質,Hidden_Village_Nature_Bank|.gs_pl1_img.009 | Hidden_Village_Nature_Bank|.gs_pl1_img.082 | Hidden_Village_Nature_Bank|.gs_pl1_img.088 | Hidden_Village_Nature_Bank|.gs_pl1_img.094
+X1706,GS Autumn branches 02,1,Hidden_Village_Nature_Bank|.gs_bark_autumn,未用備用材質,Hidden_Village_Nature_Bank|.gs_pl1_img.009 | Hidden_Village_Nature_Bank|.gs_pl1_img.082 | Hidden_Village_Nature_Bank|.gs_pl1_img.088 | Hidden_Village_Nature_Bank|.gs_pl1_img.094
+X1707,GS Autumn branches 02,2,Hidden_Village_Nature_Bank|.gs_bark_autumn,未用備用材質,Hidden_Village_Nature_Bank|.gs_pl1_img.009 | Hidden_Village_Nature_Bank|.gs_pl1_img.082 | Hidden_Village_Nature_Bank|.gs_pl1_img.088 | Hidden_Village_Nature_Bank|.gs_pl1_img.094
+X1708,GS Conifer bush A 2,0,Hidden_Village_Nature_Bank|.gs_bark_02,未用備用材質,Hidden_Village_Nature_Bank|.gs_pl1_img.068 | Hidden_Village_Nature_Bank|.gs_pl1_img.072 | Hidden_Village_Nature_Bank|.gs_pl1_img.076
+X1708,GS Conifer bush A 2,0,Hidden_Village_Nature_Bank|.gs_conifer_bush_02.003,未用備用材質,Hidden_Village_Nature_Bank|.gs_pl1_img.113 | Hidden_Village_Nature_Bank|.gs_pl1_img.119 | Hidden_Village_Nature_Bank|.gs_pl1_img.125 | Hidden_Village_Nature_Bank|.gs_pl1_img.131
+X1708,GS Conifer bush A 2,0,Hidden_Village_Nature_Bank|.gs_conifer_bush_01.001,未用備用材質,Hidden_Village_Nature_Bank|.gs_pl1_img.113 | Hidden_Village_Nature_Bank|.gs_pl1_img.119 | Hidden_Village_Nature_Bank|.gs_pl1_img.125 | Hidden_Village_Nature_Bank|.gs_pl1_img.131
+X1709,GS Conifer bush A 2,1,Hidden_Village_Nature_Bank|.gs_bark_02,未用備用材質,Hidden_Village_Nature_Bank|.gs_pl1_img.068 | Hidden_Village_Nature_Bank|.gs_pl1_img.072 | Hidden_Village_Nature_Bank|.gs_pl1_img.076
+X1709,GS Conifer bush A 2,1,Hidden_Village_Nature_Bank|.gs_conifer_bush_02.003,未用備用材質,Hidden_Village_Nature_Bank|.gs_pl1_img.113 | Hidden_Village_Nature_Bank|.gs_pl1_img.119 | Hidden_Village_Nature_Bank|.gs_pl1_img.125 | Hidden_Village_Nature_Bank|.gs_pl1_img.131
+X1709,GS Conifer bush A 2,1,Hidden_Village_Nature_Bank|.gs_conifer_bush_01.001,未用備用材質,Hidden_Village_Nature_Bank|.gs_pl1_img.113 | Hidden_Village_Nature_Bank|.gs_pl1_img.119 | Hidden_Village_Nature_Bank|.gs_pl1_img.125 | Hidden_Village_Nature_Bank|.gs_pl1_img.131
+X1709,GS Conifer bush A 2,1,Hidden_Village_Nature_Bank|NV2 · Ortho 0,遊戲網格,Hidden_Village_Nature_Bank|NV2_Alpha_0
+X1709,GS Conifer bush A 2,1,Hidden_Village_Nature_Bank|NV2 · Ortho 1,遊戲網格,Hidden_Village_Nature_Bank|NV2_Alpha_1
+X1709,GS Conifer bush A 2,1,Hidden_Village_Nature_Bank|NV2 · Ortho 2,遊戲網格,Hidden_Village_Nature_Bank|NV2_Alpha_2
+X1710,GS Conifer bush A 2,2,Hidden_Village_Nature_Bank|NV2 · Ortho 0,遊戲網格,Hidden_Village_Nature_Bank|NV2_Alpha_0
+X1710,GS Conifer bush A 2,2,Hidden_Village_Nature_Bank|NV2 · Ortho 1,遊戲網格,Hidden_Village_Nature_Bank|NV2_Alpha_1
+X1710,GS Conifer bush A 2,2,Hidden_Village_Nature_Bank|NV2 · Ortho 2,遊戲網格,Hidden_Village_Nature_Bank|NV2_Alpha_2
+X1711,GS Conifer small A 1,0,Hidden_Village_Nature_Bank|.gs_bark_02,未用備用材質,Hidden_Village_Nature_Bank|.gs_pl1_img.068 | Hidden_Village_Nature_Bank|.gs_pl1_img.072 | Hidden_Village_Nature_Bank|.gs_pl1_img.076
+X1711,GS Conifer small A 1,0,Hidden_Village_Nature_Bank|.gs_conifer_branch.006,未用備用材質,Hidden_Village_Nature_Bank|.gs_pl1_img.113 | Hidden_Village_Nature_Bank|.gs_pl1_img.119 | Hidden_Village_Nature_Bank|.gs_pl1_img.125 | Hidden_Village_Nature_Bank|.gs_pl1_img.131
+X1712,GS Conifer small A 1,1,Hidden_Village_Nature_Bank|.gs_bark_02,未用備用材質,Hidden_Village_Nature_Bank|.gs_pl1_img.068 | Hidden_Village_Nature_Bank|.gs_pl1_img.072 | Hidden_Village_Nature_Bank|.gs_pl1_img.076
+X1712,GS Conifer small A 1,1,Hidden_Village_Nature_Bank|.gs_conifer_branch.006,未用備用材質,Hidden_Village_Nature_Bank|.gs_pl1_img.113 | Hidden_Village_Nature_Bank|.gs_pl1_img.119 | Hidden_Village_Nature_Bank|.gs_pl1_img.125 | Hidden_Village_Nature_Bank|.gs_pl1_img.131
+X1712,GS Conifer small A 1,1,Hidden_Village_Nature_Bank|NV2 · Ortho 0,遊戲網格,Hidden_Village_Nature_Bank|NV2_Alpha_0
+X1712,GS Conifer small A 1,1,Hidden_Village_Nature_Bank|NV2 · Ortho 1,遊戲網格,Hidden_Village_Nature_Bank|NV2_Alpha_1
+X1712,GS Conifer small A 1,1,Hidden_Village_Nature_Bank|NV2 · Ortho 2,遊戲網格,Hidden_Village_Nature_Bank|NV2_Alpha_2
+X1713,GS Conifer small A 1,2,Hidden_Village_Nature_Bank|NV2 · Ortho 0,遊戲網格,Hidden_Village_Nature_Bank|NV2_Alpha_0
+X1713,GS Conifer small A 1,2,Hidden_Village_Nature_Bank|NV2 · Ortho 1,遊戲網格,Hidden_Village_Nature_Bank|NV2_Alpha_1
+X1713,GS Conifer small A 1,2,Hidden_Village_Nature_Bank|NV2 · Ortho 2,遊戲網格,Hidden_Village_Nature_Bank|NV2_Alpha_2
+X1714,GS Deciduous bush A 1,0,Hidden_Village_Nature_Bank|.gs_bark_bush,未用備用材質,Hidden_Village_Nature_Bank|.gs_pl1_img.009 | Hidden_Village_Nature_Bank|.gs_pl1_img.082 | Hidden_Village_Nature_Bank|.gs_pl1_img.088 | Hidden_Village_Nature_Bank|.gs_pl1_img.094
+X1714,GS Deciduous bush A 1,0,Hidden_Village_Nature_Bank|.gs_deciduous_bush_a_leaves.002,未用備用材質,Hidden_Village_Nature_Bank|.gs_pl1_img.102
+X1715,GS Deciduous bush A 1,1,Hidden_Village_Nature_Bank|.gs_bark_bush,未用備用材質,Hidden_Village_Nature_Bank|.gs_pl1_img.009 | Hidden_Village_Nature_Bank|.gs_pl1_img.082 | Hidden_Village_Nature_Bank|.gs_pl1_img.088 | Hidden_Village_Nature_Bank|.gs_pl1_img.094
+X1715,GS Deciduous bush A 1,1,Hidden_Village_Nature_Bank|.gs_deciduous_bush_a_leaves.002,未用備用材質,Hidden_Village_Nature_Bank|.gs_pl1_img.102
+X1716,GS Deciduous bush A 1,2,Hidden_Village_Nature_Bank|NV2 · Ortho 0,遊戲網格,Hidden_Village_Nature_Bank|NV2_Alpha_0
+X1716,GS Deciduous bush A 1,2,Hidden_Village_Nature_Bank|NV2 · Ortho 1,遊戲網格,Hidden_Village_Nature_Bank|NV2_Alpha_1
+X1716,GS Deciduous bush A 1,2,Hidden_Village_Nature_Bank|NV2 · Ortho 2,遊戲網格,Hidden_Village_Nature_Bank|NV2_Alpha_2
+X1717,GS Deciduous bush A 3,0,Hidden_Village_Nature_Bank|.gs_bark_bush,未用備用材質,Hidden_Village_Nature_Bank|.gs_pl1_img.009 | Hidden_Village_Nature_Bank|.gs_pl1_img.082 | Hidden_Village_Nature_Bank|.gs_pl1_img.088 | Hidden_Village_Nature_Bank|.gs_pl1_img.094
+X1717,GS Deciduous bush A 3,0,Hidden_Village_Nature_Bank|.gs_deciduous_bush_a_leaves.002,未用備用材質,Hidden_Village_Nature_Bank|.gs_pl1_img.102
+X1718,GS Deciduous bush A 3,1,Hidden_Village_Nature_Bank|.gs_bark_bush,未用備用材質,Hidden_Village_Nature_Bank|.gs_pl1_img.009 | Hidden_Village_Nature_Bank|.gs_pl1_img.082 | Hidden_Village_Nature_Bank|.gs_pl1_img.088 | Hidden_Village_Nature_Bank|.gs_pl1_img.094
+X1718,GS Deciduous bush A 3,1,Hidden_Village_Nature_Bank|.gs_deciduous_bush_a_leaves.002,未用備用材質,Hidden_Village_Nature_Bank|.gs_pl1_img.102
+X1719,GS Deciduous bush A 3,2,Hidden_Village_Nature_Bank|NV2 · Ortho 0,遊戲網格,Hidden_Village_Nature_Bank|NV2_Alpha_0
+X1719,GS Deciduous bush A 3,2,Hidden_Village_Nature_Bank|NV2 · Ortho 1,遊戲網格,Hidden_Village_Nature_Bank|NV2_Alpha_1
+X1719,GS Deciduous bush A 3,2,Hidden_Village_Nature_Bank|NV2 · Ortho 2,遊戲網格,Hidden_Village_Nature_Bank|NV2_Alpha_2
+X1720,GS Forest branches 01,0,Hidden_Village_Nature_Bank|.gs_bark_02.001,未用備用材質,Hidden_Village_Nature_Bank|.gs_pl1_img.009 | Hidden_Village_Nature_Bank|.gs_pl1_img.082 | Hidden_Village_Nature_Bank|.gs_pl1_img.088 | Hidden_Village_Nature_Bank|.gs_pl1_img.094
+X1721,GS Forest branches 01,1,Hidden_Village_Nature_Bank|.gs_bark_02.001,未用備用材質,Hidden_Village_Nature_Bank|.gs_pl1_img.009 | Hidden_Village_Nature_Bank|.gs_pl1_img.082 | Hidden_Village_Nature_Bank|.gs_pl1_img.088 | Hidden_Village_Nature_Bank|.gs_pl1_img.094
+X1722,GS Forest branches 01,2,Hidden_Village_Nature_Bank|.gs_bark_02.001,未用備用材質,Hidden_Village_Nature_Bank|.gs_pl1_img.009 | Hidden_Village_Nature_Bank|.gs_pl1_img.082 | Hidden_Village_Nature_Bank|.gs_pl1_img.088 | Hidden_Village_Nature_Bank|.gs_pl1_img.094
+X1723,GS Forest branches 02,0,Hidden_Village_Nature_Bank|.gs_bark_02.001,未用備用材質,Hidden_Village_Nature_Bank|.gs_pl1_img.009 | Hidden_Village_Nature_Bank|.gs_pl1_img.082 | Hidden_Village_Nature_Bank|.gs_pl1_img.088 | Hidden_Village_Nature_Bank|.gs_pl1_img.094
+X1724,GS Forest branches 02,1,Hidden_Village_Nature_Bank|.gs_bark_02.001,未用備用材質,Hidden_Village_Nature_Bank|.gs_pl1_img.009 | Hidden_Village_Nature_Bank|.gs_pl1_img.082 | Hidden_Village_Nature_Bank|.gs_pl1_img.088 | Hidden_Village_Nature_Bank|.gs_pl1_img.094
+X1725,GS Forest branches 02,2,Hidden_Village_Nature_Bank|.gs_bark_02.001,未用備用材質,Hidden_Village_Nature_Bank|.gs_pl1_img.009 | Hidden_Village_Nature_Bank|.gs_pl1_img.082 | Hidden_Village_Nature_Bank|.gs_pl1_img.088 | Hidden_Village_Nature_Bank|.gs_pl1_img.094
+X1726,GS Autumn dead leaves 01,0,Hidden_Village_Nature_Bank|.gs_autumn_dead_leaves_01.001,未用備用材質,Hidden_Village_Nature_Bank|.gs_pl1_img.213
+X1727,GS Autumn dead leaves 01,1,Hidden_Village_Nature_Bank|.gs_autumn_dead_leaves_01.001,未用備用材質,Hidden_Village_Nature_Bank|.gs_pl1_img.213
+X1728,GS Autumn dead leaves 01,2,Hidden_Village_Nature_Bank|.gs_autumn_dead_leaves_01.001,未用備用材質,Hidden_Village_Nature_Bank|.gs_pl1_img.213
+X1729,GS Autumn dead leaves 03,0,Hidden_Village_Nature_Bank|.gs_autumn_dead_leaves_02.001,未用備用材質,Hidden_Village_Nature_Bank|.gs_pl1_img.213
+X1730,GS Autumn dead leaves 03,1,Hidden_Village_Nature_Bank|.gs_autumn_dead_leaves_02.001,未用備用材質,Hidden_Village_Nature_Bank|.gs_pl1_img.213
+X1731,GS Autumn dead leaves 03,2,Hidden_Village_Nature_Bank|.gs_autumn_dead_leaves_02.001,未用備用材質,Hidden_Village_Nature_Bank|.gs_pl1_img.213
+X1732,GS Dryland clump bush,0,Hidden_Village_Nature_Bank|.gs_dryland_clump_bush.001,未用備用材質,Hidden_Village_Nature_Bank|.gs_pl1_img.178
+X1733,GS Dryland clump bush,1,Hidden_Village_Nature_Bank|.gs_dryland_clump_bush.001,未用備用材質,Hidden_Village_Nature_Bank|.gs_pl1_img.178
+X1734,GS Dryland clump bush,2,Hidden_Village_Nature_Bank|NV2 · Ortho 0,遊戲網格,Hidden_Village_Nature_Bank|NV2_Alpha_0
+X1734,GS Dryland clump bush,2,Hidden_Village_Nature_Bank|NV2 · Ortho 1,遊戲網格,Hidden_Village_Nature_Bank|NV2_Alpha_1
+X1734,GS Dryland clump bush,2,Hidden_Village_Nature_Bank|NV2 · Ortho 2,遊戲網格,Hidden_Village_Nature_Bank|NV2_Alpha_2
+X1735,GS Dryland field,0,Hidden_Village_Nature_Bank|.gs_dryland_field.001,未用備用材質,Hidden_Village_Nature_Bank|.gs_pl1_img.171
+X1736,GS Dryland field,1,Hidden_Village_Nature_Bank|.gs_dryland_field.001,未用備用材質,Hidden_Village_Nature_Bank|.gs_pl1_img.171
+X1737,GS Dryland field,2,Hidden_Village_Nature_Bank|NV2 · Ortho 0,遊戲網格,Hidden_Village_Nature_Bank|NV2_Alpha_0
+X1737,GS Dryland field,2,Hidden_Village_Nature_Bank|NV2 · Ortho 1,遊戲網格,Hidden_Village_Nature_Bank|NV2_Alpha_1
+X1737,GS Dryland field,2,Hidden_Village_Nature_Bank|NV2 · Ortho 2,遊戲網格,Hidden_Village_Nature_Bank|NV2_Alpha_2
+X1738,GS Dryland gravel 01,0,Hidden_Village_Nature_Bank|.gs_r1,未用備用材質,Hidden_Village_Nature_Bank|.gs_pl1_img.192
+X1738,GS Dryland gravel 01,0,Hidden_Village_Nature_Bank|.gs_r2,未用備用材質,Hidden_Village_Nature_Bank|.gs_pl1_img.192
+X1738,GS Dryland gravel 01,0,Hidden_Village_Nature_Bank|.gs_rock_big,未用備用材質,Hidden_Village_Nature_Bank|.gs_pl1_img.105
+X1739,GS Dryland gravel 01,1,Hidden_Village_Nature_Bank|.gs_r1,未用備用材質,Hidden_Village_Nature_Bank|.gs_pl1_img.192
+X1739,GS Dryland gravel 01,1,Hidden_Village_Nature_Bank|.gs_r2,未用備用材質,Hidden_Village_Nature_Bank|.gs_pl1_img.192
+X1739,GS Dryland gravel 01,1,Hidden_Village_Nature_Bank|.gs_rock_big,未用備用材質,Hidden_Village_Nature_Bank|.gs_pl1_img.105
+X1740,GS Dryland gravel 01,2,Hidden_Village_Nature_Bank|NV2 · Ortho 0,遊戲網格,Hidden_Village_Nature_Bank|NV2_Alpha_0
+X1740,GS Dryland gravel 01,2,Hidden_Village_Nature_Bank|NV2 · Ortho 1,遊戲網格,Hidden_Village_Nature_Bank|NV2_Alpha_1
+X1740,GS Dryland gravel 01,2,Hidden_Village_Nature_Bank|NV2 · Ortho 2,遊戲網格,Hidden_Village_Nature_Bank|NV2_Alpha_2
+X1741,GS Dryland gravel 02,0,Hidden_Village_Nature_Bank|.gs_r1,未用備用材質,Hidden_Village_Nature_Bank|.gs_pl1_img.192
+X1741,GS Dryland gravel 02,0,Hidden_Village_Nature_Bank|.gs_r2,未用備用材質,Hidden_Village_Nature_Bank|.gs_pl1_img.192
+X1741,GS Dryland gravel 02,0,Hidden_Village_Nature_Bank|.gs_rock_big,未用備用材質,Hidden_Village_Nature_Bank|.gs_pl1_img.105
+X1742,GS Dryland gravel 02,1,Hidden_Village_Nature_Bank|.gs_r1,未用備用材質,Hidden_Village_Nature_Bank|.gs_pl1_img.192
+X1742,GS Dryland gravel 02,1,Hidden_Village_Nature_Bank|.gs_r2,未用備用材質,Hidden_Village_Nature_Bank|.gs_pl1_img.192
+X1742,GS Dryland gravel 02,1,Hidden_Village_Nature_Bank|.gs_rock_big,未用備用材質,Hidden_Village_Nature_Bank|.gs_pl1_img.105
+X1743,GS Dryland gravel 02,2,Hidden_Village_Nature_Bank|NV2 · Ortho 0,遊戲網格,Hidden_Village_Nature_Bank|NV2_Alpha_0
+X1743,GS Dryland gravel 02,2,Hidden_Village_Nature_Bank|NV2 · Ortho 1,遊戲網格,Hidden_Village_Nature_Bank|NV2_Alpha_1
+X1743,GS Dryland gravel 02,2,Hidden_Village_Nature_Bank|NV2 · Ortho 2,遊戲網格,Hidden_Village_Nature_Bank|NV2_Alpha_2
+X1744,GS Forest dead leaves 01,0,Hidden_Village_Nature_Bank|.gs_forest_dead_leaves.001,未用備用材質,Hidden_Village_Nature_Bank|.gs_pl1_img.211
+X1745,GS Forest dead leaves 01,1,Hidden_Village_Nature_Bank|.gs_forest_dead_leaves.001,未用備用材質,Hidden_Village_Nature_Bank|.gs_pl1_img.211
+X1746,GS Forest dead leaves 01,2,Hidden_Village_Nature_Bank|.gs_forest_dead_leaves.001,未用備用材質,Hidden_Village_Nature_Bank|.gs_pl1_img.211
+X1747,GS Forest dead leaves 02,0,Hidden_Village_Nature_Bank|.gs_forest_dead_leaves.001,未用備用材質,Hidden_Village_Nature_Bank|.gs_pl1_img.211
+X1748,GS Forest dead leaves 02,1,Hidden_Village_Nature_Bank|.gs_forest_dead_leaves.001,未用備用材質,Hidden_Village_Nature_Bank|.gs_pl1_img.211
+X1749,GS Forest dead leaves 02,2,Hidden_Village_Nature_Bank|.gs_forest_dead_leaves.001,未用備用材質,Hidden_Village_Nature_Bank|.gs_pl1_img.211
+X1750,GS Forest mossy rock 01,0,Hidden_Village_Nature_Bank|.gs_r1_mossy,未用備用材質,Hidden_Village_Nature_Bank|.gs_pl1_img.009 | Hidden_Village_Nature_Bank|.gs_pl1_img.192
+X1750,GS Forest mossy rock 01,0,Hidden_Village_Nature_Bank|.gs_r2_mossy,未用備用材質,Hidden_Village_Nature_Bank|.gs_pl1_img.009 | Hidden_Village_Nature_Bank|.gs_pl1_img.192
+X1750,GS Forest mossy rock 01,0,Hidden_Village_Nature_Bank|.gs_r3_mossy,未用備用材質,Hidden_Village_Nature_Bank|.gs_pl1_img.005 | Hidden_Village_Nature_Bank|.gs_pl1_img.009
+X1750,GS Forest mossy rock 01,0,Hidden_Village_Nature_Bank|.gs_moss_2.001,未用備用材質,Hidden_Village_Nature_Bank|.gs_pl1_img.007
+X1750,GS Forest mossy rock 01,0,Hidden_Village_Nature_Bank|.gs_r2.001,未用備用材質,Hidden_Village_Nature_Bank|.gs_pl1_img.192
+X1750,GS Forest mossy rock 01,0,Hidden_Village_Nature_Bank|.gs_rock_big_mossy,未用備用材質,Hidden_Village_Nature_Bank|.gs_pl1_img.009 | Hidden_Village_Nature_Bank|.gs_pl1_img.105
+X1751,GS Forest mossy rock 01,1,Hidden_Village_Nature_Bank|.gs_r1_mossy,未用備用材質,Hidden_Village_Nature_Bank|.gs_pl1_img.009 | Hidden_Village_Nature_Bank|.gs_pl1_img.192
+X1751,GS Forest mossy rock 01,1,Hidden_Village_Nature_Bank|.gs_r2_mossy,未用備用材質,Hidden_Village_Nature_Bank|.gs_pl1_img.009 | Hidden_Village_Nature_Bank|.gs_pl1_img.192
+X1751,GS Forest mossy rock 01,1,Hidden_Village_Nature_Bank|.gs_r3_mossy,未用備用材質,Hidden_Village_Nature_Bank|.gs_pl1_img.005 | Hidden_Village_Nature_Bank|.gs_pl1_img.009
+X1751,GS Forest mossy rock 01,1,Hidden_Village_Nature_Bank|.gs_moss_2.001,未用備用材質,Hidden_Village_Nature_Bank|.gs_pl1_img.007
+X1751,GS Forest mossy rock 01,1,Hidden_Village_Nature_Bank|.gs_r2.001,未用備用材質,Hidden_Village_Nature_Bank|.gs_pl1_img.192
+X1751,GS Forest mossy rock 01,1,Hidden_Village_Nature_Bank|.gs_rock_big_mossy,未用備用材質,Hidden_Village_Nature_Bank|.gs_pl1_img.009 | Hidden_Village_Nature_Bank|.gs_pl1_img.105
+X1752,GS Forest mossy rock 01,2,Hidden_Village_Nature_Bank|NV2 · Ortho 0,遊戲網格,Hidden_Village_Nature_Bank|NV2_Alpha_0
+X1752,GS Forest mossy rock 01,2,Hidden_Village_Nature_Bank|NV2 · Ortho 1,遊戲網格,Hidden_Village_Nature_Bank|NV2_Alpha_1
+X1752,GS Forest mossy rock 01,2,Hidden_Village_Nature_Bank|NV2 · Ortho 2,遊戲網格,Hidden_Village_Nature_Bank|NV2_Alpha_2
+X1753,GS Leaves 02,0,Hidden_Village_Nature_Bank|.gs_dead_leaves.001,未用備用材質,Hidden_Village_Nature_Bank|.gs_pl1_img.059
+X1754,GS Leaves 02,1,Hidden_Village_Nature_Bank|.gs_dead_leaves.001,未用備用材質,Hidden_Village_Nature_Bank|.gs_pl1_img.059
+X1755,GS Leaves 02,2,Hidden_Village_Nature_Bank|.gs_dead_leaves.001,未用備用材質,Hidden_Village_Nature_Bank|.gs_pl1_img.059
+X1756,GS Rockplain rocks 01,0,Hidden_Village_Nature_Bank|.gs_r1.001,未用備用材質,Hidden_Village_Nature_Bank|.gs_pl1_img.192
+X1756,GS Rockplain rocks 01,0,Hidden_Village_Nature_Bank|.gs_r2.002,未用備用材質,Hidden_Village_Nature_Bank|.gs_pl1_img.192
+X1756,GS Rockplain rocks 01,0,Hidden_Village_Nature_Bank|.gs_r3,未用備用材質,Hidden_Village_Nature_Bank|.gs_pl1_img.005
+X1757,GS Rockplain rocks 01,1,Hidden_Village_Nature_Bank|.gs_r1.001,未用備用材質,Hidden_Village_Nature_Bank|.gs_pl1_img.192
+X1757,GS Rockplain rocks 01,1,Hidden_Village_Nature_Bank|.gs_r2.002,未用備用材質,Hidden_Village_Nature_Bank|.gs_pl1_img.192
+X1757,GS Rockplain rocks 01,1,Hidden_Village_Nature_Bank|.gs_r3,未用備用材質,Hidden_Village_Nature_Bank|.gs_pl1_img.005
+X1758,GS Rockplain rocks 01,2,Hidden_Village_Nature_Bank|NV2 · Ortho 0,遊戲網格,Hidden_Village_Nature_Bank|NV2_Alpha_0
+X1758,GS Rockplain rocks 01,2,Hidden_Village_Nature_Bank|NV2 · Ortho 1,遊戲網格,Hidden_Village_Nature_Bank|NV2_Alpha_1
+X1758,GS Rockplain rocks 01,2,Hidden_Village_Nature_Bank|NV2 · Ortho 2,遊戲網格,Hidden_Village_Nature_Bank|NV2_Alpha_2
+X1759,GS type F leaves,0,Hidden_Village_Nature_Bank|.gs_autumn_leaves,未用備用材質,Hidden_Village_Nature_Bank|.gs_pl1_img.033
+X1759,GS type F leaves,0,Hidden_Village_Nature_Bank|.gs_dry_leaves,未用備用材質,Hidden_Village_Nature_Bank|.gs_pl1_img.033
+X1760,GS type F leaves,1,Hidden_Village_Nature_Bank|.gs_autumn_leaves,未用備用材質,Hidden_Village_Nature_Bank|.gs_pl1_img.033
+X1760,GS type F leaves,1,Hidden_Village_Nature_Bank|.gs_dry_leaves,未用備用材質,Hidden_Village_Nature_Bank|.gs_pl1_img.033
+X1761,GS type F leaves,2,Hidden_Village_Nature_Bank|.gs_autumn_leaves,未用備用材質,Hidden_Village_Nature_Bank|.gs_pl1_img.033
+X1761,GS type F leaves,2,Hidden_Village_Nature_Bank|.gs_dry_leaves,未用備用材質,Hidden_Village_Nature_Bank|.gs_pl1_img.033

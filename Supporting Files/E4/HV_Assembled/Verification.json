@@ -1,0 +1,21 @@
+{
+ "measured": {
+  "vertices": 22152963,
+  "triangles": 15038351,
+  "meshes": 4179,
+  "instances": 257271,
+  "maxMeshVertices": 64547,
+  "prototypeIDs": 898,
+  "gridCells": 195,
+  "resolvedTextureFiles": 144,
+  "localFrameParts": 11,
+  "splitSources": 4
+ },
+ "maxPath": "E1/World_Chunks_128m/4_-6/O1653_Near_000.glb",
+ "missing_textures": 0,
+ "missing_prototypes": 0,
+ "unresolved_instance_references": 0,
+ "missing_materials": 0,
+ "dependency_missing": 0,
+ "unity_editor": "Not run. Unity 實機效能留待 E-4 驗證"
+}

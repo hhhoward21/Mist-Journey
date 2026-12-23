@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "slots": {
+    "Cherry_A": {
+      "heightScale": 1.0,
+      "choices": [
+        { "key": "original", "weight": 3 },
+        {
+          "key": "Spring_01",
+          "weight": 1,
+          "heightScale": 1.0,
+          "L0": "Spring_01/Tree_L0.glb",
+          "L1": "Spring_01/Tree_L1.glb",
+          "L2": "Spring_01/Tree_L2.glb"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "Hidden_Village_v78-B4.4A_Shared_Libs.zip": {
+    "sha256": "93b6d1fba8e3fa9389e9c29407666bc70ed5252f0bbcc61ca9387b61bad17359",
+    "bytes": 473138037,
+    "files": 91
+  },
+  "Hidden_Village_v78-B4.4B_Nature_Lib_C.zip": {
+    "sha256": "524f4c78ce1862066fac9c08692db8bc92e8a2a0f3fc44de6496d9a01158084f",
+    "bytes": 223935909,
+    "files": 53
+  },
+  "Hidden_Village_v78-B3_Unity_Nature_Assets.zip": {
+    "sha256": "cddc310b07f800f2532f513853369739b399f758b0d0c507ca9f6f746989d7c5",
+    "bytes": 83147682,
+    "files": 1191
+  },
+  "Hidden_Village_v78-B4.4E2_Unity_E1_World.zip": {
+    "sha256": "c06fad3b74c00645fecf1d43a76e742794dd23718ad280023b6c24895fe734dc",
+    "bytes": 281060689,
+    "files": 3377
+  },
+  "Hidden_Village_v78-B4.4E2_Unity_E2_Prototypes_and_Instances.zip": {
+    "sha256": "7775dbee27e6802c647cb44923d642ae0429e7b6bc6a526f7dc9a3e47bf398b7",
+    "bytes": 246850329,
+    "files": 805
+  },
+  "Hidden_Village_v78-B4.4E3D_Unity_Toolkit.zip": {
+    "sha256": "c8c1e307eb7a1cfa1a0c6748aab1eb79646b5cb040686b6a1ff414e19ca39fa7",
+    "bytes": 974431,
+    "files": 168
+  },
+  "Hidden_Village_v78-B4.4E1_Scene_Light.zip": {
+    "sha256": "46aeb1de6b32cb789dfd8219f2fd9772cd5610409ff2decfda1637958a79148a",
+    "bytes": 89631061,
+    "files": 46
+  }
+}

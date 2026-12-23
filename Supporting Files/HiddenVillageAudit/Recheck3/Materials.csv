@@ -1,0 +1,1301 @@
+﻿材質鍵,狀態,保留面引用槽數,貼圖鍵,節點群組,來源使用者,網格範例（至多四個）
+A|.gs_autumn_dead_leaves_03.001,E2 無使用者,0,A|.gs_pl1_img.213,,,
+A|.gs_bark_autumn.001,E2 無使用者,0,A|.gs_pl1_img.009 | A|.gs_pl1_img.082 | A|.gs_pl1_img.088 | A|.gs_pl1_img.094,,,
+A|.gs_dandelion_01_leaves.002,E2 無使用者,0,A|.gs_pl1_img.041,A|.gs_translucency.012,,
+A|.gs_flower_petal,E2 無使用者,0,Hidden_Village_Trees_Bank|.gs_pl1_img.005,A|.gs_translucency.022,,
+A|.gs_forest_ferns_a.001,E2 無使用者,0,Hidden_Village_Trees_Bank|.gs_pl1_img.001,,,
+A|.gs_grass_01.002,E2 無使用者,0,Hidden_Village_Trees_Bank|.gs_pl1_img.003,,,
+A|.gs_grass__dead_02,E2 無使用者,0,Hidden_Village_Trees_Bank|.gs_pl1_img.156,A|.gs_translucency.008,,
+A|.gs_grass__dryland.001,E2 無使用者,0,Hidden_Village_Trees_Bank|.gs_pl1_img.156,A|.gs_translucency.023,,
+A|.gs_leaf_set,E2 無使用者,0,A|.gs_pl1_img.206,A|.gs_translucency.022,,
+A|.gs_paperwhite_leaf,E2 無使用者,0,A|.gs_pl1_img.004 | A|.gs_pl1_img.205,A|.gs_translucency.012,,
+A|.gs_poppy_pollen.001,E2 無使用者,0,,,,
+A|.gs_rockplain_clover_creeper_leaves.002,E2 無使用者,0,Hidden_Village_Trees_Bank|.gs_pl1_img.002,A|.gs_translucency.021,,
+A|.gs_rockplain_clover_creeper_stem.001,E2 無使用者,0,,A|.gs_translucency.021,,
+A|.gs_rockplain_clover_creeper_stem.002,E2 無使用者,0,,A|.gs_translucency.022,,
+A|.gs_wild_flower_white.001,E2 無使用者,0,A|.gs_pl1_img.145,A|.gs_translucency.012,,
+A|Alluvial gravel • mineral.001,E2 無使用者,0,A|gravel_floor_diff_2k.jpg | A|gravel_floor_disp_2k.png | A|gravel_floor_rough_2k.jpg,,,
+A|B2 wet · Karst limestone • Color,E2 無使用者,0,,,,
+A|B2 wet · Material_29,有保留面引用,4,,,O2287,E1/Water_Systems/waterfall/-6_-1/O2287_Surface_000.glb | E1/Water_Systems/waterfall/-6_0/O2287_Surface_000.glb | E1/Water_Systems/waterfall/-7_-1/O2287_Surface_000.glb | E1/Water_Systems/waterfall/-7_0/O2287_Surface_000.glb
+A|B2 wet · Material_350,有保留面引用,4,,,O1431 | O1432 | O1433 | O1434,E1/World_Chunks_128m/5_-3/O1431_Near_000.glb | E1/World_Chunks_128m/5_-3/O1432_Near_000.glb | E1/World_Chunks_128m/5_-3/O1433_Near_000.glb | E1/World_Chunks_128m/5_-3/O1434_Near_000.glb
+A|B2 wet · Material_394,有保留面引用,2,A|Image_1,,O0088,E1/Landmarks_and_Horizon/Water_Clock/1_3/O0088_LOD_Far_000.glb | E1/Landmarks_and_Horizon/Water_Clock/1_3/O0088_Near_000.glb
+A|B2 wet · Material_444,有保留面引用,4,A|Image_14,,O1278,E1/Landmarks_and_Horizon/Valley_Aqueduct/1_4/O1278_LOD_Far_000.glb | E1/Landmarks_and_Horizon/Valley_Aqueduct/1_4/O1278_Near_000.glb | E1/Landmarks_and_Horizon/Valley_Aqueduct/1_5/O1278_LOD_Far_000.glb | E1/Landmarks_and_Horizon/Valley_Aqueduct/1_5/O1278_Near_000.glb
+A|B2 wet · Material_75,有保留面引用,14,,,O0946 | O1054 | O1393 | O1815,E1/Landmarks_and_Horizon/Water_Clock/0_1/O1815_LOD_Far_000.glb | E1/Landmarks_and_Horizon/Water_Clock/0_1/O1815_Near_000.glb | E1/Landmarks_and_Horizon/Water_Clock/0_2/O1815_LOD_Far_000.glb | E1/Landmarks_and_Horizon/Water_Clock/0_2/O1815_Near_000.glb
+A|B2 wet · West falls limestone • Color,有保留面引用,4,A|cliff_side_diff_2k.jpg | A|cliff_side_disp_2k.png,,O1760,E1/World_Chunks_128m/-6_-1/O1760_Near_000.glb | E1/World_Chunks_128m/-6_0/O1760_Near_000.glb | E1/World_Chunks_128m/-7_-1/O1760_Near_000.glb | E1/World_Chunks_128m/-7_0/O1760_Near_000.glb
+A|B2 · cave,有保留面引用,3,,A|AW4_Optics_cave | A|AW4_SunGlints | A|AW4_Waves_Channel | A|AW_RainSurface | A|AW_WaterTransition,O0089 | O0090 | O0091,E1/Water_Systems/aqueduct/1_5/O0089_Surface_000.glb | E1/Water_Systems/aqueduct/1_5/O0090_Surface_000.glb | E1/Water_Systems/aqueduct/1_5/O0091_Surface_000.glb
+A|B2 · estuary,有保留面引用,13,,A|AW4_Optics_estuary | A|AW4_Optics_mouth | A|AW4_SunGlints | A|AW4_Waves_Lake | A|AW4_Waves_Stream | A|AW_RainSurface | A|AW_WaterTransition | A|B2 河口 · 溪湖共用水紋,O0946 | O1056,E1/Water_Systems/travertine/0_-1/O0946_Surface_000.glb | E1/Water_Systems/travertine/0_-2/O0946_Surface_000.glb | E1/Water_Systems/travertine/0_-3/O0946_Surface_000.glb | E1/Water_Systems/travertine/0_0/O0946_Surface_000.glb
+A|B2 · foam,有保留面引用,24,,A|AW4_Optics_foam | A|AW4_Waves_Foam | A|AW_RainSurface,O0029 | O0030 | O0031 | O0946 | O0998 | O1047 | O1051 | O1164 | O1168 | O1275 | O1372 | O1816 | O1859 | O1923 | O1950,E1/Water_Systems/aqueduct/1_4/O0029_Surface_000.glb | E1/Water_Systems/aqueduct/1_5/O0029_Surface_000.glb | E1/Water_Systems/lake/4_-4/O1859_Surface_000.glb | E1/Water_Systems/stream_pool/2_-1/O1047_Surface_000.glb
+A|B2 · foam.001,有保留面引用,18,,A|AW4_Optics_foam | A|AW4_Waves_Foam | A|AW_RainSurface,O0853 | O0997 | O1573 | O1574 | O1575 | O1576 | O1577 | O1578 | O1579 | O1580 | O1581 | O1582 | O1583 | O1584 | O1606 | O1996 | O2257,E1/Water_Systems/stream_pool/5_-3/O1573_Surface_000.glb | E1/Water_Systems/stream_pool/5_-3/O1574_Surface_000.glb | E1/Water_Systems/stream_pool/5_-3/O1575_Surface_000.glb | E1/Water_Systems/stream_pool/5_-3/O1576_Surface_000.glb
+A|B2 · forebay,有保留面引用,6,,A|AW4_Optics_forebay | A|AW4_SunGlints | A|AW4_Waves_Channel | A|AW_RainSurface | A|AW_WaterTransition,O0108 | O0109 | O0110 | O0111 | O0112 | O0113,E1/Water_Systems/aqueduct/1_4/O0108_Surface_000.glb | E1/Water_Systems/aqueduct/1_4/O0109_Surface_000.glb | E1/Water_Systems/aqueduct/1_4/O0110_Surface_000.glb | E1/Water_Systems/aqueduct/1_4/O0111_Surface_000.glb
+A|B2 · glint,有保留面引用,6,,A|AW4_Optics_glint | A|AW4_Waves_Foam | A|AW_RainSurface,O0855 | O1396 | O1397 | O1803,E1/Water_Systems/stream_pool/3_-6/O0855_Surface_000.glb | E1/Water_Systems/stream_pool/5_-1/O1396_Surface_000.glb | E1/Water_Systems/stream_pool/5_-2/O1397_Surface_000.glb | E1/Water_Systems/stream_pool/6_-1/O1396_Surface_000.glb
+A|B2 · indigo,有保留面引用,1,,A|AW4_Optics_indigo | A|AW4_SunGlints | A|AW4_Waves_Indigo | A|AW_RainSurface | A|B24_Dream_indigo,O0946,E1/Water_Systems/travertine/0_2/O0946_Surface_000.glb
+A|B2 · lace,有保留面引用,1,,A|AW4_Optics_lace | A|AW4_Waves_Pond | A|AW4_Waves_Waterfall | A|AW_WaterTransition,O2287,E1/Water_Systems/waterfall/-7_0/O2287_Surface_000.glb
+A|B2 · lake,有保留面引用,11,A|Image_21,A|AW4_Optics_lake | A|AW4_Optics_mouth | A|AW4_SunGlints | A|AW4_Waves_Lake | A|AW4_Waves_Stream | A|AW_RainSurface | A|AW_WaterTransition | A|B2 河口 · 溪湖共用水紋 | A|B24_Dream_lake,O1884,E1/Water_Systems/lake/1_-5/O1884_Surface_000.glb | E1/Water_Systems/lake/1_-6/O1884_Surface_000.glb | E1/Water_Systems/lake/2_-5/O1884_Surface_000.glb | E1/Water_Systems/lake/2_-6/O1884_Surface_000.glb
+A|B2 · leat,有保留面引用,16,,A|AW4_Optics_leat | A|AW4_SunGlints | A|AW4_Waves_Channel | A|AW_RainSurface | A|AW_WaterTransition,O0092 | O0094 | O0095 | O0096 | O0097 | O0098 | O0100 | O0101 | O0102 | O0103 | O0104 | O0106 | O0107 | O0114 | O0116,E1/Water_Systems/aqueduct/1_4/O0107_Surface_000.glb | E1/Water_Systems/aqueduct/1_4/O0114_Surface_000.glb | E1/Water_Systems/aqueduct/1_4/O0116_Surface_000.glb | E1/Water_Systems/aqueduct/1_5/O0092_Surface_000.glb
+A|B2 · mineral,有保留面引用,6,,A|AW4_Optics_mineral | A|AW4_SunGlints | A|AW4_Waves_Travertine | A|AW_RainSurface | A|B24_Dream_mineral,O0946,E1/Water_Systems/travertine/-1_1/O0946_Surface_000.glb | E1/Water_Systems/travertine/0_1/O0946_Surface_000.glb | E1/Water_Systems/travertine/0_1/O0946_Surface_001.glb | E1/Water_Systems/travertine/0_1/O0946_Surface_002.glb
+A|B2 · paddy,有保留面引用,5,,A|AW4_Optics_paddy | A|AW4_SunGlints | A|AW4_Waves_Pond | A|AW_RainSurface,O1396 | O1397,E1/Water_Systems/stream_pool/5_-1/O1396_Surface_000.glb | E1/Water_Systems/stream_pool/5_-2/O1397_Surface_000.glb | E1/Water_Systems/stream_pool/6_-1/O1396_Surface_000.glb | E1/Water_Systems/stream_pool/6_-2/O1396_Surface_000.glb
+A|B2 · plunge,有保留面引用,4,,A|AW4_Optics_plunge | A|AW4_SunGlints | A|AW4_Waves_Pond | A|AW_RainSurface,O1771,E1/Water_Systems/waterfall/-6_-1/O1771_Surface_000.glb | E1/Water_Systems/waterfall/-6_0/O1771_Surface_000.glb | E1/Water_Systems/waterfall/-7_-1/O1771_Surface_000.glb | E1/Water_Systems/waterfall/-7_0/O1771_Surface_000.glb
+A|B2 · pond,有保留面引用,6,,A|AW4_Optics_pond | A|AW4_SunGlints | A|AW4_Waves_Pond | A|AW_RainSurface,O1603 | O1837,E1/Water_Systems/stream_pool/4_1/O1837_Surface_000.glb | E1/Water_Systems/stream_pool/4_3/O1603_Surface_000.glb | E1/Water_Systems/stream_pool/4_4/O1603_Surface_000.glb | E1/Water_Systems/stream_pool/5_1/O1837_Surface_000.glb
+A|B2 · pond.001,有保留面引用,1,,A|AW4_Optics_pond | A|AW4_SunGlints | A|AW4_Waves_Pond | A|AW_RainSurface,O1623,E1/Water_Systems/stream_pool/6_-1/O1623_Surface_000.glb
+A|B2 · pool,有保留面引用,3,,A|AW4_Optics_pool | A|AW4_SunGlints | A|AW4_Waves_Pond | A|AW_RainSurface,O1629 | O1695,E1/Water_Systems/stream_pool/5_3/O1695_Surface_000.glb | E1/Water_Systems/stream_pool/5_4/O1695_Surface_000.glb | E1/Water_Systems/stream_pool/6_0/O1629_Surface_000.glb
+A|B2 · pool.001,有保留面引用,12,,A|AW4_Optics_pool | A|AW4_SunGlints | A|AW4_Waves_Pond | A|AW_RainSurface,O0998 | O1155 | O1399 | O1481 | O1628 | O1652 | O1919 | O1951 | O2077 | O2147,E1/Water_Systems/stream_pool/-3_-5/O1155_Surface_000.glb | E1/Water_Systems/stream_pool/-4_-1/O2077_Surface_000.glb | E1/Water_Systems/stream_pool/-4_-2/O2077_Surface_000.glb | E1/Water_Systems/stream_pool/-4_0/O1951_Surface_000.glb
+A|B2 · river,有保留面引用,17,,A|AW4_Optics_river | A|AW4_SunGlints | A|AW4_Waves_River | A|AW_RainSurface,O1976,E1/Water_Systems/river/-1_3/O1976_Surface_000.glb | E1/Water_Systems/river/-1_4/O1976_Surface_000.glb | E1/Water_Systems/river/-2_4/O1976_Surface_000.glb | E1/Water_Systems/river/-3_4/O1976_Surface_000.glb
+A|B2 · spill,有保留面引用,9,,A|AW4_Optics_spill | A|AW4_Waves_Channel | A|AW4_Waves_Weir | A|AW_WaterTransition,O0093 | O0099 | O0105 | O0115 | O1055 | O1569 | O1570 | O1571 | O1572,E1/Water_Systems/aqueduct/1_4/O0115_Surface_000.glb | E1/Water_Systems/aqueduct/1_5/O0093_Surface_000.glb | E1/Water_Systems/aqueduct/1_5/O0099_Surface_000.glb | E1/Water_Systems/aqueduct/1_5/O0105_Surface_000.glb
+A|B2 · stream,有保留面引用,10,,A|AW4_Optics_stream | A|AW4_SunGlints | A|AW4_Waves_Channel | A|AW4_Waves_Stream | A|AW4_Waves_Tarn | A|AW_RainSurface | A|AW_WaterTransition,O0798 | O1164 | O1256 | O1438 | O1818 | O1859 | O1923 | O1951,E1/Water_Systems/lake/4_-4/O1859_Surface_000.glb | E1/Water_Systems/stream_pool/-4_0/O1951_Surface_000.glb | E1/Water_Systems/stream_pool/-7_0/O1256_Surface_000.glb | E1/Water_Systems/stream_pool/-7_0/O1256_Surface_001.glb
+A|B2 · stream.001,有保留面引用,21,,A|AW4_Optics_stream | A|AW4_SunGlints | A|AW4_Waves_Channel | A|AW4_Waves_Stream | A|AW4_Waves_Tarn | A|AW_RainSurface | A|AW_WaterTransition,O1156 | O1392 | O1604 | O1759 | O1772 | O1853 | O1952 | O1990,E1/Water_Systems/stream_pool/4_-1/O1853_Surface_000.glb | E1/Water_Systems/stream_pool/4_-3/O1990_Surface_000.glb | E1/Water_Systems/stream_pool/4_-4/O1990_Surface_000.glb | E1/Water_Systems/stream_pool/4_-5/O1990_Surface_000.glb
+A|B2 · tarn,有保留面引用,1,,A|AW4_Optics_tarn | A|AW4_SunGlints | A|AW4_Waves_Stream | A|AW4_Waves_Tarn | A|AW_RainSurface | A|AW_WaterTransition | A|B24_Dream_tarn,O1800,E1/Water_Systems/stream_pool/-7_0/O1800_Surface_000.glb
+A|B2 · waterfall,有保留面引用,8,,A|AW4_Optics_waterfall | A|AW4_Waves_Pond | A|AW4_Waves_Waterfall | A|AW_WaterTransition,O1885 | O1886 | O1887 | O1888 | O1889 | O1890 | O1891 | O1892,E1/Water_Systems/waterfall/-7_0/O1885_Surface_000.glb | E1/Water_Systems/waterfall/-7_0/O1886_Surface_000.glb | E1/Water_Systems/waterfall/-7_0/O1887_Surface_000.glb | E1/Water_Systems/waterfall/-7_0/O1888_Surface_000.glb
+A|B2 · weir,有保留面引用,4,,A|AW4_Optics_weir | A|AW4_Waves_Weir,O0946,E1/Water_Systems/travertine/-1_1/O0946_Surface_000.glb | E1/Water_Systems/travertine/0_1/O0946_Surface_002.glb | E1/Water_Systems/travertine/0_1/O0946_Surface_003.glb | E1/Water_Systems/travertine/0_2/O0946_Surface_000.glb
+A|B2 · 潭面水氣,有保留面引用,8,,,O2294 | O2295 | O2296 | O2297 | O2298 | O2299 | O2300 | O2301,E1/World_Chunks_128m/-7_0/O2294_SystemCarrier_000.glb | E1/World_Chunks_128m/-7_0/O2295_SystemCarrier_000.glb | E1/World_Chunks_128m/-7_0/O2296_SystemCarrier_000.glb | E1/World_Chunks_128m/-7_0/O2297_SystemCarrier_000.glb
+A|B3 Weathering Bedded rock spur 1,有保留面引用,4,A|cliff_side_diff_2k.jpg | A|cliff_side_disp_2k.png | A|cliff_side_rough_2k.jpg | A|gravel_floor_diff_2k.jpg | A|gravel_floor_disp_2k.png | A|gravel_floor_rough_2k.jpg,A|AW4_Wet_Rock | A|AW_RainSurface,O0803,E1/Landmarks_and_Horizon/Horizon_Shell/0_5/O0803_LOD_Far_000.glb | E1/Landmarks_and_Horizon/Horizon_Shell/0_5/O0803_Near_000.glb | E1/Landmarks_and_Horizon/Horizon_Shell/1_5/O0803_LOD_Far_000.glb | E1/Landmarks_and_Horizon/Horizon_Shell/1_5/O0803_Near_000.glb
+A|B3 Weathering Bedded rock spur 2,有保留面引用,4,A|cliff_side_diff_2k.jpg | A|cliff_side_disp_2k.png | A|cliff_side_rough_2k.jpg | A|gravel_floor_diff_2k.jpg | A|gravel_floor_disp_2k.png | A|gravel_floor_rough_2k.jpg,A|AW4_Wet_Rock | A|AW_RainSurface,O0804,E1/Landmarks_and_Horizon/Horizon_Shell/1_5/O0804_LOD_Far_000.glb | E1/Landmarks_and_Horizon/Horizon_Shell/1_5/O0804_Near_000.glb | E1/Landmarks_and_Horizon/Horizon_Shell/2_5/O0804_LOD_Far_000.glb | E1/Landmarks_and_Horizon/Horizon_Shell/2_5/O0804_Near_000.glb
+A|B3 Weathering Bedded rock spur 3,有保留面引用,2,A|cliff_side_diff_2k.jpg | A|cliff_side_disp_2k.png | A|cliff_side_rough_2k.jpg | A|gravel_floor_diff_2k.jpg | A|gravel_floor_disp_2k.png | A|gravel_floor_rough_2k.jpg,A|AW4_Wet_Rock | A|AW_RainSurface,O0805,E1/Landmarks_and_Horizon/Horizon_Shell/1_5/O0805_Near_000.glb | E1/Landmarks_and_Horizon/Horizon_Shell/2_5/O0805_Near_000.glb
+A|B3 Weathering Bedded rock spur 4,有保留面引用,2,A|cliff_side_diff_2k.jpg | A|cliff_side_disp_2k.png | A|cliff_side_rough_2k.jpg | A|gravel_floor_diff_2k.jpg | A|gravel_floor_disp_2k.png | A|gravel_floor_rough_2k.jpg,A|AW4_Wet_Rock | A|AW_RainSurface,O0806,E1/Landmarks_and_Horizon/Horizon_Shell/3_5/O0806_LOD_Far_000.glb | E1/Landmarks_and_Horizon/Horizon_Shell/3_5/O0806_Near_000.glb
+A|B3 Weathering Bedded rock spur 5,有保留面引用,2,A|cliff_side_diff_2k.jpg | A|cliff_side_disp_2k.png | A|cliff_side_rough_2k.jpg | A|gravel_floor_diff_2k.jpg | A|gravel_floor_disp_2k.png | A|gravel_floor_rough_2k.jpg,A|AW4_Wet_Rock | A|AW_RainSurface,O0807,E1/Landmarks_and_Horizon/Horizon_Shell/3_5/O0807_Near_000.glb | E1/Landmarks_and_Horizon/Horizon_Shell/4_5/O0807_Near_000.glb
+A|B3 Weathering Bedded rock spur 6,有保留面引用,2,A|cliff_side_diff_2k.jpg | A|cliff_side_disp_2k.png | A|cliff_side_rough_2k.jpg | A|gravel_floor_diff_2k.jpg | A|gravel_floor_disp_2k.png | A|gravel_floor_rough_2k.jpg,A|AW4_Wet_Rock | A|AW_RainSurface,O0808,E1/Landmarks_and_Horizon/Horizon_Shell/4_5/O0808_LOD_Far_000.glb | E1/Landmarks_and_Horizon/Horizon_Shell/4_5/O0808_Near_000.glb
+A|B3 Weathering Bedrock · cave vault and cliff should,有保留面引用,2,,A|AW4_Wet_Rock | A|AW_RainSurface,O0810,E1/Landmarks_and_Horizon/Valley_Aqueduct/1_5/O0810_LOD_Far_000.glb | E1/Landmarks_and_Horizon/Valley_Aqueduct/1_5/O0810_Near_000.glb
+A|B3 Weathering Dry stone wall with coursed rubble an,有保留面引用,1,,,O1120,E1/World_Chunks_128m/-3_-6/O1120_Near_000.glb
+A|B3 Weathering Fractured moss ledges on the two bank,有保留面引用,4,,,O1180,E1/World_Chunks_128m/4_-4/O1180_Near_000.glb | E1/World_Chunks_128m/4_-4/O1180_Near_001.glb | E1/World_Chunks_128m/4_-4/O1180_Near_002.glb | E1/World_Chunks_128m/4_-4/O1180_Near_003.glb
+A|B3 Weathering Fractured ridge outcrops,有保留面引用,2,,,O1181,E1/World_Chunks_128m/2_4/O1181_Near_000.glb | E1/World_Chunks_128m/3_4/O1181_Near_000.glb
+A|B3 Weathering Half-buried moss ledges and broken fi,有保留面引用,1,,,O1240,E1/World_Chunks_128m/-3_-6/O1240_Near_000.glb
+A|B3 Weathering North ridge exposed boulder lens,有保留面引用,1,,,O1499,E1/World_Chunks_128m/3_5/O1499_Near_000.glb
+A|B3 Weathering Outer mossy ledge,有保留面引用,1,,,O1559,E1/World_Chunks_128m/-6_0/O1559_Near_000.glb
+A|B3 Weathering Rockfall and gravel bar cobbles • pro,E2 無使用者,0,A|gravel_floor_diff_2k.jpg | A|gravel_floor_disp_2k.png | A|gravel_floor_rough_2k.jpg,,,
+A|B3 Weathering Sandstone cliffs and alluvial banks,有保留面引用,34,A|cliff_side_diff_2k.jpg | A|cliff_side_disp_2k.png | A|cliff_side_rough_2k.jpg | A|gravel_floor_diff_2k.jpg | A|gravel_floor_disp_2k.png | A|gravel_floor_rough_2k.jpg,A|AW4_Wet_Rock | A|AW_RainSurface,O1686,E1/Landmarks_and_Horizon/Horizon_Shell/-1_3/O1686_Near_000.glb | E1/Landmarks_and_Horizon/Horizon_Shell/-1_4/O1686_Near_000.glb | E1/Landmarks_and_Horizon/Horizon_Shell/-2_3/O1686_Near_000.glb | E1/Landmarks_and_Horizon/Horizon_Shell/-2_4/O1686_Near_000.glb
+A|B3 Weathering Sheltered backwater outcrops and wood,有保留面引用,2,,,O1694,E1/World_Chunks_128m/1_-5/O1694_Near_000.glb | E1/World_Chunks_128m/2_-5/O1694_Near_000.glb
+A|B3 Weathering Split foundation boulder 448,有保留面引用,1,,,O1734,E1/World_Chunks_128m/4_-4/O1734_Near_000.glb
+A|B3 Weathering Split foundation boulder 494,有保留面引用,1,,,O1735,E1/World_Chunks_128m/4_-4/O1735_Near_000.glb
+A|B3 Weathering Waterworn rock shoulders and planted ,有保留面引用,3,A|Image_10,,O1956,E1/World_Chunks_128m/1_-5/O1956_Near_000.glb | E1/World_Chunks_128m/1_-6/O1956_Near_000.glb | E1/World_Chunks_128m/2_-5/O1956_Near_000.glb
+A|B4 Aqueduct • Material_397,有保留面引用,2,A|Image_1,A|B4 • Aqueduct,O0800,E1/Landmarks_and_Horizon/Water_Clock/1_3/O0800_LOD_Far_000.glb | E1/Landmarks_and_Horizon/Water_Clock/1_3/O0800_Near_000.glb
+A|B4 Aqueduct • Material_430,有保留面引用,1,A|Image_14,A|B4 • Aqueduct,O1529,E1/Landmarks_and_Horizon/Valley_Aqueduct/1_4/O1529_Near_000.glb
+A|B4 Aqueduct • Material_431,有保留面引用,4,A|Image_14,A|B4 • Aqueduct,O1785,E1/Landmarks_and_Horizon/Valley_Aqueduct/1_4/O1785_LOD_Far_000.glb | E1/Landmarks_and_Horizon/Valley_Aqueduct/1_4/O1785_Near_000.glb | E1/Landmarks_and_Horizon/Valley_Aqueduct/1_5/O1785_LOD_Far_000.glb | E1/Landmarks_and_Horizon/Valley_Aqueduct/1_5/O1785_Near_000.glb
+A|B4 Aqueduct • Material_432,有保留面引用,3,A|Image_14,A|B4 • Aqueduct,O0842,E1/Landmarks_and_Horizon/Valley_Aqueduct/1_4/O0842_LOD_Far_000.glb | E1/Landmarks_and_Horizon/Valley_Aqueduct/1_4/O0842_Near_000.glb | E1/Landmarks_and_Horizon/Valley_Aqueduct/1_5/O0842_Near_000.glb
+A|B4 Aqueduct • Material_433,有保留面引用,1,A|Image_14,A|B4 • Aqueduct,O1790,E1/Landmarks_and_Horizon/Valley_Aqueduct/1_4/O1790_Near_000.glb
+A|B4 Aqueduct • Material_434,有保留面引用,1,A|Image_14,A|B4 • Aqueduct,O1789,E1/Landmarks_and_Horizon/Valley_Aqueduct/1_4/O1789_Near_000.glb
+A|B4 Aqueduct • Material_437,有保留面引用,4,A|Image_14,A|B4 • Aqueduct,O1210,E1/Landmarks_and_Horizon/Valley_Aqueduct/1_4/O1210_LOD_Far_000.glb | E1/Landmarks_and_Horizon/Valley_Aqueduct/1_4/O1210_Near_000.glb | E1/Landmarks_and_Horizon/Valley_Aqueduct/1_5/O1210_LOD_Far_000.glb | E1/Landmarks_and_Horizon/Valley_Aqueduct/1_5/O1210_Near_000.glb
+A|B4 Aqueduct • Material_438,有保留面引用,4,A|Image_14,A|B4 • Aqueduct,O1378,E1/Landmarks_and_Horizon/Valley_Aqueduct/1_4/O1378_LOD_Far_000.glb | E1/Landmarks_and_Horizon/Valley_Aqueduct/1_4/O1378_Near_000.glb | E1/Landmarks_and_Horizon/Valley_Aqueduct/1_5/O1378_LOD_Far_000.glb | E1/Landmarks_and_Horizon/Valley_Aqueduct/1_5/O1378_Near_000.glb
+A|B4 Aqueduct • Material_447,有保留面引用,2,A|Image_14,A|B4 • Aqueduct,O1560,E1/Landmarks_and_Horizon/Valley_Aqueduct/1_5/O1560_LOD_Far_000.glb | E1/Landmarks_and_Horizon/Valley_Aqueduct/1_5/O1560_Near_000.glb
+A|B4 Aqueduct • Material_448,有保留面引用,2,A|Image_14,A|B4 • Aqueduct,O1561,E1/Landmarks_and_Horizon/Valley_Aqueduct/1_5/O1561_LOD_Far_000.glb | E1/Landmarks_and_Horizon/Valley_Aqueduct/1_5/O1561_Near_000.glb
+A|B4 Aqueduct • Material_75,有保留面引用,3,,A|B4 • Aqueduct,O0993,E1/Landmarks_and_Horizon/Valley_Aqueduct/1_4/O0993_Near_000.glb | E1/Landmarks_and_Horizon/Valley_Aqueduct/1_4/O0993_Near_001.glb | E1/Landmarks_and_Horizon/Valley_Aqueduct/1_5/O0993_Near_000.glb
+A|B4 Aqueduct • Sandstone • Color,有保留面引用,2,A|cliff_side_diff_2k.jpg | A|cliff_side_disp_2k.png | A|cliff_side_rough_2k.jpg | A|gravel_floor_diff_2k.jpg | A|gravel_floor_disp_2k.png | A|gravel_floor_rough_2k.jpg,A|AW4_Wet_Rock | A|AW_RainSurface | A|B4 • Aqueduct,O1788,E1/Landmarks_and_Horizon/Valley_Aqueduct/1_4/O1788_LOD_Far_000.glb | E1/Landmarks_and_Horizon/Valley_Aqueduct/1_4/O1788_Near_000.glb
+A|B4 Bamboo • Wayside huts_Props,有保留面引用,3,,A|B4 • Bamboo,O2264 | O2270 | O2276,E1/World_Chunks_128m/2_-7/O2270_Near_000.glb | E1/World_Chunks_128m/3_3/O2264_Near_000.glb | E1/World_Chunks_128m/5_-6/O2276_Near_000.glb
+A|B4 Bark • B3 bark old,有保留面引用,7,Hidden_Village_Trees_Bank|6818963650e4a2b3.png,A|B4 • Bark,O1279 | O1371,E1/Landmarks_and_Horizon/Root_Bridge/4_-4/O1279_LOD_Far_000.glb | E1/Landmarks_and_Horizon/Root_Bridge/4_-4/O1279_Near_000.glb | E1/Landmarks_and_Horizon/Root_Bridge/4_-4/O1279_Near_001.glb | E1/Landmarks_and_Horizon/Root_Bridge/5_-4/O1279_LOD_Far_000.glb
+A|B4 Block • Material_252,有保留面引用,1,,A|B4 • Block,O2176,E2/Prototypes/Detail/O2176_000.glb
+A|B4 Block • Material_378,有保留面引用,2,A|Image_1,A|B4 • Block,O1276,E1/Landmarks_and_Horizon/Organ_Bell_Tower/4_5/O1276_LOD_Far_000.glb | E1/Landmarks_and_Horizon/Organ_Bell_Tower/4_5/O1276_Near_000.glb
+A|B4 Block • Material_454,有保留面引用,2,A|Image_15,A|B4 • Block,O1622,E1/World_Chunks_128m/-5_4/O1622_Near_000.glb | E1/World_Chunks_128m/-6_4/O1622_Near_000.glb
+A|B4 Block • Material_504,有保留面引用,2,,A|B4 • Block,O1801,E1/Landmarks_and_Horizon/Island_Chapel/3_-6/O1801_Near_000.glb | E1/Landmarks_and_Horizon/Island_Chapel/4_-6/O1801_Near_000.glb
+A|B4 Block • Material_522.001,有保留面引用,1,A|Image_17,A|B4 • Block,O1666,E2/Prototypes/Detail/O1666_000.glb
+A|B4 Block • Material_75,有保留面引用,10,,A|B4 • Block,O0854 | O1238 | O1638 | O1797,E1/Landmarks_and_Horizon/Archive_and_Tower/5_3/O1638_LOD_Far_000.glb | E1/Landmarks_and_Horizon/Archive_and_Tower/5_3/O1638_Near_000.glb | E1/Landmarks_and_Horizon/Archive_and_Tower/5_3/O1797_LOD_Far_000.glb | E1/Landmarks_and_Horizon/Archive_and_Tower/5_3/O1797_Near_000.glb
+A|B4 Block • Wayside huts_Plinth,有保留面引用,9,,A|B4 • Block,O1726 | O2258 | O2263 | O2269 | O2275 | O2281 | O2288 | O2302 | O2308,E1/World_Chunks_128m/-1_3/O2258_Near_000.glb | E1/World_Chunks_128m/-2_-7/O2302_Near_000.glb | E1/World_Chunks_128m/-3_0/O2308_Near_000.glb | E1/World_Chunks_128m/0_-5/O2288_Near_000.glb
+A|B4 Bronze • Material_108,有保留面引用,2,,A|B4 • Bronze,O1492,E1/Landmarks_and_Horizon/Organ_Bell_Tower/2_5/O1492_LOD_Far_000.glb | E1/Landmarks_and_Horizon/Organ_Bell_Tower/2_5/O1492_Near_000.glb
+A|B4 Bronze • Material_109,有保留面引用,1,,A|B4 • Bronze,O1490,E1/Landmarks_and_Horizon/Organ_Bell_Tower/2_5/O1490_Near_000.glb
+A|B4 Bronze • Material_374,有保留面引用,2,,A|B4 • Bronze,O1807,E1/Landmarks_and_Horizon/Organ_Bell_Tower/4_5/O1807_LOD_Far_000.glb | E1/Landmarks_and_Horizon/Organ_Bell_Tower/4_5/O1807_Near_000.glb
+A|B4 Bronze • Material_375,有保留面引用,2,,A|B4 • Bronze,O1808,E1/Landmarks_and_Horizon/Organ_Bell_Tower/4_5/O1808_LOD_Far_000.glb | E1/Landmarks_and_Horizon/Organ_Bell_Tower/4_5/O1808_Near_000.glb
+A|B4 Bronze • Material_376,有保留面引用,2,,A|B4 • Bronze,O1809,E1/Landmarks_and_Horizon/Organ_Bell_Tower/4_5/O1809_LOD_Far_000.glb | E1/Landmarks_and_Horizon/Organ_Bell_Tower/4_5/O1809_Near_000.glb
+A|B4 Bronze • Material_377,有保留面引用,2,,A|B4 • Bronze,O1810,E1/Landmarks_and_Horizon/Organ_Bell_Tower/4_5/O1810_LOD_Far_000.glb | E1/Landmarks_and_Horizon/Organ_Bell_Tower/4_5/O1810_Near_000.glb
+A|B4 Bronze • Material_379,有保留面引用,2,A|Image_5,A|B4 • Bronze,O1528,E1/Landmarks_and_Horizon/Organ_Bell_Tower/4_5/O1528_LOD_Far_000.glb | E1/Landmarks_and_Horizon/Organ_Bell_Tower/4_5/O1528_Near_000.glb
+A|B4 Bronze • Material_389,有保留面引用,2,A|Image_5,A|B4 • Bronze,O1130,E1/Landmarks_and_Horizon/Water_Clock/1_3/O1130_LOD_Far_000.glb | E1/Landmarks_and_Horizon/Water_Clock/1_3/O1130_Near_000.glb
+A|B4 Bronze • Material_390,有保留面引用,2,,A|B4 • Bronze,O1222,E1/Landmarks_and_Horizon/Water_Clock/1_3/O1222_LOD_Far_000.glb | E1/Landmarks_and_Horizon/Water_Clock/1_3/O1222_Near_000.glb
+A|B4 Bronze • Material_391,有保留面引用,2,,A|B4 • Bronze,O1223,E1/Landmarks_and_Horizon/Water_Clock/1_3/O1223_LOD_Far_000.glb | E1/Landmarks_and_Horizon/Water_Clock/1_3/O1223_Near_000.glb
+A|B4 Bronze • Material_392,有保留面引用,2,,A|B4 • Bronze,O1224,E1/Landmarks_and_Horizon/Water_Clock/1_3/O1224_LOD_Far_000.glb | E1/Landmarks_and_Horizon/Water_Clock/1_3/O1224_Near_000.glb
+A|B4 Bronze • Material_393,有保留面引用,2,,A|B4 • Bronze,O1225,E1/Landmarks_and_Horizon/Water_Clock/1_3/O1225_LOD_Far_000.glb | E1/Landmarks_and_Horizon/Water_Clock/1_3/O1225_Near_000.glb
+A|B4 Bronze • Material_395,有保留面引用,2,,A|B4 • Bronze,O1993,E1/Landmarks_and_Horizon/Water_Clock/1_3/O1993_LOD_Far_000.glb | E1/Landmarks_and_Horizon/Water_Clock/1_3/O1993_Near_000.glb
+A|B4 Bronze • Material_396,有保留面引用,2,,A|B4 • Bronze,O1070,E1/Landmarks_and_Horizon/Water_Clock/1_3/O1070_LOD_Far_000.glb | E1/Landmarks_and_Horizon/Water_Clock/1_3/O1070_Near_000.glb
+A|B4 Bronze • Material_518,有保留面引用,4,,A|B4 • Bronze,O0857 | O0858,E1/Landmarks_and_Horizon/Island_Chapel/3_-6/O0857_LOD_Far_000.glb | E1/Landmarks_and_Horizon/Island_Chapel/3_-6/O0857_Near_000.glb | E1/Landmarks_and_Horizon/Island_Chapel/3_-6/O0858_LOD_Far_000.glb | E1/Landmarks_and_Horizon/Island_Chapel/3_-6/O0858_Near_000.glb
+A|B4 Bronze • Material_520,有保留面引用,2,,A|B4 • Bronze,O1811,E1/Landmarks_and_Horizon/Island_Chapel/3_-6/O1811_LOD_Far_000.glb | E1/Landmarks_and_Horizon/Island_Chapel/3_-6/O1811_Near_000.glb
+A|B4 Bronze • Material_523.003,有保留面引用,1,,A|B4 • Bronze,O1732,E2/Prototypes/Detail/O1732_000.glb
+A|B4 Bronze • Material_75,有保留面引用,2,,A|B4 • Bronze,O0859 | O1918,E1/Landmarks_and_Horizon/Organ_Bell_Tower/4_5/O0859_Near_000.glb | E1/World_Chunks_128m/6_-1/O1918_Near_000.glb
+A|B4 Calcite • B2 wet · Karst limestone • Color,有保留面引用,6,,A|B4 • Calcite,O0946,E1/Water_Systems/travertine/-1_1/O0946_Surface_000.glb | E1/Water_Systems/travertine/0_1/O0946_Surface_000.glb | E1/Water_Systems/travertine/0_1/O0946_Surface_001.glb | E1/Water_Systems/travertine/0_1/O0946_Surface_002.glb
+A|B4 Ceramic • Material_255,有保留面引用,1,,A|AW4_Wet_Tile | A|AW_RainSurface | A|B4 • Ceramic,O2187,E2/Prototypes/Detail/O2187_000.glb
+A|B4 Ceramic • Material_256,有保留面引用,1,,A|B4 • Ceramic,O2165,E2/Prototypes/Detail/O2165_000.glb
+A|B4 Ceramic • Material_262,有保留面引用,1,,A|AW4_Wet_Tile | A|AW_RainSurface | A|B4 • Ceramic,O2185,E2/Prototypes/Detail/O2185_000.glb
+A|B4 Ceramic • Material_266,有保留面引用,1,,A|AW4_Wet_Tile | A|AW_RainSurface | A|B4 • Ceramic,O2183,E2/Prototypes/Detail/O2183_000.glb
+A|B4 Ceramic • Material_268,有保留面引用,1,,A|B4 • Ceramic,O1074,E2/Prototypes/Detail/O1074_000.glb
+A|B4 Ceramic • Material_276,E2 無使用者,0,,A|B4 • Ceramic,,
+A|B4 Ceramic • Material_486.001,有保留面引用,1,,A|B4 • Ceramic,O1683,E2/Prototypes/Detail/O1683_000.glb
+A|B4 Ceramic • Material_489.001,有保留面引用,1,,A|B4 • Ceramic,O1635,E2/Prototypes/Detail/O1635_000.glb
+A|B4 Ceramic • Material_490.001,有保留面引用,1,,A|B4 • Ceramic,O1632,E2/Prototypes/Detail/O1632_000.glb
+A|B4 Ceramic • Material_491.001,有保留面引用,1,,A|B4 • Ceramic,O1903,E2/Prototypes/Detail/O1903_000.glb
+A|B4 Ceramic • Material_6,有保留面引用,8,,A|B4 • Ceramic,O1867,E1/Landmarks_and_Horizon/Archive_and_Tower/0_-1/O1867_LOD_Far_000.glb | E1/Landmarks_and_Horizon/Archive_and_Tower/0_-1/O1867_Near_000.glb | E1/Landmarks_and_Horizon/Archive_and_Tower/0_0/O1867_LOD_Far_000.glb | E1/Landmarks_and_Horizon/Archive_and_Tower/0_0/O1867_Near_000.glb
+A|B4 Ceramic • Wayside huts_Props,有保留面引用,4,,A|B4 • Ceramic,O1727 | O2259 | O2264 | O2309,E1/World_Chunks_128m/-1_3/O2259_Near_000.glb | E1/World_Chunks_128m/-3_0/O2309_Near_000.glb | E1/World_Chunks_128m/3_-4/O1727_Near_000.glb | E1/World_Chunks_128m/3_3/O2264_Near_000.glb
+A|B4 Daub • Wayside huts_Wall,有保留面引用,6,,A|B4 • Daub,O2267 | O2273 | O2279 | O2285 | O2292 | O2306,E1/World_Chunks_128m/-2_-7/O2306_Near_000.glb | E1/World_Chunks_128m/0_-5/O2292_Near_000.glb | E1/World_Chunks_128m/2_-7/O2273_Near_000.glb | E1/World_Chunks_128m/3_3/O2267_Near_000.glb
+A|B4 detail • bamboo,有保留面引用,1,,,O0669,E2/Prototypes/Detail/O0669_000.glb
+A|B4 detail • bell,有保留面引用,1,,,O0672,E2/Prototypes/Detail/O0672_000.glb
+A|B4 detail • chestnut,有保留面引用,7,,,O0670 | O0672 | O0677 | O0679 | O0684 | O0685 | O0686,E2/Prototypes/Detail/O0670_000.glb | E2/Prototypes/Detail/O0672_000.glb | E2/Prototypes/Detail/O0677_000.glb | E2/Prototypes/Detail/O0679_000.glb
+A|B4 detail • clay,有保留面引用,1,,,O0685,E2/Prototypes/Detail/O0685_000.glb
+A|B4 detail • coir,有保留面引用,2,,,O0671 | O0675,E2/Prototypes/Detail/O0671_000.glb | E2/Prototypes/Detail/O0675_000.glb
+A|B4 detail • cypress,有保留面引用,2,,,O0672 | O0677,E2/Prototypes/Detail/O0672_000.glb | E2/Prototypes/Detail/O0677_000.glb
+A|B4 detail • edge,有保留面引用,1,,,O0676,E2/Prototypes/Detail/O0676_000.glb
+A|B4 detail • goldwood,有保留面引用,4,,,O0672 | O0673 | O0677 | O0679,E2/Prototypes/Detail/O0672_000.glb | E2/Prototypes/Detail/O0673_000.glb | E2/Prototypes/Detail/O0677_000.glb | E2/Prototypes/Detail/O0679_000.glb
+A|B4 detail • iron,有保留面引用,2,,,O0672 | O0674 | O0678,E2/Prototypes/Detail/O0672_000.glb | E2/Prototypes/Detail/O0678_000.glb
+A|B4 detail • jade,有保留面引用,2,,,O0676 | O0686,E2/Prototypes/Detail/O0676_000.glb | E2/Prototypes/Detail/O0686_000.glb
+A|B4 detail • lacquer,有保留面引用,1,,,O0679,E2/Prototypes/Detail/O0679_000.glb
+A|B4 detail • oat,有保留面引用,4,,,O0680 | O0681 | O0682 | O0683,E2/Prototypes/Detail/O0680_000.glb | E2/Prototypes/Detail/O0681_000.glb | E2/Prototypes/Detail/O0682_000.glb | E2/Prototypes/Detail/O0683_000.glb
+A|B4 detail • paper,有保留面引用,1,,,O0677,E2/Prototypes/Detail/O0677_000.glb
+A|B4 detail • reed,有保留面引用,4,,,O0680 | O0681 | O0682 | O0683,E2/Prototypes/Detail/O0680_000.glb | E2/Prototypes/Detail/O0681_000.glb | E2/Prototypes/Detail/O0682_000.glb | E2/Prototypes/Detail/O0683_000.glb
+A|B4 detail • russet,有保留面引用,3,,,O0681 | O0682 | O0683,E2/Prototypes/Detail/O0681_000.glb | E2/Prototypes/Detail/O0682_000.glb | E2/Prototypes/Detail/O0683_000.glb
+A|B4 detail • sap,有保留面引用,4,,,O0677 | O0684 | O0685 | O0686,E2/Prototypes/Detail/O0677_000.glb | E2/Prototypes/Detail/O0684_000.glb | E2/Prototypes/Detail/O0685_000.glb | E2/Prototypes/Detail/O0686_000.glb
+A|B4 detail • slip,有保留面引用,2,,,O0676 | O0684,E2/Prototypes/Detail/O0676_000.glb | E2/Prototypes/Detail/O0684_000.glb
+A|B4 detail • stud,有保留面引用,3,,,O0672 | O0678 | O0679,E2/Prototypes/Detail/O0672_000.glb | E2/Prototypes/Detail/O0678_000.glb | E2/Prototypes/Detail/O0679_000.glb
+A|B4 detail • sumi,有保留面引用,1,,,O0672,E2/Prototypes/Detail/O0672_000.glb
+A|B4 Earth • Material_267,有保留面引用,1,,A|B4 • Earth,O1072,E2/Prototypes/Detail/O1072_000.glb
+A|B4 Floor • Material_436,有保留面引用,4,A|Image_14,A|B4 • Floor,O1589,E1/Landmarks_and_Horizon/Valley_Aqueduct/1_4/O1589_LOD_Far_000.glb | E1/Landmarks_and_Horizon/Valley_Aqueduct/1_4/O1589_Near_000.glb | E1/Landmarks_and_Horizon/Valley_Aqueduct/1_5/O1589_LOD_Far_000.glb | E1/Landmarks_and_Horizon/Valley_Aqueduct/1_5/O1589_Near_000.glb
+A|B4 Glass • Material_353,有保留面引用,1,,A|B4 • Glass,O1518,E1/World_Chunks_128m/-1_-2/O1518_Near_000.glb
+A|B4 Glass • Material_385,有保留面引用,2,,A|B4 • Glass,O1804,E1/Landmarks_and_Horizon/Archive_and_Tower/5_3/O1804_Near_000.glb | E1/Landmarks_and_Horizon/Archive_and_Tower/5_4/O1804_Near_000.glb
+A|B4 Glass • Material_510,有保留面引用,12,,A|B4 • Glass,O1643 | O1644 | O1645 | O1646 | O1647 | O1648,E1/Landmarks_and_Horizon/Island_Chapel/3_-6/O1643_LOD_Far_000.glb | E1/Landmarks_and_Horizon/Island_Chapel/3_-6/O1643_Near_000.glb | E1/Landmarks_and_Horizon/Island_Chapel/3_-6/O1644_LOD_Far_000.glb | E1/Landmarks_and_Horizon/Island_Chapel/3_-6/O1644_Near_000.glb
+A|B4 Glass • Material_511,有保留面引用,1,,A|B4 • Glass,O1521,E1/Landmarks_and_Horizon/Island_Chapel/3_-6/O1521_Near_000.glb
+A|B4 Glass • Material_519,有保留面引用,8,,A|B4 • Glass,O1875 | O1876 | O1877 | O1878,E1/Landmarks_and_Horizon/Island_Chapel/3_-6/O1875_LOD_Far_000.glb | E1/Landmarks_and_Horizon/Island_Chapel/3_-6/O1875_Near_000.glb | E1/Landmarks_and_Horizon/Island_Chapel/3_-6/O1876_LOD_Far_000.glb | E1/Landmarks_and_Horizon/Island_Chapel/3_-6/O1876_Near_000.glb
+A|B4 Hemp • Material_75,有保留面引用,3,,A|B4 • Hemp,O1259,E1/Landmarks_and_Horizon/Root_Bridge/4_-4/O1259_LOD_Far_000.glb | E1/Landmarks_and_Horizon/Root_Bridge/4_-4/O1259_Near_000.glb | E1/Landmarks_and_Horizon/Root_Bridge/5_-4/O1259_Near_000.glb
+A|B4 Iron • Material_384,有保留面引用,4,,A|B4 • Iron,O0856,E1/Landmarks_and_Horizon/Archive_and_Tower/5_3/O0856_LOD_Far_000.glb | E1/Landmarks_and_Horizon/Archive_and_Tower/5_3/O0856_Near_000.glb | E1/Landmarks_and_Horizon/Archive_and_Tower/5_4/O0856_LOD_Far_000.glb | E1/Landmarks_and_Horizon/Archive_and_Tower/5_4/O0856_Near_000.glb
+A|B4 Iron • Material_461.001,有保留面引用,1,,A|B4 • Iron,O1691,E2/Prototypes/Detail/O1691_000.glb
+A|B4 Iron • Material_75,有保留面引用,1,,A|B4 • Iron,O1108,E1/Landmarks_and_Horizon/Water_Clock/1_3/O1108_Near_000.glb
+A|B4 Iron • Material_92,有保留面引用,1,,A|B4 • Iron,O1483,E1/Landmarks_and_Horizon/Organ_Bell_Tower/2_5/O1483_Near_000.glb
+A|B4 Iron • Oxidised iron fittings,有保留面引用,2,,A|B4 • Iron,O1157 | O1567,E1/World_Chunks_128m/-4_0/O1567_Near_000.glb | E1/World_Chunks_128m/6_-1/O1157_Near_000.glb
+A|B4 Joined oak • Material_100,有保留面引用,1,,A|B4 • Joined oak,O1267,E1/World_Chunks_128m/-5_1/O1267_Near_000.glb
+A|B4 Joined oak • Material_101,有保留面引用,1,,A|B4 • Joined oak,O1149,E1/World_Chunks_128m/4_0/O1149_Near_000.glb
+A|B4 Joined oak • Material_294,有保留面引用,1,,A|B4 • Joined oak,O2243,E2/Prototypes/Detail/O2243_000.glb
+A|B4 Joined oak • Material_295,有保留面引用,1,,A|B4 • Joined oak,O2241,E2/Prototypes/Detail/O2241_000.glb
+A|B4 Joined oak • Material_3,有保留面引用,8,,A|B4 • Joined oak,O1864,E1/Landmarks_and_Horizon/Archive_and_Tower/0_-1/O1864_LOD_Far_000.glb | E1/Landmarks_and_Horizon/Archive_and_Tower/0_-1/O1864_Near_000.glb | E1/Landmarks_and_Horizon/Archive_and_Tower/0_0/O1864_LOD_Far_000.glb | E1/Landmarks_and_Horizon/Archive_and_Tower/0_0/O1864_Near_000.glb
+A|B4 Joined oak • Material_32,有保留面引用,21,,A|B4 • Joined oak,O0017 | O0824 | O1078 | O1146 | O1263 | O1404 | O1487 | O1739 | O1743 | O1823 | O1904,E1/Landmarks_and_Horizon/Northeast_Ruins_and_Grove/0_-1/O0017_LOD_Far_000.glb | E1/Landmarks_and_Horizon/Northeast_Ruins_and_Grove/0_-1/O0017_Near_000.glb | E1/Landmarks_and_Horizon/Northeast_Ruins_and_Grove/0_0/O0017_LOD_Far_000.glb | E1/Landmarks_and_Horizon/Northeast_Ruins_and_Grove/0_0/O0017_Near_000.glb
+A|B4 Joined oak • Material_33,有保留面引用,4,,A|B4 • Joined oak,O1495 | O1750 | O1910,E1/Landmarks_and_Horizon/Organ_Bell_Tower/2_5/O1495_LOD_Far_000.glb | E1/Landmarks_and_Horizon/Organ_Bell_Tower/2_5/O1495_Near_000.glb | E1/World_Chunks_128m/3_-1/O1750_Near_000.glb | E1/World_Chunks_128m/4_0/O1910_Near_000.glb
+A|B4 Joined oak • Material_38,有保留面引用,10,,A|B4 • Joined oak,O0019 | O0827 | O1080 | O1406 | O1745 | O1825 | O1907,E1/Landmarks_and_Horizon/Northeast_Ruins_and_Grove/1_-1/O0019_LOD_Far_000.glb | E1/Landmarks_and_Horizon/Northeast_Ruins_and_Grove/1_-1/O0019_Near_000.glb | E1/Landmarks_and_Horizon/Northeast_Ruins_and_Grove/1_0/O0019_LOD_Far_000.glb | E1/Landmarks_and_Horizon/Northeast_Ruins_and_Grove/1_0/O0019_Near_000.glb
+A|B4 Joined oak • Material_4,有保留面引用,8,,A|B4 • Joined oak,O1865,E1/Landmarks_and_Horizon/Archive_and_Tower/0_-1/O1865_LOD_Far_000.glb | E1/Landmarks_and_Horizon/Archive_and_Tower/0_-1/O1865_Near_000.glb | E1/Landmarks_and_Horizon/Archive_and_Tower/0_0/O1865_LOD_Far_000.glb | E1/Landmarks_and_Horizon/Archive_and_Tower/0_0/O1865_Near_000.glb
+A|B4 Joined oak • Material_41,有保留面引用,1,,A|B4 • Joined oak,O1752,E1/World_Chunks_128m/3_-1/O1752_Near_000.glb
+A|B4 Joined oak • Material_42,有保留面引用,8,,A|B4 • Joined oak,O0026 | O0838 | O1085 | O1422 | O1751 | O1834 | O1911,E1/Landmarks_and_Horizon/Northeast_Ruins_and_Grove/1_-1/O0026_Near_000.glb | E1/Landmarks_and_Horizon/Northeast_Ruins_and_Grove/1_0/O0026_Near_000.glb | E1/World_Chunks_128m/3_-1/O1751_Near_000.glb | E1/World_Chunks_128m/3_-3/O0838_Near_000.glb
+A|B4 Joined oak • Material_43,有保留面引用,6,,A|B4 • Joined oak,O0025 | O1748 | O1831,E1/Landmarks_and_Horizon/Northeast_Ruins_and_Grove/1_-1/O0025_LOD_Far_000.glb | E1/Landmarks_and_Horizon/Northeast_Ruins_and_Grove/1_-1/O0025_Near_000.glb | E1/Landmarks_and_Horizon/Northeast_Ruins_and_Grove/1_0/O0025_LOD_Far_000.glb | E1/Landmarks_and_Horizon/Northeast_Ruins_and_Grove/1_0/O0025_Near_000.glb
+A|B4 Joined oak • Material_44,有保留面引用,1,,A|B4 • Joined oak,O1388,E1/World_Chunks_128m/4_0/O1388_Near_000.glb
+A|B4 Joined oak • Material_45,有保留面引用,1,,A|B4 • Joined oak,O1909,E1/World_Chunks_128m/4_0/O1909_Near_000.glb
+A|B4 Joined oak • Material_48,有保留面引用,1,,A|B4 • Joined oak,O1912,E1/World_Chunks_128m/4_0/O1912_Near_000.glb
+A|B4 Joined oak • Material_493,有保留面引用,4,A|Image_16,A|AW4_Wet_Wood | A|AW_RainSurface | A|B4 • Joined oak,O1970,E1/World_Chunks_128m/-5_4/O1970_Near_000.glb | E1/World_Chunks_128m/-5_4/O1970_Near_001.glb | E1/World_Chunks_128m/-6_4/O1970_Near_000.glb | E1/World_Chunks_128m/-6_4/O1970_Near_001.glb
+A|B4 Joined oak • Material_5,有保留面引用,8,,A|B4 • Joined oak,O1866,E1/Landmarks_and_Horizon/Archive_and_Tower/0_-1/O1866_LOD_Far_000.glb | E1/Landmarks_and_Horizon/Archive_and_Tower/0_-1/O1866_Near_000.glb | E1/Landmarks_and_Horizon/Archive_and_Tower/0_0/O1866_LOD_Far_000.glb | E1/Landmarks_and_Horizon/Archive_and_Tower/0_0/O1866_Near_000.glb
+A|B4 Joined oak • Material_506,有保留面引用,2,,A|B4 • Joined oak,O1880,E1/Landmarks_and_Horizon/Island_Chapel/3_-6/O1880_LOD_Far_000.glb | E1/Landmarks_and_Horizon/Island_Chapel/3_-6/O1880_Near_000.glb
+A|B4 Joined oak • Material_507,有保留面引用,2,,A|B4 • Joined oak,O1881,E1/Landmarks_and_Horizon/Island_Chapel/3_-6/O1881_LOD_Far_000.glb | E1/Landmarks_and_Horizon/Island_Chapel/3_-6/O1881_Near_000.glb
+A|B4 Joined oak • Material_509,有保留面引用,2,,A|B4 • Joined oak,O1649,E1/Landmarks_and_Horizon/Island_Chapel/3_-6/O1649_LOD_Far_000.glb | E1/Landmarks_and_Horizon/Island_Chapel/3_-6/O1649_Near_000.glb
+A|B4 Joined oak • Material_53,有保留面引用,1,,A|B4 • Joined oak,O0837,E1/World_Chunks_128m/3_-3/O0837_Near_000.glb
+A|B4 Joined oak • Material_62,有保留面引用,1,,A|B4 • Joined oak,O0839,E1/World_Chunks_128m/3_-3/O0839_Near_000.glb
+A|B4 Joined oak • Material_63,有保留面引用,2,,A|B4 • Joined oak,O0836 | O1417,E1/World_Chunks_128m/3_-3/O0836_Near_000.glb | E1/World_Chunks_128m/3_0/O1417_Near_000.glb
+A|B4 Joined oak • Material_70,有保留面引用,16,,A|B4 • Joined oak,O0016 | O1077 | O1145 | O1262 | O1403 | O1486 | O1738 | O1822,E1/Landmarks_and_Horizon/Northeast_Ruins_and_Grove/0_-1/O0016_Near_000.glb | E1/Landmarks_and_Horizon/Northeast_Ruins_and_Grove/0_0/O0016_Near_000.glb | E1/Landmarks_and_Horizon/Northeast_Ruins_and_Grove/1_-1/O0016_LOD_Far_000.glb | E1/Landmarks_and_Horizon/Northeast_Ruins_and_Grove/1_-1/O0016_Near_000.glb
+A|B4 Joined oak • Material_73,有保留面引用,4,,A|B4 • Joined oak,O1084 | O1152 | O1269 | O1833,E1/World_Chunks_128m/-5_1/O1269_Near_000.glb | E1/World_Chunks_128m/3_1/O1833_Near_000.glb | E1/World_Chunks_128m/4_0/O1152_Near_000.glb | E1/World_Chunks_128m/4_1/O1084_Near_000.glb
+A|B4 Joined oak • Material_74,有保留面引用,1,,A|B4 • Joined oak,O1082,E1/World_Chunks_128m/4_1/O1082_Near_000.glb
+A|B4 Joined oak • Material_75,有保留面引用,134,,A|B4 • Joined oak,O0820 | O0843 | O0988 | O0992 | O1050 | O1109 | O1129 | O1176 | O1246 | O1247 | O1254 | O1273 | O1274 | O1337 | O1349 | O1370 | O1394 | O1395 | O1398 | O1440 | O1442 | O1481 | O1497 | O1519 | O1621 | O1633 | O1663 | O1687 | O1693 | O1715 | O1778 | O1846 | O1873 | O1874 | O1939 | O1955 | O1957 | O1989 | O1992 | O1994 | O1997 | O2025 | O2076 | O2077 | O2079 | O2115 | O2116 | O2125 | O2126 | O2129 | O2141 | O2146 | O2147 | O2148 | O2171 | O2174 | O2188 | O2191 | O2255,E1/Landmarks_and_Horizon/Archive_and_Tower/-2_0/O2129_Near_000.glb | E1/Landmarks_and_Horizon/Archive_and_Tower/-2_1/O2129_LOD_Far_000.glb | E1/Landmarks_and_Horizon/Archive_and_Tower/-2_1/O2129_Near_000.glb | E1/Landmarks_and_Horizon/Archive_and_Tower/-4_-1/O2191_LOD_Far_000.glb
+A|B4 Joined oak • Material_8,有保留面引用,4,,A|B4 • Joined oak,O1869,E1/Landmarks_and_Horizon/Archive_and_Tower/1_-1/O1869_LOD_Far_000.glb | E1/Landmarks_and_Horizon/Archive_and_Tower/1_-1/O1869_Near_000.glb | E1/Landmarks_and_Horizon/Archive_and_Tower/1_0/O1869_LOD_Far_000.glb | E1/Landmarks_and_Horizon/Archive_and_Tower/1_0/O1869_Near_000.glb
+A|B4 Joined oak • Material_80,有保留面引用,1,,A|B4 • Joined oak,O1411,E1/World_Chunks_128m/3_0/O1411_Near_000.glb
+A|B4 Joined oak • Material_81,有保留面引用,1,,A|B4 • Joined oak,O1414,E1/World_Chunks_128m/3_0/O1414_Near_000.glb
+A|B4 Joined oak • Material_82,有保留面引用,1,,A|B4 • Joined oak,O1421,E1/World_Chunks_128m/3_0/O1421_Near_000.glb
+A|B4 Joined oak • Material_83,有保留面引用,1,,A|B4 • Joined oak,O1419,E1/World_Chunks_128m/3_0/O1419_Near_000.glb
+A|B4 Joined oak • Material_87,有保留面引用,1,,A|B4 • Joined oak,O1424,E1/World_Chunks_128m/3_0/O1424_Near_000.glb
+A|B4 Joined oak • Material_88,有保留面引用,1,,A|B4 • Joined oak,O1412,E1/World_Chunks_128m/3_0/O1412_Near_000.glb
+A|B4 Joined oak • Material_91,有保留面引用,1,,A|B4 • Joined oak,O1830,E1/World_Chunks_128m/3_1/O1830_Near_000.glb
+A|B4 Joined oak • Material_93,有保留面引用,2,,A|B4 • Joined oak,O1150 | O1828,E1/World_Chunks_128m/3_1/O1828_Near_000.glb | E1/World_Chunks_128m/4_0/O1150_Near_000.glb
+A|B4 Joined oak • Material_94,有保留面引用,2,,A|B4 • Joined oak,O1151 | O1832,E1/World_Chunks_128m/3_1/O1832_Near_000.glb | E1/World_Chunks_128m/4_0/O1151_Near_000.glb
+A|B4 Joined oak • Material_97,有保留面引用,1,,A|B4 • Joined oak,O1829,E1/World_Chunks_128m/3_1/O1829_Near_000.glb
+A|B4 Joined oak • Material_99,有保留面引用,1,,A|B4 • Joined oak,O1268,E1/World_Chunks_128m/-5_1/O1268_Near_000.glb
+A|B4 Joined oak • Warm checker paving,有保留面引用,4,,A|B4 • Joined oak,O1049 | O1857,E1/World_Chunks_128m/2_-1/O1049_Near_000.glb | E1/World_Chunks_128m/2_-1/O1857_Near_000.glb | E1/World_Chunks_128m/2_0/O1049_Near_000.glb | E1/World_Chunks_128m/2_0/O1857_Near_000.glb
+A|B4 Joined oak • Wayside huts_Props,有保留面引用,9,,A|B4 • Joined oak,O1727 | O2259 | O2264 | O2270 | O2276 | O2282 | O2289 | O2303 | O2309,E1/World_Chunks_128m/-1_3/O2259_Near_000.glb | E1/World_Chunks_128m/-2_-7/O2303_Near_000.glb | E1/World_Chunks_128m/-3_0/O2309_Near_000.glb | E1/World_Chunks_128m/0_-5/O2289_Near_000.glb
+A|B4 Joined oak • Wayside huts_TimberFrame,有保留面引用,9,,A|B4 • Joined oak,O1729 | O2261 | O2266 | O2272 | O2278 | O2284 | O2291 | O2305 | O2311,E1/World_Chunks_128m/-1_3/O2261_Near_000.glb | E1/World_Chunks_128m/-2_-7/O2305_Near_000.glb | E1/World_Chunks_128m/-3_0/O2311_Near_000.glb | E1/World_Chunks_128m/0_-5/O2291_Near_000.glb
+A|B4 Lacquer • Material_1,有保留面引用,8,,A|B4 • Lacquer,O1862,E1/Landmarks_and_Horizon/Archive_and_Tower/0_-1/O1862_LOD_Far_000.glb | E1/Landmarks_and_Horizon/Archive_and_Tower/0_-1/O1862_Near_000.glb | E1/Landmarks_and_Horizon/Archive_and_Tower/0_0/O1862_LOD_Far_000.glb | E1/Landmarks_and_Horizon/Archive_and_Tower/0_0/O1862_Near_000.glb
+A|B4 Lacquer • Material_102,有保留面引用,1,,A|B4 • Lacquer,O1153,E1/World_Chunks_128m/4_0/O1153_Near_000.glb
+A|B4 Lacquer • Material_36,有保留面引用,1,,A|B4 • Lacquer,O1749,E1/World_Chunks_128m/3_-1/O1749_Near_000.glb
+A|B4 Lacquer • Material_52,有保留面引用,1,,A|B4 • Lacquer,O0834,E1/World_Chunks_128m/3_-3/O0834_Near_000.glb
+A|B4 Lacquer • Material_54,有保留面引用,1,,A|B4 • Lacquer,O0831,E1/World_Chunks_128m/3_-3/O0831_Near_000.glb
+A|B4 Lacquer • Material_64,有保留面引用,6,,A|B4 • Lacquer,O0024 | O0835 | O1416,E1/Landmarks_and_Horizon/Northeast_Ruins_and_Grove/1_-1/O0024_LOD_Far_000.glb | E1/Landmarks_and_Horizon/Northeast_Ruins_and_Grove/1_-1/O0024_Near_000.glb | E1/Landmarks_and_Horizon/Northeast_Ruins_and_Grove/1_0/O0024_LOD_Far_000.glb | E1/Landmarks_and_Horizon/Northeast_Ruins_and_Grove/1_0/O0024_Near_000.glb
+A|B4 Lacquer • Material_75,有保留面引用,20,,A|B4 • Lacquer,O0798 | O1939 | O1989 | O2079 | O2174,E1/Landmarks_and_Horizon/Sakura_Avenue/-4_0/O1989_LOD_Far_000.glb | E1/Landmarks_and_Horizon/Sakura_Avenue/-4_0/O1989_Near_000.glb | E1/Water_Systems/stream_pool/5_-1/O0798_Surface_000.glb | E1/World_Chunks_128m/-1_2/O1939_Near_000.glb
+A|B4 Lacquer • Material_77,有保留面引用,3,,A|B4 • Lacquer,O1408 | O1491,E1/Landmarks_and_Horizon/Organ_Bell_Tower/2_5/O1491_LOD_Far_000.glb | E1/Landmarks_and_Horizon/Organ_Bell_Tower/2_5/O1491_Near_000.glb | E1/World_Chunks_128m/3_0/O1408_Near_000.glb
+A|B4 Lacquer • Material_78,有保留面引用,1,,A|B4 • Lacquer,O1420,E1/World_Chunks_128m/3_0/O1420_Near_000.glb
+A|B4 Lacquer • Material_79,有保留面引用,1,,A|B4 • Lacquer,O1413,E1/World_Chunks_128m/3_0/O1413_Near_000.glb
+A|B4 Lacquer • Material_85,有保留面引用,1,,A|B4 • Lacquer,O1418,E1/World_Chunks_128m/3_0/O1418_Near_000.glb
+A|B4 Lime local • Material_104,有保留面引用,4,,A|B4 • Lime local,O0027,E1/Landmarks_and_Horizon/Northeast_Ruins_and_Grove/1_-1/O0027_LOD_Far_000.glb | E1/Landmarks_and_Horizon/Northeast_Ruins_and_Grove/1_-1/O0027_Near_000.glb | E1/Landmarks_and_Horizon/Northeast_Ruins_and_Grove/1_0/O0027_LOD_Far_000.glb | E1/Landmarks_and_Horizon/Northeast_Ruins_and_Grove/1_0/O0027_Near_000.glb
+A|B4 Lime local • Material_2,有保留面引用,4,,A|B4 • Lime local,O1863,E1/Landmarks_and_Horizon/Archive_and_Tower/0_-1/O1863_Near_000.glb | E1/Landmarks_and_Horizon/Archive_and_Tower/0_0/O1863_Near_000.glb | E1/Landmarks_and_Horizon/Archive_and_Tower/1_-1/O1863_Near_000.glb | E1/Landmarks_and_Horizon/Archive_and_Tower/1_0/O1863_Near_000.glb
+A|B4 Lime local • Material_253,有保留面引用,1,,A|B4 • Lime local,O2110,E2/Prototypes/Detail/O2110_000.glb
+A|B4 Lime local • Material_261,有保留面引用,1,,A|B4 • Lime local,O2108,E2/Prototypes/Detail/O2108_000.glb
+A|B4 Lime local • Material_265,有保留面引用,1,,A|B4 • Lime local,O2112,E2/Prototypes/Detail/O2112_000.glb
+A|B4 Lime local • Material_31,有保留面引用,1,,A|B4 • Lime local,O1755,E1/World_Chunks_128m/3_-1/O1755_Near_000.glb
+A|B4 Lime local • Material_39,有保留面引用,1,,A|B4 • Lime local,O1754,E1/World_Chunks_128m/3_-1/O1754_Near_000.glb
+A|B4 Lime local • Material_40,有保留面引用,1,,A|B4 • Lime local,O1753,E1/World_Chunks_128m/3_-1/O1753_Near_000.glb
+A|B4 Lime local • Material_47,有保留面引用,1,,A|B4 • Lime local,O1914,E1/World_Chunks_128m/4_0/O1914_Near_000.glb
+A|B4 Lime local • Material_49,有保留面引用,2,,A|B4 • Lime local,O1086 | O1913,E1/World_Chunks_128m/4_0/O1913_Near_000.glb | E1/World_Chunks_128m/4_1/O1086_Near_000.glb
+A|B4 Lime local • Material_50,有保留面引用,1,,A|B4 • Lime local,O0840,E1/World_Chunks_128m/3_-3/O0840_Near_000.glb
+A|B4 Lime local • Material_508,有保留面引用,15,,A|B4 • Lime local,O1048 | O1172 | O1173 | O1174 | O1175 | O1479 | O1480 | O1639,E1/Landmarks_and_Horizon/Island_Chapel/3_-6/O1048_LOD_Far_000.glb | E1/Landmarks_and_Horizon/Island_Chapel/3_-6/O1048_Near_000.glb | E1/Landmarks_and_Horizon/Island_Chapel/3_-6/O1172_LOD_Far_000.glb | E1/Landmarks_and_Horizon/Island_Chapel/3_-6/O1172_Near_000.glb
+A|B4 Lime local • Material_51,有保留面引用,1,,A|B4 • Lime local,O0841,E1/World_Chunks_128m/3_-3/O0841_Near_000.glb
+A|B4 Lime local • Material_513,有保留面引用,1,,A|B4 • Lime local,O1183,E1/Landmarks_and_Horizon/Island_Chapel/3_-6/O1183_Near_000.glb
+A|B4 Lime local • Material_514,有保留面引用,1,,A|B4 • Lime local,O1640,E1/Landmarks_and_Horizon/Island_Chapel/3_-6/O1640_Near_000.glb
+A|B4 Lime local • Material_515,有保留面引用,2,,A|B4 • Lime local,O1688,E1/Landmarks_and_Horizon/Island_Chapel/3_-6/O1688_LOD_Far_000.glb | E1/Landmarks_and_Horizon/Island_Chapel/3_-6/O1688_Near_000.glb
+A|B4 Lime local • Material_69,有保留面引用,9,,A|B4 • Lime local,O0028 | O1087 | O1154 | O1271 | O1427 | O1836,E1/Landmarks_and_Horizon/Northeast_Ruins_and_Grove/1_-1/O0028_LOD_Far_000.glb | E1/Landmarks_and_Horizon/Northeast_Ruins_and_Grove/1_-1/O0028_Near_000.glb | E1/Landmarks_and_Horizon/Northeast_Ruins_and_Grove/1_0/O0028_LOD_Far_000.glb | E1/Landmarks_and_Horizon/Northeast_Ruins_and_Grove/1_0/O0028_Near_000.glb
+A|B4 Lime local • Material_75,有保留面引用,63,,A|B4 • Lime local,O0820 | O1481 | O1939 | O1989 | O2025 | O2076 | O2077 | O2079 | O2116 | O2129 | O2141 | O2146 | O2147 | O2255,E1/Landmarks_and_Horizon/Archive_and_Tower/-2_0/O2129_LOD_Far_000.glb | E1/Landmarks_and_Horizon/Archive_and_Tower/-2_0/O2129_Near_000.glb | E1/Landmarks_and_Horizon/Archive_and_Tower/-2_1/O2129_LOD_Far_000.glb | E1/Landmarks_and_Horizon/Archive_and_Tower/-2_1/O2129_Near_000.glb
+A|B4 Lime local • Material_84,有保留面引用,1,,A|B4 • Lime local,O1423,E1/World_Chunks_128m/3_0/O1423_Near_000.glb
+A|B4 Lime local • Material_89,有保留面引用,1,,A|B4 • Lime local,O1425,E1/World_Chunks_128m/3_0/O1425_Near_000.glb
+A|B4 Lime local • Material_90,有保留面引用,1,,A|B4 • Lime local,O1426,E1/World_Chunks_128m/3_0/O1426_Near_000.glb
+A|B4 Lime local • Material_95,有保留面引用,2,,A|B4 • Lime local,O1270 | O1835,E1/World_Chunks_128m/-5_1/O1270_Near_000.glb | E1/World_Chunks_128m/3_1/O1835_Near_000.glb
+A|B4 Lime local • Warm checker paving,有保留面引用,2,,A|B4 • Lime local,O1049,E1/World_Chunks_128m/2_-1/O1049_Near_000.glb | E1/World_Chunks_128m/2_0/O1049_Near_000.glb
+A|B4 Lime • Material_253,有保留面引用,1,,A|B4 • Lime,O2133,E2/Prototypes/Detail/O2133_000.glb
+A|B4 Lime • Material_261,有保留面引用,1,,A|B4 • Lime,O2131,E2/Prototypes/Detail/O2131_000.glb
+A|B4 Lime • Material_265,有保留面引用,1,,A|B4 • Lime,O2135,E2/Prototypes/Detail/O2135_000.glb
+A|B4 Oak X • Material_241,有保留面引用,1,,A|AW4_Wet_Wood | A|AW_RainSurface | A|B4 • Oak X,O1208,E2/Prototypes/Detail/O1208_000.glb
+A|B4 Oak X • Material_242,有保留面引用,1,,A|AW4_Wet_Wood | A|AW_RainSurface | A|B4 • Oak X,O1206,E2/Prototypes/Detail/O1206_000.glb
+A|B4 Oak X • Material_254,有保留面引用,1,,A|B4 • Oak X,O2098,E2/Prototypes/Detail/O2098_000.glb
+A|B4 Oak X • Material_257,有保留面引用,1,,A|B4 • Oak X,O2169,E2/Prototypes/Detail/O2169_000.glb
+A|B4 Oak X • Material_260,有保留面引用,1,,A|B4 • Oak X,O2173,E2/Prototypes/Detail/O2173_000.glb
+A|B4 Oak X • Material_263,有保留面引用,1,,A|B4 • Oak X,O2140,E2/Prototypes/Detail/O2140_000.glb
+A|B4 Oak X • Material_275,有保留面引用,1,,A|B4 • Oak X,O2254,E2/Prototypes/Detail/O2254_000.glb
+A|B4 Oak X • Material_467.001,有保留面引用,1,A|Image_16,A|B4 • Oak X,O1214,E2/Prototypes/Detail/O1214_000.glb
+A|B4 Oak X • Material_468.001,有保留面引用,1,A|Image_16,A|B4 • Oak X,O1104,E2/Prototypes/Detail/O1104_000.glb
+A|B4 Oak X • Material_473.001,有保留面引用,1,A|Image_16,A|B4 • Oak X,O1787,E2/Prototypes/Detail/O1787_000.glb
+A|B4 Oak X • Material_476.001,有保留面引用,1,A|Image_16,A|B4 • Oak X,O1377,E2/Prototypes/Detail/O1377_000.glb
+A|B4 Oak X • Material_477.001,有保留面引用,1,A|Image_16,A|B4 • Oak X,O1527,E2/Prototypes/Detail/O1527_000.glb
+A|B4 Oak X • Material_479.001,有保留面引用,1,A|Image_16,A|B4 • Oak X,O1642,E2/Prototypes/Detail/O1642_000.glb
+A|B4 Oak Y • Material_238,有保留面引用,1,,A|B4 • Oak Y,O1843,E2/Prototypes/Detail/O1843_000.glb
+A|B4 Oak Y • Material_466.001,有保留面引用,1,A|Image_16,A|B4 • Oak Y,O1595,E2/Prototypes/Detail/O1595_000.glb
+A|B4 Oak Z • Material_240,有保留面引用,1,,A|B4 • Oak Z,O1216,E2/Prototypes/Detail/O1216_000.glb
+A|B4 Oak Z • Material_254,有保留面引用,1,,A|B4 • Oak Z,O2239,E2/Prototypes/Detail/O2239_000.glb
+A|B4 Oak Z • Material_258,有保留面引用,1,,A|B4 • Oak Z,O2167,E2/Prototypes/Detail/O2167_000.glb
+A|B4 Oak Z • Material_264,有保留面引用,1,,A|B4 • Oak Z,O2138,E2/Prototypes/Detail/O2138_000.glb
+A|B4 Oak Z • Material_273,有保留面引用,1,,A|B4 • Oak Z,O2249,E2/Prototypes/Detail/O2249_000.glb
+A|B4 Oak Z • Material_457.001,有保留面引用,1,A|Image_16,A|B4 • Oak Z,O1558,E2/Prototypes/Detail/O1558_000.glb
+A|B4 Oak Z • Material_458.001,有保留面引用,1,A|Image_16,A|B4 • Oak Z,O1700,E2/Prototypes/Detail/O1700_000.glb
+A|B4 Oak Z • Material_459.001,有保留面引用,1,A|Image_16,A|B4 • Oak Z,O1382,E2/Prototypes/Detail/O1382_000.glb
+A|B4 Oak Z • Material_460.001,有保留面引用,1,A|Image_16,A|B4 • Oak Z,O0990,E2/Prototypes/Detail/O0990_000.glb
+A|B4 Oak Z • Material_462.001,有保留面引用,1,A|Image_16,A|B4 • Oak Z,O1637,E2/Prototypes/Detail/O1637_000.glb
+A|B4 Oak Z • Material_463.001,有保留面引用,1,A|Image_16,A|B4 • Oak Z,O1380,E2/Prototypes/Detail/O1380_000.glb
+A|B4 Oak Z • Material_464.001,有保留面引用,1,A|Image_16,A|B4 • Oak Z,O1565,E2/Prototypes/Detail/O1565_000.glb
+A|B4 Oak Z • Material_465.001,有保留面引用,1,A|Image_16,A|B4 • Oak Z,O1563,E2/Prototypes/Detail/O1563_000.glb
+A|B4 Oak Z • Material_469.001,有保留面引用,1,A|Image_16,A|B4 • Oak Z,O1591,E2/Prototypes/Detail/O1591_000.glb
+A|B4 Oak Z • Material_470.001,有保留面引用,1,A|Image_16,A|B4 • Oak Z,O1597,E2/Prototypes/Detail/O1597_000.glb
+A|B4 Oak Z • Material_472.001,有保留面引用,1,A|Image_16,A|B4 • Oak Z,O1593,E2/Prototypes/Detail/O1593_000.glb
+A|B4 Oak Z • Material_474.001,有保留面引用,1,A|Image_16,A|B4 • Oak Z,O0996,E2/Prototypes/Detail/O0996_000.glb
+A|B4 Oak Z • Material_475.001,有保留面引用,1,A|Image_16,A|B4 • Oak Z,O1679,E2/Prototypes/Detail/O1679_000.glb
+A|B4 Oak Z • Material_478.001,有保留面引用,1,A|Image_16,A|B4 • Oak Z,O1203,E2/Prototypes/Detail/O1203_000.glb
+A|B4 Oak Z • Material_480.001,有保留面引用,1,A|Image_16,A|B4 • Oak Z,O1242,E2/Prototypes/Detail/O1242_000.glb
+A|B4 Oak Z • Material_481.001,有保留面引用,1,A|Image_16,A|B4 • Oak Z,O1390,E2/Prototypes/Detail/O1390_000.glb
+A|B4 Oak Z • Material_482.001,有保留面引用,1,A|Image_16,A|B4 • Oak Z,O1524,E2/Prototypes/Detail/O1524_000.glb
+A|B4 Oak Z • Material_483.001,有保留面引用,1,A|Image_16,A|B4 • Oak Z,O1364,E2/Prototypes/Detail/O1364_000.glb
+A|B4 Oak Z • Material_485.001,有保留面引用,1,A|Image_16,A|B4 • Oak Z,O1361,E2/Prototypes/Detail/O1361_000.glb
+A|B4 Oak Z • Material_487.001,有保留面引用,1,A|Image_16,A|B4 • Oak Z,O1138,E2/Prototypes/Detail/O1138_000.glb
+A|B4 Oak Z • Material_488.001,有保留面引用,1,A|Image_16,A|B4 • Oak Z,O1813,E2/Prototypes/Detail/O1813_000.glb
+A|B4 Oak Z • Material_523.002,有保留面引用,1,,A|B4 • Oak Z,O1342,E2/Prototypes/Detail/O1342_000.glb
+A|B4 Pantile • Material_243,有保留面引用,1,,A|B4 • Pantile,O1845,E2/Prototypes/Detail/O1845_000.glb
+A|B4 Pantile • Material_255,有保留面引用,1,,A|AW4_Wet_Tile | A|AW_RainSurface | A|B4 • Pantile,O2106,E2/Prototypes/Detail/O2106_000.glb
+A|B4 Pantile • Material_262,有保留面引用,1,,A|AW4_Wet_Tile | A|AW_RainSurface | A|B4 • Pantile,O2104,E2/Prototypes/Detail/O2104_000.glb
+A|B4 Pantile • Material_266,有保留面引用,1,,A|AW4_Wet_Tile | A|AW_RainSurface | A|B4 • Pantile,O2102,E2/Prototypes/Detail/O2102_000.glb
+A|B4 Radial • Material_367,有保留面引用,1,A|Image_1,A|B4 • Radial,O1858,E1/World_Chunks_128m/1_3/O1858_Near_000.glb
+A|B4 Radial • Material_411.001,有保留面引用,1,A|Image_10,A|B4 • Radial,O1627,E2/Prototypes/Detail/O1627_000.glb
+A|B4 Radial • Material_412,有保留面引用,2,,A|B4 • Radial,O1650,E1/World_Chunks_128m/1_-5/O1650_Near_000.glb | E1/World_Chunks_128m/2_-5/O1650_Near_000.glb
+A|B4 Radial • Material_429,有保留面引用,4,A|Image_14,A|B4 • Radial,O1272,E1/Landmarks_and_Horizon/Valley_Aqueduct/1_4/O1272_LOD_Far_000.glb | E1/Landmarks_and_Horizon/Valley_Aqueduct/1_4/O1272_Near_000.glb | E1/Landmarks_and_Horizon/Valley_Aqueduct/1_5/O1272_LOD_Far_000.glb | E1/Landmarks_and_Horizon/Valley_Aqueduct/1_5/O1272_Near_000.glb
+A|B4 Radial • Material_535,有保留面引用,4,,A|B4 • Radial,O1400,E1/World_Chunks_128m/2_-6/O1400_Near_000.glb | E1/World_Chunks_128m/3_-4/O1400_Near_000.glb | E1/World_Chunks_128m/3_-5/O1400_Near_000.glb | E1/World_Chunks_128m/3_-6/O1400_Near_000.glb
+A|B4 Radial • Material_75,有保留面引用,6,,A|B4 • Radial,O0818 | O1624,E1/Landmarks_and_Horizon/Mirror_Bridge/0_3/O0818_LOD_Far_000.glb | E1/Landmarks_and_Horizon/Mirror_Bridge/0_3/O0818_Near_000.glb | E1/Landmarks_and_Horizon/Valley_Aqueduct/1_4/O1624_LOD_Far_000.glb | E1/Landmarks_and_Horizon/Valley_Aqueduct/1_4/O1624_Near_000.glb
+A|B4 Ruin • Material_122,有保留面引用,4,,A|B4 • Ruin,O1277,E1/Landmarks_and_Horizon/Northeast_Ruins_and_Grove/6_0/O1277_LOD_Far_000.glb | E1/Landmarks_and_Horizon/Northeast_Ruins_and_Grove/6_0/O1277_Near_000.glb | E1/Landmarks_and_Horizon/Northeast_Ruins_and_Grove/6_1/O1277_LOD_Far_000.glb | E1/Landmarks_and_Horizon/Northeast_Ruins_and_Grove/6_1/O1277_Near_001.glb
+A|B4 Ruin • Material_123,有保留面引用,4,,A|B4 • Ruin,O1277,E1/Landmarks_and_Horizon/Northeast_Ruins_and_Grove/6_0/O1277_LOD_Far_000.glb | E1/Landmarks_and_Horizon/Northeast_Ruins_and_Grove/6_0/O1277_Near_000.glb | E1/Landmarks_and_Horizon/Northeast_Ruins_and_Grove/6_1/O1277_LOD_Far_000.glb | E1/Landmarks_and_Horizon/Northeast_Ruins_and_Grove/6_1/O1277_Near_001.glb
+A|B4 Ruin • Material_124,有保留面引用,4,,A|B4 • Ruin,O1277,E1/Landmarks_and_Horizon/Northeast_Ruins_and_Grove/6_0/O1277_LOD_Far_000.glb | E1/Landmarks_and_Horizon/Northeast_Ruins_and_Grove/6_0/O1277_Near_000.glb | E1/Landmarks_and_Horizon/Northeast_Ruins_and_Grove/6_1/O1277_LOD_Far_000.glb | E1/Landmarks_and_Horizon/Northeast_Ruins_and_Grove/6_1/O1277_Near_001.glb
+A|B4 Ruin • Material_128,有保留面引用,2,,A|B4 • Ruin,O1277,E1/Landmarks_and_Horizon/Northeast_Ruins_and_Grove/6_1/O1277_LOD_Far_000.glb | E1/Landmarks_and_Horizon/Northeast_Ruins_and_Grove/6_1/O1277_Near_001.glb
+A|B4 Ruin • Material_131,有保留面引用,8,,A|B4 • Ruin,O1277,E1/Landmarks_and_Horizon/Northeast_Ruins_and_Grove/6_0/O1277_LOD_Far_000.glb | E1/Landmarks_and_Horizon/Northeast_Ruins_and_Grove/6_0/O1277_Near_000.glb | E1/Landmarks_and_Horizon/Northeast_Ruins_and_Grove/6_0/O1277_Near_001.glb | E1/Landmarks_and_Horizon/Northeast_Ruins_and_Grove/6_1/O1277_LOD_Far_000.glb
+A|B4 Ruin • Material_132,有保留面引用,4,,A|B4 • Ruin,O1277,E1/Landmarks_and_Horizon/Northeast_Ruins_and_Grove/6_0/O1277_Near_000.glb | E1/Landmarks_and_Horizon/Northeast_Ruins_and_Grove/6_0/O1277_Near_001.glb | E1/Landmarks_and_Horizon/Northeast_Ruins_and_Grove/6_1/O1277_Near_002.glb | E1/Landmarks_and_Horizon/Northeast_Ruins_and_Grove/6_1/O1277_Near_005.glb
+A|B4 Ruin • Material_135,有保留面引用,7,,A|B4 • Ruin,O1277,E1/Landmarks_and_Horizon/Northeast_Ruins_and_Grove/6_0/O1277_LOD_Far_000.glb | E1/Landmarks_and_Horizon/Northeast_Ruins_and_Grove/6_0/O1277_Near_000.glb | E1/Landmarks_and_Horizon/Northeast_Ruins_and_Grove/6_0/O1277_Near_001.glb | E1/Landmarks_and_Horizon/Northeast_Ruins_and_Grove/6_1/O1277_LOD_Far_000.glb
+A|B4 Ruin • Material_136,有保留面引用,7,,A|B4 • Ruin,O1277,E1/Landmarks_and_Horizon/Northeast_Ruins_and_Grove/6_0/O1277_LOD_Far_000.glb | E1/Landmarks_and_Horizon/Northeast_Ruins_and_Grove/6_0/O1277_Near_000.glb | E1/Landmarks_and_Horizon/Northeast_Ruins_and_Grove/6_0/O1277_Near_001.glb | E1/Landmarks_and_Horizon/Northeast_Ruins_and_Grove/6_1/O1277_LOD_Far_000.glb
+A|B4 Ruin • Material_140,有保留面引用,6,,A|B4 • Ruin,O1277,E1/Landmarks_and_Horizon/Northeast_Ruins_and_Grove/6_0/O1277_LOD_Far_000.glb | E1/Landmarks_and_Horizon/Northeast_Ruins_and_Grove/6_0/O1277_Near_000.glb | E1/Landmarks_and_Horizon/Northeast_Ruins_and_Grove/6_0/O1277_Near_001.glb | E1/Landmarks_and_Horizon/Northeast_Ruins_and_Grove/6_1/O1277_LOD_Far_001.glb
+A|B4 Ruin • Material_142,有保留面引用,2,,A|B4 • Ruin,O1277,E1/Landmarks_and_Horizon/Northeast_Ruins_and_Grove/6_0/O1277_Near_000.glb | E1/Landmarks_and_Horizon/Northeast_Ruins_and_Grove/6_1/O1277_Near_002.glb
+A|B4 Ruin • Material_143,有保留面引用,4,,A|B4 • Ruin,O1277,E1/Landmarks_and_Horizon/Northeast_Ruins_and_Grove/6_0/O1277_LOD_Far_000.glb | E1/Landmarks_and_Horizon/Northeast_Ruins_and_Grove/6_0/O1277_Near_000.glb | E1/Landmarks_and_Horizon/Northeast_Ruins_and_Grove/6_1/O1277_LOD_Far_000.glb | E1/Landmarks_and_Horizon/Northeast_Ruins_and_Grove/6_1/O1277_Near_002.glb
+A|B4 Ruin • Material_145,有保留面引用,4,,A|B4 • Ruin,O1277,E1/Landmarks_and_Horizon/Northeast_Ruins_and_Grove/6_0/O1277_LOD_Far_000.glb | E1/Landmarks_and_Horizon/Northeast_Ruins_and_Grove/6_0/O1277_Near_000.glb | E1/Landmarks_and_Horizon/Northeast_Ruins_and_Grove/6_1/O1277_LOD_Far_000.glb | E1/Landmarks_and_Horizon/Northeast_Ruins_and_Grove/6_1/O1277_Near_002.glb
+A|B4 Ruin • Material_146,有保留面引用,4,,A|B4 • Ruin,O1277,E1/Landmarks_and_Horizon/Northeast_Ruins_and_Grove/6_0/O1277_LOD_Far_000.glb | E1/Landmarks_and_Horizon/Northeast_Ruins_and_Grove/6_0/O1277_Near_000.glb | E1/Landmarks_and_Horizon/Northeast_Ruins_and_Grove/6_1/O1277_LOD_Far_000.glb | E1/Landmarks_and_Horizon/Northeast_Ruins_and_Grove/6_1/O1277_Near_002.glb
+A|B4 Ruin • Material_148,有保留面引用,1,,A|B4 • Ruin,O1277,E1/Landmarks_and_Horizon/Northeast_Ruins_and_Grove/6_0/O1277_Near_000.glb
+A|B4 Ruin • Material_151,有保留面引用,4,,A|B4 • Ruin,O1277,E1/Landmarks_and_Horizon/Northeast_Ruins_and_Grove/6_0/O1277_LOD_Far_000.glb | E1/Landmarks_and_Horizon/Northeast_Ruins_and_Grove/6_0/O1277_Near_000.glb | E1/Landmarks_and_Horizon/Northeast_Ruins_and_Grove/6_1/O1277_LOD_Far_000.glb | E1/Landmarks_and_Horizon/Northeast_Ruins_and_Grove/6_1/O1277_Near_002.glb
+A|B4 Ruin • Material_152,有保留面引用,7,,A|B4 • Ruin,O1277,E1/Landmarks_and_Horizon/Northeast_Ruins_and_Grove/6_0/O1277_LOD_Far_000.glb | E1/Landmarks_and_Horizon/Northeast_Ruins_and_Grove/6_0/O1277_Near_000.glb | E1/Landmarks_and_Horizon/Northeast_Ruins_and_Grove/6_0/O1277_Near_001.glb | E1/Landmarks_and_Horizon/Northeast_Ruins_and_Grove/6_1/O1277_LOD_Far_000.glb
+A|B4 Ruin • Material_158,有保留面引用,2,,A|B4 • Ruin,O1277,E1/Landmarks_and_Horizon/Northeast_Ruins_and_Grove/6_0/O1277_LOD_Far_000.glb | E1/Landmarks_and_Horizon/Northeast_Ruins_and_Grove/6_0/O1277_Near_000.glb
+A|B4 Ruin • Material_160,有保留面引用,2,,A|B4 • Ruin,O1277,E1/Landmarks_and_Horizon/Northeast_Ruins_and_Grove/6_1/O1277_LOD_Far_000.glb | E1/Landmarks_and_Horizon/Northeast_Ruins_and_Grove/6_1/O1277_Near_002.glb
+A|B4 Ruin • Material_162,有保留面引用,1,,A|B4 • Ruin,O1277,E1/Landmarks_and_Horizon/Northeast_Ruins_and_Grove/6_1/O1277_Near_002.glb
+A|B4 Ruin • Material_163,有保留面引用,1,,A|B4 • Ruin,O1277,E1/Landmarks_and_Horizon/Northeast_Ruins_and_Grove/6_1/O1277_Near_002.glb
+A|B4 Ruin • Material_75,有保留面引用,1,,A|B4 • Ruin,O1872,E1/World_Chunks_128m/3_-6/O1872_Near_000.glb
+A|B4 Ruin • Weathered washed campus concrete,有保留面引用,2,A|Image_3,A|B4 • Ruin,O1177,E1/World_Chunks_128m/-4_0/O1177_Near_000.glb | E1/World_Chunks_128m/-4_0/O1177_Near_001.glb
+A|B4 Ruin • Weathered washed campus concrete.001,有保留面引用,1,A|Image_3,A|B4 • Ruin,O1855,E1/World_Chunks_128m/-2_1/O1855_Near_000.glb
+A|B4 Ruin • Weathered washed campus concrete.002,有保留面引用,1,A|Image_3,A|B4 • Ruin,O0848,E1/World_Chunks_128m/-2_1/O0848_Near_000.glb
+A|B4 Rust • Material_125,有保留面引用,2,,A|B4 • Rust,O1277,E1/Landmarks_and_Horizon/Northeast_Ruins_and_Grove/6_0/O1277_Near_000.glb | E1/Landmarks_and_Horizon/Northeast_Ruins_and_Grove/6_1/O1277_Near_001.glb
+A|B4 Rust • Material_129,有保留面引用,1,,A|B4 • Rust,O1277,E1/Landmarks_and_Horizon/Northeast_Ruins_and_Grove/6_1/O1277_Near_001.glb
+A|B4 Slate • Material_516,有保留面引用,1,,A|B4 • Slate,O1713,E1/Landmarks_and_Horizon/Island_Chapel/3_-6/O1713_Near_000.glb
+A|B4 Slate • Material_521,有保留面引用,2,,A|B4 • Slate,O1140,E1/Landmarks_and_Horizon/Island_Chapel/3_-6/O1140_LOD_Far_000.glb | E1/Landmarks_and_Horizon/Island_Chapel/3_-6/O1140_Near_000.glb
+A|B4 Stone • Basalt plinth,有保留面引用,2,,A|B4 • Stone,O1355,E1/World_Chunks_128m/2_-1/O1355_Near_000.glb | E1/World_Chunks_128m/2_0/O1355_Near_000.glb
+A|B4 Stone • Material_103,有保留面引用,4,,A|B4 • Stone,O0020,E1/Landmarks_and_Horizon/Northeast_Ruins_and_Grove/0_-1/O0020_LOD_Far_000.glb | E1/Landmarks_and_Horizon/Northeast_Ruins_and_Grove/0_-1/O0020_Near_000.glb | E1/Landmarks_and_Horizon/Northeast_Ruins_and_Grove/0_0/O0020_LOD_Far_000.glb | E1/Landmarks_and_Horizon/Northeast_Ruins_and_Grove/0_0/O0020_Near_000.glb
+A|B4 Stone • Material_239,有保留面引用,1,,A|B4 • Stone,O1839,E2/Prototypes/Detail/O1839_000.glb
+A|B4 Stone • Material_244,有保留面引用,1,,A|B4 • Stone,O1339,E2/Prototypes/Detail/O1339_000.glb
+A|B4 Stone • Material_245,有保留面引用,1,,A|B4 • Stone,O1347,E2/Prototypes/Detail/O1347_000.glb
+A|B4 Stone • Material_246,有保留面引用,1,,A|B4 • Stone,O1344,E2/Prototypes/Detail/O1344_000.glb
+A|B4 Stone • Material_259,有保留面引用,1,,A|B4 • Stone,O2100,E2/Prototypes/Detail/O2100_000.glb
+A|B4 Stone • Material_26,有保留面引用,2,,A|B4 • Stone,O1756,E1/World_Chunks_128m/-6_0/O1756_Near_000.glb | E1/World_Chunks_128m/-7_0/O1756_Near_000.glb
+A|B4 Stone • Material_272,有保留面引用,1,,A|B4 • Stone,O2247,E2/Prototypes/Detail/O2247_000.glb
+A|B4 Stone • Material_30,有保留面引用,3,,A|B4 • Stone,O0833 | O1747 | O1908,E1/World_Chunks_128m/3_-1/O1747_Near_000.glb | E1/World_Chunks_128m/3_-3/O0833_Near_000.glb | E1/World_Chunks_128m/4_0/O1908_Near_000.glb
+A|B4 Stone • Material_368,有保留面引用,1,A|Image_1,A|B4 • Stone,O1386,E1/World_Chunks_128m/1_3/O1386_Near_000.glb
+A|B4 Stone • Material_413.001,有保留面引用,1,,A|B4 • Stone,O1806,E2/Prototypes/Detail/O1806_000.glb
+A|B4 Stone • Material_414.001,有保留面引用,1,A|Image_10,A|B4 • Stone,O1244,E2/Prototypes/Detail/O1244_000.glb
+A|B4 Stone • Material_471.001,有保留面引用,1,,A|B4 • Stone,O1445,E2/Prototypes/Detail/O1445_000.glb
+A|B4 Stone • Material_494,有保留面引用,4,,A|AW4_Wet_Stone | A|AW_RainSurface | A|B4 • Stone,O1794,E1/World_Chunks_128m/-4_3/O1794_Near_000.glb | E1/World_Chunks_128m/-5_3/O1794_Near_000.glb | E1/World_Chunks_128m/-5_4/O1794_Near_000.glb | E1/World_Chunks_128m/-6_4/O1794_Near_000.glb
+A|B4 Stone • Material_495,有保留面引用,4,,A|B4 • Stone,O1651,E1/World_Chunks_128m/-4_3/O1651_Near_000.glb | E1/World_Chunks_128m/-5_3/O1651_Near_000.glb | E1/World_Chunks_128m/-5_4/O1651_Near_000.glb | E1/World_Chunks_128m/-6_4/O1651_Near_000.glb
+A|B4 Stone • Material_498.002,有保留面引用,1,A|Image_17,A|B4 • Stone,O1537,E2/Prototypes/Detail/O1537_000.glb
+A|B4 Stone • Material_498.003,有保留面引用,1,A|Image_17,A|B4 • Stone,O1541,E2/Prototypes/Detail/O1541_000.glb
+A|B4 Stone • Material_498.004,有保留面引用,1,A|Image_17,A|B4 • Stone,O1543,E2/Prototypes/Detail/O1543_000.glb
+A|B4 Stone • Material_498.005,有保留面引用,1,A|Image_17,A|B4 • Stone,O1545,E2/Prototypes/Detail/O1545_000.glb
+A|B4 Stone • Material_498.006,有保留面引用,1,A|Image_17,A|B4 • Stone,O1547,E2/Prototypes/Detail/O1547_000.glb
+A|B4 Stone • Material_498.007,有保留面引用,1,A|Image_17,A|B4 • Stone,O1549,E2/Prototypes/Detail/O1549_000.glb
+A|B4 Stone • Material_498.008,有保留面引用,1,A|Image_17,A|B4 • Stone,O1551,E2/Prototypes/Detail/O1551_000.glb
+A|B4 Stone • Material_498.009,有保留面引用,1,A|Image_17,A|B4 • Stone,O1553,E2/Prototypes/Detail/O1553_000.glb
+A|B4 Stone • Material_498.010,有保留面引用,1,A|Image_17,A|B4 • Stone,O1555,E2/Prototypes/Detail/O1555_000.glb
+A|B4 Stone • Material_498.011,有保留面引用,1,A|Image_17,A|B4 • Stone,O1539,E2/Prototypes/Detail/O1539_000.glb
+A|B4 Stone • Material_498.012,有保留面引用,1,A|Image_17,A|B4 • Stone,O1133,E2/Prototypes/Detail/O1133_000.glb
+A|B4 Stone • Material_498.013,有保留面引用,1,A|Image_17,A|B4 • Stone,O1943,E2/Prototypes/Detail/O1943_000.glb
+A|B4 Stone • Material_498.014,有保留面引用,1,A|Image_17,A|B4 • Stone,O1000,E2/Prototypes/Detail/O1000_000.glb
+A|B4 Stone • Material_498.015,有保留面引用,1,A|Image_17,A|B4 • Stone,O1001,E2/Prototypes/Detail/O1001_000.glb
+A|B4 Stone • Material_498.016,有保留面引用,1,A|Image_17,A|B4 • Stone,O1290,E2/Prototypes/Detail/O1290_000.glb
+A|B4 Stone • Material_498.017,有保留面引用,1,A|Image_17,A|B4 • Stone,O1312,E2/Prototypes/Detail/O1312_000.glb
+A|B4 Stone • Material_498.018,有保留面引用,1,A|Image_17,A|B4 • Stone,O1016,E2/Prototypes/Detail/O1016_000.glb
+A|B4 Stone • Material_498.019,有保留面引用,1,A|Image_17,A|B4 • Stone,O1017,E2/Prototypes/Detail/O1017_000.glb
+A|B4 Stone • Material_498.020,有保留面引用,1,A|Image_17,A|B4 • Stone,O1324,E2/Prototypes/Detail/O1324_000.glb
+A|B4 Stone • Material_498.021,有保留面引用,1,A|Image_17,A|B4 • Stone,O1326,E2/Prototypes/Detail/O1326_000.glb
+A|B4 Stone • Material_498.022,有保留面引用,1,A|Image_17,A|B4 • Stone,O1020,E2/Prototypes/Detail/O1020_000.glb
+A|B4 Stone • Material_498.023,有保留面引用,1,A|Image_17,A|B4 • Stone,O1021,E2/Prototypes/Detail/O1021_000.glb
+A|B4 Stone • Material_498.024,有保留面引用,1,A|Image_17,A|B4 • Stone,O1328,E2/Prototypes/Detail/O1328_000.glb
+A|B4 Stone • Material_498.025,有保留面引用,1,A|Image_17,A|B4 • Stone,O1330,E2/Prototypes/Detail/O1330_000.glb
+A|B4 Stone • Material_498.026,有保留面引用,1,A|Image_17,A|B4 • Stone,O1024,E2/Prototypes/Detail/O1024_000.glb
+A|B4 Stone • Material_498.027,有保留面引用,1,A|Image_17,A|B4 • Stone,O1025,E2/Prototypes/Detail/O1025_000.glb
+A|B4 Stone • Material_498.028,有保留面引用,1,A|Image_17,A|B4 • Stone,O1332,E2/Prototypes/Detail/O1332_000.glb
+A|B4 Stone • Material_498.029,有保留面引用,1,A|Image_17,A|B4 • Stone,O1334,E2/Prototypes/Detail/O1334_000.glb
+A|B4 Stone • Material_498.030,有保留面引用,1,A|Image_17,A|B4 • Stone,O1028,E2/Prototypes/Detail/O1028_000.glb
+A|B4 Stone • Material_498.031,有保留面引用,1,A|Image_17,A|B4 • Stone,O1029,E2/Prototypes/Detail/O1029_000.glb
+A|B4 Stone • Material_498.032,有保留面引用,1,A|Image_17,A|B4 • Stone,O1336,E2/Prototypes/Detail/O1336_000.glb
+A|B4 Stone • Material_498.033,有保留面引用,1,A|Image_17,A|B4 • Stone,O1292,E2/Prototypes/Detail/O1292_000.glb
+A|B4 Stone • Material_498.034,有保留面引用,1,A|Image_17,A|B4 • Stone,O1032,E2/Prototypes/Detail/O1032_000.glb
+A|B4 Stone • Material_498.035,有保留面引用,1,A|Image_17,A|B4 • Stone,O1033,E2/Prototypes/Detail/O1033_000.glb
+A|B4 Stone • Material_498.036,有保留面引用,1,A|Image_17,A|B4 • Stone,O1294,E2/Prototypes/Detail/O1294_000.glb
+A|B4 Stone • Material_498.037,有保留面引用,1,A|Image_17,A|B4 • Stone,O1296,E2/Prototypes/Detail/O1296_000.glb
+A|B4 Stone • Material_498.038,有保留面引用,1,A|Image_17,A|B4 • Stone,O1036,E2/Prototypes/Detail/O1036_000.glb
+A|B4 Stone • Material_498.039,有保留面引用,1,A|Image_17,A|B4 • Stone,O1037,E2/Prototypes/Detail/O1037_000.glb
+A|B4 Stone • Material_498.040,有保留面引用,1,A|Image_17,A|B4 • Stone,O1298,E2/Prototypes/Detail/O1298_000.glb
+A|B4 Stone • Material_498.041,有保留面引用,1,A|Image_17,A|B4 • Stone,O1300,E2/Prototypes/Detail/O1300_000.glb
+A|B4 Stone • Material_498.042,有保留面引用,1,A|Image_17,A|B4 • Stone,O1040,E2/Prototypes/Detail/O1040_000.glb
+A|B4 Stone • Material_498.043,有保留面引用,1,A|Image_17,A|B4 • Stone,O1041,E2/Prototypes/Detail/O1041_000.glb
+A|B4 Stone • Material_498.044,有保留面引用,1,A|Image_17,A|B4 • Stone,O1302,E2/Prototypes/Detail/O1302_000.glb
+A|B4 Stone • Material_498.045,有保留面引用,1,A|Image_17,A|B4 • Stone,O1304,E2/Prototypes/Detail/O1304_000.glb
+A|B4 Stone • Material_498.046,有保留面引用,1,A|Image_17,A|B4 • Stone,O1044,E2/Prototypes/Detail/O1044_000.glb
+A|B4 Stone • Material_498.047,有保留面引用,1,A|Image_17,A|B4 • Stone,O1045,E2/Prototypes/Detail/O1045_000.glb
+A|B4 Stone • Material_498.048,有保留面引用,1,A|Image_17,A|B4 • Stone,O1306,E2/Prototypes/Detail/O1306_000.glb
+A|B4 Stone • Material_498.049,有保留面引用,1,A|Image_17,A|B4 • Stone,O1308,E2/Prototypes/Detail/O1308_000.glb
+A|B4 Stone • Material_498.050,有保留面引用,1,A|Image_17,A|B4 • Stone,O1004,E2/Prototypes/Detail/O1004_000.glb
+A|B4 Stone • Material_498.051,有保留面引用,1,A|Image_17,A|B4 • Stone,O1005,E2/Prototypes/Detail/O1005_000.glb
+A|B4 Stone • Material_498.052,有保留面引用,1,A|Image_17,A|B4 • Stone,O1310,E2/Prototypes/Detail/O1310_000.glb
+A|B4 Stone • Material_498.053,有保留面引用,1,A|Image_17,A|B4 • Stone,O1314,E2/Prototypes/Detail/O1314_000.glb
+A|B4 Stone • Material_498.054,有保留面引用,1,A|Image_17,A|B4 • Stone,O1008,E2/Prototypes/Detail/O1008_000.glb
+A|B4 Stone • Material_498.055,有保留面引用,1,A|Image_17,A|B4 • Stone,O1009,E2/Prototypes/Detail/O1009_000.glb
+A|B4 Stone • Material_498.056,有保留面引用,1,A|Image_17,A|B4 • Stone,O1316,E2/Prototypes/Detail/O1316_000.glb
+A|B4 Stone • Material_498.057,有保留面引用,1,A|Image_17,A|B4 • Stone,O1318,E2/Prototypes/Detail/O1318_000.glb
+A|B4 Stone • Material_498.058,有保留面引用,1,A|Image_17,A|B4 • Stone,O1012,E2/Prototypes/Detail/O1012_000.glb
+A|B4 Stone • Material_498.059,有保留面引用,1,A|Image_17,A|B4 • Stone,O1013,E2/Prototypes/Detail/O1013_000.glb
+A|B4 Stone • Material_498.060,有保留面引用,1,A|Image_17,A|B4 • Stone,O1320,E2/Prototypes/Detail/O1320_000.glb
+A|B4 Stone • Material_498.061,有保留面引用,1,A|Image_17,A|B4 • Stone,O1322,E2/Prototypes/Detail/O1322_000.glb
+A|B4 Stone • Material_498.062,有保留面引用,1,A|Image_17,A|B4 • Stone,O1922,E2/Prototypes/Detail/O1922_000.glb
+A|B4 Stone • Material_498.063,有保留面引用,1,A|Image_17,A|B4 • Stone,O0039,E2/Prototypes/Detail/O0039_000.glb
+A|B4 Stone • Material_498.064,有保留面引用,1,A|Image_17,A|B4 • Stone,O0041,E2/Prototypes/Detail/O0041_000.glb
+A|B4 Stone • Material_498.065,有保留面引用,1,A|Image_17,A|B4 • Stone,O0047,E2/Prototypes/Detail/O0047_000.glb
+A|B4 Stone • Material_498.066,有保留面引用,1,A|Image_17,A|B4 • Stone,O0049,E2/Prototypes/Detail/O0049_000.glb
+A|B4 Stone • Material_498.067,有保留面引用,1,A|Image_17,A|B4 • Stone,O0051,E2/Prototypes/Detail/O0051_000.glb
+A|B4 Stone • Material_498.068,有保留面引用,1,A|Image_17,A|B4 • Stone,O0053,E2/Prototypes/Detail/O0053_000.glb
+A|B4 Stone • Material_498.069,有保留面引用,1,A|Image_17,A|B4 • Stone,O0055,E2/Prototypes/Detail/O0055_000.glb
+A|B4 Stone • Material_498.070,有保留面引用,1,A|Image_17,A|B4 • Stone,O0057,E2/Prototypes/Detail/O0057_000.glb
+A|B4 Stone • Material_498.071,有保留面引用,1,A|Image_17,A|B4 • Stone,O0059,E2/Prototypes/Detail/O0059_000.glb
+A|B4 Stone • Material_498.072,有保留面引用,1,A|Image_17,A|B4 • Stone,O0061,E2/Prototypes/Detail/O0061_000.glb
+A|B4 Stone • Material_498.073,有保留面引用,1,A|Image_17,A|B4 • Stone,O0043,E2/Prototypes/Detail/O0043_000.glb
+A|B4 Stone • Material_498.074,有保留面引用,1,A|Image_17,A|B4 • Stone,O0045,E2/Prototypes/Detail/O0045_000.glb
+A|B4 Stone • Material_498.075,有保留面引用,1,A|Image_17,A|B4 • Stone,O0063,E2/Prototypes/Detail/O0063_000.glb
+A|B4 Stone • Material_498.076,有保留面引用,1,A|Image_17,A|B4 • Stone,O0065,E2/Prototypes/Detail/O0065_000.glb
+A|B4 Stone • Material_498.077,有保留面引用,1,A|Image_17,A|B4 • Stone,O0071,E2/Prototypes/Detail/O0071_000.glb
+A|B4 Stone • Material_498.078,有保留面引用,1,A|Image_17,A|B4 • Stone,O0073,E2/Prototypes/Detail/O0073_000.glb
+A|B4 Stone • Material_498.079,有保留面引用,1,A|Image_17,A|B4 • Stone,O0075,E2/Prototypes/Detail/O0075_000.glb
+A|B4 Stone • Material_498.080,有保留面引用,1,A|Image_17,A|B4 • Stone,O0077,E2/Prototypes/Detail/O0077_000.glb
+A|B4 Stone • Material_498.081,有保留面引用,1,A|Image_17,A|B4 • Stone,O0079,E2/Prototypes/Detail/O0079_000.glb
+A|B4 Stone • Material_498.082,有保留面引用,1,A|Image_17,A|B4 • Stone,O0081,E2/Prototypes/Detail/O0081_000.glb
+A|B4 Stone • Material_498.083,有保留面引用,1,A|Image_17,A|B4 • Stone,O0083,E2/Prototypes/Detail/O0083_000.glb
+A|B4 Stone • Material_498.084,有保留面引用,1,A|Image_17,A|B4 • Stone,O0085,E2/Prototypes/Detail/O0085_000.glb
+A|B4 Stone • Material_498.085,有保留面引用,1,A|Image_17,A|B4 • Stone,O0067,E2/Prototypes/Detail/O0067_000.glb
+A|B4 Stone • Material_498.086,有保留面引用,1,A|Image_17,A|B4 • Stone,O0069,E2/Prototypes/Detail/O0069_000.glb
+A|B4 Stone • Material_498.087,有保留面引用,1,A|Image_17,A|B4 • Stone,O1135,E2/Prototypes/Detail/O1135_000.glb
+A|B4 Stone • Material_498.088,有保留面引用,1,A|Image_17,A|B4 • Stone,O1712,E2/Prototypes/Detail/O1712_000.glb
+A|B4 Stone • Material_498.089,有保留面引用,1,A|Image_17,A|B4 • Stone,O1710,E2/Prototypes/Detail/O1710_000.glb
+A|B4 Stone • Material_499,有保留面引用,1,,A|B4 • Stone,O1568,E1/World_Chunks_128m/-5_-5/O1568_Near_000.glb
+A|B4 Stone • Material_500,有保留面引用,1,,A|B4 • Stone,O1128,E1/World_Chunks_128m/-5_-5/O1128_Near_000.glb
+A|B4 Stone • Material_501,有保留面引用,2,,A|B4 • Stone,O1986,E1/World_Chunks_128m/-5_-4/O1986_Near_000.glb | E1/World_Chunks_128m/-5_-5/O1986_Near_000.glb
+A|B4 Stone • Material_505,有保留面引用,2,,A|B4 • Stone,O1941,E1/Landmarks_and_Horizon/Island_Chapel/3_-6/O1941_Near_000.glb | E1/Landmarks_and_Horizon/Island_Chapel/4_-6/O1941_Near_000.glb
+A|B4 Stone • Material_512,有保留面引用,2,,A|B4 • Stone,O1791,E1/Landmarks_and_Horizon/Island_Chapel/3_-6/O1791_LOD_Far_000.glb | E1/Landmarks_and_Horizon/Island_Chapel/3_-6/O1791_Near_000.glb
+A|B4 Stone • Material_517,有保留面引用,2,,A|B4 • Stone,O1182,E1/Landmarks_and_Horizon/Island_Chapel/3_-6/O1182_LOD_Far_000.glb | E1/Landmarks_and_Horizon/Island_Chapel/3_-6/O1182_Near_000.glb
+A|B4 Stone • Material_523.001,有保留面引用,1,,A|AW4_Wet_Stone | A|AW_RainSurface | A|B4 • Stone,O1599,E2/Prototypes/Detail/O1599_000.glb
+A|B4 Stone • Material_534,有保留面引用,11,,A|B4 • Stone,O1340,E1/World_Chunks_128m/1_-5/O1340_Near_000.glb | E1/World_Chunks_128m/1_-6/O1340_Near_000.glb | E1/World_Chunks_128m/2_-4/O1340_Near_000.glb | E1/World_Chunks_128m/2_-5/O1340_Near_000.glb
+A|B4 Stone • Material_535,有保留面引用,4,,A|B4 • Stone,O0821,E1/World_Chunks_128m/2_-6/O0821_Near_000.glb | E1/World_Chunks_128m/3_-4/O0821_Near_000.glb | E1/World_Chunks_128m/3_-5/O0821_Near_000.glb | E1/World_Chunks_128m/3_-6/O0821_Near_000.glb
+A|B4 Stone • Material_536,有保留面引用,8,,A|B4 • Stone,O0822 | O0823,E1/World_Chunks_128m/2_-6/O0822_Near_000.glb | E1/World_Chunks_128m/2_-6/O0823_Near_000.glb | E1/World_Chunks_128m/3_-4/O0822_Near_000.glb | E1/World_Chunks_128m/3_-4/O0823_Near_000.glb
+A|B4 Stone • Material_57,有保留面引用,1,,A|B4 • Stone,O0826,E1/World_Chunks_128m/3_-3/O0826_Near_000.glb
+A|B4 Stone • Material_61,有保留面引用,1,,A|B4 • Stone,O0829,E1/World_Chunks_128m/3_-3/O0829_Near_000.glb
+A|B4 Stone • Material_65,有保留面引用,1,,A|B4 • Stone,O0832,E1/World_Chunks_128m/3_-3/O0832_Near_000.glb
+A|B4 Stone • Material_67,有保留面引用,18,,A|B4 • Stone,O0022 | O1081 | O1148 | O1266 | O1410 | O1493 | O1741 | O1827,E1/Landmarks_and_Horizon/Northeast_Ruins_and_Grove/0_-1/O0022_LOD_Far_000.glb | E1/Landmarks_and_Horizon/Northeast_Ruins_and_Grove/0_-1/O0022_Near_000.glb | E1/Landmarks_and_Horizon/Northeast_Ruins_and_Grove/0_0/O0022_LOD_Far_000.glb | E1/Landmarks_and_Horizon/Northeast_Ruins_and_Grove/0_0/O0022_Near_000.glb
+A|B4 Stone • Material_68,有保留面引用,16,,A|B4 • Stone,O0014 | O1075 | O1143 | O1260 | O1402 | O1484 | O1736 | O1820,E1/Landmarks_and_Horizon/Northeast_Ruins_and_Grove/0_-1/O0014_LOD_Far_000.glb | E1/Landmarks_and_Horizon/Northeast_Ruins_and_Grove/0_-1/O0014_Near_000.glb | E1/Landmarks_and_Horizon/Northeast_Ruins_and_Grove/0_0/O0014_LOD_Far_000.glb | E1/Landmarks_and_Horizon/Northeast_Ruins_and_Grove/0_0/O0014_Near_000.glb
+A|B4 Stone • Material_72,有保留面引用,1,,A|B4 • Stone,O1083,E1/World_Chunks_128m/4_1/O1083_Near_000.glb
+A|B4 Stone • Material_75,有保留面引用,131,,A|B4 • Stone,O0117 | O0820 | O1050 | O1105 | O1110 | O1111 | O1112 | O1113 | O1114 | O1115 | O1116 | O1117 | O1118 | O1119 | O1122 | O1131 | O1158 | O1481 | O1498 | O1625 | O1698 | O1730 | O1757 | O1774 | O1939 | O1940 | O1974 | O1975 | O1989 | O2025 | O2076 | O2077 | O2079 | O2116 | O2125 | O2126 | O2129 | O2141 | O2146 | O2147 | O2148 | O2171 | O2174 | O2191 | O2255 | O2262 | O2268 | O2274 | O2280 | O2286 | O2293 | O2307 | O2312,E1/Landmarks_and_Horizon/Archive_and_Tower/-2_0/O2129_LOD_Far_000.glb | E1/Landmarks_and_Horizon/Archive_and_Tower/-2_0/O2129_Near_000.glb | E1/Landmarks_and_Horizon/Archive_and_Tower/-2_1/O2129_LOD_Far_000.glb | E1/Landmarks_and_Horizon/Archive_and_Tower/-2_1/O2129_Near_000.glb
+A|B4 Stone • Oxide red pool coping,有保留面引用,4,,A|B4 • Stone,O0799 | O1357,E1/World_Chunks_128m/2_-1/O0799_Near_000.glb | E1/World_Chunks_128m/2_-1/O1357_Near_000.glb | E1/World_Chunks_128m/2_0/O0799_Near_000.glb | E1/World_Chunks_128m/2_0/O1357_Near_000.glb
+A|B4 Stone • Sunlit capstone,有保留面引用,2,,A|B4 • Stone,O1358,E1/World_Chunks_128m/2_-1/O1358_Near_000.glb | E1/World_Chunks_128m/2_0/O1358_Near_000.glb
+A|B4 Stone • Warm checker paving,有保留面引用,4,,A|B4 • Stone,O1069 | O1857,E1/World_Chunks_128m/2_-1/O1069_Near_000.glb | E1/World_Chunks_128m/2_-1/O1857_Near_000.glb | E1/World_Chunks_128m/2_0/O1069_Near_000.glb | E1/World_Chunks_128m/2_0/O1857_Near_000.glb
+A|B4 Stone • Wayside huts_Props,有保留面引用,8,,A|B4 • Stone,O1727 | O2259 | O2270 | O2276 | O2282 | O2289 | O2303 | O2309,E1/World_Chunks_128m/-1_3/O2259_Near_000.glb | E1/World_Chunks_128m/-2_-7/O2303_Near_000.glb | E1/World_Chunks_128m/-3_0/O2309_Near_000.glb | E1/World_Chunks_128m/0_-5/O2289_Near_000.glb
+A|B4 Stone • Weathered taupe granite,有保留面引用,2,,A|B4 • Stone,O1359,E1/World_Chunks_128m/2_-1/O1359_Near_000.glb | E1/World_Chunks_128m/2_0/O1359_Near_000.glb
+A|B4 Straw • Wayside huts_ThatchRoof,有保留面引用,9,,A|AW4_Wet_Tile | A|AW_RainSurface | A|B4 • Straw,O1728 | O2260 | O2265 | O2271 | O2277 | O2283 | O2290 | O2304 | O2310,E1/World_Chunks_128m/-1_3/O2260_Near_000.glb | E1/World_Chunks_128m/-2_-7/O2304_Near_000.glb | E1/World_Chunks_128m/-3_0/O2310_Near_000.glb | E1/World_Chunks_128m/0_-5/O2290_Near_000.glb
+A|B4 Tile • Material_34,有保留面引用,1,,A|B4 • Tile,O1742,E1/World_Chunks_128m/3_-1/O1742_Near_000.glb
+A|B4 Tile • Material_455,有保留面引用,1,,A|AW4_Wet_Tile | A|AW_RainSurface | A|B4 • Tile,O1814,E1/World_Chunks_128m/-5_4/O1814_Near_000.glb
+A|B4 Tile • Material_46,有保留面引用,1,,A|B4 • Tile,O1905,E1/World_Chunks_128m/4_0/O1905_Near_000.glb
+A|B4 Tile • Material_56,有保留面引用,1,,A|B4 • Tile,O0830,E1/World_Chunks_128m/3_-3/O0830_Near_000.glb
+A|B4 Tile • Material_7,有保留面引用,8,,A|B4 • Tile,O1868,E1/Landmarks_and_Horizon/Archive_and_Tower/0_-1/O1868_LOD_Far_000.glb | E1/Landmarks_and_Horizon/Archive_and_Tower/0_-1/O1868_Near_000.glb | E1/Landmarks_and_Horizon/Archive_and_Tower/0_0/O1868_LOD_Far_000.glb | E1/Landmarks_and_Horizon/Archive_and_Tower/0_0/O1868_Near_000.glb
+A|B4 Tile • Material_71,有保留面引用,13,,A|B4 • Tile,O0015 | O1076 | O1144 | O1261 | O1485 | O1737 | O1821,E1/Landmarks_and_Horizon/Northeast_Ruins_and_Grove/0_-1/O0015_LOD_Far_000.glb | E1/Landmarks_and_Horizon/Northeast_Ruins_and_Grove/0_-1/O0015_Near_000.glb | E1/Landmarks_and_Horizon/Northeast_Ruins_and_Grove/0_0/O0015_LOD_Far_000.glb | E1/Landmarks_and_Horizon/Northeast_Ruins_and_Grove/0_0/O0015_Near_000.glb
+A|B4 Tile • Material_75,有保留面引用,39,,A|B4 • Tile,O0991 | O1939 | O2025 | O2076 | O2116 | O2129 | O2255,E1/Landmarks_and_Horizon/Archive_and_Tower/-2_0/O2129_LOD_Far_000.glb | E1/Landmarks_and_Horizon/Archive_and_Tower/-2_0/O2129_Near_000.glb | E1/Landmarks_and_Horizon/Archive_and_Tower/-2_1/O2129_LOD_Far_000.glb | E1/Landmarks_and_Horizon/Archive_and_Tower/-2_1/O2129_Near_000.glb
+A|B4 Tile • Material_76,有保留面引用,11,,A|B4 • Tile,O0023 | O1415 | O1494,E1/Landmarks_and_Horizon/Northeast_Ruins_and_Grove/0_-1/O0023_LOD_Far_000.glb | E1/Landmarks_and_Horizon/Northeast_Ruins_and_Grove/0_-1/O0023_Near_000.glb | E1/Landmarks_and_Horizon/Northeast_Ruins_and_Grove/0_0/O0023_LOD_Far_000.glb | E1/Landmarks_and_Horizon/Northeast_Ruins_and_Grove/0_0/O0023_Near_000.glb
+A|B4 Wet oak • Material_75,有保留面引用,2,,A|B4 • Wet oak,O1108,E1/Landmarks_and_Horizon/Water_Clock/1_3/O1108_LOD_Far_000.glb | E1/Landmarks_and_Horizon/Water_Clock/1_3/O1108_Near_000.glb
+A|B41 • Continuous fibre 319 18,有保留面引用,4,,A|B41 • Bark grain,O1277,E1/Landmarks_and_Horizon/Northeast_Ruins_and_Grove/6_0/O1277_Near_000.glb | E1/Landmarks_and_Horizon/Northeast_Ruins_and_Grove/6_0/O1277_Near_001.glb | E1/Landmarks_and_Horizon/Northeast_Ruins_and_Grove/6_1/O1277_Near_001.glb | E1/Landmarks_and_Horizon/Northeast_Ruins_and_Grove/6_1/O1277_Near_005.glb
+A|B41 • Continuous fibre 319 78,有保留面引用,22,Hidden_Village_Trees_Bank|6818963650e4a2b3.png,A|B41 • Bark grain,O1277,E1/Landmarks_and_Horizon/Northeast_Ruins_and_Grove/5_0/O1277_LOD_Far_000.glb | E1/Landmarks_and_Horizon/Northeast_Ruins_and_Grove/5_0/O1277_Near_000.glb | E1/Landmarks_and_Horizon/Northeast_Ruins_and_Grove/5_1/O1277_LOD_Far_000.glb | E1/Landmarks_and_Horizon/Northeast_Ruins_and_Grove/5_1/O1277_Near_000.glb
+A|B41 • Continuous fibre 323 1,有保留面引用,3,Hidden_Village_Trees_Bank|6818963650e4a2b3.png,A|B41 • Bark grain,O0863,E1/Landmarks_and_Horizon/Northeast_Ruins_and_Grove/6_0/O0863_Near_000.glb | E1/Landmarks_and_Horizon/Northeast_Ruins_and_Grove/6_1/O0863_LOD_Far_000.glb | E1/Landmarks_and_Horizon/Northeast_Ruins_and_Grove/6_1/O0863_Near_000.glb
+"A|B41 • Folded lamina | cool root, sunlit vein",有保留面引用,7,,,O0706 | O0707 | O0714 | O0715 | O0716 | O0717 | O0718,E2/Prototypes/Detail/O0706_000.glb | E2/Prototypes/Detail/O0707_000.glb | E2/Prototypes/Detail/O0714_000.glb | E2/Prototypes/Detail/O0715_000.glb
+A|B42 · bamboo · .gs_pl1_img.032,有保留面引用,2,A|.gs_pl1_img.004,,O0699 | O0700,E2/Prototypes/Detail/O0699_000.glb | E2/Prototypes/Detail/O0700_000.glb
+A|B42 · bush · .gs_pl1_img.002,有保留面引用,1,Hidden_Village_Trees_Bank|.gs_pl1_img.002,,O1465,E2/Prototypes/Detail/O1465_000.glb
+A|B42 · bush · pigment,有保留面引用,1,,,O1465,E2/Prototypes/Detail/O1465_000.glb
+A|B42 · crop · .gs_pl1_img.032,有保留面引用,1,A|.gs_pl1_img.004,,O0703,E2/Prototypes/Detail/O0703_000.glb
+A|B42 · crop · .gs_pl1_img.178,有保留面引用,1,A|.gs_pl1_img.178,,O0702,E2/Prototypes/Detail/O0702_000.glb
+A|B42 · fern · .gs_pl1_img.203,有保留面引用,2,Hidden_Village_Trees_Bank|.gs_pl1_img.203,,O1453 | O1454,E2/Prototypes/Detail/O1453_000.glb | E2/Prototypes/Detail/O1454_000.glb
+A|B42 · grain · .gs_pl1_img.171,有保留面引用,1,A|.gs_pl1_img.171,,O0704,E2/Prototypes/Detail/O0704_000.glb
+A|B42 · ground · .gs_pl1_img.050,有保留面引用,9,A|CampusGround_Albedo.png | Hidden_Village_Trees_Bank|.gs_pl1_img.003,A|AW4_Wet_Grass | A|AW_RainSurface,O0701 | O1894 | O1895 | O1896 | O1897 | O1898 | O1899 | O1900 | O1901,E2/Prototypes/Detail/O0701_000.glb | E2/Prototypes/Detail/O1894_000.glb | E2/Prototypes/Detail/O1895_000.glb | E2/Prototypes/Detail/O1896_000.glb
+A|B42 · herb · .gs_pl1_img.227,有保留面引用,1,A|.gs_pl1_img.227,,O0698,E2/Prototypes/Detail/O0698_000.glb
+A|B42 · ivy · .gs_pl1_img.002,有保留面引用,4,Hidden_Village_Trees_Bank|.gs_pl1_img.002,,O1451 | O1452 | O1457 | O1463,E2/Prototypes/Detail/O1451_000.glb | E2/Prototypes/Detail/O1452_000.glb | E2/Prototypes/Detail/O1457_000.glb | E2/Prototypes/Detail/O1463_000.glb
+A|B42 · ivy · pigment,有保留面引用,2,,,O1457 | O1463,E2/Prototypes/Detail/O1457_000.glb | E2/Prototypes/Detail/O1463_000.glb
+A|B42 · moss · .gs_pl1_img.007,有保留面引用,1,A|.gs_pl1_img.007,,O1461,E2/Prototypes/Detail/O1461_000.glb
+A|B42 · plume · .gs_pl1_img.159,有保留面引用,2,Hidden_Village_Trees_Bank|.gs_pl1_img.159,,O1469 | O1470,E2/Prototypes/Detail/O1469_000.glb | E2/Prototypes/Detail/O1470_000.glb
+A|B42 · reed · .gs_pl1_img.156,有保留面引用,27,Hidden_Village_Trees_Bank|.gs_pl1_img.156,,O0720 | O0721 | O0722 | O0731 | O0732 | O0735 | O0740 | O0741 | O0742 | O0743 | O0744 | O0750 | O1455 | O1456,E1/B42_Flora_Chunks/2_-6/O0731_LOD0_000.glb | E1/B42_Flora_Chunks/2_-6/O0731_LOD1_000.glb | E1/B42_Flora_Chunks/3_-6/O0732_LOD0_000.glb | E1/B42_Flora_Chunks/3_-6/O0732_LOD1_000.glb
+A|B42 · reed · .gs_pl1_img.169,有保留面引用,1,A|.gs_pl1_img.169,,O0724,E2/Prototypes/Detail/O0724_000.glb
+A|B42 · tea · .gs_pl1_img.102,有保留面引用,12,A|.gs_pl1_img.102,,O0708 | O0709 | O0710 | O0711 | O0712 | O0713 | O1471 | O1473 | O1475,E2/Prototypes/Detail/O0708_000.glb | E2/Prototypes/Detail/O0709_000.glb | E2/Prototypes/Detail/O0710_000.glb | E2/Prototypes/Detail/O0710_001.glb
+A|B42 · tea · pigment,有保留面引用,9,,,O0708 | O0709 | O0710 | O0711 | O0712 | O0713 | O1471 | O1473 | O1475,E2/Prototypes/Detail/O0708_000.glb | E2/Prototypes/Detail/O0709_000.glb | E2/Prototypes/Detail/O0710_000.glb | E2/Prototypes/Detail/O0711_000.glb
+A|B42 · thicket · .gs_pl1_img.154,有保留面引用,1,A|.gs_pl1_img.154,,O1449,E2/Prototypes/Detail/O1449_000.glb
+A|B42 · thicket · .gs_pl1_img.203,有保留面引用,1,Hidden_Village_Trees_Bank|.gs_pl1_img.203,,O1459,E2/Prototypes/Detail/O1459_000.glb
+A|B42 · thicket · .gs_pl1_img.227,有保留面引用,1,A|.gs_pl1_img.227,,O1449,E2/Prototypes/Detail/O1449_000.glb
+A|B42 · thicket · pigment,有保留面引用,1,,,O1459,E2/Prototypes/Detail/O1459_000.glb
+A|B43K • Petiole olive,有保留面引用,4,,,O0789,E1/World_Chunks_128m/-2_1/O0789_Near_000.glb | E1/World_Chunks_128m/-3_-6/O0789_Near_000.glb | E1/World_Chunks_128m/-3_-6/O0789_Near_001.glb | E1/World_Chunks_128m/6_-1/O0789_Near_000.glb
+A|Basalt plinth,E2 無使用者,0,,,,
+A|Calcite · mineral water,E2 無使用者,0,,,,
+A|Calcite · mineral water.001,E2 無使用者,0,,,,
+A|CampusGround • roadbed and meadow loam,有保留面引用,216,A|CampusGround_Albedo.png | A|GrassMask_Clearance.png | A|RoadSoilCoverage.png | A|RoadWheelTracks.png | A|brown_mud_03_diff_2k.jpg | A|brown_mud_03_disp_2k.png | A|brown_mud_03_rough_2k.jpg | A|gravel_floor_diff_2k.jpg | A|gravel_floor_disp_2k.png,A|AW4_Wet_Road | A|AW_RainSurface,O0687 | O0987 | O1121 | O1220 | O1939,E1/Landmarks_and_Horizon/Horizon_Shell/-1_-1/O0987_Near_000.glb | E1/Landmarks_and_Horizon/Horizon_Shell/-1_-2/O0987_LOD_Far_000.glb | E1/Landmarks_and_Horizon/Horizon_Shell/-1_-2/O0987_Near_000.glb | E1/Landmarks_and_Horizon/Horizon_Shell/-1_-3/O0987_Near_000.glb
+A|Clipped evergreen,有保留面引用,2,,,O1356,E1/World_Chunks_128m/2_-1/O1356_Near_000.glb | E1/World_Chunks_128m/2_0/O1356_Near_000.glb
+A|Dusty wisteria petals,有保留面引用,1,,,O1601,E1/World_Chunks_128m/-2_1/O1601_Near_000.glb
+A|Karst limestone • Color,有保留面引用,12,,,O0946 | O1893,E1/Water_Systems/travertine/0_-1/O0946_Surface_000.glb | E1/Water_Systems/travertine/0_-2/O0946_Surface_000.glb | E1/Water_Systems/travertine/0_-3/O0946_Surface_000.glb | E1/Water_Systems/travertine/0_0/O0946_Surface_000.glb
+A|Mat_Waterfall_AW_EaveDrops_Light,獨立粒子程式 AW_EaveDrops,0,,,O0013,
+A|Mat_Waterfall_B2_Drip_Drops_Light,獨立粒子程式 B2_Drip_Drops,0,,,O0122,
+A|Mat_Waterfall_B2_Drip_Rings_Rings,有保留面引用,2,,,O0123,E1/World_Chunks_128m/-4_0/O0123_SystemCarrier_000.glb | E1/World_Chunks_128m/6_-1/O0123_SystemCarrier_000.glb
+A|Mat_Waterfall_B2_Waterfall_Impact_Rings,有保留面引用,1,,,O0124,E1/World_Chunks_128m/-7_0/O0124_SystemCarrier_000.glb
+A|Mat_Waterfall_B2_Waterfall_Spray_Light,獨立粒子程式 B2_Waterfall_Spray,0,,,O0125,
+A|Mat_Waterfall_B2_Weir_Spray_Light,獨立粒子程式 B2_Weir_Spray,0,,,O0126,
+A|Mat_Waterfall_Clock_Lift,有保留面引用,1,,,O1057,E1/World_Chunks_128m/1_3/O1057_SystemCarrier_000.glb
+A|Mat_Waterfall_Clock_Spray_Light,獨立粒子程式 Clock_Spray,0,,,O1058,
+A|Mat_Waterfall_Clock_Wake_Rings,有保留面引用,1,,,O1059,E1/World_Chunks_128m/1_3/O1059_SystemCarrier_000.glb
+A|Mat_Waterfall_Fountain_RadialJets_Silk,有保留面引用,2,,,O1169,E1/World_Chunks_128m/2_-1/O1169_SystemCarrier_000.glb | E1/World_Chunks_128m/2_0/O1169_SystemCarrier_000.glb
+A|Mat_Waterfall_Fountain_Ripples_Rings,有保留面引用,2,,,O1170,E1/World_Chunks_128m/2_-1/O1170_SystemCarrier_000.glb | E1/World_Chunks_128m/2_0/O1170_SystemCarrier_000.glb
+A|Mat_Waterfall_Fountain_Spray_Light,獨立粒子程式 Fountain_Spray,0,,,O1171,
+A|Mat_Waterfall_Mill_Lift,有保留面引用,1,,,O1435,E1/World_Chunks_128m/5_-3/O1435_SystemCarrier_000.glb
+A|Mat_Waterfall_Mill_Spray_Light,獨立粒子程式 Mill_Spray,0,,,O1436,
+A|Mat_Waterfall_Mill_Wake_Rings,有保留面引用,1,,,O1437,E1/World_Chunks_128m/5_-3/O1437_SystemCarrier_000.glb
+A|Mat_Waterfall_RainStreak,獨立粒子程式 Rain_Field,0,,,O1630,
+A|Material_0,有保留面引用,10,,,O1861 | O1936,E1/Landmarks_and_Horizon/Archive_and_Tower/0_-1/O1861_LOD_Far_000.glb | E1/Landmarks_and_Horizon/Archive_and_Tower/0_-1/O1861_Near_000.glb | E1/Landmarks_and_Horizon/Archive_and_Tower/0_0/O1861_LOD_Far_000.glb | E1/Landmarks_and_Horizon/Archive_and_Tower/0_0/O1861_Near_000.glb
+A|Material_1,E2 無使用者,0,,,,
+A|Material_10,有保留面引用,1,,,O1928,E1/World_Chunks_128m/-7_0/O1928_Near_000.glb
+A|Material_100,E2 無使用者,0,,,,
+A|Material_101,E2 無使用者,0,,,,
+A|Material_102,E2 無使用者,0,,,,
+A|Material_103,E2 無使用者,0,,,,
+A|Material_104,E2 無使用者,0,,,,
+A|Material_107,有保留面引用,2,,,O0021,E1/Landmarks_and_Horizon/Northeast_Ruins_and_Grove/1_-1/O0021_LOD_Far_000.glb | E1/Landmarks_and_Horizon/Northeast_Ruins_and_Grove/1_-1/O0021_Near_000.glb
+A|Material_108,E2 無使用者,0,,,,
+A|Material_109,E2 無使用者,0,,,,
+A|Material_11,有保留面引用,2,,,O1929,E1/World_Chunks_128m/-7_-1/O1929_Near_000.glb | E1/World_Chunks_128m/-7_0/O1929_Near_000.glb
+A|Material_110,有保留面引用,24,,,O0963 | O0964 | O0965 | O0966 | O0967 | O0968 | O0969 | O0970 | O0971 | O0972 | O0973 | O0974 | O0975 | O0976 | O0977 | O0978 | O0979 | O0980 | O0981 | O0982 | O0983 | O0984 | O0985 | O0986,E1/World_Chunks_128m/3_-4/O0963_Near_000.glb | E1/World_Chunks_128m/3_-4/O0964_Near_000.glb | E1/World_Chunks_128m/3_-4/O0965_Near_000.glb | E1/World_Chunks_128m/3_-4/O0966_Near_000.glb
+A|Material_111,E2 無使用者,0,,,,
+A|Material_112,E2 無使用者,0,,,,
+A|Material_113,E2 無使用者,0,,,,
+A|Material_114,E2 無使用者,0,,,,
+A|Material_115,E2 無使用者,0,,,,
+A|Material_116,E2 無使用者,0,,,,
+A|Material_117,E2 無使用者,0,,,,
+A|Material_118,E2 無使用者,0,,,,
+A|Material_119,E2 無使用者,0,,,,
+A|Material_120,E2 無使用者,0,,,,
+A|Material_121,E2 無使用者,0,,,,
+A|Material_122,E2 無使用者,0,,,,
+A|Material_123,E2 無使用者,0,,,,
+A|Material_124,E2 無使用者,0,,,,
+A|Material_125,E2 無使用者,0,,,,
+A|Material_126,有保留面引用,2,,,O1277,E1/Landmarks_and_Horizon/Northeast_Ruins_and_Grove/6_0/O1277_Near_000.glb | E1/Landmarks_and_Horizon/Northeast_Ruins_and_Grove/6_1/O1277_Near_001.glb
+A|Material_127,E2 無使用者,0,,,,
+A|Material_128,E2 無使用者,0,,,,
+A|Material_129,E2 無使用者,0,,,,
+A|Material_130,E2 無使用者,0,,,,
+A|Material_131,E2 無使用者,0,,,,
+A|Material_132,E2 無使用者,0,,,,
+A|Material_133,有保留面引用,4,,,O1277,E1/Landmarks_and_Horizon/Northeast_Ruins_and_Grove/6_0/O1277_Near_000.glb | E1/Landmarks_and_Horizon/Northeast_Ruins_and_Grove/6_0/O1277_Near_001.glb | E1/Landmarks_and_Horizon/Northeast_Ruins_and_Grove/6_1/O1277_Near_002.glb | E1/Landmarks_and_Horizon/Northeast_Ruins_and_Grove/6_1/O1277_Near_005.glb
+A|Material_134,E2 無使用者,0,,,,
+A|Material_135,E2 無使用者,0,,,,
+A|Material_136,E2 無使用者,0,,,,
+A|Material_137,有保留面引用,7,,,O1277,E1/Landmarks_and_Horizon/Northeast_Ruins_and_Grove/6_0/O1277_LOD_Far_000.glb | E1/Landmarks_and_Horizon/Northeast_Ruins_and_Grove/6_0/O1277_Near_000.glb | E1/Landmarks_and_Horizon/Northeast_Ruins_and_Grove/6_0/O1277_Near_001.glb | E1/Landmarks_and_Horizon/Northeast_Ruins_and_Grove/6_1/O1277_LOD_Far_000.glb
+A|Material_138,有保留面引用,1,,,O1277,E1/Landmarks_and_Horizon/Northeast_Ruins_and_Grove/6_0/O1277_Near_000.glb
+A|Material_14,有保留面引用,4,,,O1930,E1/World_Chunks_128m/-6_-1/O1930_Near_000.glb | E1/World_Chunks_128m/-6_0/O1930_Near_000.glb | E1/World_Chunks_128m/-7_-1/O1930_Near_000.glb | E1/World_Chunks_128m/-7_0/O1930_Near_000.glb
+A|Material_140,E2 無使用者,0,,,,
+A|Material_141,有保留面引用,4,,,O1277,E1/Landmarks_and_Horizon/Northeast_Ruins_and_Grove/6_0/O1277_Near_000.glb | E1/Landmarks_and_Horizon/Northeast_Ruins_and_Grove/6_0/O1277_Near_001.glb | E1/Landmarks_and_Horizon/Northeast_Ruins_and_Grove/6_1/O1277_Near_002.glb | E1/Landmarks_and_Horizon/Northeast_Ruins_and_Grove/6_1/O1277_Near_005.glb
+A|Material_142,E2 無使用者,0,,,,
+A|Material_143,E2 無使用者,0,,,,
+A|Material_144,有保留面引用,2,,,O1277,E1/Landmarks_and_Horizon/Northeast_Ruins_and_Grove/6_0/O1277_Near_000.glb | E1/Landmarks_and_Horizon/Northeast_Ruins_and_Grove/6_1/O1277_Near_002.glb
+A|Material_145,E2 無使用者,0,,,,
+A|Material_146,E2 無使用者,0,,,,
+A|Material_147,E2 無使用者,0,,,,
+A|Material_148,E2 無使用者,0,,,,
+A|Material_149,有保留面引用,1,,,O1277,E1/Landmarks_and_Horizon/Northeast_Ruins_and_Grove/6_0/O1277_Near_000.glb
+A|Material_15,有保留面引用,1,,,O1931,E1/World_Chunks_128m/-7_0/O1931_Near_000.glb
+A|Material_150,有保留面引用,1,,,O1277,E1/Landmarks_and_Horizon/Northeast_Ruins_and_Grove/6_0/O1277_Near_000.glb
+A|Material_151,E2 無使用者,0,,,,
+A|Material_152,E2 無使用者,0,,,,
+A|Material_153,有保留面引用,7,,,O1277,E1/Landmarks_and_Horizon/Northeast_Ruins_and_Grove/6_0/O1277_LOD_Far_000.glb | E1/Landmarks_and_Horizon/Northeast_Ruins_and_Grove/6_0/O1277_Near_000.glb | E1/Landmarks_and_Horizon/Northeast_Ruins_and_Grove/6_0/O1277_Near_001.glb | E1/Landmarks_and_Horizon/Northeast_Ruins_and_Grove/6_1/O1277_LOD_Far_000.glb
+A|Material_154,E2 無使用者,0,,,,
+A|Material_155,有保留面引用,2,,,O1277,E1/Landmarks_and_Horizon/Northeast_Ruins_and_Grove/6_0/O1277_Near_000.glb | E1/Landmarks_and_Horizon/Northeast_Ruins_and_Grove/6_1/O1277_Near_002.glb
+A|Material_156,有保留面引用,1,,,O1277,E1/Landmarks_and_Horizon/Northeast_Ruins_and_Grove/6_1/O1277_Near_002.glb
+A|Material_157,有保留面引用,1,,,O1277,E1/Landmarks_and_Horizon/Northeast_Ruins_and_Grove/6_1/O1277_Near_002.glb
+A|Material_158,E2 無使用者,0,,,,
+A|Material_159,有保留面引用,1,,,O1277,E1/Landmarks_and_Horizon/Northeast_Ruins_and_Grove/6_0/O1277_Near_000.glb
+A|Material_16,有保留面引用,1,,,O1932,E1/World_Chunks_128m/-7_0/O1932_Near_000.glb
+A|Material_160,E2 無使用者,0,,,,
+A|Material_161,有保留面引用,1,,,O1141,E1/World_Chunks_128m/6_1/O1141_Near_000.glb
+A|Material_162,E2 無使用者,0,,,,
+A|Material_163,E2 無使用者,0,,,,
+A|Material_164,有保留面引用,5,,,O1277,E1/Landmarks_and_Horizon/Northeast_Ruins_and_Grove/5_0/O1277_LOD_Far_000.glb | E1/Landmarks_and_Horizon/Northeast_Ruins_and_Grove/5_0/O1277_Near_000.glb | E1/Landmarks_and_Horizon/Northeast_Ruins_and_Grove/6_0/O1277_LOD_Far_000.glb | E1/Landmarks_and_Horizon/Northeast_Ruins_and_Grove/6_0/O1277_Near_000.glb
+A|Material_165,有保留面引用,3,,,O1277,E1/Landmarks_and_Horizon/Northeast_Ruins_and_Grove/5_0/O1277_Near_000.glb | E1/Landmarks_and_Horizon/Northeast_Ruins_and_Grove/6_0/O1277_LOD_Far_000.glb | E1/Landmarks_and_Horizon/Northeast_Ruins_and_Grove/6_0/O1277_Near_000.glb
+A|Material_166,有保留面引用,4,,,O1277,E1/Landmarks_and_Horizon/Northeast_Ruins_and_Grove/6_0/O1277_LOD_Far_000.glb | E1/Landmarks_and_Horizon/Northeast_Ruins_and_Grove/6_0/O1277_Near_000.glb | E1/Landmarks_and_Horizon/Northeast_Ruins_and_Grove/6_1/O1277_LOD_Far_000.glb | E1/Landmarks_and_Horizon/Northeast_Ruins_and_Grove/6_1/O1277_Near_002.glb
+A|Material_167,有保留面引用,1,,,O1277,E1/Landmarks_and_Horizon/Northeast_Ruins_and_Grove/6_0/O1277_Near_000.glb
+A|Material_168,有保留面引用,1,,,O1277,E1/Landmarks_and_Horizon/Northeast_Ruins_and_Grove/6_0/O1277_Near_000.glb
+A|Material_169,有保留面引用,1,,,O1277,E1/Landmarks_and_Horizon/Northeast_Ruins_and_Grove/6_0/O1277_Near_000.glb
+A|Material_17,有保留面引用,1,,,O1933,E1/World_Chunks_128m/-7_0/O1933_Near_000.glb
+A|Material_170,E2 無使用者,0,,,,
+A|Material_171,E2 無使用者,0,,,,
+A|Material_172,E2 無使用者,0,,,,
+A|Material_173,有保留面引用,3,,,O1277,E1/Landmarks_and_Horizon/Northeast_Ruins_and_Grove/6_0/O1277_Near_000.glb | E1/Landmarks_and_Horizon/Northeast_Ruins_and_Grove/6_1/O1277_Near_002.glb | E1/Landmarks_and_Horizon/Northeast_Ruins_and_Grove/6_1/O1277_Near_003.glb
+A|Material_174,E2 無使用者,0,,,,
+A|Material_175,E2 無使用者,0,,,,
+A|Material_176,E2 無使用者,0,,,,
+A|Material_177,E2 無使用者,0,,,,
+A|Material_178,E2 無使用者,0,,,,
+A|Material_179,E2 無使用者,0,,,,
+A|Material_18,有保留面引用,2,,,O1934,E1/World_Chunks_128m/-6_0/O1934_Near_000.glb | E1/World_Chunks_128m/-7_0/O1934_Near_000.glb
+A|Material_180,E2 無使用者,0,,,,
+A|Material_181,有保留面引用,2,,,O1761,E1/World_Chunks_128m/6_1/O1761_Near_000.glb | E1/World_Chunks_128m/7_1/O1761_Near_000.glb
+A|Material_182,有保留面引用,2,,,O1762,E1/World_Chunks_128m/6_1/O1762_Near_000.glb | E1/World_Chunks_128m/7_1/O1762_Near_000.glb
+A|Material_183,有保留面引用,2,,,O1763,E1/World_Chunks_128m/6_1/O1763_Near_000.glb | E1/World_Chunks_128m/7_1/O1763_Near_000.glb
+A|Material_184,有保留面引用,2,,,O1764,E1/World_Chunks_128m/6_1/O1764_Near_000.glb | E1/World_Chunks_128m/7_1/O1764_Near_000.glb
+A|Material_185,有保留面引用,2,,,O1765,E1/World_Chunks_128m/6_1/O1765_Near_000.glb | E1/World_Chunks_128m/7_1/O1765_Near_000.glb
+A|Material_186,有保留面引用,2,,,O1766,E1/World_Chunks_128m/6_1/O1766_Near_000.glb | E1/World_Chunks_128m/7_1/O1766_Near_000.glb
+A|Material_187,有保留面引用,2,,,O1767,E1/World_Chunks_128m/6_1/O1767_Near_000.glb | E1/World_Chunks_128m/7_1/O1767_Near_000.glb
+A|Material_188,有保留面引用,2,,,O1768,E1/World_Chunks_128m/6_1/O1768_Near_000.glb | E1/World_Chunks_128m/7_1/O1768_Near_000.glb
+A|Material_189,有保留面引用,2,,,O1769,E1/World_Chunks_128m/6_1/O1769_Near_000.glb | E1/World_Chunks_128m/7_1/O1769_Near_000.glb
+A|Material_19,有保留面引用,1,,,O1937,E1/World_Chunks_128m/-7_0/O1937_Near_000.glb
+A|Material_190,有保留面引用,2,,,O1770,E1/World_Chunks_128m/6_1/O1770_Near_000.glb | E1/World_Chunks_128m/7_1/O1770_Near_000.glb
+A|Material_193,有保留面引用,3,,,O1600,E1/World_Chunks_128m/6_0/O1600_Near_000.glb | E1/World_Chunks_128m/6_1/O1600_Near_000.glb | E1/World_Chunks_128m/7_0/O1600_Near_000.glb
+A|Material_196,有保留面引用,6,,,O1277,E1/Landmarks_and_Horizon/Northeast_Ruins_and_Grove/6_1/O1277_LOD_Far_001.glb | E1/Landmarks_and_Horizon/Northeast_Ruins_and_Grove/6_1/O1277_Near_004.glb | E1/Landmarks_and_Horizon/Northeast_Ruins_and_Grove/6_1/O1277_Near_005.glb | E1/Landmarks_and_Horizon/Northeast_Ruins_and_Grove/7_1/O1277_LOD_Far_000.glb
+A|Material_198,有保留面引用,6,,,O1277,E1/Landmarks_and_Horizon/Northeast_Ruins_and_Grove/6_1/O1277_LOD_Far_001.glb | E1/Landmarks_and_Horizon/Northeast_Ruins_and_Grove/6_1/O1277_Near_004.glb | E1/Landmarks_and_Horizon/Northeast_Ruins_and_Grove/6_1/O1277_Near_005.glb | E1/Landmarks_and_Horizon/Northeast_Ruins_and_Grove/7_1/O1277_LOD_Far_000.glb
+A|Material_199,有保留面引用,6,,,O1277,E1/Landmarks_and_Horizon/Northeast_Ruins_and_Grove/6_1/O1277_LOD_Far_001.glb | E1/Landmarks_and_Horizon/Northeast_Ruins_and_Grove/6_1/O1277_Near_004.glb | E1/Landmarks_and_Horizon/Northeast_Ruins_and_Grove/6_1/O1277_Near_005.glb | E1/Landmarks_and_Horizon/Northeast_Ruins_and_Grove/7_1/O1277_LOD_Far_000.glb
+A|Material_2,E2 無使用者,0,,,,
+A|Material_200,有保留面引用,1,,,O1255,E1/World_Chunks_128m/6_1/O1255_Near_000.glb
+A|Material_201,E2 無使用者,0,,,,
+A|Material_202,有保留面引用,1,,,O1779,E1/World_Chunks_128m/6_1/O1779_Near_000.glb
+A|Material_204,有保留面引用,3,,,O1775,E1/World_Chunks_128m/6_0/O1775_Near_000.glb | E1/World_Chunks_128m/6_1/O1775_Near_000.glb | E1/World_Chunks_128m/7_1/O1775_Near_000.glb
+A|Material_205,有保留面引用,3,,,O1777,E1/World_Chunks_128m/6_0/O1777_Near_000.glb | E1/World_Chunks_128m/6_1/O1777_Near_000.glb | E1/World_Chunks_128m/7_1/O1777_Near_000.glb
+A|Material_206,有保留面引用,4,,,O1776,E1/World_Chunks_128m/6_0/O1776_Near_000.glb | E1/World_Chunks_128m/6_1/O1776_Near_000.glb | E1/World_Chunks_128m/7_0/O1776_Near_000.glb | E1/World_Chunks_128m/7_1/O1776_Near_000.glb
+A|Material_207,E2 無使用者,0,,,,
+A|Material_208,E2 無使用者,0,,,,
+A|Material_209,E2 無使用者,0,,,,
+A|Material_210,E2 無使用者,0,,,,
+A|Material_211,E2 無使用者,0,,,,
+A|Material_212,E2 無使用者,0,,,,
+A|Material_213,E2 無使用者,0,,,,
+A|Material_214,E2 無使用者,0,,,,
+A|Material_221,有保留面引用,1,,,O1758,E1/World_Chunks_128m/5_4/O1758_Near_000.glb
+A|Material_223,有保留面引用,5,,,O1939,E1/World_Chunks_128m/4_1/O1939_Near_000.glb | E1/World_Chunks_128m/4_2/O1939_Near_000.glb | E1/World_Chunks_128m/4_3/O1939_Near_000.glb | E1/World_Chunks_128m/5_2/O1939_Near_000.glb
+A|Material_225,有保留面引用,4,,,O1939,E1/World_Chunks_128m/5_-1/O1939_Near_000.glb | E1/World_Chunks_128m/5_-2/O1939_Near_000.glb | E1/World_Chunks_128m/5_0/O1939_Near_000.glb | E1/World_Chunks_128m/5_1/O1939_Near_000.glb
+A|Material_227,有保留面引用,2,,,O1939,E1/World_Chunks_128m/4_-1/O1939_Near_000.glb | E1/World_Chunks_128m/5_-1/O1939_Near_000.glb
+A|Material_229,有保留面引用,1,,,O1939,E1/World_Chunks_128m/5_-2/O1939_Near_000.glb
+A|Material_231,有保留面引用,5,,,O1939,E1/World_Chunks_128m/4_-3/O1939_Near_000.glb | E1/World_Chunks_128m/4_-4/O1939_Near_000.glb | E1/World_Chunks_128m/4_-5/O1939_Near_000.glb | E1/World_Chunks_128m/5_-2/O1939_Near_000.glb
+A|Material_238,E2 無使用者,0,,,,
+A|Material_239,E2 無使用者,0,,,,
+A|Material_240,E2 無使用者,0,,,,
+A|Material_241,E2 無使用者,0,,A|AW4_Wet_Wood | A|AW_RainSurface,,
+A|Material_242,E2 無使用者,0,,A|AW4_Wet_Wood | A|AW_RainSurface,,
+A|Material_243,E2 無使用者,0,,,,
+A|Material_244,E2 無使用者,0,,,,
+A|Material_245,E2 無使用者,0,,,,
+A|Material_246,E2 無使用者,0,,,,
+A|Material_247,有保留面引用,1,,,O1781,E2/Prototypes/Detail/O1781_000.glb
+A|Material_248,E2 無使用者,0,,,,
+A|Material_249,E2 無使用者,0,,,,
+A|Material_250,E2 無使用者,0,,,,
+A|Material_251,E2 無使用者,0,,,,
+A|Material_252,E2 無使用者,0,,,,
+A|Material_253,E2 無使用者,0,,,,
+A|Material_254,E2 無使用者,0,,,,
+A|Material_255,E2 無使用者,0,,A|AW4_Wet_Tile | A|AW_RainSurface,,
+A|Material_256,E2 無使用者,0,,,,
+A|Material_257,E2 無使用者,0,,,,
+A|Material_258,E2 無使用者,0,,,,
+A|Material_259,E2 無使用者,0,,,,
+A|Material_26,E2 無使用者,0,,,,
+A|Material_260,E2 無使用者,0,,,,
+A|Material_261,E2 無使用者,0,,,,
+A|Material_262,E2 無使用者,0,,A|AW4_Wet_Tile | A|AW_RainSurface,,
+A|Material_263,E2 無使用者,0,,,,
+A|Material_264,E2 無使用者,0,,,,
+A|Material_265,E2 無使用者,0,,,,
+A|Material_266,E2 無使用者,0,,A|AW4_Wet_Tile | A|AW_RainSurface,,
+A|Material_267,E2 無使用者,0,,,,
+A|Material_268,E2 無使用者,0,,,,
+A|Material_272,E2 無使用者,0,,,,
+A|Material_273,E2 無使用者,0,,,,
+A|Material_274,有保留面引用,1,,,O2245,E2/Prototypes/Detail/O2245_000.glb
+A|Material_275,E2 無使用者,0,,,,
+A|Material_276,E2 無使用者,0,,,,
+A|Material_277,E2 無使用者,0,,,,
+A|Material_278,E2 無使用者,0,,,,
+A|Material_279,E2 無使用者,0,,,,
+A|Material_280,E2 無使用者,0,,,,
+A|Material_281,E2 無使用者,0,,,,
+A|Material_282,E2 無使用者,0,,,,
+A|Material_283,E2 無使用者,0,,,,
+A|Material_284,E2 無使用者,0,,,,
+A|Material_285,E2 無使用者,0,,,,
+A|Material_286,E2 無使用者,0,,,,
+A|Material_287,E2 無使用者,0,,,,
+A|Material_288,E2 無使用者,0,,,,
+A|Material_289,E2 無使用者,0,,,,
+A|Material_29,E2 無使用者,0,,,,
+A|Material_290,E2 無使用者,0,,,,
+A|Material_291,E2 無使用者,0,,,,
+A|Material_292,E2 無使用者,0,,,,
+A|Material_293,有保留面引用,1,,,O2178,E2/Prototypes/Detail/O2178_000.glb
+A|Material_294,E2 無使用者,0,,,,
+A|Material_295,E2 無使用者,0,,,,
+A|Material_296,有保留面引用,1,,,O2118,E2/Prototypes/Detail/O2118_000.glb
+A|Material_297,有保留面引用,1,,,O2120,E2/Prototypes/Detail/O2120_000.glb
+A|Material_3,有保留面引用,3,,,O1935,E1/World_Chunks_128m/-6_-1/O1935_Near_000.glb | E1/World_Chunks_128m/-6_0/O1935_Near_000.glb | E1/World_Chunks_128m/-7_0/O1935_Near_000.glb
+A|Material_30,E2 無使用者,0,,,,
+A|Material_300,有保留面引用,1,,,O2251,E2/Prototypes/Detail/O2251_000.glb
+A|Material_302,有保留面引用,1,,,O1848,E2/Prototypes/Detail/O1848_000.glb
+A|Material_303,有保留面引用,1,,,O1850,E2/Prototypes/Detail/O1850_000.glb
+A|Material_304,有保留面引用,1,,,O1852,E2/Prototypes/Detail/O1852_000.glb
+A|Material_31,E2 無使用者,0,,,,
+A|Material_310,有保留面引用,1,,,O2145,E2/Prototypes/Detail/O2145_000.glb
+A|Material_311,有保留面引用,1,,,O2143,E2/Prototypes/Detail/O2143_000.glb
+A|Material_312,有保留面引用,1,,,O2072,E2/Prototypes/Detail/O2072_000.glb
+A|Material_315,有保留面引用,1,,,O2024,E2/Prototypes/Detail/O2024_000.glb
+A|Material_316,E2 無使用者,0,,,,
+A|Material_317,E2 無使用者,0,,,,
+A|Material_318,E2 無使用者,0,,,,
+A|Material_319,有保留面引用,1,,,O1973,E1/World_Chunks_128m/5_0/O1973_Near_000.glb
+A|Material_32,E2 無使用者,0,,,,
+A|Material_321,有保留面引用,1,,,O1706,E1/World_Chunks_128m/5_0/O1706_Near_000.glb
+A|Material_322,有保留面引用,1,,,O1707,E1/World_Chunks_128m/5_0/O1707_Near_000.glb
+A|Material_324,E2 無使用者,0,,,,
+A|Material_325,E2 無使用者,0,,,,
+A|Material_326,E2 無使用者,0,,,,
+A|Material_327,E2 無使用者,0,,,,
+A|Material_328,E2 無使用者,0,,,,
+A|Material_329,E2 無使用者,0,,,,
+A|Material_33,E2 無使用者,0,,,,
+A|Material_330,E2 無使用者,0,,,,
+A|Material_331,E2 無使用者,0,,,,
+A|Material_332,E2 無使用者,0,,,,
+A|Material_333,E2 無使用者,0,,,,
+A|Material_334,E2 無使用者,0,,,,
+A|Material_335,E2 無使用者,0,,,,
+A|Material_336,E2 無使用者,0,,,,
+A|Material_337,E2 無使用者,0,,,,
+A|Material_338,E2 無使用者,0,,,,
+A|Material_339,E2 無使用者,0,,,,
+A|Material_34,E2 無使用者,0,,,,
+A|Material_340,E2 無使用者,0,,,,
+A|Material_341,E2 無使用者,0,,,,
+A|Material_342,E2 無使用者,0,,,,
+A|Material_343,E2 無使用者,0,,,,
+A|Material_344,E2 無使用者,0,,,,
+A|Material_345,E2 無使用者,0,,,,
+A|Material_346,E2 無使用者,0,,,,
+A|Material_347,E2 無使用者,0,,,,
+A|Material_348,E2 無使用者,0,,,,
+A|Material_349,E2 無使用者,0,,,,
+A|Material_35,有保留面引用,18,,,O0018 | O0825 | O1079 | O1147 | O1264 | O1405 | O1488 | O1740 | O1744 | O1824 | O1906,E1/Landmarks_and_Horizon/Northeast_Ruins_and_Grove/0_-1/O0018_LOD_Far_000.glb | E1/Landmarks_and_Horizon/Northeast_Ruins_and_Grove/0_-1/O0018_Near_000.glb | E1/Landmarks_and_Horizon/Northeast_Ruins_and_Grove/0_0/O0018_LOD_Far_000.glb | E1/Landmarks_and_Horizon/Northeast_Ruins_and_Grove/0_0/O0018_Near_000.glb
+A|Material_350,E2 無使用者,0,,,,
+A|Material_353,E2 無使用者,0,,,,
+A|Material_356,有保留面引用,1,,,O1939,E1/World_Chunks_128m/-6_-2/O1939_Near_000.glb
+A|Material_357,有保留面引用,2,,,O1939,E1/World_Chunks_128m/-6_-2/O1939_Near_000.glb | E1/World_Chunks_128m/-6_-2/O1939_Near_001.glb
+A|Material_358,有保留面引用,1,,,O1939,E1/World_Chunks_128m/-6_-2/O1939_Near_001.glb
+A|Material_359,有保留面引用,1,,,O1939,E1/World_Chunks_128m/-6_-2/O1939_Near_001.glb
+A|Material_36,E2 無使用者,0,,,,
+A|Material_360,有保留面引用,1,,,O2016,E1/World_Chunks_128m/-3_-6/O2016_Near_000.glb
+A|Material_362,有保留面引用,6,,,O0946,E1/Water_Systems/travertine/-1_1/O0946_Surface_000.glb | E1/Water_Systems/travertine/0_1/O0946_Surface_000.glb | E1/Water_Systems/travertine/0_1/O0946_Surface_001.glb | E1/Water_Systems/travertine/0_1/O0946_Surface_002.glb
+A|Material_367,E2 無使用者,0,A|Image_1,,,
+A|Material_368,E2 無使用者,0,A|Image_1,,,
+A|Material_37,有保留面引用,2,,,O1407 | O1746,E1/World_Chunks_128m/3_-1/O1746_Near_000.glb | E1/World_Chunks_128m/3_0/O1407_Near_000.glb
+A|Material_374,E2 無使用者,0,,,,
+A|Material_375,E2 無使用者,0,,,,
+A|Material_376,E2 無使用者,0,,,,
+A|Material_377,E2 無使用者,0,,,,
+A|Material_378,E2 無使用者,0,A|Image_1,,,
+A|Material_379,E2 無使用者,0,A|Image_5,,,
+A|Material_38,有保留面引用,1,,,O1489,E1/Landmarks_and_Horizon/Organ_Bell_Tower/2_5/O1489_Near_000.glb
+A|Material_380,有保留面引用,2,,,O1159,E1/Landmarks_and_Horizon/Organ_Bell_Tower/4_5/O1159_LOD_Far_000.glb | E1/Landmarks_and_Horizon/Organ_Bell_Tower/4_5/O1159_Near_000.glb
+A|Material_381,有保留面引用,2,,,O1160,E1/Landmarks_and_Horizon/Organ_Bell_Tower/4_5/O1160_LOD_Far_000.glb | E1/Landmarks_and_Horizon/Organ_Bell_Tower/4_5/O1160_Near_000.glb
+A|Material_382,有保留面引用,2,,,O1161,E1/Landmarks_and_Horizon/Organ_Bell_Tower/4_5/O1161_LOD_Far_000.glb | E1/Landmarks_and_Horizon/Organ_Bell_Tower/4_5/O1161_Near_000.glb
+A|Material_383,有保留面引用,2,,,O1162,E1/Landmarks_and_Horizon/Organ_Bell_Tower/4_5/O1162_LOD_Far_000.glb | E1/Landmarks_and_Horizon/Organ_Bell_Tower/4_5/O1162_Near_000.glb
+A|Material_384,E2 無使用者,0,,,,
+A|Material_385,E2 無使用者,0,,,,
+A|Material_386,有保留面引用,8,,,O1607 | O1608,E1/Landmarks_and_Horizon/Archive_and_Tower/5_3/O1607_LOD_Far_000.glb | E1/Landmarks_and_Horizon/Archive_and_Tower/5_3/O1607_Near_000.glb | E1/Landmarks_and_Horizon/Archive_and_Tower/5_3/O1608_LOD_Far_000.glb | E1/Landmarks_and_Horizon/Archive_and_Tower/5_3/O1608_Near_000.glb
+A|Material_388,有保留面引用,2,,,O0037,E1/Landmarks_and_Horizon/Archive_and_Tower/5_3/O0037_Near_000.glb | E1/Landmarks_and_Horizon/Archive_and_Tower/5_4/O0037_Near_000.glb
+A|Material_389,E2 無使用者,0,A|Image_5,,,
+A|Material_39,E2 無使用者,0,,,,
+A|Material_390,E2 無使用者,0,,,,
+A|Material_391,E2 無使用者,0,,,,
+A|Material_392,E2 無使用者,0,,,,
+A|Material_393,E2 無使用者,0,,,,
+A|Material_394,E2 無使用者,0,A|Image_1,,,
+A|Material_395,E2 無使用者,0,,,,
+A|Material_396,E2 無使用者,0,,,,
+A|Material_397,E2 無使用者,0,A|Image_1,,,
+A|Material_4,E2 無使用者,0,,,,
+A|Material_40,E2 無使用者,0,,,,
+A|Material_400,有保留面引用,2,,,O1945,E1/Landmarks_and_Horizon/Mirror_Bridge/4_-4/O1945_LOD_Far_000.glb | E1/Landmarks_and_Horizon/Mirror_Bridge/4_-4/O1945_Near_000.glb
+A|Material_401,有保留面引用,2,,,O1946,E1/Landmarks_and_Horizon/Mirror_Bridge/4_-4/O1946_LOD_Far_000.glb | E1/Landmarks_and_Horizon/Mirror_Bridge/4_-4/O1946_Near_000.glb
+A|Material_402,有保留面引用,2,,,O1947,E1/Landmarks_and_Horizon/Mirror_Bridge/4_-4/O1947_LOD_Far_000.glb | E1/Landmarks_and_Horizon/Mirror_Bridge/4_-4/O1947_Near_000.glb
+A|Material_403,有保留面引用,2,,,O1948,E1/Landmarks_and_Horizon/Mirror_Bridge/4_-4/O1948_LOD_Far_000.glb | E1/Landmarks_and_Horizon/Mirror_Bridge/4_-4/O1948_Near_000.glb
+A|Material_404,有保留面引用,2,,,O1949,E1/Landmarks_and_Horizon/Mirror_Bridge/4_-4/O1949_LOD_Far_000.glb | E1/Landmarks_and_Horizon/Mirror_Bridge/4_-4/O1949_Near_000.glb
+A|Material_405,有保留面引用,1,,,O1374,E1/World_Chunks_128m/6_-1/O1374_Near_000.glb
+A|Material_408,有保留面引用,1,,,O1944,E1/World_Chunks_128m/6_-1/O1944_Near_000.glb
+A|Material_409,有保留面引用,1,A|Image_9,,O1917,E1/World_Chunks_128m/3_-6/O1917_Near_000.glb
+A|Material_41,E2 無使用者,0,,,,
+A|Material_410,有保留面引用,10,,,O1717,E1/World_Chunks_128m/3_-6/O1717_Near_000.glb | E1/World_Chunks_128m/3_-6/O1717_Near_001.glb | E1/World_Chunks_128m/3_-6/O1717_Near_002.glb | E1/World_Chunks_128m/3_-6/O1717_Near_003.glb
+A|Material_411.001,E2 無使用者,0,A|Image_10,,,
+A|Material_412,E2 無使用者,0,,,,
+A|Material_413.001,E2 無使用者,0,,,,
+A|Material_414.001,E2 無使用者,0,A|Image_10,,,
+A|Material_416.001,E2 無使用者,0,,,,
+A|Material_417.001,有保留面引用,1,A|Image_10,,O1179,E2/Prototypes/Detail/O1179_000.glb
+A|Material_419,有保留面引用,1,A|Image_11,,O1705,E1/World_Chunks_128m/4_-6/O1705_Near_000.glb
+A|Material_42,有保留面引用,1,,,O1496,E1/Landmarks_and_Horizon/Organ_Bell_Tower/2_5/O1496_Near_000.glb
+A|Material_427,E2 無使用者,0,A|Image_13,,,
+A|Material_428.001,E2 無使用者,0,,,,
+A|Material_429,E2 無使用者,0,A|Image_14,,,
+A|Material_43,E2 無使用者,0,,,,
+A|Material_430,E2 無使用者,0,A|Image_14,,,
+A|Material_431,E2 無使用者,0,A|Image_14,,,
+A|Material_432,E2 無使用者,0,A|Image_14,,,
+A|Material_433,E2 無使用者,0,A|Image_14,,,
+A|Material_434,E2 無使用者,0,A|Image_14,,,
+A|Material_436,E2 無使用者,0,A|Image_14,,,
+A|Material_437,E2 無使用者,0,A|Image_14,,,
+A|Material_438,E2 無使用者,0,A|Image_14,,,
+A|Material_44,有保留面引用,3,,,O1676 | O1677 | O1681,E1/World_Chunks_128m/4_0/O1676_Near_000.glb | E1/World_Chunks_128m/4_0/O1677_Near_000.glb | E1/World_Chunks_128m/4_0/O1681_Near_000.glb
+A|Material_444,E2 無使用者,0,A|Image_14,,,
+A|Material_445,有保留面引用,3,A|Image_14,,O1939,E1/World_Chunks_128m/0_3/O1939_Near_000.glb | E1/World_Chunks_128m/1_3/O1939_Near_000.glb | E1/World_Chunks_128m/1_4/O1939_Near_000.glb
+A|Material_446,有保留面引用,1,A|Image_14,,O1939,E1/World_Chunks_128m/1_4/O1939_Near_000.glb
+A|Material_447,E2 無使用者,0,A|Image_14,,,
+A|Material_448,E2 無使用者,0,A|Image_14,,,
+A|Material_449,有保留面引用,3,A|Image_14,,O1939,E1/World_Chunks_128m/1_5/O1939_Near_000.glb | E1/World_Chunks_128m/2_4/O1939_Near_000.glb | E1/World_Chunks_128m/2_5/O1939_Near_000.glb
+A|Material_45,E2 無使用者,0,,,,
+A|Material_450,有保留面引用,4,A|Image_14,,O1939,E1/World_Chunks_128m/2_4/O1939_Near_000.glb | E1/World_Chunks_128m/3_4/O1939_Near_000.glb | E1/World_Chunks_128m/3_5/O1939_Near_000.glb | E1/World_Chunks_128m/4_5/O1939_Near_000.glb
+A|Material_451,有保留面引用,3,A|Image_14,,O1939,E1/World_Chunks_128m/0_3/O1939_Near_000.glb | E1/World_Chunks_128m/1_4/O1939_Near_000.glb | E1/World_Chunks_128m/2_4/O1939_Near_000.glb
+A|Material_452,有保留面引用,2,A|Image_14,,O1939,E1/World_Chunks_128m/1_4/O1939_Near_000.glb | E1/World_Chunks_128m/1_5/O1939_Near_000.glb
+A|Material_454,E2 無使用者,0,A|Image_15,,,
+A|Material_455,E2 無使用者,0,,A|AW4_Wet_Tile | A|AW_RainSurface,,
+A|Material_456,有保留面引用,2,A|Image_15,,O1671,E1/World_Chunks_128m/-5_4/O1671_Near_000.glb | E1/World_Chunks_128m/-6_4/O1671_Near_000.glb
+A|Material_457.001,E2 無使用者,0,A|Image_16,,,
+A|Material_458.001,E2 無使用者,0,A|Image_16,,,
+A|Material_459.001,E2 無使用者,0,A|Image_16,,,
+A|Material_46,E2 無使用者,0,,,,
+A|Material_460.001,E2 無使用者,0,A|Image_16,,,
+A|Material_461.001,E2 無使用者,0,,,,
+A|Material_462.001,E2 無使用者,0,A|Image_16,,,
+A|Material_463.001,E2 無使用者,0,A|Image_16,,,
+A|Material_464.001,E2 無使用者,0,A|Image_16,,,
+A|Material_465.001,E2 無使用者,0,A|Image_16,,,
+A|Material_466.001,E2 無使用者,0,A|Image_16,,,
+A|Material_467.001,E2 無使用者,0,A|Image_16,,,
+A|Material_468.001,E2 無使用者,0,A|Image_16,,,
+A|Material_469.001,E2 無使用者,0,A|Image_16,,,
+A|Material_47,E2 無使用者,0,,,,
+A|Material_470.001,E2 無使用者,0,A|Image_16,,,
+A|Material_471.001,E2 無使用者,0,,,,
+A|Material_472.001,E2 無使用者,0,A|Image_16,,,
+A|Material_473.001,E2 無使用者,0,A|Image_16,,,
+A|Material_474.001,E2 無使用者,0,A|Image_16,,,
+A|Material_475.001,E2 無使用者,0,A|Image_16,,,
+A|Material_476.001,E2 無使用者,0,A|Image_16,,,
+A|Material_477.001,E2 無使用者,0,A|Image_16,,,
+A|Material_478.001,E2 無使用者,0,A|Image_16,,,
+A|Material_479.001,E2 無使用者,0,A|Image_16,,,
+A|Material_48,E2 無使用者,0,,,,
+A|Material_480.001,E2 無使用者,0,A|Image_16,,,
+A|Material_481.001,E2 無使用者,0,A|Image_16,,,
+A|Material_482.001,E2 無使用者,0,A|Image_16,,,
+A|Material_483.001,E2 無使用者,0,A|Image_16,,,
+A|Material_484.001,有保留面引用,1,,,O1353,E2/Prototypes/Detail/O1353_000.glb
+A|Material_485.001,E2 無使用者,0,A|Image_16,,,
+A|Material_486.001,E2 無使用者,0,,,,
+A|Material_487.001,E2 無使用者,0,A|Image_16,,,
+A|Material_488.001,E2 無使用者,0,A|Image_16,,,
+A|Material_489.001,E2 無使用者,0,,,,
+A|Material_49,E2 無使用者,0,,,,
+A|Material_490.001,E2 無使用者,0,,,,
+A|Material_491.001,E2 無使用者,0,,,,
+A|Material_492.001,有保留面引用,1,,,O1287,E2/Prototypes/Detail/O1287_000.glb
+A|Material_493,E2 無使用者,0,A|Image_16,A|AW4_Wet_Wood | A|AW_RainSurface,,
+A|Material_494,E2 無使用者,0,,A|AW4_Wet_Stone | A|AW_RainSurface,,
+A|Material_495,E2 無使用者,0,,,,
+A|Material_496,有保留面引用,2,A|CampusGround_Albedo.png,,O1220,E1/World_Chunks_128m/-5_-4/O1220_Near_000.glb | E1/World_Chunks_128m/-5_-5/O1220_Near_000.glb
+A|Material_497,有保留面引用,2,,,O1535,E1/World_Chunks_128m/-5_-4/O1535_Near_000.glb | E1/World_Chunks_128m/-5_-5/O1535_Near_000.glb
+A|Material_498.001,有保留面引用,1,A|Image_17,,O1871,E2/Prototypes/Detail/O1871_000.glb
+A|Material_498.002,E2 無使用者,0,A|Image_17,,,
+A|Material_498.003,E2 無使用者,0,A|Image_17,,,
+A|Material_498.004,E2 無使用者,0,A|Image_17,,,
+A|Material_498.005,E2 無使用者,0,A|Image_17,,,
+A|Material_498.006,E2 無使用者,0,A|Image_17,,,
+A|Material_498.007,E2 無使用者,0,A|Image_17,,,
+A|Material_498.008,E2 無使用者,0,A|Image_17,,,
+A|Material_498.009,E2 無使用者,0,A|Image_17,,,
+A|Material_498.010,E2 無使用者,0,A|Image_17,,,
+A|Material_498.011,E2 無使用者,0,A|Image_17,,,
+A|Material_498.012,E2 無使用者,0,A|Image_17,,,
+A|Material_498.013,E2 無使用者,0,A|Image_17,,,
+A|Material_498.014,E2 無使用者,0,A|Image_17,,,
+A|Material_498.015,E2 無使用者,0,A|Image_17,,,
+A|Material_498.016,E2 無使用者,0,A|Image_17,,,
+A|Material_498.017,E2 無使用者,0,A|Image_17,,,
+A|Material_498.018,E2 無使用者,0,A|Image_17,,,
+A|Material_498.019,E2 無使用者,0,A|Image_17,,,
+A|Material_498.020,E2 無使用者,0,A|Image_17,,,
+A|Material_498.021,E2 無使用者,0,A|Image_17,,,
+A|Material_498.022,E2 無使用者,0,A|Image_17,,,
+A|Material_498.023,E2 無使用者,0,A|Image_17,,,
+A|Material_498.024,E2 無使用者,0,A|Image_17,,,
+A|Material_498.025,E2 無使用者,0,A|Image_17,,,
+A|Material_498.026,E2 無使用者,0,A|Image_17,,,
+A|Material_498.027,E2 無使用者,0,A|Image_17,,,
+A|Material_498.028,E2 無使用者,0,A|Image_17,,,
+A|Material_498.029,E2 無使用者,0,A|Image_17,,,
+A|Material_498.030,E2 無使用者,0,A|Image_17,,,
+A|Material_498.031,E2 無使用者,0,A|Image_17,,,
+A|Material_498.032,E2 無使用者,0,A|Image_17,,,
+A|Material_498.033,E2 無使用者,0,A|Image_17,,,
+A|Material_498.034,E2 無使用者,0,A|Image_17,,,
+A|Material_498.035,E2 無使用者,0,A|Image_17,,,
+A|Material_498.036,E2 無使用者,0,A|Image_17,,,
+A|Material_498.037,E2 無使用者,0,A|Image_17,,,
+A|Material_498.038,E2 無使用者,0,A|Image_17,,,
+A|Material_498.039,E2 無使用者,0,A|Image_17,,,
+A|Material_498.040,E2 無使用者,0,A|Image_17,,,
+A|Material_498.041,E2 無使用者,0,A|Image_17,,,
+A|Material_498.042,E2 無使用者,0,A|Image_17,,,
+A|Material_498.043,E2 無使用者,0,A|Image_17,,,
+A|Material_498.044,E2 無使用者,0,A|Image_17,,,
+A|Material_498.045,E2 無使用者,0,A|Image_17,,,
+A|Material_498.046,E2 無使用者,0,A|Image_17,,,
+A|Material_498.047,E2 無使用者,0,A|Image_17,,,
+A|Material_498.048,E2 無使用者,0,A|Image_17,,,
+A|Material_498.049,E2 無使用者,0,A|Image_17,,,
+A|Material_498.050,E2 無使用者,0,A|Image_17,,,
+A|Material_498.051,E2 無使用者,0,A|Image_17,,,
+A|Material_498.052,E2 無使用者,0,A|Image_17,,,
+A|Material_498.053,E2 無使用者,0,A|Image_17,,,
+A|Material_498.054,E2 無使用者,0,A|Image_17,,,
+A|Material_498.055,E2 無使用者,0,A|Image_17,,,
+A|Material_498.056,E2 無使用者,0,A|Image_17,,,
+A|Material_498.057,E2 無使用者,0,A|Image_17,,,
+A|Material_498.058,E2 無使用者,0,A|Image_17,,,
+A|Material_498.059,E2 無使用者,0,A|Image_17,,,
+A|Material_498.060,E2 無使用者,0,A|Image_17,,,
+A|Material_498.061,E2 無使用者,0,A|Image_17,,,
+A|Material_498.062,E2 無使用者,0,A|Image_17,,,
+A|Material_498.063,E2 無使用者,0,A|Image_17,,,
+A|Material_498.064,E2 無使用者,0,A|Image_17,,,
+A|Material_498.065,E2 無使用者,0,A|Image_17,,,
+A|Material_498.066,E2 無使用者,0,A|Image_17,,,
+A|Material_498.067,E2 無使用者,0,A|Image_17,,,
+A|Material_498.068,E2 無使用者,0,A|Image_17,,,
+A|Material_498.069,E2 無使用者,0,A|Image_17,,,
+A|Material_498.070,E2 無使用者,0,A|Image_17,,,
+A|Material_498.071,E2 無使用者,0,A|Image_17,,,
+A|Material_498.072,E2 無使用者,0,A|Image_17,,,
+A|Material_498.073,E2 無使用者,0,A|Image_17,,,
+A|Material_498.074,E2 無使用者,0,A|Image_17,,,
+A|Material_498.075,E2 無使用者,0,A|Image_17,,,
+A|Material_498.076,E2 無使用者,0,A|Image_17,,,
+A|Material_498.077,E2 無使用者,0,A|Image_17,,,
+A|Material_498.078,E2 無使用者,0,A|Image_17,,,
+A|Material_498.079,E2 無使用者,0,A|Image_17,,,
+A|Material_498.080,E2 無使用者,0,A|Image_17,,,
+A|Material_498.081,E2 無使用者,0,A|Image_17,,,
+A|Material_498.082,E2 無使用者,0,A|Image_17,,,
+A|Material_498.083,E2 無使用者,0,A|Image_17,,,
+A|Material_498.084,E2 無使用者,0,A|Image_17,,,
+A|Material_498.085,E2 無使用者,0,A|Image_17,,,
+A|Material_498.086,E2 無使用者,0,A|Image_17,,,
+A|Material_498.087,E2 無使用者,0,A|Image_17,,,
+A|Material_498.088,E2 無使用者,0,A|Image_17,,,
+A|Material_498.089,E2 無使用者,0,A|Image_17,,,
+A|Material_498.090,有保留面引用,1,A|Image_17,,O1384,E2/Prototypes/Detail/O1384_000.glb
+A|Material_499,E2 無使用者,0,,,,
+A|Material_5,E2 無使用者,0,,,,
+A|Material_50,E2 無使用者,0,,,,
+A|Material_500,E2 無使用者,0,,,,
+A|Material_501,E2 無使用者,0,,,,
+A|Material_502.001,有保留面引用,1,,,O1793,E2/Prototypes/Detail/O1793_000.glb
+A|Material_502.002,E2 無使用者,0,,,,
+A|Material_502.003,有保留面引用,1,,,O1098,E2/Prototypes/Detail/O1098_000.glb
+A|Material_502.004,E2 無使用者,0,,,,
+A|Material_503,有保留面引用,4,,,O0809,E1/Landmarks_and_Horizon/Island_Chapel/3_-6/O0809_LOD_Far_000.glb | E1/Landmarks_and_Horizon/Island_Chapel/3_-6/O0809_Near_000.glb | E1/Landmarks_and_Horizon/Island_Chapel/4_-6/O0809_LOD_Far_000.glb | E1/Landmarks_and_Horizon/Island_Chapel/4_-6/O0809_Near_000.glb
+A|Material_504,E2 無使用者,0,,,,
+A|Material_505,E2 無使用者,0,,,,
+A|Material_506,E2 無使用者,0,,,,
+A|Material_507,E2 無使用者,0,,,,
+A|Material_508,E2 無使用者,0,,,,
+A|Material_509,E2 無使用者,0,,,,
+A|Material_51,E2 無使用者,0,,,,
+A|Material_510,E2 無使用者,0,,,,
+A|Material_511,E2 無使用者,0,,,,
+A|Material_512,E2 無使用者,0,,,,
+A|Material_513,E2 無使用者,0,,,,
+A|Material_514,E2 無使用者,0,,,,
+A|Material_515,E2 無使用者,0,,,,
+A|Material_516,E2 無使用者,0,,,,
+A|Material_517,E2 無使用者,0,,,,
+A|Material_518,E2 無使用者,0,,,,
+A|Material_519,E2 無使用者,0,,,,
+A|Material_52,E2 無使用者,0,,,,
+A|Material_520,E2 無使用者,0,,,,
+A|Material_521,E2 無使用者,0,,,,
+A|Material_522.001,E2 無使用者,0,A|Image_17,,,
+A|Material_523.001,E2 無使用者,0,,A|AW4_Wet_Stone | A|AW_RainSurface,,
+A|Material_523.002,E2 無使用者,0,,,,
+A|Material_523.003,E2 無使用者,0,,,,
+A|Material_523.004,E2 無使用者,0,,,,
+A|Material_524.001,E2 無使用者,0,,,,
+A|Material_53,E2 無使用者,0,,,,
+A|Material_530,湖面反射板，三角面已過濾,0,A|Image_19,,O1939,
+A|Material_531,湖面反射板，三角面已過濾,0,A|Image_20,,O1939,
+A|Material_532,有保留面引用,61,,,O1106,E1/Landmarks_and_Horizon/Horizon_Shell/-1_-8/O1106_Near_000.glb | E1/Landmarks_and_Horizon/Horizon_Shell/-1_5/O1106_Near_000.glb | E1/Landmarks_and_Horizon/Horizon_Shell/-2_-8/O1106_Near_000.glb | E1/Landmarks_and_Horizon/Horizon_Shell/-2_5/O1106_Near_000.glb
+A|Material_534,E2 無使用者,0,,,,
+A|Material_535,有保留面引用,3,,,O1587 | O1588,E1/World_Chunks_128m/1_-6/O1587_Near_000.glb | E1/World_Chunks_128m/2_-4/O1588_Near_000.glb | E1/World_Chunks_128m/2_-5/O1588_Near_000.glb
+A|Material_536,E2 無使用者,0,,,,
+A|Material_54,E2 無使用者,0,,,,
+A|Material_546,E2 無使用者,0,,,,
+A|Material_55,有保留面引用,1,,,O0828,E1/World_Chunks_128m/3_-3/O0828_Near_000.glb
+A|Material_56,E2 無使用者,0,,,,
+A|Material_57,E2 無使用者,0,,,,
+A|Material_6,E2 無使用者,0,,,,
+A|Material_61,E2 無使用者,0,,,,
+A|Material_62,E2 無使用者,0,,,,
+A|Material_63,E2 無使用者,0,,,,
+A|Material_64,E2 無使用者,0,,,,
+A|Material_65,E2 無使用者,0,,,,
+A|Material_66,有保留面引用,1,,,O1586,E1/World_Chunks_128m/4_1/O1586_Near_000.glb
+A|Material_67,E2 無使用者,0,,,,
+A|Material_68,E2 無使用者,0,,,,
+A|Material_69,E2 無使用者,0,,,,
+A|Material_7,E2 無使用者,0,,,,
+A|Material_70,E2 無使用者,0,,,,
+A|Material_71,E2 無使用者,0,,,,
+A|Material_72,E2 無使用者,0,,,,
+A|Material_73,E2 無使用者,0,,,,
+A|Material_74,E2 無使用者,0,,,,
+A|Material_75,有保留面引用,235,,,O0033 | O0034 | O0035 | O0086 | O0087 | O0797 | O0798 | O0801 | O0802 | O0820 | O0844 | O0845 | O0946 | O0947 | O0998 | O1050 | O1052 | O1064 | O1065 | O1066 | O1067 | O1068 | O1090 | O1121 | O1123 | O1124 | O1125 | O1126 | O1155 | O1163 | O1164 | O1165 | O1217 | O1221 | O1227 | O1228 | O1229 | O1230 | O1231 | O1232 | O1233 | O1234 | O1235 | O1236 | O1237 | O1248 | O1249 | O1250 | O1251 | O1252 | O1253 | O1257 | O1348 | O1354 | O1368 | O1369 | O1373 | O1375 | O1385 | O1387 | O1391 | O1396 | O1397 | O1401 | O1439 | O1441 | O1443 | O1481 | O1482 | O1500 | O1517 | O1525 | O1530 | O1531 | O1532 | O1533 | O1534 | O1556 | O1585 | O1652 | O1653 | O1654 | O1664 | O1680 | O1692 | O1696 | O1716 | O1757 | O1784 | O1795 | O1796 | O1802 | O1817 | O1859 | O1860 | O1879 | O1882 | O1883 | O1915 | O1916 | O1920 | O1923 | O1939 | O1971 | O1974 | O1991 | O2010 | O2077 | O2141 | O2146 | O2191,E1/Landmarks_and_Horizon/Archive_and_Tower/-4_-1/O2191_LOD_Far_000.glb | E1/Landmarks_and_Horizon/Archive_and_Tower/-4_-1/O2191_Near_000.glb | E1/Landmarks_and_Horizon/Archive_and_Tower/5_3/O1248_LOD_Far_000.glb | E1/Landmarks_and_Horizon/Archive_and_Tower/5_3/O1248_Near_000.glb
+A|Material_75.001,E2 無使用者,0,,,,
+A|Material_75.002,E2 無使用者,0,,,,
+A|Material_75.003,E2 無使用者,0,,,,
+A|Material_75.004,E2 無使用者,0,,,,
+A|Material_75.005,E2 無使用者,0,,,,
+A|Material_75.006,E2 無使用者,0,,,,
+A|Material_75.008,E2 無使用者,0,,,,
+A|Material_75.009,E2 無使用者,0,,,,
+A|Material_75.010,E2 無使用者,0,,,,
+A|Material_75.011,E2 無使用者,0,,,,
+A|Material_75.015,E2 無使用者,0,,,,
+A|Material_75.032,E2 無使用者,0,,,,
+A|Material_76,E2 無使用者,0,,,,
+A|Material_77,E2 無使用者,0,,,,
+A|Material_78,E2 無使用者,0,,,,
+A|Material_79,E2 無使用者,0,,,,
+A|Material_8,有保留面引用,1,,,O1938,E1/World_Chunks_128m/-7_0/O1938_Near_000.glb
+A|Material_80,E2 無使用者,0,,,,
+A|Material_81,E2 無使用者,0,,,,
+A|Material_82,E2 無使用者,0,,,,
+A|Material_83,E2 無使用者,0,,,,
+A|Material_84,E2 無使用者,0,,,,
+A|Material_85,E2 無使用者,0,,,,
+A|Material_86,有保留面引用,1,,,O1409,E1/World_Chunks_128m/3_0/O1409_Near_000.glb
+A|Material_87,E2 無使用者,0,,,,
+A|Material_88,E2 無使用者,0,,,,
+A|Material_89,E2 無使用者,0,,,,
+A|Material_9,有保留面引用,4,,,O1927,E1/World_Chunks_128m/-6_-1/O1927_Near_000.glb | E1/World_Chunks_128m/-6_0/O1927_Near_000.glb | E1/World_Chunks_128m/-7_-1/O1927_Near_000.glb | E1/World_Chunks_128m/-7_0/O1927_Near_000.glb
+A|Material_90,E2 無使用者,0,,,,
+A|Material_91,E2 無使用者,0,,,,
+A|Material_92,有保留面引用,2,,,O1142 | O1819,E1/World_Chunks_128m/3_1/O1819_Near_000.glb | E1/World_Chunks_128m/4_0/O1142_Near_000.glb
+A|Material_93,E2 無使用者,0,,,,
+A|Material_94,E2 無使用者,0,,,,
+A|Material_95,E2 無使用者,0,,,,
+A|Material_96,有保留面引用,1,,,O1826,E1/World_Chunks_128m/3_1/O1826_Near_000.glb
+A|Material_97,E2 無使用者,0,,,,
+A|Material_98,有保留面引用,1,,,O1265,E1/World_Chunks_128m/-5_1/O1265_Near_000.glb
+A|Material_99,E2 無使用者,0,,,,
+A|North spring limestone • Color,有保留面引用,2,,A|AW4_Wet_Rock | A|AW_RainSurface,O1100,E1/Landmarks_and_Horizon/Valley_Aqueduct/1_5/O1100_LOD_Far_000.glb | E1/Landmarks_and_Horizon/Valley_Aqueduct/1_5/O1100_Near_000.glb
+A|Oxide red pool coping,E2 無使用者,0,,,,
+A|Oxidised iron fittings,E2 無使用者,0,,,,
+A|Sandstone • Color,有保留面引用,10,A|cliff_side_diff_2k.jpg | A|cliff_side_disp_2k.png | A|cliff_side_rough_2k.jpg | A|gravel_floor_diff_2k.jpg | A|gravel_floor_disp_2k.png | A|gravel_floor_rough_2k.jpg,A|AW4_Wet_Rock | A|AW_RainSurface,O1127 | O1288 | O1985 | O1987 | O1988,E1/Landmarks_and_Horizon/Horizon_Shell/-7_4/O1985_LOD_Far_000.glb | E1/Landmarks_and_Horizon/Horizon_Shell/-7_4/O1985_Near_000.glb | E1/Landmarks_and_Horizon/Horizon_Shell/6_4/O1127_Near_000.glb | E1/Landmarks_and_Horizon/Horizon_Shell/7_3/O1127_LOD_Far_000.glb
+A|Sunlit capstone,E2 無使用者,0,,,,
+A|Village water / foam,E2 無使用者,0,,,,
+A|Village water / foam.001,E2 無使用者,0,,,,
+A|Village water / foam.002,E2 無使用者,0,,,,
+A|Village water / foam.003,E2 無使用者,0,,,,
+A|Village water / foam.004,E2 無使用者,0,,,,
+A|Village water / foam.005,E2 無使用者,0,,,,
+A|Village water / foam.006,E2 無使用者,0,,,,
+A|Village water / glint,E2 無使用者,0,,,,
+A|Village water / glint.001,E2 無使用者,0,,,,
+A|Village water / lake,E2 無使用者,0,A|Image_21 | A|Image_7,,,
+A|Village water / paddy,E2 無使用者,0,,,,
+A|Village water / pond,E2 無使用者,0,,,,
+A|Village water / pond.001,E2 無使用者,0,,,,
+A|Village water / pond.002,E2 無使用者,0,A|Image_7,,,
+A|Village water / pool,E2 無使用者,0,,,,
+A|Village water / pool.001,E2 無使用者,0,,,,
+A|Village water / pool.002,E2 無使用者,0,,,,
+A|Village water / pool.003,E2 無使用者,0,,,,
+A|Village water / pool.004,E2 無使用者,0,A|Image_7,,,
+A|Village water / pool.005,E2 無使用者,0,,,,
+A|Village water / spill,E2 無使用者,0,,,,
+A|Village water / spill.001,E2 無使用者,0,,,,
+A|Village water / stream,E2 無使用者,0,,,,
+A|Village water / stream.001,E2 無使用者,0,,,,
+A|Village water / stream.002,E2 無使用者,0,,,,
+A|Village water / stream.003,E2 無使用者,0,,,,
+A|Village water / stream.004,E2 無使用者,0,,,,
+A|Village water / stream.005,E2 無使用者,0,,,,
+A|Village water / stream.006,E2 無使用者,0,,,,
+A|Village water / stream.007,E2 無使用者,0,,,,
+A|Village water / stream.008,E2 無使用者,0,,,,
+A|Village water / stream.009,E2 無使用者,0,,,,
+A|Village water / stream.010,E2 無使用者,0,,,,
+A|Village water / stream.011,E2 無使用者,0,,,,
+A|Village water / stream.012,E2 無使用者,0,,,,
+A|Village water / stream.013,E2 無使用者,0,,,,
+A|Village water / stream.014,E2 無使用者,0,,,,
+A|Village water / stream.015,E2 無使用者,0,,,,
+A|Village water / stream.016,E2 無使用者,0,,,,
+A|Warm checker paving,有保留面引用,2,,,O1605,E1/World_Chunks_128m/2_-1/O1605_Near_000.glb | E1/World_Chunks_128m/2_0/O1605_Near_000.glb
+A|Wayside huts_Plinth,E2 無使用者,0,,,,
+A|Wayside huts_Props,E2 無使用者,0,,,,
+A|Wayside huts_ThatchRoof,E2 無使用者,0,,A|AW4_Wet_Tile | A|AW_RainSurface,,
+A|Wayside huts_TimberFrame,E2 無使用者,0,,,,
+A|Wayside huts_Wall,E2 無使用者,0,,,,
+A|Weathered taupe granite,E2 無使用者,0,,,,
+A|Weathered washed campus concrete,E2 無使用者,0,A|Image_3,,,
+A|Weathered washed campus concrete.001,E2 無使用者,0,A|Image_3,,,
+A|Weathered washed campus concrete.002,E2 無使用者,0,A|Image_3,,,
+A|West falls limestone • Color,有保留面引用,18,A|cliff_side_diff_2k.jpg | A|cliff_side_disp_2k.png,A|AW4_Wet_Rock | A|AW_RainSurface,O1053 | O1367 | O1926 | O1964 | O1965 | O1966 | O1967 | O1968 | O1969,E1/Landmarks_and_Horizon/Horizon_Shell/-7_-1/O1053_Near_000.glb | E1/Landmarks_and_Horizon/Horizon_Shell/-7_-1/O1367_Near_000.glb | E1/Landmarks_and_Horizon/Horizon_Shell/-7_-1/O1964_Near_000.glb | E1/Landmarks_and_Horizon/Horizon_Shell/-7_-1/O1966_Near_000.glb
+Hidden_Village_Derived_LOD|B42 · bamboo · .gs_pl1_img.032,有保留面引用,4,Hidden_Village_Derived_LOD|.gs_pl1_img.002,,X1246 | X1247 | X1248 | X1249,E2/Prototypes/Derived/X1246_000.glb | E2/Prototypes/Derived/X1247_000.glb | E2/Prototypes/Derived/X1248_000.glb | E2/Prototypes/Derived/X1249_000.glb
+Hidden_Village_Derived_LOD|B42 · crop · .gs_pl1_img.032,有保留面引用,2,Hidden_Village_Derived_LOD|.gs_pl1_img.002,,X1266 | X1267,E2/Prototypes/Derived/X1266_000.glb | E2/Prototypes/Derived/X1267_000.glb
+Hidden_Village_Derived_LOD|B42 · crop · .gs_pl1_img.178,有保留面引用,2,Hidden_Village_Derived_LOD|.gs_pl1_img.006,,X1268 | X1269,E2/Prototypes/Derived/X1268_000.glb | E2/Prototypes/Derived/X1269_000.glb
+Hidden_Village_Derived_LOD|B42 · fern · .gs_pl1_img.141,有保留面引用,4,Hidden_Village_Derived_LOD|.gs_pl1_img.012,,X1296 | X1297 | X1298 | X1299,E2/Prototypes/Derived/X1296_000.glb | E2/Prototypes/Derived/X1297_000.glb | E2/Prototypes/Derived/X1298_000.glb | E2/Prototypes/Derived/X1299_000.glb
+Hidden_Village_Derived_LOD|B42 · flower · .gs_pl1_img.149,有保留面引用,8,Hidden_Village_Derived_LOD|.gs_pl1_img.011,,X1288 | X1289 | X1292 | X1293 | X1318 | X1319 | X1322 | X1323,E2/Prototypes/Derived/X1288_000.glb | E2/Prototypes/Derived/X1289_000.glb | E2/Prototypes/Derived/X1292_000.glb | E2/Prototypes/Derived/X1293_000.glb
+Hidden_Village_Derived_LOD|B42 · flower · .gs_pl1_img.159,有保留面引用,2,Hidden_Village_Derived_LOD|.gs_pl1_img.159,,X1252 | X1253,E2/Prototypes/Derived/X1252_000.glb | E2/Prototypes/Derived/X1253_000.glb
+Hidden_Village_Derived_LOD|B42 · flower · pigment,有保留面引用,14,,,X1252 | X1253 | X1262 | X1263 | X1274 | X1275 | X1278 | X1279 | X1288 | X1289 | X1294 | X1295 | X1312 | X1313,E2/Prototypes/Derived/X1252_000.glb | E2/Prototypes/Derived/X1253_000.glb | E2/Prototypes/Derived/X1262_000.glb | E2/Prototypes/Derived/X1263_000.glb
+Hidden_Village_Derived_LOD|B42 · grain · .gs_pl1_img.156,有保留面引用,4,Hidden_Village_Derived_LOD|.gs_pl1_img.156,,X1272 | X1273 | X1300 | X1301,E2/Prototypes/Derived/X1272_000.glb | E2/Prototypes/Derived/X1273_000.glb | E2/Prototypes/Derived/X1300_000.glb | E2/Prototypes/Derived/X1301_000.glb
+Hidden_Village_Derived_LOD|B42 · grain · .gs_pl1_img.171,有保留面引用,2,Hidden_Village_Derived_LOD|.gs_pl1_img.008,,X1270 | X1271,E2/Prototypes/Derived/X1270_000.glb | E2/Prototypes/Derived/X1271_000.glb
+Hidden_Village_Derived_LOD|B42 · ground · .gs_pl1_img.050,有保留面引用,2,Hidden_Village_Derived_LOD|.gs_pl1_img.005 | Hidden_Village_Derived_LOD|CampusGround_Albedo.png.001,Hidden_Village_Derived_LOD|AW4_Wet_Grass.001 | Hidden_Village_Derived_LOD|AW_RainSurface.001,X1282 | X1283,E2/Prototypes/Derived/X1282_000.glb | E2/Prototypes/Derived/X1283_000.glb
+Hidden_Village_Derived_LOD|B42 · herb · .gs_pl1_img.002,有保留面引用,4,Hidden_Village_Derived_LOD|.gs_pl1_img.010,,X1280 | X1281 | X1320 | X1321,E2/Prototypes/Derived/X1280_000.glb | E2/Prototypes/Derived/X1281_000.glb | E2/Prototypes/Derived/X1320_000.glb | E2/Prototypes/Derived/X1321_000.glb
+Hidden_Village_Derived_LOD|B42 · herb · .gs_pl1_img.036,有保留面引用,2,Hidden_Village_Derived_LOD|.gs_pl1_img.036,,X1264 | X1265,E2/Prototypes/Derived/X1264_000.glb | E2/Prototypes/Derived/X1265_000.glb
+Hidden_Village_Derived_LOD|B42 · herb · .gs_pl1_img.050,有保留面引用,6,Hidden_Village_Derived_LOD|.gs_pl1_img.005,,X1264 | X1265 | X1314 | X1315 | X1326 | X1327,E2/Prototypes/Derived/X1264_000.glb | E2/Prototypes/Derived/X1265_000.glb | E2/Prototypes/Derived/X1314_000.glb | E2/Prototypes/Derived/X1315_000.glb
+Hidden_Village_Derived_LOD|B42 · herb · .gs_pl1_img.156,有保留面引用,6,Hidden_Village_Derived_LOD|.gs_pl1_img.156,,X1254 | X1255 | X1276 | X1277 | X1290 | X1291,E2/Prototypes/Derived/X1254_000.glb | E2/Prototypes/Derived/X1255_000.glb | E2/Prototypes/Derived/X1276_000.glb | E2/Prototypes/Derived/X1277_000.glb
+Hidden_Village_Derived_LOD|B42 · herb · .gs_pl1_img.203,有保留面引用,6,Hidden_Village_Derived_LOD|.gs_pl1_img.203,,X1254 | X1255 | X1320 | X1321 | X1324 | X1325,E2/Prototypes/Derived/X1254_000.glb | E2/Prototypes/Derived/X1255_000.glb | E2/Prototypes/Derived/X1320_000.glb | E2/Prototypes/Derived/X1321_000.glb
+Hidden_Village_Derived_LOD|B42 · herb · .gs_pl1_img.227,有保留面引用,2,Hidden_Village_Derived_LOD|.gs_pl1_img.013,,X1320 | X1321,E2/Prototypes/Derived/X1320_000.glb | E2/Prototypes/Derived/X1321_000.glb
+Hidden_Village_Derived_LOD|B42 · herb · pigment,有保留面引用,22,,,X1254 | X1255 | X1264 | X1265 | X1276 | X1277 | X1280 | X1281 | X1290 | X1291 | X1292 | X1293 | X1294 | X1295 | X1314 | X1315 | X1320 | X1321 | X1324 | X1325 | X1326 | X1327,E2/Prototypes/Derived/X1254_000.glb | E2/Prototypes/Derived/X1255_000.glb | E2/Prototypes/Derived/X1264_000.glb | E2/Prototypes/Derived/X1265_000.glb
+Hidden_Village_Derived_LOD|B42 · plume · .gs_pl1_img.156,有保留面引用,2,Hidden_Village_Derived_LOD|.gs_pl1_img.156,,X1300 | X1301,E2/Prototypes/Derived/X1300_000.glb | E2/Prototypes/Derived/X1301_000.glb
+Hidden_Village_Derived_LOD|B42 · reed · .gs_pl1_img.050,有保留面引用,4,Hidden_Village_Derived_LOD|.gs_pl1_img.005,,X1308 | X1309 | X1316 | X1317,E2/Prototypes/Derived/X1308_000.glb | E2/Prototypes/Derived/X1309_000.glb | E2/Prototypes/Derived/X1316_000.glb | E2/Prototypes/Derived/X1317_000.glb
+Hidden_Village_Derived_LOD|B42 · reed · .gs_pl1_img.156,有保留面引用,6,Hidden_Village_Derived_LOD|.gs_pl1_img.156,,X1284 | X1285 | X1286 | X1287 | X1310 | X1311,E2/Prototypes/Derived/X1284_000.glb | E2/Prototypes/Derived/X1285_000.glb | E2/Prototypes/Derived/X1286_000.glb | E2/Prototypes/Derived/X1287_000.glb
+Hidden_Village_Derived_LOD|B42 · reed · .gs_pl1_img.169,有保留面引用,2,Hidden_Village_Derived_LOD|.gs_pl1_img.003,,X1250 | X1251,E2/Prototypes/Derived/X1250_000.glb | E2/Prototypes/Derived/X1251_000.glb
+Hidden_Village_Derived_LOD|B42 · silver · .gs_pl1_img.156,有保留面引用,2,Hidden_Village_Derived_LOD|.gs_pl1_img.156,,X1300 | X1301,E2/Prototypes/Derived/X1300_000.glb | E2/Prototypes/Derived/X1301_000.glb
+Hidden_Village_Derived_LOD|B42 · tea · .gs_pl1_img.102,有保留面引用,18,Hidden_Village_Derived_LOD|.gs_pl1_img.001,,X1240 | X1241 | X1242 | X1243 | X1244 | X1245 | X1256 | X1257 | X1258 | X1259 | X1260 | X1261 | X1302 | X1303 | X1304 | X1305 | X1306 | X1307,E2/Prototypes/Derived/X1240_000.glb | E2/Prototypes/Derived/X1241_000.glb | E2/Prototypes/Derived/X1242_000.glb | E2/Prototypes/Derived/X1243_000.glb
+Hidden_Village_Derived_LOD|B42 · tea · pigment,有保留面引用,18,,,X1240 | X1241 | X1242 | X1243 | X1244 | X1245 | X1256 | X1257 | X1258 | X1259 | X1260 | X1261 | X1302 | X1303 | X1304 | X1305 | X1306 | X1307,E2/Prototypes/Derived/X1240_000.glb | E2/Prototypes/Derived/X1241_000.glb | E2/Prototypes/Derived/X1242_000.glb | E2/Prototypes/Derived/X1243_000.glb
+Hidden_Village_Nature_Bank|.gs_autumn_dead_leaves_01.001,E2 無使用者,0,Hidden_Village_Nature_Bank|.gs_pl1_img.213,,,
+Hidden_Village_Nature_Bank|.gs_autumn_dead_leaves_02.001,E2 無使用者,0,Hidden_Village_Nature_Bank|.gs_pl1_img.213,,,
+Hidden_Village_Nature_Bank|.gs_autumn_dead_leaves_03.001,有保留面引用,4,Hidden_Village_Nature_Bank|.gs_pl1_img.213,,X1537 | X1538 | X1540 | X1541,E2/Prototypes/Nature/X1537_000.glb | E2/Prototypes/Nature/X1538_000.glb | E2/Prototypes/Nature/X1540_000.glb | E2/Prototypes/Nature/X1541_000.glb
+Hidden_Village_Nature_Bank|.gs_autumn_leaves,E2 無使用者,0,Hidden_Village_Nature_Bank|.gs_pl1_img.033,Hidden_Village_Nature_Bank|.gs_translucency.001,,
+Hidden_Village_Nature_Bank|.gs_autumn_plant_a_branch.001,E2 無使用者,0,Hidden_Village_Nature_Bank|.gs_pl1_img.148,,,
+Hidden_Village_Nature_Bank|.gs_autumn_plant_a_petal.001,E2 無使用者,0,Hidden_Village_Nature_Bank|.gs_pl1_img.238,,,
+Hidden_Village_Nature_Bank|.gs_autumn_plant_a_stem.001,E2 無使用者,0,,,,
+Hidden_Village_Nature_Bank|.gs_bark_02,E2 無使用者,0,Hidden_Village_Nature_Bank|.gs_pl1_img.068 | Hidden_Village_Nature_Bank|.gs_pl1_img.072 | Hidden_Village_Nature_Bank|.gs_pl1_img.076,,,
+Hidden_Village_Nature_Bank|.gs_bark_02.001,E2 無使用者,0,Hidden_Village_Nature_Bank|.gs_pl1_img.009 | Hidden_Village_Nature_Bank|.gs_pl1_img.082 | Hidden_Village_Nature_Bank|.gs_pl1_img.088 | Hidden_Village_Nature_Bank|.gs_pl1_img.094,,,
+Hidden_Village_Nature_Bank|.gs_bark_autumn,E2 無使用者,0,Hidden_Village_Nature_Bank|.gs_pl1_img.009 | Hidden_Village_Nature_Bank|.gs_pl1_img.082 | Hidden_Village_Nature_Bank|.gs_pl1_img.088 | Hidden_Village_Nature_Bank|.gs_pl1_img.094,,,
+Hidden_Village_Nature_Bank|.gs_bark_autumn.001,有保留面引用,4,Hidden_Village_Nature_Bank|.gs_pl1_img.009 | Hidden_Village_Nature_Bank|.gs_pl1_img.082 | Hidden_Village_Nature_Bank|.gs_pl1_img.088 | Hidden_Village_Nature_Bank|.gs_pl1_img.094,,X1537 | X1538 | X1540 | X1541,E2/Prototypes/Nature/X1537_000.glb | E2/Prototypes/Nature/X1538_000.glb | E2/Prototypes/Nature/X1540_000.glb | E2/Prototypes/Nature/X1541_000.glb
+Hidden_Village_Nature_Bank|.gs_bark_bush,E2 無使用者,0,Hidden_Village_Nature_Bank|.gs_pl1_img.009 | Hidden_Village_Nature_Bank|.gs_pl1_img.082 | Hidden_Village_Nature_Bank|.gs_pl1_img.088 | Hidden_Village_Nature_Bank|.gs_pl1_img.094,,,
+Hidden_Village_Nature_Bank|.gs_bush_leaf.001,E2 無使用者,0,Hidden_Village_Nature_Bank|.gs_pl1_img.027 | Hidden_Village_Nature_Bank|.gs_pl1_img.028 | Hidden_Village_Nature_Bank|.gs_pl1_img.029 | Hidden_Village_Nature_Bank|.gs_pl1_img.030 | Hidden_Village_Nature_Bank|.gs_pl1_img.031,Hidden_Village_Nature_Bank|.gs_translucency.002,,
+Hidden_Village_Nature_Bank|.gs_clover_leave_01.001,E2 無使用者,0,Hidden_Village_Nature_Bank|.gs_pl1_img.036,,,
+Hidden_Village_Nature_Bank|.gs_conifer_branch.006,E2 無使用者,0,Hidden_Village_Nature_Bank|.gs_pl1_img.113 | Hidden_Village_Nature_Bank|.gs_pl1_img.119 | Hidden_Village_Nature_Bank|.gs_pl1_img.125 | Hidden_Village_Nature_Bank|.gs_pl1_img.131,Hidden_Village_Nature_Bank|.gs_translucency.004,,
+Hidden_Village_Nature_Bank|.gs_conifer_bush_01.001,E2 無使用者,0,Hidden_Village_Nature_Bank|.gs_pl1_img.113 | Hidden_Village_Nature_Bank|.gs_pl1_img.119 | Hidden_Village_Nature_Bank|.gs_pl1_img.125 | Hidden_Village_Nature_Bank|.gs_pl1_img.131,Hidden_Village_Nature_Bank|.gs_translucency.027,,
+Hidden_Village_Nature_Bank|.gs_conifer_bush_02.003,E2 無使用者,0,Hidden_Village_Nature_Bank|.gs_pl1_img.113 | Hidden_Village_Nature_Bank|.gs_pl1_img.119 | Hidden_Village_Nature_Bank|.gs_pl1_img.125 | Hidden_Village_Nature_Bank|.gs_pl1_img.131,Hidden_Village_Nature_Bank|.gs_translucency.027,,
+Hidden_Village_Nature_Bank|.gs_dandelion_01_head_yellow.001,E2 無使用者,0,,,,
+Hidden_Village_Nature_Bank|.gs_dandelion_01_leaves.001,E2 無使用者,0,Hidden_Village_Nature_Bank|.gs_pl1_img.041,,,
+Hidden_Village_Nature_Bank|.gs_dandelion_01_leaves.002,有保留面引用,3,Hidden_Village_Nature_Bank|.gs_pl1_img.041,Hidden_Village_Nature_Bank|.gs_translucency.012,X1642 | X1643 | X1644,E2/Prototypes/Nature/X1642_000.glb | E2/Prototypes/Nature/X1643_000.glb | E2/Prototypes/Nature/X1644_000.glb
+Hidden_Village_Nature_Bank|.gs_dandelion_01_pollen.001,E2 無使用者,0,,,,
+Hidden_Village_Nature_Bank|.gs_dead_leaves.001,E2 無使用者,0,Hidden_Village_Nature_Bank|.gs_pl1_img.059,,,
+Hidden_Village_Nature_Bank|.gs_deciduous_bush_a_leaves.002,E2 無使用者,0,Hidden_Village_Nature_Bank|.gs_pl1_img.102,Hidden_Village_Nature_Bank|.gs_translucency.000,,
+Hidden_Village_Nature_Bank|.gs_dry_leaves,E2 無使用者,0,Hidden_Village_Nature_Bank|.gs_pl1_img.033,Hidden_Village_Nature_Bank|.gs_translucency.001,,
+Hidden_Village_Nature_Bank|.gs_dryland_clump_bush.001,E2 無使用者,0,Hidden_Village_Nature_Bank|.gs_pl1_img.178,,,
+Hidden_Village_Nature_Bank|.gs_dryland_field.001,E2 無使用者,0,Hidden_Village_Nature_Bank|.gs_pl1_img.171,,,
+Hidden_Village_Nature_Bank|.gs_dryland_thin.002,E2 無使用者,0,Hidden_Village_Nature_Bank|.gs_pl1_img.169,,,
+Hidden_Village_Nature_Bank|.gs_flower_petal,有保留面引用,2,Hidden_Village_Nature_Bank|.gs_pl1_img.149,Hidden_Village_Nature_Bank|.gs_translucency.022,X1669 | X1670,E2/Prototypes/Nature/X1669_000.glb | E2/Prototypes/Nature/X1670_000.glb
+Hidden_Village_Nature_Bank|.gs_flowers_01_petal.001,E2 無使用者,0,,,,
+Hidden_Village_Nature_Bank|.gs_flowers_01_pollen,E2 無使用者,0,,,,
+Hidden_Village_Nature_Bank|.gs_forest_clover.001,E2 無使用者,0,Hidden_Village_Nature_Bank|.gs_pl1_img.108 | Hidden_Village_Nature_Bank|.gs_pl1_img.202,Hidden_Village_Nature_Bank|.gs_translucency.009,,
+Hidden_Village_Nature_Bank|.gs_forest_dead_leaves.001,E2 無使用者,0,Hidden_Village_Nature_Bank|.gs_pl1_img.211,,,
+Hidden_Village_Nature_Bank|.gs_forest_ferns_a.001,有保留面引用,3,Hidden_Village_Nature_Bank|.gs_pl1_img.141,,X1582 | X1583 | X1584,E2/Prototypes/Nature/X1582_000.glb | E2/Prototypes/Nature/X1583_000.glb | E2/Prototypes/Nature/X1584_000.glb
+Hidden_Village_Nature_Bank|.gs_forest_ferns_b.001,有保留面引用,3,Hidden_Village_Nature_Bank|.gs_pl1_img.141,,X1588 | X1589 | X1590,E2/Prototypes/Nature/X1588_000.glb | E2/Prototypes/Nature/X1589_000.glb | E2/Prototypes/Nature/X1590_000.glb
+Hidden_Village_Nature_Bank|.gs_forest_young_a_leaves.001,E2 無使用者,0,Hidden_Village_Nature_Bank|.gs_pl1_img.001,Hidden_Village_Nature_Bank|.gs_translucency.003,,
+Hidden_Village_Nature_Bank|.gs_forest_young_stem.001,E2 無使用者,0,Hidden_Village_Nature_Bank|.gs_pl1_img.080,,,
+Hidden_Village_Nature_Bank|.gs_grass_01.002,有保留面引用,3,Hidden_Village_Nature_Bank|.gs_pl1_img.050,,X1618 | X1619 | X1620,E2/Prototypes/Nature/X1618_000.glb | E2/Prototypes/Nature/X1619_000.glb | E2/Prototypes/Nature/X1620_000.glb
+Hidden_Village_Nature_Bank|.gs_grass_2,有保留面引用,5,Hidden_Village_Nature_Bank|.gs_pl1_img.155,Hidden_Village_Nature_Bank|.gs_translucency.016,X1675 | X1676 | X1677 | X1678 | X1680,E2/Prototypes/Nature/X1675_000.glb | E2/Prototypes/Nature/X1676_000.glb | E2/Prototypes/Nature/X1677_000.glb | E2/Prototypes/Nature/X1678_000.glb
+Hidden_Village_Nature_Bank|.gs_grass__06,E2 無使用者,0,Hidden_Village_Nature_Bank|.gs_pl1_img.156,Hidden_Village_Nature_Bank|.gs_translucency.008,,
+Hidden_Village_Nature_Bank|.gs_grass__dead_02,有保留面引用,2,Hidden_Village_Nature_Bank|.gs_pl1_img.156,Hidden_Village_Nature_Bank|.gs_translucency.008,X1633 | X1634,E2/Prototypes/Nature/X1633_000.glb | E2/Prototypes/Nature/X1634_000.glb
+Hidden_Village_Nature_Bank|.gs_grass__dryland,有保留面引用,3,Hidden_Village_Nature_Bank|.gs_pl1_img.156,Hidden_Village_Nature_Bank|.gs_translucency.020,X1564 | X1565 | X1566,E2/Prototypes/Nature/X1564_000.glb | E2/Prototypes/Nature/X1565_000.glb | E2/Prototypes/Nature/X1566_000.glb
+Hidden_Village_Nature_Bank|.gs_grass__dryland.001,有保留面引用,2,Hidden_Village_Nature_Bank|.gs_pl1_img.156,Hidden_Village_Nature_Bank|.gs_translucency.023,X1561 | X1562,E2/Prototypes/Nature/X1561_000.glb | E2/Prototypes/Nature/X1562_000.glb
+Hidden_Village_Nature_Bank|.gs_grass_duo.001,有保留面引用,2,Hidden_Village_Nature_Bank|.gs_pl1_img.050,,X1624 | X1626,E2/Prototypes/Nature/X1624_000.glb | E2/Prototypes/Nature/X1626_000.glb
+Hidden_Village_Nature_Bank|.gs_grass_flower,E2 無使用者,0,Hidden_Village_Nature_Bank|.gs_pl1_img.159,Hidden_Village_Nature_Bank|.gs_translucency.020,,
+Hidden_Village_Nature_Bank|.gs_leaf_set,有保留面引用,2,Hidden_Village_Nature_Bank|.gs_pl1_img.206,Hidden_Village_Nature_Bank|.gs_translucency.022,X1669 | X1670,E2/Prototypes/Nature/X1669_000.glb | E2/Prototypes/Nature/X1670_000.glb
+Hidden_Village_Nature_Bank|.gs_moss_2,E2 無使用者,0,Hidden_Village_Nature_Bank|.gs_pl1_img.007,Hidden_Village_Nature_Bank|.gs_translucency.010,,
+Hidden_Village_Nature_Bank|.gs_moss_2.001,E2 無使用者,0,Hidden_Village_Nature_Bank|.gs_pl1_img.007,Hidden_Village_Nature_Bank|.gs_translucency.011,,
+Hidden_Village_Nature_Bank|.gs_nettle-basecolor.001,E2 無使用者,0,Hidden_Village_Nature_Bank|.gs_pl1_img.023 | Hidden_Village_Nature_Bank|.gs_pl1_img.025,Hidden_Village_Nature_Bank|.gs_translucency.012,,
+Hidden_Village_Nature_Bank|.gs_nettle_stem.001,E2 無使用者,0,Hidden_Village_Nature_Bank|.gs_pl1_img.041 | Hidden_Village_Nature_Bank|.gs_pl1_img.067,Hidden_Village_Nature_Bank|.gs_translucency.012,,
+Hidden_Village_Nature_Bank|.gs_paperwhite_leaf,有保留面引用,3,Hidden_Village_Nature_Bank|.gs_pl1_img.032 | Hidden_Village_Nature_Bank|.gs_pl1_img.205,Hidden_Village_Nature_Bank|.gs_translucency.012,X1642 | X1643 | X1644,E2/Prototypes/Nature/X1642_000.glb | E2/Prototypes/Nature/X1643_000.glb | E2/Prototypes/Nature/X1644_000.glb
+Hidden_Village_Nature_Bank|.gs_poppy_pollen.001,有保留面引用,3,,,X1642 | X1643 | X1644,E2/Prototypes/Nature/X1642_000.glb | E2/Prototypes/Nature/X1643_000.glb | E2/Prototypes/Nature/X1644_000.glb
+Hidden_Village_Nature_Bank|.gs_r1,E2 無使用者,0,Hidden_Village_Nature_Bank|.gs_pl1_img.192,,,
+Hidden_Village_Nature_Bank|.gs_r1.001,E2 無使用者,0,Hidden_Village_Nature_Bank|.gs_pl1_img.192,,,
+Hidden_Village_Nature_Bank|.gs_r1_mossy,E2 無使用者,0,Hidden_Village_Nature_Bank|.gs_pl1_img.009 | Hidden_Village_Nature_Bank|.gs_pl1_img.192,,,
+Hidden_Village_Nature_Bank|.gs_r2,E2 無使用者,0,Hidden_Village_Nature_Bank|.gs_pl1_img.192,,,
+Hidden_Village_Nature_Bank|.gs_r2.001,E2 無使用者,0,Hidden_Village_Nature_Bank|.gs_pl1_img.192,,,
+Hidden_Village_Nature_Bank|.gs_r2.002,E2 無使用者,0,Hidden_Village_Nature_Bank|.gs_pl1_img.192,,,
+Hidden_Village_Nature_Bank|.gs_r2_mossy,E2 無使用者,0,Hidden_Village_Nature_Bank|.gs_pl1_img.009 | Hidden_Village_Nature_Bank|.gs_pl1_img.192,,,
+Hidden_Village_Nature_Bank|.gs_r3,E2 無使用者,0,Hidden_Village_Nature_Bank|.gs_pl1_img.005,,,
+Hidden_Village_Nature_Bank|.gs_r3_mossy,E2 無使用者,0,Hidden_Village_Nature_Bank|.gs_pl1_img.005 | Hidden_Village_Nature_Bank|.gs_pl1_img.009,,,
+Hidden_Village_Nature_Bank|.gs_rock_big,E2 無使用者,0,Hidden_Village_Nature_Bank|.gs_pl1_img.105,,,
+Hidden_Village_Nature_Bank|.gs_rock_big_mossy,E2 無使用者,0,Hidden_Village_Nature_Bank|.gs_pl1_img.009 | Hidden_Village_Nature_Bank|.gs_pl1_img.105,,,
+Hidden_Village_Nature_Bank|.gs_rockplain_clover_creeper_leaves.001,E2 無使用者,0,Hidden_Village_Nature_Bank|.gs_pl1_img.002,Hidden_Village_Nature_Bank|.gs_translucency.021,,
+Hidden_Village_Nature_Bank|.gs_rockplain_clover_creeper_leaves.002,有保留面引用,4,Hidden_Village_Nature_Bank|.gs_pl1_img.002,Hidden_Village_Nature_Bank|.gs_translucency.021,X1651 | X1652 | X1654 | X1655,E2/Prototypes/Nature/X1651_000.glb | E2/Prototypes/Nature/X1652_000.glb | E2/Prototypes/Nature/X1654_000.glb | E2/Prototypes/Nature/X1655_000.glb
+Hidden_Village_Nature_Bank|.gs_rockplain_clover_creeper_stem.001,有保留面引用,4,,Hidden_Village_Nature_Bank|.gs_translucency.021,X1651 | X1652 | X1654 | X1655,E2/Prototypes/Nature/X1651_000.glb | E2/Prototypes/Nature/X1652_000.glb | E2/Prototypes/Nature/X1654_000.glb | E2/Prototypes/Nature/X1655_000.glb
+Hidden_Village_Nature_Bank|.gs_rockplain_clover_creeper_stem.002,有保留面引用,2,,Hidden_Village_Nature_Bank|.gs_translucency.022,X1669 | X1670,E2/Prototypes/Nature/X1669_000.glb | E2/Prototypes/Nature/X1670_000.glb
+Hidden_Village_Nature_Bank|.gs_rockplain_fuchsia_flower.001,E2 無使用者,0,Hidden_Village_Nature_Bank|.gs_pl1_img.183,Hidden_Village_Nature_Bank|.gs_translucency.021,,
+Hidden_Village_Nature_Bank|.gs_rockplain_fuchsia_leaves.002,E2 無使用者,0,Hidden_Village_Nature_Bank|.gs_pl1_img.153 | Hidden_Village_Nature_Bank|.gs_pl1_img.154,Hidden_Village_Nature_Bank|.gs_translucency.021,,
+Hidden_Village_Nature_Bank|.gs_rockplain_fuchsia_stem.002,E2 無使用者,0,Hidden_Village_Nature_Bank|.gs_pl1_img.227,,,
+Hidden_Village_Nature_Bank|.gs_rockplain_moss_medium.001,E2 無使用者,0,Hidden_Village_Nature_Bank|.gs_pl1_img.177,,,
+Hidden_Village_Nature_Bank|.gs_rosemary_1_bark.001,E2 無使用者,0,,,,
+Hidden_Village_Nature_Bank|.gs_seedling_01,E2 無使用者,0,Hidden_Village_Nature_Bank|.gs_pl1_img.203,Hidden_Village_Nature_Bank|.gs_translucency.026,,
+Hidden_Village_Nature_Bank|.gs_seedling_01_stem,E2 無使用者,0,,Hidden_Village_Nature_Bank|.gs_translucency.025,,
+Hidden_Village_Nature_Bank|.gs_seedling_02,E2 無使用者,0,Hidden_Village_Nature_Bank|.gs_pl1_img.203,Hidden_Village_Nature_Bank|.gs_translucency.026,,
+Hidden_Village_Nature_Bank|.gs_seedling_02_stem,E2 無使用者,0,Hidden_Village_Nature_Bank|.gs_pl1_img.227,,,
+Hidden_Village_Nature_Bank|.gs_stem_01,E2 無使用者,0,,,,
+Hidden_Village_Nature_Bank|.gs_stem_01.001,E2 無使用者,0,,,,
+Hidden_Village_Nature_Bank|.gs_tropical_bark,E2 無使用者,0,Hidden_Village_Nature_Bank|.gs_pl1_img.050 | Hidden_Village_Nature_Bank|.gs_pl1_img.080,Hidden_Village_Nature_Bank|.gs_translucency.003,,
+Hidden_Village_Nature_Bank|.gs_tropical_leaves,E2 無使用者,0,Hidden_Village_Nature_Bank|.gs_pl1_img.234 | Hidden_Village_Nature_Bank|.gs_pl1_img.235,Hidden_Village_Nature_Bank|.gs_translucency.003,,
+Hidden_Village_Nature_Bank|.gs_type_a_weed_.001,E2 無使用者,0,Hidden_Village_Nature_Bank|.gs_pl1_img.216,Hidden_Village_Nature_Bank|.gs_translucency.007,,
+Hidden_Village_Nature_Bank|.gs_type_e.001,E2 無使用者,0,Hidden_Village_Nature_Bank|.gs_pl1_img.166,Hidden_Village_Nature_Bank|.gs_translucency.019,,
+Hidden_Village_Nature_Bank|.gs_type_f.002,E2 無使用者,0,Hidden_Village_Nature_Bank|.gs_pl1_img.169,Hidden_Village_Nature_Bank|.gs_translucency.019,,
+Hidden_Village_Nature_Bank|.gs_weed,有保留面引用,4,Hidden_Village_Nature_Bank|.gs_pl1_img.032 | Hidden_Village_Nature_Bank|.gs_pl1_img.205,Hidden_Village_Nature_Bank|.gs_translucency.012,X1696 | X1698 | X1699 | X1701,E2/Prototypes/Nature/X1696_000.glb | E2/Prototypes/Nature/X1698_000.glb | E2/Prototypes/Nature/X1699_000.glb | E2/Prototypes/Nature/X1701_000.glb
+Hidden_Village_Nature_Bank|.gs_weed_leaf,E2 無使用者,0,Hidden_Village_Nature_Bank|.gs_pl1_img.240,Hidden_Village_Nature_Bank|.gs_translucency.019,,
+Hidden_Village_Nature_Bank|.gs_wild_flower_white.001,有保留面引用,3,Hidden_Village_Nature_Bank|.gs_pl1_img.145,Hidden_Village_Nature_Bank|.gs_translucency.012,X1642 | X1643 | X1644,E2/Prototypes/Nature/X1642_000.glb | E2/Prototypes/Nature/X1643_000.glb | E2/Prototypes/Nature/X1644_000.glb
+Hidden_Village_Nature_Bank|NV2 · Ortho 0,有保留面引用,7,Hidden_Village_Nature_Bank|NV2_Alpha_0,,X1539 | X1542 | X1563 | X1635 | X1653 | X1656 | X1671,E2/Prototypes/Nature/X1539_000.glb | E2/Prototypes/Nature/X1542_000.glb | E2/Prototypes/Nature/X1563_000.glb | E2/Prototypes/Nature/X1635_000.glb
+Hidden_Village_Nature_Bank|NV2 · Ortho 1,有保留面引用,7,Hidden_Village_Nature_Bank|NV2_Alpha_1,,X1539 | X1542 | X1563 | X1635 | X1653 | X1656 | X1671,E2/Prototypes/Nature/X1539_000.glb | E2/Prototypes/Nature/X1542_000.glb | E2/Prototypes/Nature/X1563_000.glb | E2/Prototypes/Nature/X1635_000.glb
+Hidden_Village_Nature_Bank|NV2 · Ortho 2,有保留面引用,7,Hidden_Village_Nature_Bank|NV2_Alpha_2,,X1539 | X1542 | X1563 | X1635 | X1653 | X1656 | X1671,E2/Prototypes/Nature/X1539_000.glb | E2/Prototypes/Nature/X1542_000.glb | E2/Prototypes/Nature/X1563_000.glb | E2/Prototypes/Nature/X1635_000.glb
+Hidden_Village_Trees_Bank|B3 bark old,結構框架舊材質,0,Hidden_Village_Trees_Bank|6818963650e4a2b3.png,,O0346 | O0347 | O0348 | O0352 | O0353 | O0354 | O0355 | O0356 | O0357 | O0358 | O0359 | O0360 | O0361 | O0362 | O0363 | O0364 | O0365 | O0366 | O0367 | O0368 | O0369 | O0370 | O0371 | O0372 | O0373 | O0374 | O0375 | O0376 | O0377 | O0378 | O0379 | O0380 | O0381 | O0382 | O0383 | O0384 | O0385 | O0386 | O0387,
+Hidden_Village_Trees_Bank|B3 bark pine,有保留面引用,6,Hidden_Village_Trees_Bank|2a161699a2b94761.png,,O0388 | O0389 | O0390 | O0391 | O0392 | O0393 | O0394 | O0395 | O0396 | O2005 | O2006 | O2007,E1/Landmarks_and_Horizon/Tree_Frames/3_4/O2005_LOD_Far_000.glb | E1/Landmarks_and_Horizon/Tree_Frames/3_4/O2005_Near_000.glb | E1/Landmarks_and_Horizon/Tree_Frames/3_4/O2006_LOD_Far_000.glb | E1/Landmarks_and_Horizon/Tree_Frames/3_4/O2006_Near_000.glb
+Hidden_Village_Trees_Bank|B3 board plain,結構框架舊材質,0,,,O0349 | O0350 | O0351,
+Hidden_Village_Trees_Bank|B3 green plain 1294,E2 無使用者,0,,,,
+Hidden_Village_Trees_Bank|B3 green plain 1297,E2 無使用者,0,,,,
+Hidden_Village_Trees_Bank|B3 green plain 1298,E2 無使用者,0,,,,
+Hidden_Village_Trees_Bank|B3 green plain 1601,E2 無使用者,0,,,,
+Hidden_Village_Trees_Bank|B3 green plain 1609,E2 無使用者,0,,,,
+Hidden_Village_Trees_Bank|B3 green plain 1614,E2 無使用者,0,,,,
+Hidden_Village_Trees_Bank|B3 green plain 1615,E2 無使用者,0,,,,
+Hidden_Village_Trees_Bank|B3 green plain 1616,E2 無使用者,0,,,,
+Hidden_Village_Trees_Bank|B3 green plain 1618,E2 無使用者,0,,,,
+Hidden_Village_Trees_Bank|B3 green plain 1620,E2 無使用者,0,,,,
+Hidden_Village_Trees_Bank|B3 green plain 1622,E2 無使用者,0,,,,
+Hidden_Village_Trees_Bank|B3 green plain 1624,E2 無使用者,0,,,,
+Hidden_Village_Trees_Bank|B3 green plain 1626,E2 無使用者,0,,,,
+Hidden_Village_Trees_Bank|B3 green plain 1628,E2 無使用者,0,,,,
+Hidden_Village_Trees_Bank|B3 green plain 1630,E2 無使用者,0,,,,
+Hidden_Village_Trees_Bank|B3 green plain 1632,E2 無使用者,0,,,,
+Hidden_Village_Trees_Bank|B3 green plain 553,E2 無使用者,0,,,,
+Hidden_Village_Trees_Bank|B3 green plain 554,E2 無使用者,0,,,,
+Hidden_Village_Trees_Bank|B3 green plain 556,E2 無使用者,0,,,,
+Hidden_Village_Trees_Bank|B3 green plain 564,E2 無使用者,0,,,,
+Hidden_Village_Trees_Bank|B3 leaf 0ba2972,有保留面引用,75,Hidden_Village_Trees_Bank|0ba29721cae148fd.png,,O0148 | O0149 | O0150 | O0151 | O0152 | O0153 | O0154 | O0155 | O0156 | O0157 | O0158 | O0159 | O0160 | O0161 | O0162 | O0163 | O0164 | O0165 | O0166 | O0167 | O0168 | O0172 | O0173 | O0174 | O0397 | O0398 | O0399 | O0400 | O0401 | O0402 | O0403 | O0404 | O0405 | O0469 | O0470 | O0471 | O0478 | O0479 | O0480 | O0487 | O0488 | O0489 | O0496 | O0497 | O0498 | O0505 | O0506 | O0507 | O0562 | O0563 | O0564 | O0565 | O0566 | O0567 | O0568 | O0569 | O0570 | O0580 | O0581 | O0582 | O0583 | O0584 | O0585 | O0586 | O0587 | O0588 | O0589 | O0590 | O0591 | O0595 | O0596 | O0597 | O0598 | O0599 | O0600,B3/Models/Scrub_Crown_LOD2.gltf | E2/Prototypes/B3/O0148_000.glb | E2/Prototypes/B3/O0149_000.glb | E2/Prototypes/B3/O0150_000.glb
+Hidden_Village_Trees_Bank|B3 leaf 1257553,有保留面引用,42,Hidden_Village_Trees_Bank|12575539ad7b7eb4.png | Hidden_Village_Trees_Bank|d8ef3f4de824fd2c.png,,O0169 | O0170 | O0171 | O0175 | O0176 | O0177 | O0466 | O0467 | O0468 | O0475 | O0476 | O0477 | O0484 | O0485 | O0486 | O0493 | O0494 | O0495 | O0502 | O0503 | O0504 | O0520 | O0521 | O0522 | O0544 | O0545 | O0546 | O0547 | O0548 | O0549 | O0550 | O0551 | O0552 | O0553 | O0554 | O0555 | O0556 | O0557 | O0558 | O0559 | O0560 | O0561,B3/Models/Leaf_Crown_LOD2.gltf | E2/Prototypes/B3/O0169_000.glb | E2/Prototypes/B3/O0170_000.glb | E2/Prototypes/B3/O0171_000.glb
+Hidden_Village_Trees_Bank|B3 leaf 27fc191,有保留面引用,33,Hidden_Village_Trees_Bank|27fc191a8f143a05.png,,O0472 | O0473 | O0474 | O0481 | O0482 | O0483 | O0490 | O0491 | O0492 | O0499 | O0500 | O0501 | O0508 | O0509 | O0510 | O0523 | O0524 | O0525 | O0526 | O0527 | O0528 | O0529 | O0530 | O0531 | O0622 | O0623 | O0624 | O0625 | O0626 | O0627 | O0628 | O0629 | O0630,E2/Prototypes/B3/O0472_000.glb | E2/Prototypes/B3/O0473_000.glb | E2/Prototypes/B3/O0474_000.glb | E2/Prototypes/B3/O0481_000.glb
+Hidden_Village_Trees_Bank|B3 leaf 45df50b,有保留面引用,9,Hidden_Village_Trees_Bank|45df50b97a8d81ce.png,,O0532 | O0533 | O0534 | O0535 | O0536 | O0537 | O0538 | O0539 | O0540,E2/Prototypes/B3/O0532_000.glb | E2/Prototypes/B3/O0533_000.glb | E2/Prototypes/B3/O0534_000.glb | E2/Prototypes/B3/O0535_000.glb
+Hidden_Village_Trees_Bank|B3 leaf 6790209,有保留面引用,12,Hidden_Village_Trees_Bank|6790209a83c7ab8a.png,,O0592 | O0593 | O0594 | O0613 | O0614 | O0615 | O0616 | O0617 | O0618 | O0619 | O0620 | O0621,B3/Models/SedgeWillow_Crown_LOD2.gltf | E2/Prototypes/B3/O0592_000.glb | E2/Prototypes/B3/O0593_000.glb | E2/Prototypes/B3/O0613_000.glb
+Hidden_Village_Trees_Bank|B3 leaf 74ea515,有保留面引用,21,Hidden_Village_Trees_Bank|74ea5154383e5b20.png,,O0196 | O0197 | O0198 | O0199 | O0200 | O0201 | O0202 | O0203 | O0204 | O0205 | O0206 | O0207 | O0208 | O0209 | O0210 | O0211 | O0212 | O0213 | O0214 | O0215 | O0216,E2/Prototypes/B3/O0196_000.glb | E2/Prototypes/B3/O0197_000.glb | E2/Prototypes/B3/O0198_000.glb | E2/Prototypes/B3/O0199_000.glb
+Hidden_Village_Trees_Bank|B3 leaf 7e36460,有保留面引用,9,Hidden_Village_Trees_Bank|7e3646030319a6a0.png,,O0187 | O0188 | O0189 | O0190 | O0191 | O0192 | O0193 | O0194 | O0195,E2/Prototypes/B3/O0187_000.glb | E2/Prototypes/B3/O0188_000.glb | E2/Prototypes/B3/O0189_000.glb | E2/Prototypes/B3/O0190_000.glb
+Hidden_Village_Trees_Bank|B3 leaf a3d08ec,有保留面引用,27,Hidden_Village_Trees_Bank|a3d08ecd55f1629b.png,,O0457 | O0458 | O0459 | O0460 | O0461 | O0462 | O0463 | O0464 | O0465 | O0511 | O0512 | O0513 | O0514 | O0515 | O0516 | O0517 | O0518 | O0519 | O0601 | O0602 | O0603 | O0604 | O0605 | O0606 | O0607 | O0608 | O0609,E2/Prototypes/B3/O0457_000.glb | E2/Prototypes/B3/O0458_000.glb | E2/Prototypes/B3/O0459_000.glb | E2/Prototypes/B3/O0460_000.glb
+Hidden_Village_Trees_Bank|B3 leaf b2c0f99,有保留面引用,54,Hidden_Village_Trees_Bank|b2c0f9995d909443.png,,O0397 | O0398 | O0399 | O0400 | O0401 | O0402 | O0403 | O0404 | O0405 | O0523 | O0524 | O0525 | O0526 | O0527 | O0528 | O0529 | O0530 | O0531 | O0553 | O0554 | O0555 | O0556 | O0557 | O0558 | O0559 | O0560 | O0561 | O0562 | O0563 | O0564 | O0565 | O0566 | O0567 | O0568 | O0569 | O0570 | O0580 | O0581 | O0582 | O0583 | O0584 | O0585 | O0586 | O0587 | O0588 | O0601 | O0602 | O0603 | O0604 | O0605 | O0606 | O0607 | O0608 | O0609,E2/Prototypes/B3/O0397_000.glb | E2/Prototypes/B3/O0398_000.glb | E2/Prototypes/B3/O0399_000.glb | E2/Prototypes/B3/O0400_000.glb
+Hidden_Village_Trees_Bank|B3 leaf f873188,有保留面引用,45,Hidden_Village_Trees_Bank|f873188ef879bcc5.png,,O0178 | O0179 | O0180 | O0181 | O0182 | O0183 | O0184 | O0185 | O0186 | O0217 | O0218 | O0219 | O0220 | O0221 | O0222 | O0223 | O0224 | O0225 | O0334 | O0335 | O0336 | O0337 | O0338 | O0339 | O0340 | O0341 | O0342 | O0343 | O0344 | O0345 | O0541 | O0542 | O0543 | O0571 | O0572 | O0573 | O0574 | O0575 | O0576 | O0577 | O0578 | O0579 | O0610 | O0611 | O0612,E2/Prototypes/B3/O0178_000.glb | E2/Prototypes/B3/O0179_000.glb | E2/Prototypes/B3/O0180_000.glb | E2/Prototypes/B3/O0181_000.glb
+Hidden_Village_Trees_Bank|B3 natlitter 4d82436,有保留面引用,3,Hidden_Village_Trees_Bank|4d82436f3c131004.png,,O0427 | O0428 | O0429,E2/Prototypes/B3/O0427_000.glb | E2/Prototypes/B3/O0428_000.glb | E2/Prototypes/B3/O0429_000.glb
+Hidden_Village_Trees_Bank|B3 natlitter 5d45d53,有保留面引用,6,Hidden_Village_Trees_Bank|5d45d5360470fa43.jpg,,O0418 | O0419 | O0420 | O0421 | O0422 | O0423,E2/Prototypes/B3/O0418_000.glb | E2/Prototypes/B3/O0419_000.glb | E2/Prototypes/B3/O0420_000.glb | E2/Prototypes/B3/O0421_000.glb
+Hidden_Village_Trees_Bank|B3 natplant 0d7d85b,有保留面引用,3,Hidden_Village_Trees_Bank|0d7d85bd94f54cb8.jpg,,O0424 | O0425 | O0426,E2/Prototypes/B3/O0424_000.glb | E2/Prototypes/B3/O0425_000.glb | E2/Prototypes/B3/O0426_000.glb
+Hidden_Village_Trees_Bank|B3 natplant 2038339,有保留面引用,6,Hidden_Village_Trees_Bank|2038339370a384f7.png,,O0412 | O0413 | O0414 | O0415 | O0416 | O0417,E2/Prototypes/B3/O0412_000.glb | E2/Prototypes/B3/O0413_000.glb | E2/Prototypes/B3/O0414_000.glb | E2/Prototypes/B3/O0415_000.glb
+Hidden_Village_Trees_Bank|B3 natplant 257a0fd,有保留面引用,3,Hidden_Village_Trees_Bank|257a0fda095e0571.jpg,,O0451 | O0452 | O0453,E2/Prototypes/B3/O0451_000.glb | E2/Prototypes/B3/O0452_000.glb | E2/Prototypes/B3/O0453_000.glb
+Hidden_Village_Trees_Bank|B3 natplant 324ada5,有保留面引用,3,Hidden_Village_Trees_Bank|324ada5b06015ab7.png,,O0448 | O0449 | O0450,E2/Prototypes/B3/O0448_000.glb | E2/Prototypes/B3/O0449_000.glb | E2/Prototypes/B3/O0450_000.glb
+Hidden_Village_Trees_Bank|B3 natplant 4e43fc9,有保留面引用,6,Hidden_Village_Trees_Bank|4e43fc9446974aeb.png,,O0412 | O0413 | O0414 | O0415 | O0416 | O0417,E2/Prototypes/B3/O0412_000.glb | E2/Prototypes/B3/O0413_000.glb | E2/Prototypes/B3/O0414_000.glb | E2/Prototypes/B3/O0415_000.glb
+Hidden_Village_Trees_Bank|B3 natplant 67ce48a,有保留面引用,3,Hidden_Village_Trees_Bank|67ce48a80657ed18.jpg,,O0454 | O0455 | O0456,E2/Prototypes/B3/O0454_000.glb | E2/Prototypes/B3/O0455_000.glb | E2/Prototypes/B3/O0456_000.glb
+Hidden_Village_Trees_Bank|B3 natplant a2a93f6,有保留面引用,6,Hidden_Village_Trees_Bank|a2a93f6dd26633f2.jpg,,O0448 | O0449 | O0450 | O0451 | O0452 | O0453,E2/Prototypes/B3/O0448_000.glb | E2/Prototypes/B3/O0449_000.glb | E2/Prototypes/B3/O0450_000.glb | E2/Prototypes/B3/O0451_000.glb
+Hidden_Village_Trees_Bank|B3 natplant b4b759a,有保留面引用,3,Hidden_Village_Trees_Bank|b4b759a4c949098e.png,,O0406 | O0407 | O0408,E2/Prototypes/B3/O0406_000.glb | E2/Prototypes/B3/O0407_000.glb | E2/Prototypes/B3/O0408_000.glb
+Hidden_Village_Trees_Bank|B3 natplant bc49937,有保留面引用,3,Hidden_Village_Trees_Bank|bc4993722a882331.png,,O0445 | O0446 | O0447,E2/Prototypes/B3/O0445_000.glb | E2/Prototypes/B3/O0446_000.glb | E2/Prototypes/B3/O0447_000.glb
+Hidden_Village_Trees_Bank|B3 natplant d5c3a2f,有保留面引用,9,Hidden_Village_Trees_Bank|d5c3a2f019f498de.png,,O0430 | O0431 | O0432 | O0433 | O0434 | O0435 | O0436 | O0437 | O0438,E2/Prototypes/B3/O0430_000.glb | E2/Prototypes/B3/O0431_000.glb | E2/Prototypes/B3/O0432_000.glb | E2/Prototypes/B3/O0433_000.glb
+Hidden_Village_Trees_Bank|B3 natplant ef06f3a,有保留面引用,3,Hidden_Village_Trees_Bank|ef06f3a5dba9e434.png,,O0439 | O0440 | O0441,B3/Models/GS35_LOD0.gltf | B3/Models/GS35_LOD1.gltf | B3/Models/GS35_LOD2.gltf
+Hidden_Village_Trees_Bank|B3 natplant plain,有保留面引用,6,,,O0406 | O0407 | O0408 | O0445 | O0446 | O0447,E2/Prototypes/B3/O0406_000.glb | E2/Prototypes/B3/O0407_000.glb | E2/Prototypes/B3/O0408_000.glb | E2/Prototypes/B3/O0445_000.glb
+Hidden_Village_Trees_Bank|B3 natrock 78d6587,有保留面引用,12,Hidden_Village_Trees_Bank|78d65872e06e8525.jpg,,O0409 | O0410 | O0411 | O0442 | O0443 | O0444,E2/Prototypes/B3/O0409_000.glb | E2/Prototypes/B3/O0410_000.glb | E2/Prototypes/B3/O0411_000.glb | E2/Prototypes/B3/O0442_000.glb
+Hidden_Village_Trees_Bank|B3 natrock cdfb4f7,E2 無使用者,0,Hidden_Village_Trees_Bank|cdfb4f78bff74fb5.jpg,,,
+Hidden_Village_Trees_Bank|B3 natrock dd9f5fe,有保留面引用,3,Hidden_Village_Trees_Bank|dd9f5fedf836a3a8.jpg,,O0442 | O0443 | O0444,E2/Prototypes/B3/O0442_000.glb | E2/Prototypes/B3/O0443_000.glb | E2/Prototypes/B3/O0444_000.glb
+Hidden_Village_Trees_Bank|B3 natrock ef06f3a,E2 無使用者,0,Hidden_Village_Trees_Bank|ef06f3a5dba9e434.png,,,
+Hidden_Village_Trees_Bank|B3 petal plain 1619,E2 無使用者,0,,,,
+Hidden_Village_Trees_Bank|B3 petal plain 1621,E2 無使用者,0,,,,
+Hidden_Village_Trees_Bank|B3 petal plain 1623,E2 無使用者,0,,,,
+Hidden_Village_Trees_Bank|B3 petal plain 1625,E2 無使用者,0,,,,
+Hidden_Village_Trees_Bank|B3 petal plain 1627,E2 無使用者,0,,,,
+Hidden_Village_Trees_Bank|B3 petal plain 1629,E2 無使用者,0,,,,
+Hidden_Village_Trees_Bank|B3 petal plain 1631,E2 無使用者,0,,,,
+Hidden_Village_Trees_Bank|B3 petal plain 1633,E2 無使用者,0,,,,
+Hidden_Village_Trees_Bank|B3 rock plain 1291,有保留面引用,3,,,O0226 | O0227 | O0228,B3/Models/Field1291_LOD0.gltf | B3/Models/Field1291_LOD1.gltf | B3/Models/Field1291_LOD2.gltf
+Hidden_Village_Trees_Bank|B3 rock plain 1304,有保留面引用,3,,,O0238 | O0239 | O0240,B3/Models/Field1304_LOD1.gltf | E2/Prototypes/B3/O0238_000.glb | E2/Prototypes/B3/O0240_000.glb
+Hidden_Village_Trees_Bank|B3 rock plain 1305,有保留面引用,3,,,O0241 | O0242 | O0243,B3/Models/Field1305_LOD1.gltf | E2/Prototypes/B3/O0241_000.glb | E2/Prototypes/B3/O0243_000.glb
+Hidden_Village_Trees_Bank|B3 rock plain 1599,有保留面引用,3,,,O0244 | O0245 | O0246,B3/Models/Field1599_LOD0.gltf | B3/Models/Field1599_LOD1.gltf | B3/Models/Field1599_LOD2.gltf
+Hidden_Village_Trees_Bank|B3 rock plain 1612,有保留面引用,3,,,O0253 | O0254 | O0255,B3/Models/Field1612_LOD0.gltf | E2/Prototypes/B3/O0254_000.glb | E2/Prototypes/B3/O0255_000.glb
+Hidden_Village_Trees_Bank|B3 rock plain 1613,有保留面引用,3,,,O0256 | O0257 | O0258,B3/Models/Field1613_LOD0.gltf | E2/Prototypes/B3/O0257_000.glb | E2/Prototypes/B3/O0258_000.glb
+Hidden_Village_Trees_Bank|B3 rock plain 1617,有保留面引用,3,,,O0268 | O0269 | O0270,B3/Models/Field1617_LOD0.gltf | E2/Prototypes/B3/O0269_000.glb | E2/Prototypes/B3/O0270_000.glb
+Hidden_Village_Trees_Bank|B3 rock plain 1634,有保留面引用,3,,,O0319 | O0320 | O0321,B3/Models/Field1634_LOD0.gltf | E2/Prototypes/B3/O0320_000.glb | E2/Prototypes/B3/O0321_000.glb
+Hidden_Village_Trees_Bank|B3 wood old,有保留面引用,96,Hidden_Village_Trees_Bank|ced3023d8f5148f3.png | Hidden_Village_Trees_Bank|e6bd0531d64b69c2.png,,O0148 | O0149 | O0150 | O0151 | O0152 | O0153 | O0154 | O0155 | O0156 | O0157 | O0158 | O0159 | O0160 | O0161 | O0162 | O0163 | O0164 | O0165 | O0169 | O0170 | O0171 | O0172 | O0173 | O0174 | O0175 | O0176 | O0177 | O0457 | O0458 | O0459 | O0460 | O0461 | O0462 | O0463 | O0464 | O0465 | O0511 | O0512 | O0513 | O0514 | O0515 | O0516 | O0517 | O0518 | O0519 | O0523 | O0524 | O0525 | O0526 | O0527 | O0528 | O0529 | O0530 | O0531 | O0532 | O0533 | O0534 | O0535 | O0536 | O0537 | O0538 | O0539 | O0540 | O0544 | O0545 | O0546 | O0547 | O0548 | O0549 | O0550 | O0551 | O0552 | O0562 | O0563 | O0564 | O0565 | O0566 | O0567 | O0568 | O0569 | O0570 | O0595 | O0596 | O0597 | O0598 | O0599 | O0600 | O0601 | O0602 | O0603 | O0604 | O0605 | O0606 | O0607 | O0608 | O0609,E2/Prototypes/B3/O0148_000.glb | E2/Prototypes/B3/O0149_000.glb | E2/Prototypes/B3/O0150_000.glb | E2/Prototypes/B3/O0151_000.glb
+Hidden_Village_Trees_Bank|B3 wood pine,有保留面引用,36,Hidden_Village_Trees_Bank|2b3299d31d5ba7ff.png | Hidden_Village_Trees_Bank|ced3023d8f5148f3.png,,O0178 | O0179 | O0180 | O0181 | O0182 | O0183 | O0184 | O0185 | O0186 | O0217 | O0218 | O0219 | O0220 | O0221 | O0222 | O0223 | O0224 | O0225 | O0334 | O0335 | O0336 | O0337 | O0338 | O0339 | O0340 | O0341 | O0342 | O0571 | O0572 | O0573 | O0574 | O0575 | O0576 | O0577 | O0578 | O0579,E2/Prototypes/B3/O0178_000.glb | E2/Prototypes/B3/O0179_000.glb | E2/Prototypes/B3/O0180_000.glb | E2/Prototypes/B3/O0181_000.glb
+Hidden_Village_Trees_Bank|B3 wood plum,有保留面引用,66,Hidden_Village_Trees_Bank|107965d51b13d0ca.png | Hidden_Village_Trees_Bank|ced3023d8f5148f3.png,,O0187 | O0188 | O0189 | O0190 | O0191 | O0192 | O0193 | O0194 | O0195 | O0196 | O0197 | O0198 | O0199 | O0200 | O0201 | O0202 | O0203 | O0204 | O0205 | O0206 | O0207 | O0208 | O0209 | O0210 | O0211 | O0212 | O0213 | O0214 | O0215 | O0216 | O0397 | O0398 | O0399 | O0400 | O0401 | O0402 | O0403 | O0404 | O0405 | O0553 | O0554 | O0555 | O0556 | O0557 | O0558 | O0559 | O0560 | O0561 | O0580 | O0581 | O0582 | O0583 | O0584 | O0585 | O0586 | O0587 | O0588 | O0622 | O0623 | O0624 | O0625 | O0626 | O0627 | O0628 | O0629 | O0630,E2/Prototypes/B3/O0187_000.glb | E2/Prototypes/B3/O0188_000.glb | E2/Prototypes/B3/O0189_000.glb | E2/Prototypes/B3/O0190_000.glb
+Hidden_Village_Trees_Bank|B3 wood willow,有保留面引用,9,Hidden_Village_Trees_Bank|cd14fec5749a0600.png | Hidden_Village_Trees_Bank|ced3023d8f5148f3.png,,O0613 | O0614 | O0615 | O0616 | O0617 | O0618 | O0619 | O0620 | O0621,E2/Prototypes/B3/O0613_000.glb | E2/Prototypes/B3/O0614_000.glb | E2/Prototypes/B3/O0615_000.glb | E2/Prototypes/B3/O0616_000.glb
+Hidden_Village_Trees_Bank|B42 · fern · .gs_pl1_img.141,有保留面引用,2,Hidden_Village_Trees_Bank|.gs_pl1_img.001,,O0229 | O0250,E2/Prototypes/B3/O0229_000.glb | E2/Prototypes/B3/O0250_000.glb
+Hidden_Village_Trees_Bank|B42 · flower · .gs_pl1_img.149,有保留面引用,8,Hidden_Village_Trees_Bank|.gs_pl1_img.005,,O0259 | O0286 | O0304 | O0316 | O0737,E1/B42_Flora_Chunks/5_3/O0737_LOD0_000.glb | E1/B42_Flora_Chunks/5_3/O0737_LOD1_000.glb | E1/B42_Flora_Chunks/5_4/O0737_LOD0_000.glb | E1/B42_Flora_Chunks/5_4/O0737_LOD1_000.glb
+Hidden_Village_Trees_Bank|B42 · flower · .gs_pl1_img.159,有保留面引用,1,Hidden_Village_Trees_Bank|.gs_pl1_img.159,,O0298,E2/Prototypes/B3/O0298_000.glb
+Hidden_Village_Trees_Bank|B42 · flower · pigment,有保留面引用,7,,,O0265 | O0274 | O0280 | O0292 | O0298 | O0304 | O0310,E2/Prototypes/B3/O0265_000.glb | E2/Prototypes/B3/O0274_000.glb | E2/Prototypes/B3/O0280_000.glb | E2/Prototypes/B3/O0292_000.glb
+Hidden_Village_Trees_Bank|B42 · grain · .gs_pl1_img.156,有保留面引用,2,Hidden_Village_Trees_Bank|.gs_pl1_img.156,,O0262 | O0705,E2/Prototypes/B3/O0262_000.glb | E2/Prototypes/Detail/O0705_000.glb
+Hidden_Village_Trees_Bank|B42 · herb · .gs_pl1_img.002,有保留面引用,21,Hidden_Village_Trees_Bank|.gs_pl1_img.002,,O0277 | O0698 | O0727 | O0728 | O0729 | O0733 | O0734 | O0739 | O0746 | O0747,E1/B42_Flora_Chunks/-2_-4/O0727_LOD0_000.glb | E1/B42_Flora_Chunks/-2_-4/O0727_LOD1_000.glb | E1/B42_Flora_Chunks/-4_0/O0733_LOD0_000.glb | E1/B42_Flora_Chunks/-4_0/O0733_LOD0_001.glb
+Hidden_Village_Trees_Bank|B42 · herb · .gs_pl1_img.036,有保留面引用,40,Hidden_Village_Trees_Bank|.gs_pl1_img.036,,O0271 | O0725 | O0726 | O0727 | O0728 | O0729 | O0730 | O0734 | O0736 | O0738 | O0739 | O0748 | O0749,E1/B42_Flora_Chunks/-2_-4/O0727_LOD0_000.glb | E1/B42_Flora_Chunks/-2_-4/O0727_LOD1_000.glb | E1/B42_Flora_Chunks/-3_-6/O0725_LOD0_000.glb | E1/B42_Flora_Chunks/-3_-6/O0725_LOD1_000.glb
+Hidden_Village_Trees_Bank|B42 · herb · .gs_pl1_img.050,有保留面引用,3,Hidden_Village_Trees_Bank|.gs_pl1_img.003,,O0232 | O0271 | O0289,E2/Prototypes/B3/O0232_000.glb | E2/Prototypes/B3/O0271_000.glb | E2/Prototypes/B3/O0289_000.glb
+Hidden_Village_Trees_Bank|B42 · herb · .gs_pl1_img.156,有保留面引用,4,Hidden_Village_Trees_Bank|.gs_pl1_img.156,,O0301 | O0307 | O0719 | O0847,E1/World_Chunks_128m/1_3/O0847_Near_000.glb | E2/Prototypes/B3/O0301_000.glb | E2/Prototypes/B3/O0307_000.glb | E2/Prototypes/Detail/O0719_000.glb
+Hidden_Village_Trees_Bank|B42 · herb · .gs_pl1_img.203,有保留面引用,6,Hidden_Village_Trees_Bank|.gs_pl1_img.203,,O0283 | O0698 | O0719 | O0745 | O0847,E1/B42_Flora_Chunks/-5_1/O0745_LOD0_000.glb | E1/B42_Flora_Chunks/-5_1/O0745_LOD1_000.glb | E1/World_Chunks_128m/1_3/O0847_Near_000.glb | E2/Prototypes/B3/O0283_000.glb
+Hidden_Village_Trees_Bank|B42 · herb · pigment,有保留面引用,16,,,O0232 | O0259 | O0265 | O0271 | O0277 | O0283 | O0289 | O0301 | O0307 | O0698 | O0719 | O0737 | O0847,E1/B42_Flora_Chunks/5_3/O0737_LOD0_000.glb | E1/B42_Flora_Chunks/5_3/O0737_LOD1_000.glb | E1/B42_Flora_Chunks/5_4/O0737_LOD0_000.glb | E1/B42_Flora_Chunks/5_4/O0737_LOD1_000.glb
+Hidden_Village_Trees_Bank|B42 · plume · .gs_pl1_img.156,有保留面引用,1,Hidden_Village_Trees_Bank|.gs_pl1_img.156,,O0262,E2/Prototypes/B3/O0262_000.glb
+Hidden_Village_Trees_Bank|B42 · reed · .gs_pl1_img.050,有保留面引用,12,Hidden_Village_Trees_Bank|.gs_pl1_img.003,,O0235 | O0723 | O0751 | O0752 | O1467 | O1468,E1/B42_Flora_Chunks/5_-1/O0751_LOD0_000.glb | E1/B42_Flora_Chunks/5_-1/O0751_LOD1_000.glb | E1/B42_Flora_Chunks/5_-2/O0752_LOD0_000.glb | E1/B42_Flora_Chunks/5_-2/O0752_LOD1_000.glb
+Hidden_Village_Trees_Bank|B42 · silver · .gs_pl1_img.156,有保留面引用,3,Hidden_Village_Trees_Bank|.gs_pl1_img.156,,O0262 | O1469 | O1470,E2/Prototypes/B3/O0262_000.glb | E2/Prototypes/Detail/O1469_000.glb | E2/Prototypes/Detail/O1470_000.glb
+Builtin|Unassigned,代理模型預設槽,0,,,O0864 | O0865 | O0866 | O0867 | O0868 | O0869 | O0870 | O0871 | O0872 | O0873 | O0874 | O0875 | O0876 | O0877 | O0878 | O0879 | O0880 | O0881 | O0882 | O0883 | O0884 | O0885 | O0886 | O0887 | O0888 | O0889 | O0890 | O0891 | O0892 | O0893 | O0894 | O0895 | O0896 | O0897 | O0898 | O0899 | O0900 | O0901 | O0902 | O0903 | O0904 | O0905 | O0906 | O0907 | O0908 | O0909 | O0910 | O0911 | O0912 | O0913 | O0914 | O0915 | O0916 | O0917 | O0918 | O0919 | O0920 | O0921 | O0922 | O0923 | O0924 | O0925 | O0926 | O0927 | O0928 | O0929 | O0930 | O0931 | O0932 | O0933 | O0934 | O0935 | O0936 | O0937 | O0938 | O0939 | O0940 | O0941 | O0942 | O0943 | O0944 | O0945 | O1430,
+Physics|Solid,E2 無使用者,0,,,,

@@ -1,0 +1,1306 @@
+﻿material key,E2,objects,scene,render enabled objects,datablock owners,owner sample,object sample
+A|.gs_autumn_dead_leaves_03.001,True,0,0,0,1,Object:GS Autumn bush full 01,
+A|.gs_bark_autumn.001,True,0,0,0,1,Object:GS Autumn bush full 01,
+A|.gs_dandelion_01_leaves.002,True,0,0,0,1,Object:GS PaperWhite,
+A|.gs_flower_petal,True,0,0,0,1,Object:GS Rockplain wildflowers 03,
+A|.gs_forest_ferns_a.001,True,0,0,0,1,Object:GS Forest ferns A 01,
+A|.gs_grass_01.002,True,0,0,0,1,Object:GS Grass Clump 01,
+A|.gs_grass__dead_02,True,0,0,0,1,Object:GS Grass Wild Clump Dry 01,
+A|.gs_grass__dryland.001,True,0,0,0,1,Object:GS Dryland meadow 01,
+A|.gs_leaf_set,True,0,0,0,1,Object:GS Rockplain wildflowers 03,
+A|.gs_paperwhite_leaf,True,0,0,0,1,Object:GS PaperWhite,
+A|.gs_poppy_pollen.001,True,0,0,0,1,Object:GS PaperWhite,
+A|.gs_rockplain_clover_creeper_leaves.002,True,0,0,0,2,Object:GS Rockplain creeper 01 | Object:GS Rockplain creeper 02,
+A|.gs_rockplain_clover_creeper_stem.001,True,0,0,0,2,Object:GS Rockplain creeper 01 | Object:GS Rockplain creeper 02,
+A|.gs_rockplain_clover_creeper_stem.002,True,0,0,0,1,Object:GS Rockplain wildflowers 03,
+A|.gs_wild_flower_white.001,True,0,0,0,1,Object:GS PaperWhite,
+A|Alluvial gravel • mineral.001,True,1,1,1,1,Mesh:Mesh_1170,Rockfall and gravel bar cobbles • prototype
+A|B2 wet · Karst limestone • Color,True,0,0,0,0,,
+A|B2 wet · Material_29,True,1,1,1,1,Object:洞窟泉瀑 · 水簾與青石 • Water_Systems,洞窟泉瀑 · 水簾與青石 • Water_Systems
+A|B2 wet · Material_350,True,4,4,4,4,Mesh:Mesh_767 | Mesh:Mesh_768 | Mesh:Mesh_769 | Mesh:Mesh_770,Mill waterline slate 1 | Mill waterline slate 2 | Mill waterline slate 3 | Mill waterline slate 4
+A|B2 wet · Material_394,True,1,1,1,1,Object:Aqueduct extension with segmental arches and dressed coping,Aqueduct extension with segmental arches and dressed coping
+A|B2 wet · Material_444,True,1,1,1,1,"Object:Intake dams, forebay, open stone leat and stilling basin","Intake dams, forebay, open stone leat and stilling basin"
+A|B2 wet · Material_75,True,4,4,4,4,Mesh:Mesh_748 | Object:Calcite watershed v69 • Water_Systems | Object:Clock intake · curved transition and retained high aqueduct | Object:Tailrace · carved chute and gravel banks,Calcite watershed v69 • Water_Systems | Clock intake · curved transition and retained high aqueduct | Lower mill bearing and sluice | Tailrace · carved chute and gravel banks
+A|B2 wet · West falls limestone • Color,True,1,1,1,1,Mesh:Mesh_44,Spring gravel shore
+A|B2 · cave,True,3,3,3,3,Mesh:Mesh_1189 | Mesh:Mesh_1190 | Mesh:Mesh_1191,Aqueduct water 00 | Aqueduct water 01 | Aqueduct water 02
+A|B2 · estuary,True,2,2,2,2,Mesh:Mesh_1114 | Object:Calcite watershed v69 • Water_Systems,Calcite watershed v69 • Water_Systems | Clock tailrace · notch to calcite confluence
+A|B2 · foam,True,15,15,15,15,Mesh:Mesh_1110 | Mesh:Mesh_1118 | Mesh:Mesh_1525 | Mesh:Mesh_48 | Object:Aerated falls and plunge rings | Object:Aerated plunge | Object:Calcite watershed v69 • Water_Systems | Object:Catch basin and splash rings | Object:CentralJet | Object:Folded middle shelf,Aerated falls and plunge rings | Aerated plunge | Aerated threads in the wheel spill | Calcite watershed v69 • Water_Systems | Catch basin and splash rings | CentralJet | Circular splash front | Folded middle shelf | FountainRipple0 | Impact foam
+A|B2 · foam.001,True,17,17,17,17,Mesh:Mesh_1526 | Mesh:Mesh_348 | Mesh:Mesh_359 | Mesh:Mesh_754 | Mesh:Mesh_755 | Mesh:Mesh_756 | Mesh:Mesh_757 | Mesh:Mesh_758 | Mesh:Mesh_759 | Mesh:Mesh_760,Broken plunge foam | Cascade white threads | Paddle splash crest 1 | Paddle splash crest 2 | Paddle splash crest 3 | Paddle wake 1 | Paddle wake 2 | Paddle wake 3 | Paddle wake 4 | Paddle wake 5
+A|B2 · forebay,True,6,6,6,6,Mesh:Mesh_1208 | Mesh:Mesh_1209 | Mesh:Mesh_1210 | Mesh:Mesh_1211 | Mesh:Mesh_1212 | Mesh:Mesh_1213,Aqueduct water 19 | Aqueduct water 20 | Aqueduct water 21 | Aqueduct water 22 | Aqueduct water 23 | Aqueduct water 24
+A|B2 · glint,True,4,4,4,4,Mesh:Mesh_1072 | Mesh:Mesh_1141 | Object:Lower valley rice terraces 1 | Object:Lower valley rice terraces 2,Broken reflections and water rings | Lower valley rice terraces 1 | Lower valley rice terraces 2 | Surface rings below three drip points
+A|B2 · indigo,True,1,1,1,1,Object:Calcite watershed v69 • Water_Systems,Calcite watershed v69 • Water_Systems
+A|B2 · lace,True,1,1,1,1,Object:洞窟泉瀑 · 水簾與青石 • Water_Systems,洞窟泉瀑 · 水簾與青石 • Water_Systems
+A|B2 · lake,True,1,1,1,1,Mesh:Mesh_1500,TranquilityLakeWater
+A|B2 · leat,True,15,15,15,15,Mesh:Mesh_1192 | Mesh:Mesh_1194 | Mesh:Mesh_1195 | Mesh:Mesh_1196 | Mesh:Mesh_1197 | Mesh:Mesh_1198 | Mesh:Mesh_1200 | Mesh:Mesh_1201 | Mesh:Mesh_1202 | Mesh:Mesh_1203,Aqueduct water 03 | Aqueduct water 05 | Aqueduct water 06 | Aqueduct water 07 | Aqueduct water 08 | Aqueduct water 09 | Aqueduct water 11 | Aqueduct water 12 | Aqueduct water 13 | Aqueduct water 14
+A|B2 · mineral,True,1,1,1,1,Object:Calcite watershed v69 • Water_Systems,Calcite watershed v69 • Water_Systems
+A|B2 · paddy,True,2,2,2,2,Object:Lower valley rice terraces 1 | Object:Lower valley rice terraces 2,Lower valley rice terraces 1 | Lower valley rice terraces 2
+A|B2 · plunge,True,1,1,1,1,Mesh:Mesh_43,Spring pool
+A|B2 · pond,True,2,2,2,2,Mesh:Mesh_401 | Mesh:Mesh_402,Pine Hollow Spring | Tea Terrace Reservoir
+A|B2 · pond.001,True,1,1,1,1,Mesh:Mesh_1140,Quiet freshwater lens
+A|B2 · pool,True,2,2,2,2,Mesh:Mesh_1092 | Mesh:Mesh_295,Rain pools | Sheltered library mirror pool
+A|B2 · pool.001,True,10,10,10,10,Mesh:Mesh_1033 | Mesh:Mesh_1044 | Mesh:Mesh_1050 | Mesh:Mesh_1064 | Mesh:Mesh_526 | Mesh:Mesh_791 | Object:Catch basin and splash rings | Object:Main pool | Object:Neighbourhood draw well and wash trough | Object:bath,Catch basin and splash rings | Farmhouse wall espalier and kitchen plots | Main pool | Neighbourhood draw well and wash trough | Rain held inside the coopered barrel | Reed basin and sheltered water | Two perched rain pools | Water in the cracked spring trough | bath | paper
+A|B2 · river,True,1,1,1,1,Object:West canyon river,West canyon river
+A|B2 · spill,True,9,9,9,9,Mesh:Mesh_1115 | Mesh:Mesh_1193 | Mesh:Mesh_1199 | Mesh:Mesh_1205 | Mesh:Mesh_1215 | Mesh:Mesh_750 | Mesh:Mesh_751 | Mesh:Mesh_752 | Mesh:Mesh_753,Aqueduct water 04 | Aqueduct water 10 | Aqueduct water 16 | Aqueduct water 26 | Clock tailrace · aerated spill at chute foot | Paddle spill 1 | Paddle spill 2 | Paddle spill 3 | Paddle spill 4
+A|B2 · stream,True,8,8,8,8,Mesh:Mesh_1050 | Mesh:Mesh_1113 | Mesh:Mesh_34 | Object:Banded water tank and field leat outlet | Object:Folded middle shelf | Object:Headwater runnel | Object:Three shelves at the lake | Object:Upper shale lip,Banded water tank and field leat outlet | Folded middle shelf | Headwater runnel | Millrace moving water and fall | Tarn overflow · low rock sill | Three shelves at the lake | Upper shale lip | Water in the cracked spring trough
+A|B2 · stream.001,True,8,8,8,8,Mesh:Mesh_347 | Mesh:Mesh_350 | Mesh:Mesh_390 | Mesh:Mesh_392 | Mesh:Mesh_394 | Mesh:Mesh_396 | Mesh:Mesh_398 | Mesh:Mesh_400,Field leat water | Lower field turnout water | Pine brook water | Spring feeder water | Spring pool and outlet | Terrace irrigation race water | Water over the lip | Wetland drain water
+A|B2 · tarn,True,1,1,1,1,Mesh:Mesh_33,Summit tarn · impounded spring
+A|B2 · waterfall,True,8,8,8,8,Object:Translucent waterfall 1 | Object:Translucent waterfall 2 | Object:Translucent waterfall 3 | Object:Translucent waterfall 4 | Object:Translucent waterfall 5 | Object:Translucent waterfall 6 | Object:Translucent waterfall 7 | Object:Translucent waterfall 8,Translucent waterfall 1 | Translucent waterfall 2 | Translucent waterfall 3 | Translucent waterfall 4 | Translucent waterfall 5 | Translucent waterfall 6 | Translucent waterfall 7 | Translucent waterfall 8
+A|B2 · weir,True,1,1,1,1,Object:Calcite watershed v69 • Water_Systems,Calcite watershed v69 • Water_Systems
+A|B2 · 潭面水氣,True,8,8,8,8,Mesh:霧帶 | Mesh:霧帶.001 | Mesh:霧帶.002 | Mesh:霧帶.003 | Mesh:霧帶.004 | Mesh:霧帶.005 | Mesh:霧帶.006 | Mesh:霧帶.007,落點水氣 1 | 落點水氣 2 | 落點水氣 3 | 落點水氣 4 | 落點水氣 5 | 落點水氣 6 | 落點水氣 7 | 落點水氣 8
+A|B3 Weathering Bedded rock spur 1,True,1,1,1,1,Object:Bedded rock spur 1,Bedded rock spur 1
+A|B3 Weathering Bedded rock spur 2,True,1,1,1,1,Object:Bedded rock spur 2,Bedded rock spur 2
+A|B3 Weathering Bedded rock spur 3,True,1,1,1,1,Mesh:Mesh_377,Bedded rock spur 3
+A|B3 Weathering Bedded rock spur 4,True,1,1,1,1,Mesh:Mesh_378,Bedded rock spur 4
+A|B3 Weathering Bedded rock spur 5,True,1,1,1,1,Mesh:Mesh_379,Bedded rock spur 5
+A|B3 Weathering Bedded rock spur 6,True,1,1,1,1,Mesh:Mesh_380,Bedded rock spur 6
+A|B3 Weathering Bedrock · cave vault and cliff should,True,1,1,1,1,Object:Bedrock · cave vault and cliff shoulders,Bedrock · cave vault and cliff shoulders
+A|B3 Weathering Dry stone wall with coursed rubble an,True,1,1,1,1,Object:Dry stone wall with coursed rubble and mossy caps,Dry stone wall with coursed rubble and mossy caps
+A|B3 Weathering Fractured moss ledges on the two bank,True,1,1,1,1,Object:Fractured moss ledges on the two banks,Fractured moss ledges on the two banks
+A|B3 Weathering Fractured ridge outcrops,True,1,1,1,1,Object:Fractured ridge outcrops,Fractured ridge outcrops
+A|B3 Weathering Half-buried moss ledges and broken fi,True,1,1,1,1,Object:Half-buried moss ledges and broken field stones,Half-buried moss ledges and broken field stones
+A|B3 Weathering North ridge exposed boulder lens,True,1,1,1,1,Mesh:Mesh_382,North ridge exposed boulder lens
+A|B3 Weathering Outer mossy ledge,True,1,1,1,1,Mesh:Mesh_209,Outer mossy ledge
+A|B3 Weathering Rockfall and gravel bar cobbles • pro,True,1,1,1,1,Mesh:Mesh_1171,Rockfall and gravel bar cobbles • prototype.001
+A|B3 Weathering Sandstone cliffs and alluvial banks,True,1,1,1,1,Object:Sandstone cliffs and alluvial banks,Sandstone cliffs and alluvial banks
+A|B3 Weathering Sheltered backwater outcrops and wood,True,1,1,1,1,Object:Sheltered backwater outcrops and woodland,Sheltered backwater outcrops and woodland
+A|B3 Weathering Split foundation boulder 448,True,1,1,1,1,Object:Split foundation boulder 448,Split foundation boulder 448
+A|B3 Weathering Split foundation boulder 494,True,1,1,1,1,Object:Split foundation boulder 494,Split foundation boulder 494
+A|B3 Weathering Waterworn rock shoulders and planted ,True,1,1,1,1,Object:Waterworn rock shoulders and planted banks,Waterworn rock shoulders and planted banks
+A|B4 Aqueduct • Material_397,True,1,1,1,1,"Object:Battered limestone base, open arched bays and sundial terrace","Battered limestone base, open arched bays and sundial terrace"
+A|B4 Aqueduct • Material_430,True,1,1,1,1,Mesh:Mesh_1175,Open spandrels · paired stone uprights
+A|B4 Aqueduct • Material_431,True,1,1,1,1,Mesh:Mesh_1176,Stepped skewbacks · rock keys
+A|B4 Aqueduct • Material_432,True,1,1,1,1,Mesh:Mesh_1177,Bridgehead levelling courses
+A|B4 Aqueduct • Material_433,True,1,1,1,1,Mesh:Mesh_1178,Stilling basin · transverse bearing
+A|B4 Aqueduct • Material_434,True,1,1,1,1,Mesh:Mesh_1179,Stilling basin · three flying buttresses
+A|B4 Aqueduct • Material_437,True,1,1,1,1,Mesh:Mesh_1182,Gallery flags and soffit
+A|B4 Aqueduct • Material_438,True,1,1,1,1,Object:Load-bearing coursed spandrels,Load-bearing coursed spandrels
+A|B4 Aqueduct • Material_447,True,1,1,1,1,Object:Outer spring stair · switchbacks,Outer spring stair · switchbacks
+A|B4 Aqueduct • Material_448,True,1,1,1,1,Object:Outer spring stair · switchbacks · coping,Outer spring stair · switchbacks · coping
+A|B4 Aqueduct • Material_75,True,1,1,1,1,Object:Carved arcade balustrades,Carved arcade balustrades
+A|B4 Aqueduct • Sandstone • Color,True,1,1,1,1,Mesh:Mesh_1180,Stilling basin · buried buttress sockets
+A|B4 Bamboo • Wayside huts_Props,True,3,3,3,3,Mesh:Mesh_1482 | Mesh:Mesh_1488 | Mesh:Mesh_1494,北麓採藥寮_Props | 南灣漁樵寮_Props | 東南漁寮_Props
+A|B4 Bark • B3 bark old,True,2,2,2,2,Object:Interlaced load-bearing roots and tree boles | Object:Leaning camphor - trunk and living boughs,Interlaced load-bearing roots and tree boles | Leaning camphor - trunk and living boughs
+A|B4 Block • Material_252,True,1,1,1,1,Mesh:Mesh_420,stone sill #998e7a • prototype
+A|B4 Block • Material_378,True,1,1,1,1,Mesh:Mesh_1079,Inclined ashlar piers and crowned lintel
+A|B4 Block • Material_454,True,1,1,1,1,Mesh:Mesh_1229,Projecting bedrock seats for trestle feet
+A|B4 Block • Material_504,True,1,1,1,1,Mesh:Mesh_1372,Summit terrace and continuous retaining core
+A|B4 Block • Material_522.001,True,1,1,1,1,Mesh:Mesh_1406,Retaining wall staggered ashlar • prototype
+A|B4 Block • Material_75,True,4,4,4,4,"Object:Broken red brick tide walls | Object:Greenhouse masonry sills and four planted beds | Object:Reading hall columns, classical archivolts and ruined wings | Object:Submerged footings, mirror basin and drowned steps","Broken red brick tide walls | Greenhouse masonry sills and four planted beds | Reading hall columns, classical archivolts and ruined wings | Submerged footings, mirror basin and drowned steps"
+A|B4 Block • Wayside huts_Plinth,True,9,9,9,9,Mesh:Mesh_1445 | Mesh:Mesh_1450 | Mesh:Mesh_1455 | Mesh:Mesh_1460 | Mesh:Mesh_1466 | Mesh:Mesh_1472 | Mesh:Mesh_1478 | Mesh:Mesh_1484 | Mesh:Mesh_1490,"South road shelter • earth plinth, frame and thatch_Plinth | 北環歇腳亭_Plinth | 北麓採藥寮_Plinth | 南灣漁樵寮_Plinth | 東南漁寮_Plinth | 東原守田屋_Plinth | 草坡巡牧屋_Plinth | 西南牧草屋_Plinth | 西口岔路亭_Plinth"
+A|B4 Bronze • Material_108,True,1,1,1,1,Mesh:Mesh_237,North Ridge Bell Pavilion #887646
+A|B4 Bronze • Material_109,True,1,1,1,1,Mesh:Mesh_238,North Ridge Bell Pavilion #73623e
+A|B4 Bronze • Material_374,True,1,1,1,1,Mesh:Mesh_1074,Suspended bronze 1
+A|B4 Bronze • Material_375,True,1,1,1,1,Mesh:Mesh_1075,Suspended bronze 2
+A|B4 Bronze • Material_376,True,1,1,1,1,Mesh:Mesh_1076,Suspended bronze 3
+A|B4 Bronze • Material_377,True,1,1,1,1,Mesh:Mesh_1077,Suspended bronze 4
+A|B4 Bronze • Material_379,True,1,1,1,1,"Object:Open organ pipes, incised wind channels and figured bronze","Open organ pipes, incised wind channels and figured bronze"
+A|B4 Bronze • Material_389,True,1,1,1,1,"Object:Engraved hour dial, triangular bronze gnomon and polar bearings","Engraved hour dial, triangular bronze gnomon and polar bearings"
+A|B4 Bronze • Material_390,True,1,1,1,1,Object:Graduated celestial band 1,Graduated celestial band 1
+A|B4 Bronze • Material_391,True,1,1,1,1,Object:Graduated celestial band 2,Graduated celestial band 2
+A|B4 Bronze • Material_392,True,1,1,1,1,Object:Graduated celestial band 3,Graduated celestial band 3
+A|B4 Bronze • Material_393,True,1,1,1,1,Object:Graduated celestial band 4,Graduated celestial band 4
+A|B4 Bronze • Material_395,True,1,1,1,1,Object:Wheel pinion,Wheel pinion
+A|B4 Bronze • Material_396,True,1,1,1,1,Object:Countershaft pinion,Countershaft pinion
+A|B4 Bronze • Material_518,True,2,2,2,2,Mesh:Mesh_1394 | Mesh:Mesh_1395,Bronze door pull | Bronze door pull.001
+A|B4 Bronze • Material_520,True,1,1,1,1,Mesh:Mesh_1404,Suspended bronze bell
+A|B4 Bronze • Material_523.003,True,1,1,1,1,Mesh:Mesh_1409,Spire gilded finial • prototype
+A|B4 Bronze • Material_75,True,2,2,2,2,Mesh:Mesh_1073 | Object:Two oil lanterns brass fittings and water pail,Bronze weather vane | Two oil lanterns brass fittings and water pail
+A|B4 Calcite • B2 wet · Karst limestone • Color,True,1,1,1,1,Object:Calcite watershed v69 • Water_Systems,Calcite watershed v69 • Water_Systems
+A|B4 Ceramic • Material_255,True,1,1,1,1,Mesh:Mesh_424,tile course #955449 • prototype
+A|B4 Ceramic • Material_256,True,1,1,1,1,Mesh:Mesh_425,ridge cap #554f48 • prototype
+A|B4 Ceramic • Material_262,True,1,1,1,1,Mesh:Mesh_434,tile course #586165 • prototype
+A|B4 Ceramic • Material_266,True,1,1,1,1,Mesh:Mesh_440,tile course #47555b • prototype
+A|B4 Ceramic • Material_268,True,1,1,1,1,Mesh:Mesh_443,Courtyard tile coping #62605a • prototype
+A|B4 Ceramic • Material_276,True,1,1,1,1,Mesh:Mesh_451,tree trunk #62503e — original • prototype
+A|B4 Ceramic • Material_486.001,True,1,1,1,1,Mesh:Mesh_1261,Rounded grey cover-tile courses • prototype
+A|B4 Ceramic • Material_489.001,True,1,1,1,1,Mesh:Mesh_1264,Raised verge ridges • prototype
+A|B4 Ceramic • Material_490.001,True,1,1,1,1,Mesh:Mesh_1265,Raised ridge cap tiles • prototype
+A|B4 Ceramic • Material_491.001,True,1,1,1,1,Mesh:Mesh_1266,Turned ridge ends • prototype
+A|B4 Ceramic • Material_6,True,1,1,1,1,Object:ThreeStoreyArchive part.006,ThreeStoreyArchive part.006
+A|B4 Ceramic • Wayside huts_Props,True,4,4,4,4,Mesh:Mesh_1448 | Mesh:Mesh_1453 | Mesh:Mesh_1458 | Mesh:Mesh_1482,"South road shelter • earth plinth, frame and thatch_Props | 北環歇腳亭_Props | 北麓採藥寮_Props | 西口岔路亭_Props"
+A|B4 Daub • Wayside huts_Wall,True,6,6,6,6,Mesh:Mesh_1462 | Mesh:Mesh_1468 | Mesh:Mesh_1474 | Mesh:Mesh_1480 | Mesh:Mesh_1486 | Mesh:Mesh_1492,北麓採藥寮_Wall | 南灣漁樵寮_Wall | 東南漁寮_Wall | 東原守田屋_Wall | 草坡巡牧屋_Wall | 西南牧草屋_Wall
+A|B4 Earth • Material_267,True,1,1,1,1,Mesh:Mesh_442,Courtyard earth wall #ae9b80 • prototype
+A|B4 Floor • Material_436,True,1,1,1,1,Object:Passable gallery floor,Passable gallery floor
+A|B4 Glass • Material_353,True,1,1,1,1,Mesh:Mesh_827,Nursery glazing
+A|B4 Glass • Material_385,True,1,1,1,1,Mesh:Mesh_1087,Surviving moss green glazing
+A|B4 Glass • Material_510,True,6,6,6,6,Mesh:Mesh_1379 | Mesh:Mesh_1380 | Mesh:Mesh_1381 | Mesh:Mesh_1383 | Mesh:Mesh_1384 | Mesh:Mesh_1385,Recessed arched glazing | Recessed arched glazing.001 | Recessed arched glazing.002 | Recessed arched glazing.003 | Recessed arched glazing.004 | Recessed arched glazing.005
+A|B4 Glass • Material_511,True,1,1,1,1,Mesh:Mesh_1386,Oculus in front gable
+A|B4 Glass • Material_519,True,4,4,4,4,Mesh:Mesh_1397 | Mesh:Mesh_1399 | Mesh:Mesh_1401 | Mesh:Mesh_1403,Tower slit window | Tower slit window.001 | Tower slit window.002 | Tower slit window.003
+A|B4 Hemp • Material_75,True,1,1,1,1,Object:Hemp rope bays and vine lashings,Hemp rope bays and vine lashings
+A|B4 Iron • Material_384,True,1,1,1,1,Object:Broken wrought iron dome and oculus,Broken wrought iron dome and oculus
+A|B4 Iron • Material_461.001,True,1,1,1,1,Mesh:Mesh_1236,Shadowed mortises in stone • prototype
+A|B4 Iron • Material_75,True,1,1,1,1,Object:Double oak waterwheel with scoops and iron straps,Double oak waterwheel with scoops and iron straps
+A|B4 Iron • Material_92,True,1,1,1,1,Mesh:Mesh_239,North Ridge Bell Pavilion #373c39
+A|B4 Iron • Oxidised iron fittings,True,2,2,2,2,"Object:Five open iron bows with purlins and broken glazing bars | Object:Oxidised bands, ladder, ties and outlet","Five open iron bows with purlins and broken glazing bars | Oxidised bands, ladder, ties and outlet"
+A|B4 Joined oak • Material_100,True,1,1,1,1,Mesh:Mesh_183,Herbal Apothecary #97735a
+A|B4 Joined oak • Material_101,True,1,1,1,1,Mesh:Mesh_198,Farm Tool Smithy #8c6652
+A|B4 Joined oak • Material_294,True,1,1,1,1,Mesh:Mesh_469,watercourse crossing plank #9c8665 • prototype
+A|B4 Joined oak • Material_295,True,1,1,1,1,Mesh:Mesh_470,watercourse crossing plank #907958 • prototype
+A|B4 Joined oak • Material_3,True,1,1,1,1,Object:ThreeStoreyArchive part.003,ThreeStoreyArchive part.003
+A|B4 Joined oak • Material_32,True,11,11,11,11,Mesh:Mesh_115 | Mesh:Mesh_130 | Mesh:Mesh_156 | Mesh:Mesh_177 | Mesh:Mesh_193 | Mesh:Mesh_205 | Mesh:Mesh_232 | Mesh:Mesh_61 | Mesh:Mesh_79 | Mesh:Mesh_93,Academy Wings and Stele Cloisters #604232 | Bridgehead Shrine #604232 | Creekside Rice Mill #604232 | Farm Tool Smithy #604232 | Herbal Apothecary #604232 | Market Arcade and Stage #604232 | North Ridge Bell Pavilion #604232 | Spring Ravine Gate #604232 | Spring Teahouse #604232 | Tea Firing Court #604232
+A|B4 Joined oak • Material_33,True,3,3,3,3,Mesh:Mesh_233 | Mesh:Mesh_62 | Mesh:Mesh_84,North Ridge Bell Pavilion #ac845c | Spring Teahouse #ac845c | Twin Granaries #ac845c
+A|B4 Joined oak • Material_38,True,7,7,7,7,Mesh:Mesh_103 | Mesh:Mesh_120 | Mesh:Mesh_220 | Mesh:Mesh_86 | Object:Market Arcade and Stage #69503c | Object:Spring Teahouse #69503c | Object:Tea Firing Court #69503c,Academy Wings and Stele Cloisters #69503c | Bridgehead Shrine #69503c | Creekside Rice Mill #69503c | Market Arcade and Stage #69503c | Spring Teahouse #69503c | Tea Firing Court #69503c | Twin Granaries #69503c
+A|B4 Joined oak • Material_4,True,1,1,1,1,Mesh:Mesh_4,ThreeStoreyArchive part.004
+A|B4 Joined oak • Material_41,True,1,1,1,1,Mesh:Mesh_70,Spring Teahouse #b99170
+A|B4 Joined oak • Material_42,True,7,7,7,7,Mesh:Mesh_104 | Mesh:Mesh_121 | Mesh:Mesh_144 | Mesh:Mesh_167 | Mesh:Mesh_223 | Mesh:Mesh_71 | Mesh:Mesh_87,Academy Wings and Stele Cloisters #b39867 | Bridgehead Shrine #b39867 | Creekside Rice Mill #b39867 | Market Arcade and Stage #b39867 | Spring Teahouse #b39867 | Tea Firing Court #b39867 | Twin Granaries #b39867
+A|B4 Joined oak • Material_43,True,3,3,3,3,Mesh:Mesh_168 | Mesh:Mesh_224 | Mesh:Mesh_72,Academy Wings and Stele Cloisters #98664f | Spring Teahouse #98664f | Tea Firing Court #98664f
+A|B4 Joined oak • Material_44,True,1,1,1,1,Mesh:Mesh_73,Low slatted timber rack
+A|B4 Joined oak • Material_45,True,1,1,1,1,Mesh:Mesh_78,Twin Granaries #ab8159
+A|B4 Joined oak • Material_48,True,1,1,1,1,Mesh:Mesh_83,Twin Granaries #b58442
+A|B4 Joined oak • Material_493,True,1,1,1,1,Object:Weathered cross-laid planks,Weathered cross-laid planks
+A|B4 Joined oak • Material_5,True,1,1,1,1,Object:ThreeStoreyArchive part.005,ThreeStoreyArchive part.005
+A|B4 Joined oak • Material_506,True,1,1,1,1,Mesh:Mesh_1374,Traditional moored wooden rowboat
+A|B4 Joined oak • Material_507,True,1,1,1,1,Mesh:Mesh_1375,Traditional moored wooden rowboat.001
+A|B4 Joined oak • Material_509,True,1,1,1,1,Mesh:Mesh_1377,Recessed arched oak double doors
+A|B4 Joined oak • Material_53,True,1,1,1,1,Mesh:Mesh_92,Bridgehead Shrine #a7845d
+A|B4 Joined oak • Material_62,True,1,1,1,1,Mesh:Mesh_105,Bridgehead Shrine #b78561
+A|B4 Joined oak • Material_63,True,2,2,2,2,Mesh:Mesh_106 | Mesh:Mesh_143,Bridgehead Shrine #a58a54 | Market Arcade and Stage #a58a54
+A|B4 Joined oak • Material_70,True,8,8,8,8,Mesh:Mesh_113 | Mesh:Mesh_128 | Mesh:Mesh_154 | Mesh:Mesh_175 | Mesh:Mesh_191 | Mesh:Mesh_203 | Mesh:Mesh_214 | Mesh:Mesh_230,Academy Wings and Stele Cloisters #594133 | Creekside Rice Mill #594133 | Farm Tool Smithy #594133 | Herbal Apothecary #594133 | Market Arcade and Stage #594133 | North Ridge Bell Pavilion #594133 | Spring Ravine Gate #594133 | Tea Firing Court #594133
+A|B4 Joined oak • Material_73,True,4,4,4,4,Mesh:Mesh_118 | Mesh:Mesh_162 | Mesh:Mesh_179 | Mesh:Mesh_200,Creekside Rice Mill #ac9168 | Farm Tool Smithy #ac9168 | Herbal Apothecary #ac9168 | Tea Firing Court #ac9168
+A|B4 Joined oak • Material_74,True,1,1,1,1,Mesh:Mesh_122,Creekside Rice Mill #8b674a
+A|B4 Joined oak • Material_75,True,59,59,59,59,Mesh:Mesh_1049 | Mesh:Mesh_1055 | Mesh:Mesh_1056 | Mesh:Mesh_1063 | Mesh:Mesh_1069 | Mesh:Mesh_1096 | Mesh:Mesh_1217 | Mesh:Mesh_169 | Mesh:Mesh_500 | Mesh:Mesh_501,Brewery cask receiving shed | Bridgehead timber wings and riprap | Cantilever stair treads landings and drawing platform | Cart shed - timber frame | Cherry lane wayside stone shelter | Driftwood landings and basalt stepping stones | Embedded dock piles and frayed mooring bollards | Fourteen weathered slipway planks | Hand-hewn planks and octagonal canopy landings | Handcart on axle stands
+A|B4 Joined oak • Material_8,True,1,1,1,1,Mesh:Mesh_8,ThreeStoreyArchive part.008
+A|B4 Joined oak • Material_80,True,1,1,1,1,Mesh:Mesh_135,Market Arcade and Stage #8a5650
+A|B4 Joined oak • Material_81,True,1,1,1,1,Mesh:Mesh_136,Market Arcade and Stage #947755
+A|B4 Joined oak • Material_82,True,1,1,1,1,Mesh:Mesh_137,Market Arcade and Stage #b38960
+A|B4 Joined oak • Material_83,True,1,1,1,1,Mesh:Mesh_138,Market Arcade and Stage #ae8a59
+A|B4 Joined oak • Material_87,True,1,1,1,1,Object:Market Arcade and Stage #c59a4c,Market Arcade and Stage #c59a4c
+A|B4 Joined oak • Material_88,True,1,1,1,1,Mesh:Mesh_148,Market Arcade and Stage #8c7143
+A|B4 Joined oak • Material_91,True,1,1,1,1,Mesh:Mesh_158,Tea Firing Court #985f46
+A|B4 Joined oak • Material_93,True,2,2,2,2,Mesh:Mesh_160 | Mesh:Mesh_195,Farm Tool Smithy #925e49 | Tea Firing Court #925e49
+A|B4 Joined oak • Material_94,True,2,2,2,2,Mesh:Mesh_161 | Mesh:Mesh_196,Farm Tool Smithy #a37b60 | Tea Firing Court #a37b60
+A|B4 Joined oak • Material_97,True,1,1,1,1,Mesh:Mesh_165,Tea Firing Court #92694a
+A|B4 Joined oak • Material_99,True,1,1,1,1,Mesh:Mesh_182,Herbal Apothecary #a38b55
+A|B4 Joined oak • Warm checker paving,True,2,2,2,2,Object:Checker tile apron | Object:Three descending rear steps,Checker tile apron | Three descending rear steps
+A|B4 Joined oak • Wayside huts_Props,True,9,9,9,9,Mesh:Mesh_1448 | Mesh:Mesh_1453 | Mesh:Mesh_1458 | Mesh:Mesh_1464 | Mesh:Mesh_1470 | Mesh:Mesh_1476 | Mesh:Mesh_1482 | Mesh:Mesh_1488 | Mesh:Mesh_1494,"South road shelter • earth plinth, frame and thatch_Props | 北環歇腳亭_Props | 北麓採藥寮_Props | 南灣漁樵寮_Props | 東南漁寮_Props | 東原守田屋_Props | 草坡巡牧屋_Props | 西南牧草屋_Props | 西口岔路亭_Props"
+A|B4 Joined oak • Wayside huts_TimberFrame,True,9,9,9,9,Mesh:Mesh_1446 | Mesh:Mesh_1451 | Mesh:Mesh_1456 | Mesh:Mesh_1461 | Mesh:Mesh_1467 | Mesh:Mesh_1473 | Mesh:Mesh_1479 | Mesh:Mesh_1485 | Mesh:Mesh_1491,"South road shelter • earth plinth, frame and thatch_TimberFra | 北環歇腳亭_TimberFrame | 北麓採藥寮_TimberFrame | 南灣漁樵寮_TimberFrame | 東南漁寮_TimberFrame | 東原守田屋_TimberFrame | 草坡巡牧屋_TimberFrame | 西南牧草屋_TimberFrame | 西口岔路亭_TimberFrame"
+A|B4 Lacquer • Material_1,True,1,1,1,1,Object:ThreeStoreyArchive part.001,ThreeStoreyArchive part.001
+A|B4 Lacquer • Material_102,True,1,1,1,1,Mesh:Mesh_199,Farm Tool Smithy #b8532d
+A|B4 Lacquer • Material_36,True,1,1,1,1,Mesh:Mesh_65,Spring Teahouse #aa493a
+A|B4 Lacquer • Material_52,True,1,1,1,1,Mesh:Mesh_91,Bridgehead Shrine #984d3e
+A|B4 Lacquer • Material_54,True,1,1,1,1,Mesh:Mesh_94,Bridgehead Shrine #884a40
+A|B4 Lacquer • Material_64,True,3,3,3,3,Mesh:Mesh_107 | Mesh:Mesh_222 | Object:Market Arcade and Stage #984e40,Academy Wings and Stele Cloisters #984e40 | Bridgehead Shrine #984e40 | Market Arcade and Stage #984e40
+A|B4 Lacquer • Material_75,True,5,5,5,5,Mesh:Mesh_521 | Mesh:Mesh_534 | Object:Banded water tank and field leat outlet | Object:VillageCountryside • Village_Architecture | Object:Western blossom avenue • Village_Architecture,Banded water tank and field leat outlet | VillageCountryside • Village_Architecture | Western blossom avenue • Village_Architecture | brewery | stage
+A|B4 Lacquer • Material_77,True,2,2,2,2,Mesh:Mesh_132 | Mesh:Mesh_231,Market Arcade and Stage #78473c | North Ridge Bell Pavilion #78473c
+A|B4 Lacquer • Material_78,True,1,1,1,1,Mesh:Mesh_133,Market Arcade and Stage #b25b46
+A|B4 Lacquer • Material_79,True,1,1,1,1,Mesh:Mesh_134,Market Arcade and Stage #923d33
+A|B4 Lacquer • Material_85,True,1,1,1,1,Object:Market Arcade and Stage #ae6143,Market Arcade and Stage #ae6143
+A|B4 Lime local • Material_104,True,1,1,1,1,Mesh:Mesh_221,Academy Wings and Stele Cloisters #c8aa76
+A|B4 Lime local • Material_2,True,1,1,1,1,Mesh:Mesh_2,ThreeStoreyArchive part.002
+A|B4 Lime local • Material_253,True,1,1,1,1,Mesh:Mesh_426,gable infill #d9c4a6 • prototype
+A|B4 Lime local • Material_261,True,1,1,1,1,Mesh:Mesh_435,gable infill #cbc7b4 • prototype
+A|B4 Lime local • Material_265,True,1,1,1,1,Mesh:Mesh_441,gable infill #ded2b8 • prototype
+A|B4 Lime local • Material_31,True,1,1,1,1,Mesh:Mesh_60,Spring Teahouse #ded1b6
+A|B4 Lime local • Material_39,True,1,1,1,1,Mesh:Mesh_68,Spring Teahouse #d5cbb1
+A|B4 Lime local • Material_40,True,1,1,1,1,Mesh:Mesh_69,Spring Teahouse #d4bd92
+A|B4 Lime local • Material_47,True,1,1,1,1,Mesh:Mesh_82,Twin Granaries #c9a059
+A|B4 Lime local • Material_49,True,2,2,2,2,Mesh:Mesh_119 | Mesh:Mesh_85,Creekside Rice Mill #b9a17b | Twin Granaries #b9a17b
+A|B4 Lime local • Material_50,True,1,1,1,1,Mesh:Mesh_89,Bridgehead Shrine #bea980
+A|B4 Lime local • Material_508,True,8,8,8,8,Mesh:Mesh_1376 | Mesh:Mesh_1378 | Mesh:Mesh_1382 | Mesh:Mesh_1390 | Mesh:Mesh_1396 | Mesh:Mesh_1398 | Mesh:Mesh_1400 | Mesh:Mesh_1402,Chapel front gable wall | Four open belfry arcades | Four open belfry arcades.001 | Four open belfry arcades.002 | Four open belfry arcades.003 | Nave wall with deep arched windows | Nave wall with deep arched windows.001 | Rear nave transverse wall
+A|B4 Lime local • Material_51,True,1,1,1,1,Mesh:Mesh_90,Bridgehead Shrine #beaa87
+A|B4 Lime local • Material_513,True,1,1,1,1,Mesh:Mesh_1388,Front plaster pediment
+A|B4 Lime local • Material_514,True,1,1,1,1,Mesh:Mesh_1389,Rear plaster pediment
+A|B4 Lime local • Material_515,True,1,1,1,1,Mesh:Mesh_1391,Semicircular masonry apse
+A|B4 Lime local • Material_69,True,6,6,6,6,Mesh:Mesh_112 | Mesh:Mesh_127 | Mesh:Mesh_153 | Mesh:Mesh_174 | Mesh:Mesh_190 | Mesh:Mesh_213,Academy Wings and Stele Cloisters #ded2b8 | Creekside Rice Mill #ded2b8 | Farm Tool Smithy #ded2b8 | Herbal Apothecary #ded2b8 | Market Arcade and Stage #ded2b8 | Tea Firing Court #ded2b8
+A|B4 Lime local • Material_75,True,14,14,14,14,Mesh:Mesh_526 | Mesh:Mesh_534 | Mesh:Mesh_536 | Object:Brewery cask receiving shed | Object:Neighbourhood draw well and wash trough | Object:VillageCountryside • Village_Architecture | Object:Western blossom avenue • Village_Architecture | Object:arena | Object:barn 1 | Object:bath,Brewery cask receiving shed | Neighbourhood draw well and wash trough | VillageCountryside • Village_Architecture | Western blossom avenue • Village_Architecture | arena | barn 1 | bath | brewery | hall 3 | library
+A|B4 Lime local • Material_84,True,1,1,1,1,Mesh:Mesh_142,Market Arcade and Stage #b9a15d
+A|B4 Lime local • Material_89,True,1,1,1,1,Mesh:Mesh_149,Market Arcade and Stage #cfb68c
+A|B4 Lime local • Material_90,True,1,1,1,1,Mesh:Mesh_150,Market Arcade and Stage #d9c299
+A|B4 Lime local • Material_95,True,2,2,2,2,Mesh:Mesh_163 | Mesh:Mesh_180,Herbal Apothecary #bda77d | Tea Firing Court #bda77d
+A|B4 Lime local • Warm checker paving,True,1,1,1,1,Object:Checker tile apron,Checker tile apron
+A|B4 Lime • Material_253,True,1,1,1,1,Mesh:Mesh_421,lime walls #d9c4a6 • prototype
+A|B4 Lime • Material_261,True,1,1,1,1,Mesh:Mesh_432,lime walls #cbc7b4 • prototype
+A|B4 Lime • Material_265,True,1,1,1,1,Mesh:Mesh_438,lime walls #ded2b8 • prototype
+A|B4 Oak X • Material_241,True,1,1,1,1,Mesh:Mesh_409,Gallery decking #a28664 • prototype
+A|B4 Oak X • Material_242,True,1,1,1,1,Mesh:Mesh_410,Gallery decking #987959 • prototype
+A|B4 Oak X • Material_254,True,1,1,1,1,Mesh:Mesh_422,eave fascia #594133 • prototype
+A|B4 Oak X • Material_257,True,1,1,1,1,Mesh:Mesh_427,shutter #594b40 • prototype
+A|B4 Oak X • Material_260,True,1,1,1,1,Mesh:Mesh_431,stacked crates #99714d • prototype
+A|B4 Oak X • Material_263,True,1,1,1,1,Mesh:Mesh_436,loft wooden window #675347 • prototype
+A|B4 Oak X • Material_275,True,1,1,1,1,Mesh:Mesh_450,winding beam #775d40 • prototype
+A|B4 Oak X • Material_467.001,True,1,1,1,1,Mesh:Mesh_1242,Gallery threshold • prototype
+A|B4 Oak X • Material_468.001,True,1,1,1,1,Mesh:Mesh_1243,Deep gallery girders • prototype
+A|B4 Oak X • Material_473.001,True,1,1,1,1,Mesh:Mesh_1248,Stepped timber bracket sets • prototype
+A|B4 Oak X • Material_476.001,True,1,1,1,1,Mesh:Mesh_1251,Lintel and carved eave beam • prototype
+A|B4 Oak X • Material_477.001,True,1,1,1,1,Mesh:Mesh_1252,Open gallery balustrade • prototype
+A|B4 Oak X • Material_479.001,True,1,1,1,1,Mesh:Mesh_1254,Rear wall in shadow • prototype
+A|B4 Oak Y • Material_238,True,1,1,1,1,Mesh:Mesh_406,Tea bridge stringer #594336 • prototype
+A|B4 Oak Y • Material_466.001,True,1,1,1,1,Mesh:Mesh_1241,Pavilion floorboards • prototype
+A|B4 Oak Z • Material_240,True,1,1,1,1,Mesh:Mesh_408,Gallery timber post #825044 • prototype
+A|B4 Oak Z • Material_254,True,1,1,1,1,Mesh:Mesh_430,veranda post #594133 • prototype
+A|B4 Oak Z • Material_258,True,1,1,1,1,Mesh:Mesh_428,screen lattice #b4a084 • prototype
+A|B4 Oak Z • Material_264,True,1,1,1,1,Mesh:Mesh_437,loft window lattice #b8a581 • prototype
+A|B4 Oak Z • Material_273,True,1,1,1,1,Mesh:Mesh_448,well post #5b4635 • prototype
+A|B4 Oak Z • Material_457.001,True,1,1,1,1,Mesh:Mesh_1232,Outer handrail and intermediate rails • prototype
+A|B4 Oak Z • Material_458.001,True,1,1,1,1,Mesh:Mesh_1233,Short wall-side handrail • prototype
+A|B4 Oak Z • Material_459.001,True,1,1,1,1,Mesh:Mesh_1234,Longitudinal face stringers • prototype
+A|B4 Oak Z • Material_460.001,True,1,1,1,1,Mesh:Mesh_1235,Cantilever through-beams • prototype
+A|B4 Oak Z • Material_462.001,True,1,1,1,1,Mesh:Mesh_1237,Raking cliff braces • prototype
+A|B4 Oak Z • Material_463.001,True,1,1,1,1,Mesh:Mesh_1238,Long slender timber stilts • prototype
+A|B4 Oak Z • Material_464.001,True,1,1,1,1,Mesh:Mesh_1239,Overhead socketed cantilevers • prototype
+A|B4 Oak Z • Material_465.001,True,1,1,1,1,Mesh:Mesh_1240,Overhead knee braces • prototype
+A|B4 Oak Z • Material_469.001,True,1,1,1,1,Mesh:Mesh_1244,Pavilion crossbeams • prototype
+A|B4 Oak Z • Material_470.001,True,1,1,1,1,Mesh:Mesh_1245,Pavilion trestle posts • prototype
+A|B4 Oak Z • Material_472.001,True,1,1,1,1,Mesh:Mesh_1247,Pavilion cypress columns • prototype
+A|B4 Oak Z • Material_474.001,True,1,1,1,1,Mesh:Mesh_1249,Carved knee braces • prototype
+A|B4 Oak Z • Material_475.001,True,1,1,1,1,Mesh:Mesh_1250,Roof tie beams • prototype
+A|B4 Oak Z • Material_478.001,True,1,1,1,1,Mesh:Mesh_1253,Gallery balusters • prototype
+A|B4 Oak Z • Material_480.001,True,1,1,1,1,Mesh:Mesh_1255,Half-open lattice shutters • prototype
+A|B4 Oak Z • Material_481.001,True,1,1,1,1,Mesh:Mesh_1256,Lower door panels • prototype
+A|B4 Oak Z • Material_482.001,True,1,1,1,1,Mesh:Mesh_1257,Offering table • prototype
+A|B4 Oak Z • Material_483.001,True,1,1,1,1,Mesh:Mesh_1258,Lantern suspension • prototype
+A|B4 Oak Z • Material_485.001,True,1,1,1,1,Mesh:Mesh_1260,Lantern frames • prototype
+A|B4 Oak Z • Material_487.001,True,1,1,1,1,Mesh:Mesh_1262,Exposed eave rafters • prototype
+A|B4 Oak Z • Material_488.001,True,1,1,1,1,Mesh:Mesh_1263,Sweeping eave fascia • prototype
+A|B4 Oak Z • Material_523.002,True,1,1,1,1,Mesh:Mesh_1408,Lakebed-driven timber piles • prototype
+A|B4 Pantile • Material_243,True,1,1,1,1,Mesh:Mesh_411,Tea bridge tiled roof #546166 • prototype
+A|B4 Pantile • Material_255,True,1,1,1,1,Mesh:Mesh_423,fired tile roof #955449 • prototype
+A|B4 Pantile • Material_262,True,1,1,1,1,Mesh:Mesh_433,fired tile roof #586165 • prototype
+A|B4 Pantile • Material_266,True,1,1,1,1,Mesh:Mesh_439,fired tile roof #47555b • prototype
+A|B4 Radial • Material_367,True,1,1,1,1,Object:Three ruined arcades and recessed dry channels,Three ruined arcades and recessed dry channels
+A|B4 Radial • Material_411.001,True,1,1,1,1,Mesh:Mesh_1152,Radial weathered voussoirs • prototype
+A|B4 Radial • Material_412,True,1,1,1,1,Object:Recessed barrel and wet mortar,Recessed barrel and wet mortar
+A|B4 Radial • Material_429,True,1,1,1,1,Mesh:Mesh_1174,High segmental arch · radial ashlar ring
+A|B4 Radial • Material_535,True,1,1,1,1,Mesh:Mesh_1511,MainBridgeBarrelVault
+A|B4 Radial • Material_75,True,2,2,2,2,Mesh:Mesh_1119 | Object:Radial dressed voussoirs and string courses,Bluestone arch culvert · ringNorthEast | Radial dressed voussoirs and string courses
+A|B4 Ruin • Material_122,True,1,1,1,1,Object:Innovation Hall Ruin • Village_Architecture,Innovation Hall Ruin • Village_Architecture
+A|B4 Ruin • Material_123,True,1,1,1,1,Object:Innovation Hall Ruin • Village_Architecture,Innovation Hall Ruin • Village_Architecture
+A|B4 Ruin • Material_124,True,1,1,1,1,Object:Innovation Hall Ruin • Village_Architecture,Innovation Hall Ruin • Village_Architecture
+A|B4 Ruin • Material_128,True,1,1,1,1,Object:Innovation Hall Ruin • Village_Architecture,Innovation Hall Ruin • Village_Architecture
+A|B4 Ruin • Material_131,True,1,1,1,1,Object:Innovation Hall Ruin • Village_Architecture,Innovation Hall Ruin • Village_Architecture
+A|B4 Ruin • Material_132,True,1,1,1,1,Object:Innovation Hall Ruin • Village_Architecture,Innovation Hall Ruin • Village_Architecture
+A|B4 Ruin • Material_135,True,1,1,1,1,Object:Innovation Hall Ruin • Village_Architecture,Innovation Hall Ruin • Village_Architecture
+A|B4 Ruin • Material_136,True,1,1,1,1,Object:Innovation Hall Ruin • Village_Architecture,Innovation Hall Ruin • Village_Architecture
+A|B4 Ruin • Material_140,True,1,1,1,1,Object:Innovation Hall Ruin • Village_Architecture,Innovation Hall Ruin • Village_Architecture
+A|B4 Ruin • Material_142,True,1,1,1,1,Object:Innovation Hall Ruin • Village_Architecture,Innovation Hall Ruin • Village_Architecture
+A|B4 Ruin • Material_143,True,1,1,1,1,Object:Innovation Hall Ruin • Village_Architecture,Innovation Hall Ruin • Village_Architecture
+A|B4 Ruin • Material_145,True,1,1,1,1,Object:Innovation Hall Ruin • Village_Architecture,Innovation Hall Ruin • Village_Architecture
+A|B4 Ruin • Material_146,True,1,1,1,1,Object:Innovation Hall Ruin • Village_Architecture,Innovation Hall Ruin • Village_Architecture
+A|B4 Ruin • Material_148,True,1,1,1,1,Object:Innovation Hall Ruin • Village_Architecture,Innovation Hall Ruin • Village_Architecture
+A|B4 Ruin • Material_151,True,1,1,1,1,Object:Innovation Hall Ruin • Village_Architecture,Innovation Hall Ruin • Village_Architecture
+A|B4 Ruin • Material_152,True,1,1,1,1,Object:Innovation Hall Ruin • Village_Architecture,Innovation Hall Ruin • Village_Architecture
+A|B4 Ruin • Material_158,True,1,1,1,1,Object:Innovation Hall Ruin • Village_Architecture,Innovation Hall Ruin • Village_Architecture
+A|B4 Ruin • Material_160,True,1,1,1,1,Object:Innovation Hall Ruin • Village_Architecture,Innovation Hall Ruin • Village_Architecture
+A|B4 Ruin • Material_162,True,1,1,1,1,Object:Innovation Hall Ruin • Village_Architecture,Innovation Hall Ruin • Village_Architecture
+A|B4 Ruin • Material_163,True,1,1,1,1,Object:Innovation Hall Ruin • Village_Architecture,Innovation Hall Ruin • Village_Architecture
+A|B4 Ruin • Material_75,True,1,1,1,1,Mesh:Mesh_1070,Tilted school boundary stele and bench
+A|B4 Ruin • Weathered washed campus concrete,True,1,1,1,1,Object:Fractured aggregate cistern and broken school walls,Fractured aggregate cistern and broken school walls
+A|B4 Ruin • Weathered washed campus concrete.001,True,1,1,1,1,Object:Terrazzo tiers and half-rise aisle,Terrazzo tiers and half-rise aisle
+A|B4 Ruin • Weathered washed campus concrete.002,True,1,1,1,1,Mesh:Mesh_1052,Broken bleacher parapets
+A|B4 Rust • Material_125,True,1,1,1,1,Object:Innovation Hall Ruin • Village_Architecture,Innovation Hall Ruin • Village_Architecture
+A|B4 Rust • Material_129,True,1,1,1,1,Object:Innovation Hall Ruin • Village_Architecture,Innovation Hall Ruin • Village_Architecture
+A|B4 Slate • Material_516,True,1,1,1,1,Mesh:Mesh_1392,Slate conch over the apse
+A|B4 Slate • Material_521,True,1,1,1,1,Mesh:Mesh_1405,Faceted slate bell spire
+A|B4 Stone • Basalt plinth,True,1,1,1,1,Mesh:Mesh_1518,Lantern court - Basalt plinth
+A|B4 Stone • Material_103,True,1,1,1,1,Mesh:Mesh_219,Academy Wings and Stele Cloisters #6d6c61
+A|B4 Stone • Material_239,True,1,1,1,1,Mesh:Mesh_407,Tea bridge abutment #928b77 • prototype
+A|B4 Stone • Material_244,True,1,1,1,1,Mesh:Mesh_412,Lake stair landing #968e7c • prototype
+A|B4 Stone • Material_245,True,1,1,1,1,Mesh:Mesh_413,Lakeshore granite tread #9c947f • prototype
+A|B4 Stone • Material_246,True,1,1,1,1,Mesh:Mesh_414,Lakeshore granite tread #918d7d • prototype
+A|B4 Stone • Material_259,True,1,1,1,1,Mesh:Mesh_429,entry step #a69a84 • prototype
+A|B4 Stone • Material_26,True,1,1,1,1,Mesh:Mesh_45,Spring approach paving
+A|B4 Stone • Material_272,True,1,1,1,1,Mesh:Mesh_447,well curb #96907b • prototype
+A|B4 Stone • Material_30,True,3,3,3,3,Mesh:Mesh_59 | Mesh:Mesh_77 | Mesh:Mesh_88,Bridgehead Shrine #968b75 | Spring Teahouse #968b75 | Twin Granaries #968b75
+A|B4 Stone • Material_368,True,1,1,1,1,Mesh:Mesh_1037,Low curved lookout parapet
+A|B4 Stone • Material_413.001,True,1,1,1,1,Mesh:Mesh_1154,Surviving stair noses • prototype
+A|B4 Stone • Material_414.001,True,1,1,1,1,Mesh:Mesh_1155,Hand laid stair treads • prototype
+A|B4 Stone • Material_471.001,True,1,1,1,1,Mesh:Mesh_1246,Moss-darkened post shoes • prototype
+A|B4 Stone • Material_494,True,1,1,1,1,Object:Stone trail and approach steps,Stone trail and approach steps
+A|B4 Stone • Material_495,True,1,1,1,1,Object:Recessed tread bearings,Recessed tread bearings
+A|B4 Stone • Material_498.002,True,1,1,1,1,Mesh:Mesh_1274,Orchestra radial pavers 1 • prototype
+A|B4 Stone • Material_498.003,True,1,1,1,1,Mesh:Mesh_1275,Orchestra radial pavers 2 • prototype
+A|B4 Stone • Material_498.004,True,1,1,1,1,Mesh:Mesh_1276,Orchestra radial pavers 3 • prototype
+A|B4 Stone • Material_498.005,True,1,1,1,1,Mesh:Mesh_1277,Orchestra radial pavers 4 • prototype
+A|B4 Stone • Material_498.006,True,1,1,1,1,Mesh:Mesh_1278,Orchestra radial pavers 5 • prototype
+A|B4 Stone • Material_498.007,True,1,1,1,1,Mesh:Mesh_1279,Orchestra radial pavers 6 • prototype
+A|B4 Stone • Material_498.008,True,1,1,1,1,Mesh:Mesh_1280,Orchestra radial pavers 7 • prototype
+A|B4 Stone • Material_498.009,True,1,1,1,1,Mesh:Mesh_1281,Orchestra radial pavers 8 • prototype
+A|B4 Stone • Material_498.010,True,1,1,1,1,Mesh:Mesh_1282,Orchestra radial pavers 9 • prototype
+A|B4 Stone • Material_498.011,True,1,1,1,1,Mesh:Mesh_1283,Orchestra radial pavers 10 • prototype
+A|B4 Stone • Material_498.012,True,1,1,1,1,Mesh:Mesh_1284,Euripos inset drainage channel • prototype
+A|B4 Stone • Material_498.013,True,1,1,1,1,Mesh:Mesh_1285,Walkable limestone orchestra kerb • prototype
+A|B4 Stone • Material_498.014,True,1,1,1,1,Mesh:Mesh_1286,Cavea limestone wedges row 1 • prototype
+A|B4 Stone • Material_498.015,True,1,1,1,1,Mesh:Mesh_1287,Cavea limestone wedges row 1 • prototype.001
+A|B4 Stone • Material_498.016,True,1,1,1,1,Mesh:Mesh_1288,Klimakes half tread 1 • prototype
+A|B4 Stone • Material_498.017,True,1,1,1,1,Mesh:Mesh_1289,Klimakes half tread 2 • prototype
+A|B4 Stone • Material_498.018,True,1,1,1,1,Mesh:Mesh_1290,Cavea limestone wedges row 2 • prototype
+A|B4 Stone • Material_498.019,True,1,1,1,1,Mesh:Mesh_1291,Cavea limestone wedges row 2 • prototype.001
+A|B4 Stone • Material_498.020,True,1,1,1,1,Mesh:Mesh_1292,Klimakes half tread 3 • prototype
+A|B4 Stone • Material_498.021,True,1,1,1,1,Mesh:Mesh_1293,Klimakes half tread 4 • prototype
+A|B4 Stone • Material_498.022,True,1,1,1,1,Mesh:Mesh_1294,Cavea limestone wedges row 3 • prototype
+A|B4 Stone • Material_498.023,True,1,1,1,1,Mesh:Mesh_1295,Cavea limestone wedges row 3 • prototype.001
+A|B4 Stone • Material_498.024,True,1,1,1,1,Mesh:Mesh_1296,Klimakes half tread 5 • prototype
+A|B4 Stone • Material_498.025,True,1,1,1,1,Mesh:Mesh_1297,Klimakes half tread 6 • prototype
+A|B4 Stone • Material_498.026,True,1,1,1,1,Mesh:Mesh_1298,Cavea limestone wedges row 4 • prototype
+A|B4 Stone • Material_498.027,True,1,1,1,1,Mesh:Mesh_1299,Cavea limestone wedges row 4 • prototype.001
+A|B4 Stone • Material_498.028,True,1,1,1,1,Mesh:Mesh_1300,Klimakes half tread 7 • prototype
+A|B4 Stone • Material_498.029,True,1,1,1,1,Mesh:Mesh_1301,Klimakes half tread 8 • prototype
+A|B4 Stone • Material_498.030,True,1,1,1,1,Mesh:Mesh_1302,Cavea limestone wedges row 5 • prototype
+A|B4 Stone • Material_498.031,True,1,1,1,1,Mesh:Mesh_1303,Cavea limestone wedges row 5 • prototype.001
+A|B4 Stone • Material_498.032,True,1,1,1,1,Mesh:Mesh_1304,Klimakes half tread 9 • prototype
+A|B4 Stone • Material_498.033,True,1,1,1,1,Mesh:Mesh_1305,Klimakes half tread 10 • prototype
+A|B4 Stone • Material_498.034,True,1,1,1,1,Mesh:Mesh_1306,Cavea limestone wedges row 6 • prototype
+A|B4 Stone • Material_498.035,True,1,1,1,1,Mesh:Mesh_1307,Cavea limestone wedges row 6 • prototype.001
+A|B4 Stone • Material_498.036,True,1,1,1,1,Mesh:Mesh_1308,Klimakes half tread 11 • prototype
+A|B4 Stone • Material_498.037,True,1,1,1,1,Mesh:Mesh_1309,Klimakes half tread 12 • prototype
+A|B4 Stone • Material_498.038,True,1,1,1,1,Mesh:Mesh_1310,Cavea limestone wedges row 7 • prototype
+A|B4 Stone • Material_498.039,True,1,1,1,1,Mesh:Mesh_1311,Cavea limestone wedges row 7 • prototype.001
+A|B4 Stone • Material_498.040,True,1,1,1,1,Mesh:Mesh_1312,Klimakes half tread 13 • prototype
+A|B4 Stone • Material_498.041,True,1,1,1,1,Mesh:Mesh_1313,Klimakes half tread 14 • prototype
+A|B4 Stone • Material_498.042,True,1,1,1,1,Mesh:Mesh_1314,Cavea limestone wedges row 8 • prototype
+A|B4 Stone • Material_498.043,True,1,1,1,1,Mesh:Mesh_1315,Cavea limestone wedges row 8 • prototype.001
+A|B4 Stone • Material_498.044,True,1,1,1,1,Mesh:Mesh_1316,Klimakes half tread 15 • prototype
+A|B4 Stone • Material_498.045,True,1,1,1,1,Mesh:Mesh_1317,Klimakes half tread 16 • prototype
+A|B4 Stone • Material_498.046,True,1,1,1,1,Mesh:Mesh_1318,Cavea limestone wedges row 9 • prototype
+A|B4 Stone • Material_498.047,True,1,1,1,1,Mesh:Mesh_1319,Cavea limestone wedges row 9 • prototype.001
+A|B4 Stone • Material_498.048,True,1,1,1,1,Mesh:Mesh_1320,Klimakes half tread 17 • prototype
+A|B4 Stone • Material_498.049,True,1,1,1,1,Mesh:Mesh_1321,Klimakes half tread 18 • prototype
+A|B4 Stone • Material_498.050,True,1,1,1,1,Mesh:Mesh_1322,Cavea limestone wedges row 10 • prototype
+A|B4 Stone • Material_498.051,True,1,1,1,1,Mesh:Mesh_1323,Cavea limestone wedges row 10 • prototype.001
+A|B4 Stone • Material_498.052,True,1,1,1,1,Mesh:Mesh_1324,Klimakes half tread 19 • prototype
+A|B4 Stone • Material_498.053,True,1,1,1,1,Mesh:Mesh_1325,Klimakes half tread 20 • prototype
+A|B4 Stone • Material_498.054,True,1,1,1,1,Mesh:Mesh_1326,Cavea limestone wedges row 11 • prototype
+A|B4 Stone • Material_498.055,True,1,1,1,1,Mesh:Mesh_1327,Cavea limestone wedges row 11 • prototype.001
+A|B4 Stone • Material_498.056,True,1,1,1,1,Mesh:Mesh_1328,Klimakes half tread 21 • prototype
+A|B4 Stone • Material_498.057,True,1,1,1,1,Mesh:Mesh_1329,Klimakes half tread 22 • prototype
+A|B4 Stone • Material_498.058,True,1,1,1,1,Mesh:Mesh_1330,Cavea limestone wedges row 12 • prototype
+A|B4 Stone • Material_498.059,True,1,1,1,1,Mesh:Mesh_1331,Cavea limestone wedges row 12 • prototype.001
+A|B4 Stone • Material_498.060,True,1,1,1,1,Mesh:Mesh_1332,Klimakes half tread 23 • prototype
+A|B4 Stone • Material_498.061,True,1,1,1,1,Mesh:Mesh_1333,Klimakes half tread 24 • prototype
+A|B4 Stone • Material_498.062,True,1,1,1,1,Mesh:Mesh_1334,Upper promenade capstones • prototype
+A|B4 Stone • Material_498.063,True,1,1,1,1,Mesh:Mesh_1335,Analemma sidewall course -1 0 • prototype
+A|B4 Stone • Material_498.064,True,1,1,1,1,Mesh:Mesh_1336,Analemma sidewall course -1 1 • prototype
+A|B4 Stone • Material_498.065,True,1,1,1,1,Mesh:Mesh_1337,Analemma sidewall course -1 2 • prototype
+A|B4 Stone • Material_498.066,True,1,1,1,1,Mesh:Mesh_1338,Analemma sidewall course -1 3 • prototype
+A|B4 Stone • Material_498.067,True,1,1,1,1,Mesh:Mesh_1339,Analemma sidewall course -1 4 • prototype
+A|B4 Stone • Material_498.068,True,1,1,1,1,Mesh:Mesh_1340,Analemma sidewall course -1 5 • prototype
+A|B4 Stone • Material_498.069,True,1,1,1,1,Mesh:Mesh_1341,Analemma sidewall course -1 6 • prototype
+A|B4 Stone • Material_498.070,True,1,1,1,1,Mesh:Mesh_1342,Analemma sidewall course -1 7 • prototype
+A|B4 Stone • Material_498.071,True,1,1,1,1,Mesh:Mesh_1343,Analemma sidewall course -1 8 • prototype
+A|B4 Stone • Material_498.072,True,1,1,1,1,Mesh:Mesh_1344,Analemma sidewall course -1 9 • prototype
+A|B4 Stone • Material_498.073,True,1,1,1,1,Mesh:Mesh_1345,Analemma sidewall course -1 10 • prototype
+A|B4 Stone • Material_498.074,True,1,1,1,1,Mesh:Mesh_1346,Analemma sidewall course -1 11 • prototype
+A|B4 Stone • Material_498.075,True,1,1,1,1,Mesh:Mesh_1347,Analemma sidewall course 1 0 • prototype
+A|B4 Stone • Material_498.076,True,1,1,1,1,Mesh:Mesh_1348,Analemma sidewall course 1 1 • prototype
+A|B4 Stone • Material_498.077,True,1,1,1,1,Mesh:Mesh_1349,Analemma sidewall course 1 2 • prototype
+A|B4 Stone • Material_498.078,True,1,1,1,1,Mesh:Mesh_1350,Analemma sidewall course 1 3 • prototype
+A|B4 Stone • Material_498.079,True,1,1,1,1,Mesh:Mesh_1351,Analemma sidewall course 1 4 • prototype
+A|B4 Stone • Material_498.080,True,1,1,1,1,Mesh:Mesh_1352,Analemma sidewall course 1 5 • prototype
+A|B4 Stone • Material_498.081,True,1,1,1,1,Mesh:Mesh_1353,Analemma sidewall course 1 6 • prototype
+A|B4 Stone • Material_498.082,True,1,1,1,1,Mesh:Mesh_1354,Analemma sidewall course 1 7 • prototype
+A|B4 Stone • Material_498.083,True,1,1,1,1,Mesh:Mesh_1355,Analemma sidewall course 1 8 • prototype
+A|B4 Stone • Material_498.084,True,1,1,1,1,Mesh:Mesh_1356,Analemma sidewall course 1 9 • prototype
+A|B4 Stone • Material_498.085,True,1,1,1,1,Mesh:Mesh_1357,Analemma sidewall course 1 10 • prototype
+A|B4 Stone • Material_498.086,True,1,1,1,1,Mesh:Mesh_1358,Analemma sidewall course 1 11 • prototype
+A|B4 Stone • Material_498.087,True,1,1,1,1,Mesh:Mesh_1359,Exposed broken column ends • prototype
+A|B4 Stone • Material_498.088,True,1,1,1,1,Mesh:Mesh_1360,"Skene fractured podia, capitals and partial architraves • pro"
+A|B4 Stone • Material_498.089,True,1,1,1,1,Mesh:Mesh_1361,Six fluted columns in weathered drums • prototype
+A|B4 Stone • Material_499,True,1,1,1,1,Object:Packed hillside path to upper diazoma,Packed hillside path to upper diazoma
+A|B4 Stone • Material_500,True,1,1,1,1,Mesh:Mesh_1363,East parodos to festival approach
+A|B4 Stone • Material_501,True,1,1,1,1,Mesh:Mesh_1364,West parodos hillside loop
+A|B4 Stone • Material_505,True,1,1,1,1,Mesh:Mesh_1373,Walkable forecourt limestone pavement
+A|B4 Stone • Material_512,True,1,1,1,1,Mesh:Mesh_1387,Stone oculus rim
+A|B4 Stone • Material_517,True,1,1,1,1,Mesh:Mesh_1393,Freestanding arched stone porch
+A|B4 Stone • Material_523.001,True,1,1,1,1,Mesh:Mesh_1407,Paving recessed joints • prototype
+A|B4 Stone • Material_534,True,1,1,1,1,Object:LakeShoreCurb,LakeShoreCurb
+A|B4 Stone • Material_535,True,1,1,1,1,Mesh:Mesh_1510,BridgeParapets
+A|B4 Stone • Material_536,True,2,2,2,2,Mesh:Mesh_1508 | Mesh:Mesh_1509,BridgeRoadDeck | BridgeSidewalks
+A|B4 Stone • Material_57,True,1,1,1,1,Mesh:Mesh_98,Bridgehead Shrine #675749
+A|B4 Stone • Material_61,True,1,1,1,1,Mesh:Mesh_102,Bridgehead Shrine #70604c
+A|B4 Stone • Material_65,True,1,1,1,1,Mesh:Mesh_108,Bridgehead Shrine #908775
+A|B4 Stone • Material_67,True,8,8,8,8,Mesh:Mesh_110 | Mesh:Mesh_125 | Mesh:Mesh_151 | Mesh:Mesh_172 | Mesh:Mesh_188 | Mesh:Mesh_201 | Mesh:Mesh_211 | Mesh:Mesh_228,Academy Wings and Stele Cloisters #888475 | Creekside Rice Mill #888475 | Farm Tool Smithy #888475 | Herbal Apothecary #888475 | Market Arcade and Stage #888475 | North Ridge Bell Pavilion #888475 | Spring Ravine Gate #888475 | Tea Firing Court #888475
+A|B4 Stone • Material_68,True,8,8,8,8,Mesh:Mesh_111 | Mesh:Mesh_126 | Mesh:Mesh_152 | Mesh:Mesh_173 | Mesh:Mesh_189 | Mesh:Mesh_202 | Mesh:Mesh_212 | Mesh:Mesh_229,Academy Wings and Stele Cloisters #514d43 | Creekside Rice Mill #514d43 | Farm Tool Smithy #514d43 | Herbal Apothecary #514d43 | Market Arcade and Stage #514d43 | North Ridge Bell Pavilion #514d43 | Spring Ravine Gate #514d43 | Tea Firing Court #514d43
+A|B4 Stone • Material_72,True,1,1,1,1,Mesh:Mesh_117,Creekside Rice Mill #a69f8e
+A|B4 Stone • Material_75,True,53,53,53,53,Mesh:Mesh_1038 | Mesh:Mesh_1041 | Mesh:Mesh_1066 | Mesh:Mesh_1120 | Mesh:Mesh_1145 | Mesh:Mesh_1449 | Mesh:Mesh_1454 | Mesh:Mesh_1459 | Mesh:Mesh_1465 | Mesh:Mesh_1471,Arena flagstone approach | Brewery cask receiving shed | Cherry lane wayside stone shelter | Descending quay treads and lakebed rubble | Drowned stone pillar 1 | Drowned stone pillar 10 | Drowned stone pillar 2 | Drowned stone pillar 3 | Drowned stone pillar 4 | Drowned stone pillar 5
+A|B4 Stone • Oxide red pool coping,True,2,2,2,2,Mesh:Mesh_1515 | Mesh:Mesh_1519,Basin wall and coping | Lantern court - Oxide red pool coping
+A|B4 Stone • Sunlit capstone,True,1,1,1,1,Mesh:Mesh_1521,Lantern court - Sunlit capstone
+A|B4 Stone • Warm checker paving,True,2,2,2,2,Mesh:Mesh_1516 | Object:Three descending rear steps,Coping stone joints | Three descending rear steps
+A|B4 Stone • Wayside huts_Props,True,8,8,8,8,Mesh:Mesh_1448 | Mesh:Mesh_1453 | Mesh:Mesh_1458 | Mesh:Mesh_1464 | Mesh:Mesh_1470 | Mesh:Mesh_1476 | Mesh:Mesh_1488 | Mesh:Mesh_1494,"South road shelter • earth plinth, frame and thatch_Props | 北環歇腳亭_Props | 南灣漁樵寮_Props | 東南漁寮_Props | 東原守田屋_Props | 草坡巡牧屋_Props | 西南牧草屋_Props | 西口岔路亭_Props"
+A|B4 Stone • Weathered taupe granite,True,1,1,1,1,Mesh:Mesh_1520,Lantern court - Weathered taupe granite
+A|B4 Straw • Wayside huts_ThatchRoof,True,9,9,9,9,"Mesh:Mesh_1481 | Mesh:Mesh_1487 | Mesh:Mesh_1493 | Object:South road shelter • earth plinth, frame and thatch_ThatchRoo | Object:北環歇腳亭_ThatchRoof | Object:東原守田屋_ThatchRoof | Object:草坡巡牧屋_ThatchRoof | Object:西南牧草屋_ThatchRoof | Object:西口岔路亭_ThatchRoof","South road shelter • earth plinth, frame and thatch_ThatchRoo | 北環歇腳亭_ThatchRoof | 北麓採藥寮_ThatchRoof | 南灣漁樵寮_ThatchRoof | 東南漁寮_ThatchRoof | 東原守田屋_ThatchRoof | 草坡巡牧屋_ThatchRoof | 西南牧草屋_ThatchRoof | 西口岔路亭_ThatchRoof"
+A|B4 Tile • Material_34,True,1,1,1,1,Object:Spring Teahouse #465456,Spring Teahouse #465456
+A|B4 Tile • Material_455,True,1,1,1,1,Object:Swept grey-tile overhanging gable roof,Swept grey-tile overhanging gable roof
+A|B4 Tile • Material_46,True,1,1,1,1,Object:Twin Granaries #645c51,Twin Granaries #645c51
+A|B4 Tile • Material_56,True,1,1,1,1,Object:Bridgehead Shrine #815044,Bridgehead Shrine #815044
+A|B4 Tile • Material_7,True,1,1,1,1,Object:ThreeStoreyArchive part.007,ThreeStoreyArchive part.007
+A|B4 Tile • Material_71,True,7,7,7,7,Object:Academy Wings and Stele Cloisters #586165 | Object:Creekside Rice Mill #586165 | Object:Farm Tool Smithy #586165 | Object:Herbal Apothecary #586165 | Object:North Ridge Bell Pavilion #586165 | Object:Spring Ravine Gate #586165 | Object:Tea Firing Court #586165,Academy Wings and Stele Cloisters #586165 | Creekside Rice Mill #586165 | Farm Tool Smithy #586165 | Herbal Apothecary #586165 | North Ridge Bell Pavilion #586165 | Spring Ravine Gate #586165 | Tea Firing Court #586165
+A|B4 Tile • Material_75,True,7,7,7,7,Object:Cart shed - clay roof | Object:VillageCountryside • Village_Architecture | Object:arena | Object:barn 1 | Object:hall 3 | Object:library | Object:wing 4,Cart shed - clay roof | VillageCountryside • Village_Architecture | arena | barn 1 | hall 3 | library | wing 4
+A|B4 Tile • Material_76,True,3,3,3,3,Object:Academy Wings and Stele Cloisters #955449 | Object:Market Arcade and Stage #955449 | Object:North Ridge Bell Pavilion #955449,Academy Wings and Stele Cloisters #955449 | Market Arcade and Stage #955449 | North Ridge Bell Pavilion #955449
+A|B4 Wet oak • Material_75,True,1,1,1,1,Object:Double oak waterwheel with scoops and iron straps,Double oak waterwheel with scoops and iron straps
+A|B4 detail • bamboo,True,1,1,1,1,Mesh:B4 bamboo,B4 form • bamboo
+A|B4 detail • bell,True,1,1,1,1,Mesh:B4 entry,B4 form • entry
+A|B4 detail • chestnut,True,7,7,7,10,Mesh:B4 chestnut | Mesh:B4 entry | Mesh:B4 paper screen | Mesh:B4 rafter | Mesh:B4 roof ribs blue | Mesh:B4 roof ribs kiln | Mesh:B4 roof ribs pewter | Object:B4 form • roof ribs blue | Object:B4 form • roof ribs kiln | Object:B4 form • roof ribs pewter,B4 form • chestnut | B4 form • entry | B4 form • paper screen | B4 form • rafter | B4 form • roof ribs blue | B4 form • roof ribs kiln | B4 form • roof ribs pewter
+A|B4 detail • clay,True,1,1,1,2,Mesh:B4 roof ribs kiln | Object:B4 form • roof ribs kiln,B4 form • roof ribs kiln
+A|B4 detail • coir,True,2,2,2,2,Mesh:B4 coir | Mesh:B4 lash,B4 form • coir | B4 form • lash
+A|B4 detail • cypress,True,2,2,2,2,Mesh:B4 entry | Mesh:B4 paper screen,B4 form • entry | B4 form • paper screen
+A|B4 detail • edge,True,1,1,1,1,Mesh:B4 lotus end,B4 form • lotus end
+A|B4 detail • goldwood,True,4,4,4,4,Mesh:B4 entry | Mesh:B4 goldwood | Mesh:B4 paper screen | Mesh:B4 rafter,B4 form • entry | B4 form • goldwood | B4 form • paper screen | B4 form • rafter
+A|B4 detail • iron,True,3,3,3,3,Mesh:B4 entry | Mesh:B4 iron | Mesh:B4 pegs,B4 form • entry | B4 form • iron | B4 form • pegs
+A|B4 detail • jade,True,2,2,2,3,Mesh:B4 lotus end | Mesh:B4 roof ribs pewter | Object:B4 form • roof ribs pewter,B4 form • lotus end | B4 form • roof ribs pewter
+A|B4 detail • lacquer,True,1,1,1,1,Mesh:B4 rafter,B4 form • rafter
+A|B4 detail • oat,True,4,4,4,4,Mesh:B4 reed00 | Mesh:B4 reed01 | Mesh:B4 reed02 | Mesh:B4 reed03,B4 form • reed00 | B4 form • reed01 | B4 form • reed02 | B4 form • reed03
+A|B4 detail • paper,True,1,1,1,1,Mesh:B4 paper screen,B4 form • paper screen
+A|B4 detail • reed,True,4,4,4,4,Mesh:B4 reed00 | Mesh:B4 reed01 | Mesh:B4 reed02 | Mesh:B4 reed03,B4 form • reed00 | B4 form • reed01 | B4 form • reed02 | B4 form • reed03
+A|B4 detail • russet,True,3,3,3,3,Mesh:B4 reed01 | Mesh:B4 reed02 | Mesh:B4 reed03,B4 form • reed01 | B4 form • reed02 | B4 form • reed03
+A|B4 detail • sap,True,4,4,4,7,Mesh:B4 paper screen | Mesh:B4 roof ribs blue | Mesh:B4 roof ribs kiln | Mesh:B4 roof ribs pewter | Object:B4 form • roof ribs blue | Object:B4 form • roof ribs kiln | Object:B4 form • roof ribs pewter,B4 form • paper screen | B4 form • roof ribs blue | B4 form • roof ribs kiln | B4 form • roof ribs pewter
+A|B4 detail • slip,True,2,2,2,3,Mesh:B4 lotus end | Mesh:B4 roof ribs blue | Object:B4 form • roof ribs blue,B4 form • lotus end | B4 form • roof ribs blue
+A|B4 detail • stud,True,3,3,3,3,Mesh:B4 entry | Mesh:B4 pegs | Mesh:B4 rafter,B4 form • entry | B4 form • pegs | B4 form • rafter
+A|B4 detail • sumi,True,1,1,1,1,Mesh:B4 entry,B4 form • entry
+A|B41 • Continuous fibre 319 18,True,1,1,1,1,Object:Innovation Hall Ruin • Village_Architecture,Innovation Hall Ruin • Village_Architecture
+A|B41 • Continuous fibre 319 78,True,1,1,1,1,Object:Innovation Hall Ruin • Village_Architecture,Innovation Hall Ruin • Village_Architecture
+A|B41 • Continuous fibre 323 1,True,1,1,1,1,Object:Buttress roots,Buttress roots
+"A|B41 • Folded lamina | cool root, sunlit vein",True,7,7,7,10,Mesh:B41 • Fine needle tips 0 | Mesh:B41 • Fine needle tips 1 | Mesh:B41.laurel.0 | Mesh:B41.laurel.1 | Mesh:B41.laurel.571 | Mesh:B41.laurel.572 | Mesh:B41.laurel.573 | Object:B41.laurel.0 | Object:B41.pine.0 | Object:B41.pine.1,B41.laurel.0 | B41.laurel.1 | B41.laurel.571 | B41.laurel.572 | B41.laurel.573 | B41.pine.0 | B41.pine.1
+A|B42 · bamboo · .gs_pl1_img.032,True,2,2,2,2,Mesh:NV42 · B41.bamboo.568 | Mesh:NV42 · B41.bamboo.569,B41.bamboo.568 | B41.bamboo.569
+A|B42 · bush · .gs_pl1_img.002,True,2,2,2,3,Mesh:NV42 · laurel_tuftbush_0 | Object:NV42 · laurel_tuftbush_0 | Object:NV42 · laurel_tuftbush_1,NV42 · laurel_tuftbush_0 | NV42 · laurel_tuftbush_1
+A|B42 · bush · pigment,True,2,2,2,3,Mesh:NV42 · laurel_tuftbush_0 | Object:NV42 · laurel_tuftbush_0 | Object:NV42 · laurel_tuftbush_1,NV42 · laurel_tuftbush_0 | NV42 · laurel_tuftbush_1
+A|B42 · crop · .gs_pl1_img.032,True,1,1,1,1,Mesh:NV42 · B41.blade.563,B41.blade.563
+A|B42 · crop · .gs_pl1_img.178,True,1,1,1,2,Mesh:NV42 · B41.blade.562 | Object:B41.blade.562,B41.blade.562
+A|B42 · fern · .gs_pl1_img.203,True,2,2,2,2,Mesh:NV42 · azalea_leaflet_0 | Mesh:NV42 · azalea_leaflet_1,NV42 · azalea_leaflet_0 | NV42 · azalea_leaflet_1
+A|B42 · grain · .gs_pl1_img.171,True,1,1,1,2,Mesh:NV42 · B41.grain.560 | Object:B41.grain.560,B41.grain.560
+A|B42 · ground · .gs_pl1_img.050,True,9,9,9,10,GeometryNodeTree:HV E1 • Grass tussocks at the retaining walls | Mesh:NV42 · B41.blade.1507 | Mesh:NV42 · Tuft 1 | Mesh:NV42 · Tuft 2 | Mesh:NV42 · Tuft 3 | Mesh:NV42 · Tuft 4 | Mesh:NV42 · Tuft B41 1 | Mesh:NV42 · Tuft B41 2 | Mesh:NV42 · Tuft B41 3 | Mesh:NV42 · Tuft B41 4,B41.blade.1507 | Tuft 1 | Tuft 2 | Tuft 3 | Tuft 4 | Tuft B41 1 | Tuft B41 2 | Tuft B41 3 | Tuft B41 4
+A|B42 · herb · .gs_pl1_img.227,True,1,1,1,2,Mesh:NV42 · B41.Azalea • eight open sprays | Object:B41.Azalea • eight open sprays,B41.Azalea • eight open sprays
+A|B42 · ivy · .gs_pl1_img.002,True,6,6,6,8,Mesh:NV42 · azalea_ivyLeaf_0 | Mesh:NV42 · azalea_ivyLeaf_1 | Mesh:NV42 · ivy_creeper_0 | Mesh:NV42 · ivy_sprawl_0 | Object:NV42 · ivy_creeper_0 | Object:NV42 · ivy_creeper_1 | Object:NV42 · ivy_sprawl_0 | Object:NV42 · ivy_sprawl_1,NV42 · azalea_ivyLeaf_0 | NV42 · azalea_ivyLeaf_1 | NV42 · ivy_creeper_0 | NV42 · ivy_creeper_1 | NV42 · ivy_sprawl_0 | NV42 · ivy_sprawl_1
+A|B42 · ivy · pigment,True,4,4,4,6,Mesh:NV42 · ivy_creeper_0 | Mesh:NV42 · ivy_sprawl_0 | Object:NV42 · ivy_creeper_0 | Object:NV42 · ivy_creeper_1 | Object:NV42 · ivy_sprawl_0 | Object:NV42 · ivy_sprawl_1,NV42 · ivy_creeper_0 | NV42 · ivy_creeper_1 | NV42 · ivy_sprawl_0 | NV42 · ivy_sprawl_1
+A|B42 · moss · .gs_pl1_img.007,True,2,2,2,3,Mesh:NV42 · ivy_moss_0 | Object:NV42 · ivy_moss_0 | Object:NV42 · ivy_moss_1,NV42 · ivy_moss_0 | NV42 · ivy_moss_1
+A|B42 · plume · .gs_pl1_img.159,True,2,2,2,2,Mesh:NV42 · silver_silver_0 | Mesh:NV42 · silver_silver_1,NV42 · silver_silver_0 | NV42 · silver_silver_1
+A|B42 · reed · .gs_pl1_img.156,True,14,14,14,15,Mesh:NV42 · B41.sedge.1601 | Mesh:NV42 · B41.sedge.553 | Mesh:NV42 · B41.sedge.554 | Mesh:NV42 · B42 · 1706 · Wetland willow scrub and reed p | Mesh:NV42 · blade_blade_0 | Mesh:NV42 · blade_blade_1 | Object:B41.sedge.554 | Object:B42 · 1053 · Shallow gravel bars reeds and l | Object:B42 · 1152 · Mooring spiles and shoal reeds | Object:B42 · 1185 · Reed pockets and waterline moss,B41.sedge.1601 | B41.sedge.553 | B41.sedge.554 | B42 · 1053 · Shallow gravel bars reeds and l | B42 · 1152 · Mooring spiles and shoal reeds | B42 · 1185 · Reed pockets and waterline moss | B42 · 1282 · Marginal reeds with wind-bent p | B42 · 162 · Tall upstream reeds | B42 · 163 · Lower downstream reeds | B42 · 1704 · Reed beds and cattails
+A|B42 · reed · .gs_pl1_img.169,True,1,1,1,1,Mesh:NV42 · B41.sedge.564,B41.sedge.564
+A|B42 · tea · .gs_pl1_img.102,True,12,12,12,21,Mesh:NV42 · B41.laurel.457 | Mesh:NV42 · B41.laurel.458 | Mesh:NV42 · B41.laurel.459 | Mesh:NV42 · B41.laurel.516 | Mesh:NV42 · B41.laurel.517 | Mesh:NV42 · B41.laurel.518 | Mesh:NV42 · tea0_tea0_0 | Mesh:NV42 · tea1_tea1_0 | Mesh:NV42 · tea2_tea2_0 | Object:B41.laurel.457,B41.laurel.457 | B41.laurel.458 | B41.laurel.459 | B41.laurel.516 | B41.laurel.517 | B41.laurel.518 | NV42 · tea0_tea0_0 | NV42 · tea0_tea0_1 | NV42 · tea1_tea1_0 | NV42 · tea1_tea1_1
+A|B42 · tea · pigment,True,12,12,12,21,Mesh:NV42 · B41.laurel.457 | Mesh:NV42 · B41.laurel.458 | Mesh:NV42 · B41.laurel.459 | Mesh:NV42 · B41.laurel.516 | Mesh:NV42 · B41.laurel.517 | Mesh:NV42 · B41.laurel.518 | Mesh:NV42 · tea0_tea0_0 | Mesh:NV42 · tea1_tea1_0 | Mesh:NV42 · tea2_tea2_0 | Object:B41.laurel.457,B41.laurel.457 | B41.laurel.458 | B41.laurel.459 | B41.laurel.516 | B41.laurel.517 | B41.laurel.518 | NV42 · tea0_tea0_0 | NV42 · tea0_tea0_1 | NV42 · tea1_tea1_0 | NV42 · tea1_tea1_1
+A|B42 · thicket · .gs_pl1_img.154,True,2,2,2,3,Mesh:NV42 · azalea_edge_0 | Object:NV42 · azalea_edge_0 | Object:NV42 · azalea_edge_1,NV42 · azalea_edge_0 | NV42 · azalea_edge_1
+A|B42 · thicket · .gs_pl1_img.203,True,2,2,2,1,Mesh:NV42 · ivy_herbs_0,NV42 · ivy_herbs_0 | NV42 · ivy_herbs_1
+A|B42 · thicket · .gs_pl1_img.227,True,2,2,2,3,Mesh:NV42 · azalea_edge_0 | Object:NV42 · azalea_edge_0 | Object:NV42 · azalea_edge_1,NV42 · azalea_edge_0 | NV42 · azalea_edge_1
+A|B42 · thicket · pigment,True,2,2,2,1,Mesh:NV42 · ivy_herbs_0,NV42 · ivy_herbs_0 | NV42 · ivy_herbs_1
+A|B43K • Petiole olive,True,1,1,1,1,Object:B43K • Petioles and rachises,B43K • Petioles and rachises
+A|Basalt plinth,True,0,0,0,0,,
+A|Calcite · mineral water,True,1,1,1,1,Object:Calcite watershed v69 • Water_Systems,Calcite watershed v69 • Water_Systems
+A|Calcite · mineral water.001,True,1,1,1,1,Object:Calcite watershed v69 • Water_Systems,Calcite watershed v69 • Water_Systems
+A|CampusGround • roadbed and meadow loam,True,5,5,5,7,Mesh:B41 • Travertine turf returns | Mesh:Mesh_1498 | Object:B41 • Travertine turf returns | Object:CampusGround | Object:Earthen pasture bank - fitted to the original ground | Object:Graded limestone hillside and tapered grass shoulders | Object:VillageCountryside • Village_Architecture,B41 • Travertine turf returns | CampusGround | Earthen pasture bank - fitted to the original ground | Graded limestone hillside and tapered grass shoulders | VillageCountryside • Village_Architecture
+A|Clipped evergreen,True,1,1,1,1,Object:Lantern court - Clipped evergreen,Lantern court - Clipped evergreen
+A|Dusty wisteria petals,True,1,1,1,1,Object:Pendant wisteria racemes,Pendant wisteria racemes
+A|Karst limestone • Color,True,2,2,2,2,"Object:Calcite watershed v69 • Water_Systems | Object:Travertine meadow · moss, rubble and dry shelves","Calcite watershed v69 • Water_Systems | Travertine meadow · moss, rubble and dry shelves"
+A|Mat_Waterfall_AW_EaveDrops_Light,True,1,1,1,2,GeometryNodeTree:GN_AW_EaveDrops | Mesh:AW_EaveDrops,AW_EaveDrops
+A|Mat_Waterfall_B2_Drip_Drops_Light,True,1,1,1,2,GeometryNodeTree:GN_B2_Drip_Drops | Mesh:B2_Drip_Drops,B2_Drip_Drops
+A|Mat_Waterfall_B2_Drip_Rings_Rings,True,1,1,1,1,Mesh:B2_Drip_Rings,B2_Drip_Rings
+A|Mat_Waterfall_B2_Waterfall_Impact_Rings,True,1,1,1,1,Mesh:B2_Waterfall_Impact,B2_Waterfall_Impact
+A|Mat_Waterfall_B2_Waterfall_Spray_Light,True,1,1,1,2,GeometryNodeTree:GN_B2_Waterfall_Spray | Mesh:B2_Waterfall_Spray,B2_Waterfall_Spray
+A|Mat_Waterfall_B2_Weir_Spray_Light,True,1,1,1,2,GeometryNodeTree:GN_B2_Weir_Spray | Mesh:B2_Weir_Spray,B2_Weir_Spray
+A|Mat_Waterfall_Clock_Lift,True,1,1,1,1,Mesh:Clock_Lift,Clock_Lift
+A|Mat_Waterfall_Clock_Spray_Light,True,1,1,1,2,GeometryNodeTree:GN_Clock_Spray | Mesh:Clock_Spray,Clock_Spray
+A|Mat_Waterfall_Clock_Wake_Rings,True,1,1,1,1,Mesh:Clock_Wake,Clock_Wake
+A|Mat_Waterfall_Fountain_RadialJets_Silk,True,1,1,1,1,Object:Fountain_RadialJets,Fountain_RadialJets
+A|Mat_Waterfall_Fountain_Ripples_Rings,True,1,1,1,1,Mesh:Fountain_Ripples,Fountain_Ripples
+A|Mat_Waterfall_Fountain_Spray_Light,True,1,1,1,2,GeometryNodeTree:GN_Fountain_Spray | Mesh:Fountain_Spray,Fountain_Spray
+A|Mat_Waterfall_Mill_Lift,True,1,1,1,1,Mesh:Mill_Lift,Mill_Lift
+A|Mat_Waterfall_Mill_Spray_Light,True,1,1,1,2,GeometryNodeTree:GN_Mill_Spray | Mesh:Mill_Spray,Mill_Spray
+A|Mat_Waterfall_Mill_Wake_Rings,True,1,1,1,1,Mesh:Mill_Wake,Mill_Wake
+A|Mat_Waterfall_RainStreak,True,1,1,1,2,GeometryNodeTree:GN_Rain_Field | Mesh:Rain_Field,Rain_Field
+A|Material_0,True,2,2,2,2,Mesh:Mesh_0 | Mesh:Mesh_20,ThreeStoreyArchive part | VeiledSpring part.011
+A|Material_1,True,0,0,0,0,,
+A|Material_10,True,1,1,1,1,Mesh:Mesh_10,VeiledSpring part.001
+A|Material_100,True,0,0,0,0,,
+A|Material_101,True,0,0,0,0,,
+A|Material_102,True,0,0,0,0,,
+A|Material_103,True,0,0,0,0,,
+A|Material_104,True,0,0,0,0,,
+A|Material_107,True,1,1,1,1,Mesh:Mesh_227,Academy Wings and Stele Cloisters #747b68
+A|Material_108,True,0,0,0,0,,
+A|Material_109,True,0,0,0,0,,
+A|Material_11,True,1,1,1,1,Mesh:Mesh_11,VeiledSpring part.002
+A|Material_110,True,24,24,24,24,Mesh:Mesh_243 | Mesh:Mesh_244 | Mesh:Mesh_245 | Mesh:Mesh_246 | Mesh:Mesh_247 | Mesh:Mesh_248 | Mesh:Mesh_249 | Mesh:Mesh_250 | Mesh:Mesh_251 | Mesh:Mesh_252,Camphor wood | Camphor wood.001 | Camphor wood.002 | Camphor wood.003 | Camphor wood.004 | Camphor wood.005 | Camphor wood.006 | Camphor wood.007 | Camphor wood.008 | Camphor wood.009
+A|Material_111,True,1,1,1,1,Object:Innovation Hall Ruin • Village_Architecture,Innovation Hall Ruin • Village_Architecture
+A|Material_112,True,1,1,1,1,Object:Innovation Hall Ruin • Village_Architecture,Innovation Hall Ruin • Village_Architecture
+A|Material_113,True,1,1,1,1,Object:Innovation Hall Ruin • Village_Architecture,Innovation Hall Ruin • Village_Architecture
+A|Material_114,True,1,1,1,1,Object:Innovation Hall Ruin • Village_Architecture,Innovation Hall Ruin • Village_Architecture
+A|Material_115,True,1,1,1,1,Object:Buttress roots,Buttress roots
+A|Material_116,True,1,1,1,1,Object:Innovation Hall Ruin • Village_Architecture,Innovation Hall Ruin • Village_Architecture
+A|Material_117,True,1,1,1,1,Object:Innovation Hall Ruin • Village_Architecture,Innovation Hall Ruin • Village_Architecture
+A|Material_118,True,1,1,1,1,Object:Innovation Hall Ruin • Village_Architecture,Innovation Hall Ruin • Village_Architecture
+A|Material_119,True,1,1,1,1,Object:Innovation Hall Ruin • Village_Architecture,Innovation Hall Ruin • Village_Architecture
+A|Material_120,True,1,1,1,1,Object:Innovation Hall Ruin • Village_Architecture,Innovation Hall Ruin • Village_Architecture
+A|Material_121,True,1,1,1,1,Object:Innovation Hall Ruin • Village_Architecture,Innovation Hall Ruin • Village_Architecture
+A|Material_122,True,0,0,0,0,,
+A|Material_123,True,0,0,0,0,,
+A|Material_124,True,0,0,0,0,,
+A|Material_125,True,0,0,0,0,,
+A|Material_126,True,1,1,1,1,Object:Innovation Hall Ruin • Village_Architecture,Innovation Hall Ruin • Village_Architecture
+A|Material_127,True,1,1,1,1,Object:Innovation Hall Ruin • Village_Architecture,Innovation Hall Ruin • Village_Architecture
+A|Material_128,True,0,0,0,0,,
+A|Material_129,True,0,0,0,0,,
+A|Material_130,True,0,0,0,0,,
+A|Material_131,True,0,0,0,0,,
+A|Material_132,True,0,0,0,0,,
+A|Material_133,True,1,1,1,1,Object:Innovation Hall Ruin • Village_Architecture,Innovation Hall Ruin • Village_Architecture
+A|Material_134,True,1,1,1,1,Object:Innovation Hall Ruin • Village_Architecture,Innovation Hall Ruin • Village_Architecture
+A|Material_135,True,0,0,0,0,,
+A|Material_136,True,0,0,0,0,,
+A|Material_137,True,1,1,1,1,Object:Innovation Hall Ruin • Village_Architecture,Innovation Hall Ruin • Village_Architecture
+A|Material_138,True,1,1,1,1,Object:Innovation Hall Ruin • Village_Architecture,Innovation Hall Ruin • Village_Architecture
+A|Material_14,True,1,1,1,1,Object:VeiledSpring part.005,VeiledSpring part.005
+A|Material_140,True,0,0,0,0,,
+A|Material_141,True,1,1,1,1,Object:Innovation Hall Ruin • Village_Architecture,Innovation Hall Ruin • Village_Architecture
+A|Material_142,True,0,0,0,0,,
+A|Material_143,True,0,0,0,0,,
+A|Material_144,True,1,1,1,1,Object:Innovation Hall Ruin • Village_Architecture,Innovation Hall Ruin • Village_Architecture
+A|Material_145,True,0,0,0,0,,
+A|Material_146,True,0,0,0,0,,
+A|Material_147,True,1,1,1,1,Object:Innovation Hall Ruin • Village_Architecture,Innovation Hall Ruin • Village_Architecture
+A|Material_148,True,0,0,0,0,,
+A|Material_149,True,1,1,1,1,Object:Innovation Hall Ruin • Village_Architecture,Innovation Hall Ruin • Village_Architecture
+A|Material_15,True,1,1,1,1,Object:VeiledSpring part.006,VeiledSpring part.006
+A|Material_150,True,1,1,1,1,Object:Innovation Hall Ruin • Village_Architecture,Innovation Hall Ruin • Village_Architecture
+A|Material_151,True,0,0,0,0,,
+A|Material_152,True,0,0,0,0,,
+A|Material_153,True,1,1,1,1,Object:Innovation Hall Ruin • Village_Architecture,Innovation Hall Ruin • Village_Architecture
+A|Material_154,True,1,1,1,1,Object:Innovation Hall Ruin • Village_Architecture,Innovation Hall Ruin • Village_Architecture
+A|Material_155,True,1,1,1,1,Object:Innovation Hall Ruin • Village_Architecture,Innovation Hall Ruin • Village_Architecture
+A|Material_156,True,1,1,1,1,Object:Innovation Hall Ruin • Village_Architecture,Innovation Hall Ruin • Village_Architecture
+A|Material_157,True,1,1,1,1,Object:Innovation Hall Ruin • Village_Architecture,Innovation Hall Ruin • Village_Architecture
+A|Material_158,True,0,0,0,0,,
+A|Material_159,True,1,1,1,1,Object:Innovation Hall Ruin • Village_Architecture,Innovation Hall Ruin • Village_Architecture
+A|Material_16,True,1,1,1,1,Object:VeiledSpring part.007,VeiledSpring part.007
+A|Material_160,True,0,0,0,0,,
+A|Material_161,True,1,1,1,1,Mesh:Mesh_317,Fan grille
+A|Material_162,True,0,0,0,0,,
+A|Material_163,True,0,0,0,0,,
+A|Material_164,True,1,1,1,1,Object:Innovation Hall Ruin • Village_Architecture,Innovation Hall Ruin • Village_Architecture
+A|Material_165,True,1,1,1,1,Object:Innovation Hall Ruin • Village_Architecture,Innovation Hall Ruin • Village_Architecture
+A|Material_166,True,1,1,1,1,Object:Innovation Hall Ruin • Village_Architecture,Innovation Hall Ruin • Village_Architecture
+A|Material_167,True,1,1,1,1,Object:Innovation Hall Ruin • Village_Architecture,Innovation Hall Ruin • Village_Architecture
+A|Material_168,True,1,1,1,1,Object:Innovation Hall Ruin • Village_Architecture,Innovation Hall Ruin • Village_Architecture
+A|Material_169,True,1,1,1,1,Object:Innovation Hall Ruin • Village_Architecture,Innovation Hall Ruin • Village_Architecture
+A|Material_17,True,1,1,1,1,Object:VeiledSpring part.008,VeiledSpring part.008
+A|Material_170,True,1,1,1,1,Object:Innovation Hall Ruin • Village_Architecture,Innovation Hall Ruin • Village_Architecture
+A|Material_171,True,1,1,1,1,Object:Innovation Hall Ruin • Village_Architecture,Innovation Hall Ruin • Village_Architecture
+A|Material_172,True,1,1,1,1,Object:Innovation Hall Ruin • Village_Architecture,Innovation Hall Ruin • Village_Architecture
+A|Material_173,True,1,1,1,1,Object:Innovation Hall Ruin • Village_Architecture,Innovation Hall Ruin • Village_Architecture
+A|Material_174,True,1,1,1,1,Object:Innovation Hall Ruin • Village_Architecture,Innovation Hall Ruin • Village_Architecture
+A|Material_175,True,1,1,1,1,Object:Innovation Hall Ruin • Village_Architecture,Innovation Hall Ruin • Village_Architecture
+A|Material_176,True,1,1,1,1,Object:Innovation Hall Ruin • Village_Architecture,Innovation Hall Ruin • Village_Architecture
+A|Material_177,True,1,1,1,1,Object:Innovation Hall Ruin • Village_Architecture,Innovation Hall Ruin • Village_Architecture
+A|Material_178,True,1,1,1,1,Object:Innovation Hall Ruin • Village_Architecture,Innovation Hall Ruin • Village_Architecture
+A|Material_179,True,1,1,1,1,Object:Innovation Hall Ruin • Village_Architecture,Innovation Hall Ruin • Village_Architecture
+A|Material_18,True,1,1,1,1,Mesh:Mesh_18,VeiledSpring part.009
+A|Material_180,True,1,1,1,1,Object:Innovation Hall Ruin • Village_Architecture,Innovation Hall Ruin • Village_Architecture
+A|Material_181,True,1,1,1,1,Mesh:Mesh_337,Spring ledge 0
+A|Material_182,True,1,1,1,1,Mesh:Mesh_338,Spring ledge 1
+A|Material_183,True,1,1,1,1,Mesh:Mesh_339,Spring ledge 2
+A|Material_184,True,1,1,1,1,Mesh:Mesh_340,Spring ledge 3
+A|Material_185,True,1,1,1,1,Mesh:Mesh_341,Spring ledge 4
+A|Material_186,True,1,1,1,1,Mesh:Mesh_342,Spring ledge 5
+A|Material_187,True,1,1,1,1,Mesh:Mesh_343,Spring ledge 6
+A|Material_188,True,1,1,1,1,Mesh:Mesh_344,Spring ledge 7
+A|Material_189,True,1,1,1,1,Mesh:Mesh_345,Spring ledge 8
+A|Material_19,True,1,1,1,1,Mesh:Mesh_21,VeiledSpring part.012
+A|Material_190,True,1,1,1,1,Mesh:Mesh_346,Spring ledge 9
+A|Material_193,True,1,1,1,1,Mesh:Mesh_349,Pebbled water margin
+A|Material_196,True,1,1,1,1,Object:Innovation Hall Ruin • Village_Architecture,Innovation Hall Ruin • Village_Architecture
+A|Material_198,True,1,1,1,1,Object:Innovation Hall Ruin • Village_Architecture,Innovation Hall Ruin • Village_Architecture
+A|Material_199,True,1,1,1,1,Object:Innovation Hall Ruin • Village_Architecture,Innovation Hall Ruin • Village_Architecture
+A|Material_2,True,0,0,0,0,,
+A|Material_200,True,1,1,1,1,Mesh:Mesh_356,Headwater bank stone
+A|Material_201,True,1,1,1,1,Mesh:Mesh_357,Spring sedges
+A|Material_202,True,1,1,1,1,Mesh:Mesh_358,Springhead fissure
+A|Material_204,True,1,1,1,1,Mesh:Mesh_360,Spring stones 0
+A|Material_205,True,1,1,1,1,Mesh:Mesh_361,Spring stones 2
+A|Material_206,True,1,1,1,1,Mesh:Mesh_362,Spring stones 1
+A|Material_207,True,1,1,1,1,Object:Innovation Hall Ruin • Village_Architecture,Innovation Hall Ruin • Village_Architecture
+A|Material_208,True,1,1,1,1,Object:Innovation Hall Ruin • Village_Architecture,Innovation Hall Ruin • Village_Architecture
+A|Material_209,True,1,1,1,1,Object:Innovation Hall Ruin • Village_Architecture,Innovation Hall Ruin • Village_Architecture
+A|Material_210,True,1,1,1,1,Object:Innovation Hall Ruin • Village_Architecture,Innovation Hall Ruin • Village_Architecture
+A|Material_211,True,1,1,1,1,Object:Innovation Hall Ruin • Village_Architecture,Innovation Hall Ruin • Village_Architecture
+A|Material_212,True,1,1,1,1,Object:Innovation Hall Ruin • Village_Architecture,Innovation Hall Ruin • Village_Architecture
+A|Material_213,True,1,1,1,1,Object:Innovation Hall Ruin • Village_Architecture,Innovation Hall Ruin • Village_Architecture
+A|Material_214,True,1,1,1,1,Object:Innovation Hall Ruin • Village_Architecture,Innovation Hall Ruin • Village_Architecture
+A|Material_221,True,1,1,1,1,Mesh:Mesh_389,Spring feeder banks
+A|Material_223,True,1,1,1,1,Object:VillageCountryside • Village_Architecture,VillageCountryside • Village_Architecture
+A|Material_225,True,1,1,1,1,Object:VillageCountryside • Village_Architecture,VillageCountryside • Village_Architecture
+A|Material_227,True,1,1,1,1,Object:VillageCountryside • Village_Architecture,VillageCountryside • Village_Architecture
+A|Material_229,True,1,1,1,1,Object:VillageCountryside • Village_Architecture,VillageCountryside • Village_Architecture
+A|Material_231,True,1,1,1,1,Object:VillageCountryside • Village_Architecture,VillageCountryside • Village_Architecture
+A|Material_238,True,0,0,0,0,,
+A|Material_239,True,0,0,0,0,,
+A|Material_240,True,0,0,0,0,,
+A|Material_241,True,0,0,0,0,,
+A|Material_242,True,0,0,0,0,,
+A|Material_243,True,0,0,0,0,,
+A|Material_244,True,0,0,0,0,,
+A|Material_245,True,0,0,0,0,,
+A|Material_246,True,0,0,0,0,,
+A|Material_247,True,1,1,1,1,Mesh:Mesh_415,Stair cheek stone #817f72 • prototype
+A|Material_248,True,1,1,1,1,Mesh:Mesh_416,Camphor canopy #496648 • prototype
+A|Material_249,True,1,1,1,1,Mesh:Mesh_417,Camphor canopy #537451 • prototype
+A|Material_250,True,1,1,1,1,Mesh:Mesh_418,Camphor canopy #647f53 • prototype
+A|Material_251,True,1,1,1,1,Mesh:Mesh_419,Camphor canopy #77945f • prototype
+A|Material_252,True,0,0,0,0,,
+A|Material_253,True,0,0,0,0,,
+A|Material_254,True,0,0,0,0,,
+A|Material_255,True,0,0,0,0,,
+A|Material_256,True,0,0,0,0,,
+A|Material_257,True,0,0,0,0,,
+A|Material_258,True,0,0,0,0,,
+A|Material_259,True,0,0,0,0,,
+A|Material_26,True,0,0,0,0,,
+A|Material_260,True,0,0,0,0,,
+A|Material_261,True,0,0,0,0,,
+A|Material_262,True,0,0,0,0,,
+A|Material_263,True,0,0,0,0,,
+A|Material_264,True,0,0,0,0,,
+A|Material_265,True,0,0,0,0,,
+A|Material_266,True,0,0,0,0,,
+A|Material_267,True,0,0,0,0,,
+A|Material_268,True,0,0,0,0,,
+A|Material_272,True,0,0,0,0,,
+A|Material_273,True,0,0,0,0,,
+A|Material_274,True,1,1,1,1,Mesh:Mesh_449,well canopy #5c6662 • prototype
+A|Material_275,True,0,0,0,0,,
+A|Material_276,True,0,0,0,0,,
+A|Material_277,True,1,1,1,1,Mesh:Mesh_452,tree trunk #62503e — court belt • prototype
+A|Material_278,True,1,1,1,1,Mesh:Mesh_453,pine foliage #395b4c — original • prototype
+A|Material_279,True,1,1,1,1,Mesh:Mesh_454,pine foliage #395b4c — court belt • prototype
+A|Material_280,True,1,1,1,1,Mesh:Mesh_455,pine foliage #466a51 — original • prototype
+A|Material_281,True,1,1,1,1,Mesh:Mesh_456,pine foliage #466a51 — court belt • prototype
+A|Material_282,True,1,1,1,1,Mesh:Mesh_457,pine foliage #547454 — original • prototype
+A|Material_283,True,1,1,1,1,Mesh:Mesh_458,pine foliage #547454 — court belt • prototype
+A|Material_284,True,1,1,1,1,Mesh:Mesh_459,crown #50713e — original • prototype
+A|Material_285,True,1,1,1,1,Mesh:Mesh_460,crown #50713e — court belt • prototype
+A|Material_286,True,1,1,1,1,Mesh:Mesh_461,crown #67844b — original • prototype
+A|Material_287,True,1,1,1,1,Mesh:Mesh_462,crown #67844b — court belt • prototype
+A|Material_288,True,1,1,1,1,Mesh:Mesh_463,crown #809453 — original • prototype
+A|Material_289,True,1,1,1,1,Mesh:Mesh_464,crown #809453 — court belt • prototype
+A|Material_29,True,1,1,1,1,Object:洞窟泉瀑 · 水簾與青石 • Water_Systems,洞窟泉瀑 · 水簾與青石 • Water_Systems
+A|Material_290,True,1,1,1,1,Mesh:Mesh_465,Camphor foliage #3f6546 • prototype
+A|Material_291,True,1,1,1,1,Mesh:Mesh_466,Camphor foliage #547d51 • prototype
+A|Material_292,True,1,1,1,1,Mesh:Mesh_467,Camphor foliage #70914f • prototype
+A|Material_293,True,1,1,1,1,Mesh:Mesh_468,stream cobble #858975 • prototype
+A|Material_294,True,0,0,0,0,,
+A|Material_295,True,0,0,0,0,,
+A|Material_296,True,1,1,1,1,Mesh:Mesh_471,headwater outcrop #687f5d • prototype
+A|Material_297,True,1,1,1,1,Mesh:Mesh_472,headwater outcrop #848b7c • prototype
+A|Material_3,True,1,1,1,1,Mesh:Mesh_19,VeiledSpring part.010
+A|Material_30,True,0,0,0,0,,
+A|Material_300,True,1,1,1,1,Mesh:Mesh_475,wetland boulder #919481 • prototype
+A|Material_302,True,1,1,1,1,Mesh:Mesh_477,Terrace dry stone #817d69 • prototype
+A|Material_303,True,1,1,1,1,Mesh:Mesh_478,Terrace dry stone #8c8873 • prototype
+A|Material_304,True,1,1,1,1,Mesh:Mesh_479,Terrace dry stone #94907a • prototype
+A|Material_31,True,0,0,0,0,,
+A|Material_310,True,1,1,1,1,Mesh:Mesh_485,mossy shore stone #848775 • prototype
+A|Material_311,True,1,1,1,1,Mesh:Mesh_486,mossy shore stone #737f59 • prototype
+A|Material_312,True,1,1,1,1,Mesh:Mesh_487,bamboo culm #788555 • prototype
+A|Material_315,True,1,1,1,1,Mesh:Mesh_490,Zelkova fork #675644 • prototype
+A|Material_316,True,1,1,1,1,Mesh:Mesh_491,Zelkova foliage #557542 • prototype
+A|Material_317,True,1,1,1,1,Mesh:Mesh_492,Zelkova foliage #719445 • prototype
+A|Material_318,True,1,1,1,1,Mesh:Mesh_493,Zelkova foliage #91a854 • prototype
+A|Material_319,True,1,1,1,1,Mesh:Mesh_494,Weathered stone shelves
+A|Material_32,True,0,0,0,0,,
+A|Material_321,True,1,1,1,1,Object:Silvergrass - culms,Silvergrass - culms
+A|Material_322,True,1,1,1,1,Object:Silvergrass - seed plumes,Silvergrass - seed plumes
+A|Material_324,True,1,1,1,1,Mesh:Mesh_538,West extension pine ridge canopy and stems 1 • prototype
+A|Material_325,True,1,1,1,1,Mesh:Mesh_539,West extension pine ridge canopy and stems 2 • prototype
+A|Material_326,True,1,1,1,1,Mesh:Mesh_540,West extension pine ridge canopy and stems 3 • prototype
+A|Material_327,True,1,1,1,1,Mesh:Mesh_541,West extension pine ridge canopy and stems 4 • prototype
+A|Material_328,True,1,1,1,1,Mesh:Mesh_542,North woodland and glades canopy and stems 1 — original • p
+A|Material_329,True,1,1,1,1,Mesh:Mesh_543,North woodland and glades canopy and stems 1 — court belt •
+A|Material_33,True,0,0,0,0,,
+A|Material_330,True,1,1,1,1,Mesh:Mesh_544,North woodland and glades canopy and stems 2 — original • p
+A|Material_331,True,1,1,1,1,Mesh:Mesh_545,North woodland and glades canopy and stems 2 — court belt •
+A|Material_332,True,1,1,1,1,Mesh:Mesh_546,North woodland and glades canopy and stems 3 — original • p
+A|Material_333,True,1,1,1,1,Mesh:Mesh_547,North woodland and glades canopy and stems 3 — court belt •
+A|Material_334,True,1,1,1,1,Mesh:Mesh_548,North woodland and glades canopy and stems 4 — original • p
+A|Material_335,True,1,1,1,1,Mesh:Mesh_549,North woodland and glades canopy and stems 4 — court belt •
+A|Material_336,True,1,1,1,1,Mesh:Mesh_550,Relay shelter woods canopy and stems 1 • prototype
+A|Material_337,True,1,1,1,1,Mesh:Mesh_551,Relay shelter woods canopy and stems 2 • prototype
+A|Material_338,True,1,1,1,1,Mesh:Mesh_552,Relay shelter woods canopy and stems 3 • prototype
+A|Material_339,True,1,1,1,1,Mesh:Mesh_553,Relay shelter woods canopy and stems 4 • prototype
+A|Material_34,True,0,0,0,0,,
+A|Material_340,True,1,1,1,1,Mesh:Mesh_554,Pottery slopes and orchards canopy and stems 1 • prototype
+A|Material_341,True,1,1,1,1,Mesh:Mesh_555,Pottery slopes and orchards canopy and stems 2 • prototype
+A|Material_342,True,1,1,1,1,Mesh:Mesh_556,Pottery slopes and orchards canopy and stems 3 • prototype
+A|Material_343,True,1,1,1,1,Mesh:Mesh_557,Pottery slopes and orchards canopy and stems 4 • prototype
+A|Material_344,True,1,1,1,1,Mesh:Mesh_558,South avenue windbreak canopy and stems 1 • prototype
+A|Material_345,True,1,1,1,1,Mesh:Mesh_559,South avenue windbreak canopy and stems 2 • prototype
+A|Material_346,True,1,1,1,1,Mesh:Mesh_560,South avenue windbreak canopy and stems 3 • prototype
+A|Material_347,True,1,1,1,1,Mesh:Mesh_561,South avenue windbreak canopy and stems 4 • prototype
+A|Material_348,True,4,4,4,4,Mesh:Mesh_750 | Mesh:Mesh_751 | Mesh:Mesh_752 | Mesh:Mesh_753,Paddle spill 1 | Paddle spill 2 | Paddle spill 3 | Paddle spill 4
+A|Material_349,True,13,13,13,13,Mesh:Mesh_754 | Mesh:Mesh_755 | Mesh:Mesh_756 | Mesh:Mesh_757 | Mesh:Mesh_758 | Mesh:Mesh_759 | Mesh:Mesh_760 | Mesh:Mesh_761 | Mesh:Mesh_762 | Mesh:Mesh_763,Paddle splash crest 1 | Paddle splash crest 2 | Paddle splash crest 3 | Paddle wake 1 | Paddle wake 2 | Paddle wake 3 | Paddle wake 4 | Paddle wake 5 | Paddle wake 6 | Paddle wake 7
+A|Material_35,True,11,11,11,11,Mesh:Mesh_116 | Mesh:Mesh_131 | Mesh:Mesh_157 | Mesh:Mesh_178 | Mesh:Mesh_194 | Mesh:Mesh_206 | Mesh:Mesh_217 | Mesh:Mesh_235 | Mesh:Mesh_64 | Mesh:Mesh_81,Academy Wings and Stele Cloisters #656661 | Bridgehead Shrine #656661 | Creekside Rice Mill #656661 | Farm Tool Smithy #656661 | Herbal Apothecary #656661 | Market Arcade and Stage #656661 | North Ridge Bell Pavilion #656661 | Spring Ravine Gate #656661 | Spring Teahouse #656661 | Tea Firing Court #656661
+A|Material_350,True,4,4,4,4,Mesh:Mesh_767 | Mesh:Mesh_768 | Mesh:Mesh_769 | Mesh:Mesh_770,Mill waterline slate 1 | Mill waterline slate 2 | Mill waterline slate 3 | Mill waterline slate 4
+A|Material_353,True,0,0,0,0,,
+A|Material_356,True,1,1,1,1,Object:VillageCountryside • Village_Architecture,VillageCountryside • Village_Architecture
+A|Material_357,True,1,1,1,1,Object:VillageCountryside • Village_Architecture,VillageCountryside • Village_Architecture
+A|Material_358,True,1,1,1,1,Object:VillageCountryside • Village_Architecture,VillageCountryside • Village_Architecture
+A|Material_359,True,1,1,1,1,Object:VillageCountryside • Village_Architecture,VillageCountryside • Village_Architecture
+A|Material_36,True,0,0,0,0,,
+A|Material_360,True,1,1,1,1,Object:Worn earth and young tree collars,Worn earth and young tree collars
+A|Material_362,True,1,1,1,1,Object:Calcite watershed v69 • Water_Systems,Calcite watershed v69 • Water_Systems
+A|Material_367,True,0,0,0,0,,
+A|Material_368,True,0,0,0,0,,
+A|Material_37,True,2,2,2,2,Mesh:Mesh_141 | Object:Spring Teahouse #698b80,Market Arcade and Stage #698b80 | Spring Teahouse #698b80
+A|Material_374,True,0,0,0,0,,
+A|Material_375,True,0,0,0,0,,
+A|Material_376,True,0,0,0,0,,
+A|Material_377,True,0,0,0,0,,
+A|Material_378,True,0,0,0,0,,
+A|Material_379,True,0,0,0,0,,
+A|Material_38,True,1,1,1,1,Mesh:Mesh_240,North Ridge Bell Pavilion #69503c
+A|Material_380,True,1,1,1,1,Mesh:Mesh_1081,Flax streamer 0
+A|Material_381,True,1,1,1,1,Mesh:Mesh_1082,Flax streamer 1.7
+A|Material_382,True,1,1,1,1,Mesh:Mesh_1083,Flax streamer 2.9
+A|Material_383,True,1,1,1,1,Mesh:Mesh_1084,Flax streamer 3.6
+A|Material_384,True,0,0,0,0,,
+A|Material_385,True,0,0,0,0,,
+A|Material_386,True,2,2,2,2,"Object:Pool reflection of Broken wrought iron dome and oculus | Object:Pool reflection of Reading hall columns, classical archivolts a","Pool reflection of Broken wrought iron dome and oculus | Pool reflection of Reading hall columns, classical archivolts a"
+A|Material_388,True,1,1,1,1,Mesh:Mesh_1093,Amber shore lamps
+A|Material_389,True,0,0,0,0,,
+A|Material_39,True,0,0,0,0,,
+A|Material_390,True,0,0,0,0,,
+A|Material_391,True,0,0,0,0,,
+A|Material_392,True,0,0,0,0,,
+A|Material_393,True,0,0,0,0,,
+A|Material_394,True,1,1,1,1,Object:Aqueduct extension with segmental arches and dressed coping,Aqueduct extension with segmental arches and dressed coping
+A|Material_395,True,0,0,0,0,,
+A|Material_396,True,0,0,0,0,,
+A|Material_397,True,0,0,0,0,,
+A|Material_4,True,0,0,0,0,,
+A|Material_40,True,0,0,0,0,,
+A|Material_400,True,1,1,1,1,Mesh:Mesh_1122,Warm paper globe
+A|Material_401,True,1,1,1,1,Mesh:Mesh_1124,Warm paper globe.001
+A|Material_402,True,1,1,1,1,Mesh:Mesh_1126,Warm paper globe.002
+A|Material_403,True,1,1,1,1,Mesh:Mesh_1128,Warm paper globe.003
+A|Material_404,True,1,1,1,1,Mesh:Mesh_1130,Warm paper globe.004
+A|Material_405,True,1,1,1,1,Mesh:Mesh_1139,Limestone pool bed and mineral shallows
+A|Material_408,True,1,1,1,1,Mesh:Mesh_1148,Warm lamp glass
+A|Material_409,True,1,1,1,1,Object:Two graded gravel banks,Two graded gravel banks
+A|Material_41,True,0,0,0,0,,
+A|Material_410,True,1,1,1,1,Object:Sorted rounded cobbles wet pebbles and fine gravel,Sorted rounded cobbles wet pebbles and fine gravel
+A|Material_411.001,True,0,0,0,0,,
+A|Material_412,True,0,0,0,0,,
+A|Material_413.001,True,0,0,0,0,,
+A|Material_414.001,True,0,0,0,0,,
+A|Material_416.001,True,1,1,1,1,Mesh:Mesh_1159,Mossy scree and basalt rubble • prototype
+A|Material_417.001,True,1,1,1,1,Mesh:Mesh_1160,Fractured basalt at springings • prototype
+A|Material_419,True,1,1,1,1,Mesh:Mesh_1163,Silt tongue and incised waterline
+A|Material_42,True,1,1,1,1,Mesh:Mesh_241,North Ridge Bell Pavilion #b39867
+A|Material_427,True,1,1,1,1,Object:West canyon river,West canyon river
+A|Material_428.001,True,1,1,1,1,Mesh:Mesh_1173,Willow scrub on inner gravel bars • prototype
+A|Material_429,True,0,0,0,0,,
+A|Material_43,True,0,0,0,0,,
+A|Material_430,True,0,0,0,0,,
+A|Material_431,True,0,0,0,0,,
+A|Material_432,True,0,0,0,0,,
+A|Material_433,True,0,0,0,0,,
+A|Material_434,True,0,0,0,0,,
+A|Material_436,True,0,0,0,0,,
+A|Material_437,True,0,0,0,0,,
+A|Material_438,True,0,0,0,0,,
+A|Material_44,True,3,3,3,3,Object:Rolled drying mat - narrow | Object:Rolled drying mat - wide | Object:Round bamboo winnowing sieve,Rolled drying mat - narrow | Rolled drying mat - wide | Round bamboo winnowing sieve
+A|Material_444,True,1,1,1,1,"Object:Intake dams, forebay, open stone leat and stilling basin","Intake dams, forebay, open stone leat and stilling basin"
+A|Material_445,True,1,1,1,1,Object:VillageCountryside • Village_Architecture,VillageCountryside • Village_Architecture
+A|Material_446,True,1,1,1,1,Object:VillageCountryside • Village_Architecture,VillageCountryside • Village_Architecture
+A|Material_447,True,0,0,0,0,,
+A|Material_448,True,0,0,0,0,,
+A|Material_449,True,1,1,1,1,Object:VillageCountryside • Village_Architecture,VillageCountryside • Village_Architecture
+A|Material_45,True,0,0,0,0,,
+A|Material_450,True,1,1,1,1,Object:VillageCountryside • Village_Architecture,VillageCountryside • Village_Architecture
+A|Material_451,True,1,1,1,1,Object:VillageCountryside • Village_Architecture,VillageCountryside • Village_Architecture
+A|Material_452,True,1,1,1,1,Object:VillageCountryside • Village_Architecture,VillageCountryside • Village_Architecture
+A|Material_454,True,0,0,0,0,,
+A|Material_455,True,0,0,0,0,,
+A|Material_456,True,1,1,1,1,Object:Rock fissures and seepage stains,Rock fissures and seepage stains
+A|Material_457.001,True,0,0,0,0,,
+A|Material_458.001,True,0,0,0,0,,
+A|Material_459.001,True,0,0,0,0,,
+A|Material_46,True,0,0,0,0,,
+A|Material_460.001,True,0,0,0,0,,
+A|Material_461.001,True,0,0,0,0,,
+A|Material_462.001,True,0,0,0,0,,
+A|Material_463.001,True,0,0,0,0,,
+A|Material_464.001,True,0,0,0,0,,
+A|Material_465.001,True,0,0,0,0,,
+A|Material_466.001,True,0,0,0,0,,
+A|Material_467.001,True,0,0,0,0,,
+A|Material_468.001,True,0,0,0,0,,
+A|Material_469.001,True,0,0,0,0,,
+A|Material_47,True,0,0,0,0,,
+A|Material_470.001,True,0,0,0,0,,
+A|Material_471.001,True,0,0,0,0,,
+A|Material_472.001,True,0,0,0,0,,
+A|Material_473.001,True,0,0,0,0,,
+A|Material_474.001,True,0,0,0,0,,
+A|Material_475.001,True,0,0,0,0,,
+A|Material_476.001,True,0,0,0,0,,
+A|Material_477.001,True,0,0,0,0,,
+A|Material_478.001,True,0,0,0,0,,
+A|Material_479.001,True,0,0,0,0,,
+A|Material_48,True,0,0,0,0,,
+A|Material_480.001,True,0,0,0,0,,
+A|Material_481.001,True,0,0,0,0,,
+A|Material_482.001,True,0,0,0,0,,
+A|Material_483.001,True,0,0,0,0,,
+A|Material_484.001,True,1,1,1,1,Mesh:Mesh_1259,Lantern amber silk • prototype
+A|Material_485.001,True,0,0,0,0,,
+A|Material_486.001,True,0,0,0,0,,
+A|Material_487.001,True,0,0,0,0,,
+A|Material_488.001,True,0,0,0,0,,
+A|Material_489.001,True,0,0,0,0,,
+A|Material_49,True,0,0,0,0,,
+A|Material_490.001,True,0,0,0,0,,
+A|Material_491.001,True,0,0,0,0,,
+A|Material_492.001,True,1,1,1,1,Mesh:Mesh_1267,Joint spalls and moss pockets • prototype
+A|Material_493,True,0,0,0,0,,
+A|Material_494,True,0,0,0,0,,
+A|Material_495,True,0,0,0,0,,
+A|Material_496,True,1,1,1,1,Object:Graded limestone hillside and tapered grass shoulders,Graded limestone hillside and tapered grass shoulders
+A|Material_497,True,1,1,1,1,Mesh:Mesh_1272,Orchestra pavement bedding
+A|Material_498.001,True,1,1,1,1,Mesh:Mesh_1273,Thymele • central acoustic stone • prototype
+A|Material_498.002,True,0,0,0,0,,
+A|Material_498.003,True,0,0,0,0,,
+A|Material_498.004,True,0,0,0,0,,
+A|Material_498.005,True,0,0,0,0,,
+A|Material_498.006,True,0,0,0,0,,
+A|Material_498.007,True,0,0,0,0,,
+A|Material_498.008,True,0,0,0,0,,
+A|Material_498.009,True,0,0,0,0,,
+A|Material_498.010,True,0,0,0,0,,
+A|Material_498.011,True,0,0,0,0,,
+A|Material_498.012,True,0,0,0,0,,
+A|Material_498.013,True,0,0,0,0,,
+A|Material_498.014,True,0,0,0,0,,
+A|Material_498.015,True,0,0,0,0,,
+A|Material_498.016,True,0,0,0,0,,
+A|Material_498.017,True,0,0,0,0,,
+A|Material_498.018,True,0,0,0,0,,
+A|Material_498.019,True,0,0,0,0,,
+A|Material_498.020,True,0,0,0,0,,
+A|Material_498.021,True,0,0,0,0,,
+A|Material_498.022,True,0,0,0,0,,
+A|Material_498.023,True,0,0,0,0,,
+A|Material_498.024,True,0,0,0,0,,
+A|Material_498.025,True,0,0,0,0,,
+A|Material_498.026,True,0,0,0,0,,
+A|Material_498.027,True,0,0,0,0,,
+A|Material_498.028,True,0,0,0,0,,
+A|Material_498.029,True,0,0,0,0,,
+A|Material_498.030,True,0,0,0,0,,
+A|Material_498.031,True,0,0,0,0,,
+A|Material_498.032,True,0,0,0,0,,
+A|Material_498.033,True,0,0,0,0,,
+A|Material_498.034,True,0,0,0,0,,
+A|Material_498.035,True,0,0,0,0,,
+A|Material_498.036,True,0,0,0,0,,
+A|Material_498.037,True,0,0,0,0,,
+A|Material_498.038,True,0,0,0,0,,
+A|Material_498.039,True,0,0,0,0,,
+A|Material_498.040,True,0,0,0,0,,
+A|Material_498.041,True,0,0,0,0,,
+A|Material_498.042,True,0,0,0,0,,
+A|Material_498.043,True,0,0,0,0,,
+A|Material_498.044,True,0,0,0,0,,
+A|Material_498.045,True,0,0,0,0,,
+A|Material_498.046,True,0,0,0,0,,
+A|Material_498.047,True,0,0,0,0,,
+A|Material_498.048,True,0,0,0,0,,
+A|Material_498.049,True,0,0,0,0,,
+A|Material_498.050,True,0,0,0,0,,
+A|Material_498.051,True,0,0,0,0,,
+A|Material_498.052,True,0,0,0,0,,
+A|Material_498.053,True,0,0,0,0,,
+A|Material_498.054,True,0,0,0,0,,
+A|Material_498.055,True,0,0,0,0,,
+A|Material_498.056,True,0,0,0,0,,
+A|Material_498.057,True,0,0,0,0,,
+A|Material_498.058,True,0,0,0,0,,
+A|Material_498.059,True,0,0,0,0,,
+A|Material_498.060,True,0,0,0,0,,
+A|Material_498.061,True,0,0,0,0,,
+A|Material_498.062,True,0,0,0,0,,
+A|Material_498.063,True,0,0,0,0,,
+A|Material_498.064,True,0,0,0,0,,
+A|Material_498.065,True,0,0,0,0,,
+A|Material_498.066,True,0,0,0,0,,
+A|Material_498.067,True,0,0,0,0,,
+A|Material_498.068,True,0,0,0,0,,
+A|Material_498.069,True,0,0,0,0,,
+A|Material_498.070,True,0,0,0,0,,
+A|Material_498.071,True,0,0,0,0,,
+A|Material_498.072,True,0,0,0,0,,
+A|Material_498.073,True,0,0,0,0,,
+A|Material_498.074,True,0,0,0,0,,
+A|Material_498.075,True,0,0,0,0,,
+A|Material_498.076,True,0,0,0,0,,
+A|Material_498.077,True,0,0,0,0,,
+A|Material_498.078,True,0,0,0,0,,
+A|Material_498.079,True,0,0,0,0,,
+A|Material_498.080,True,0,0,0,0,,
+A|Material_498.081,True,0,0,0,0,,
+A|Material_498.082,True,0,0,0,0,,
+A|Material_498.083,True,0,0,0,0,,
+A|Material_498.084,True,0,0,0,0,,
+A|Material_498.085,True,0,0,0,0,,
+A|Material_498.086,True,0,0,0,0,,
+A|Material_498.087,True,0,0,0,0,,
+A|Material_498.088,True,0,0,0,0,,
+A|Material_498.089,True,0,0,0,0,,
+A|Material_498.090,True,1,1,1,1,Mesh:Mesh_1370,Loose limestone on the hillside • prototype
+A|Material_499,True,0,0,0,0,,
+A|Material_5,True,0,0,0,0,,
+A|Material_50,True,0,0,0,0,,
+A|Material_500,True,0,0,0,0,,
+A|Material_501,True,0,0,0,0,,
+A|Material_502.001,True,1,1,1,1,Mesh:Mesh_1365,Stone pine branching trunks • prototype
+A|Material_502.002,True,1,1,1,1,Mesh:Mesh_1366,Wind-shaped stone pine crowns • prototype
+A|Material_502.003,True,1,1,1,1,Mesh:Mesh_1367,Cypress trunks • prototype
+A|Material_502.004,True,1,1,1,1,Mesh:Mesh_1368,Columnar hillside cypresses • prototype
+A|Material_503,True,1,1,1,1,Object:Bedrock from submerged toe to mossy summit,Bedrock from submerged toe to mossy summit
+A|Material_504,True,0,0,0,0,,
+A|Material_505,True,0,0,0,0,,
+A|Material_506,True,0,0,0,0,,
+A|Material_507,True,0,0,0,0,,
+A|Material_508,True,0,0,0,0,,
+A|Material_509,True,0,0,0,0,,
+A|Material_51,True,0,0,0,0,,
+A|Material_510,True,0,0,0,0,,
+A|Material_511,True,0,0,0,0,,
+A|Material_512,True,0,0,0,0,,
+A|Material_513,True,0,0,0,0,,
+A|Material_514,True,0,0,0,0,,
+A|Material_515,True,0,0,0,0,,
+A|Material_516,True,0,0,0,0,,
+A|Material_517,True,0,0,0,0,,
+A|Material_518,True,0,0,0,0,,
+A|Material_519,True,0,0,0,0,,
+A|Material_52,True,0,0,0,0,,
+A|Material_520,True,0,0,0,0,,
+A|Material_521,True,0,0,0,0,,
+A|Material_522.001,True,0,0,0,0,,
+A|Material_523.001,True,0,0,0,0,,
+A|Material_523.002,True,0,0,0,0,,
+A|Material_523.003,True,0,0,0,0,,
+A|Material_523.004,True,1,1,1,1,Mesh:Mesh_1411,Clustered needle sprays and alder leaves • prototype
+A|Material_524.001,True,1,1,1,1,Mesh:Mesh_1410,Upright cypress foliage • prototype
+A|Material_53,True,0,0,0,0,,
+A|Material_530,True,1,1,1,1,Object:VillageCountryside • Village_Architecture,VillageCountryside • Village_Architecture
+A|Material_531,True,1,1,1,1,Object:VillageCountryside • Village_Architecture,VillageCountryside • Village_Architecture
+A|Material_532,True,1,1,1,1,Mesh:Mesh_1499,DioramaSkirt
+A|Material_534,True,0,0,0,0,,
+A|Material_535,True,2,2,2,2,Mesh:Mesh_1506 | Mesh:Mesh_1507,Part 1709 | Part 1710
+A|Material_536,True,0,0,0,0,,
+A|Material_54,True,0,0,0,0,,
+A|Material_546,True,1,1,1,1,Mesh:Mesh_1526,全村飛沫與天坑滴泉 • prototype
+A|Material_55,True,1,1,1,1,Mesh:Mesh_95,Bridgehead Shrine #6d735c
+A|Material_56,True,0,0,0,0,,
+A|Material_57,True,0,0,0,0,,
+A|Material_6,True,0,0,0,0,,
+A|Material_61,True,0,0,0,0,,
+A|Material_62,True,0,0,0,0,,
+A|Material_63,True,0,0,0,0,,
+A|Material_64,True,0,0,0,0,,
+A|Material_65,True,0,0,0,0,,
+A|Material_66,True,1,1,1,1,Object:Part 147,Part 147
+A|Material_67,True,0,0,0,0,,
+A|Material_68,True,0,0,0,0,,
+A|Material_69,True,0,0,0,0,,
+A|Material_7,True,0,0,0,0,,
+A|Material_70,True,0,0,0,0,,
+A|Material_71,True,0,0,0,0,,
+A|Material_72,True,0,0,0,0,,
+A|Material_73,True,0,0,0,0,,
+A|Material_74,True,0,0,0,0,,
+A|Material_75,True,136,136,134,136,Mesh:Mesh_1036 | Mesh:Mesh_1041 | Mesh:Mesh_1044 | Mesh:Mesh_1065 | Mesh:Mesh_1089 | Mesh:Mesh_1097 | Mesh:Mesh_1121 | Mesh:Mesh_1123 | Mesh:Mesh_1125 | Mesh:Mesh_1127,"Aerated falls and plunge rings | Aggregate fissures and moss | Alders and deadwood | Alders ferns and creek gravel | Ancient hollow trunk - bark, sapwood and heartwood | Apothecary ferns, yarrow and sage | Backwater alders | Banded water tank and field leat outlet | Bedded headland and shore-facing revetment | Bedded moss knoll and approach embankment"
+A|Material_75.001,True,1,1,1,1,Mesh:Mesh_1413,Silk trees 1 • prototype
+A|Material_75.002,True,1,1,1,1,Mesh:Mesh_1414,Silk trees 2 • prototype
+A|Material_75.003,True,1,1,1,1,Mesh:Mesh_1415,Crooked wild fruit trees 1 • prototype
+A|Material_75.004,True,1,1,1,1,Mesh:Mesh_1416,Crooked wild fruit trees 2 • prototype
+A|Material_75.005,True,1,1,1,1,Mesh:Mesh_1417,Woodland edge shrubs 1 • prototype
+A|Material_75.006,True,1,1,1,1,Mesh:Mesh_1418,Woodland edge shrubs 2 • prototype
+A|Material_75.008,True,1,1,1,1,Mesh:Mesh_1420,Riparian willows 1 • prototype
+A|Material_75.009,True,1,1,1,1,Mesh:Mesh_1421,Riparian willows 2 • prototype
+A|Material_75.010,True,1,1,1,1,Mesh:Mesh_1422,Weathered asymmetric outcrops 1 • prototype
+A|Material_75.011,True,1,1,1,1,Mesh:Mesh_1423,Weathered asymmetric outcrops 2 • prototype
+A|Material_75.015,True,1,1,1,1,Mesh:Mesh_1427,Broken dry-stone field boundary 1 • prototype
+A|Material_75.032,True,1,1,1,1,Mesh:Mesh_1444,Broken gravel at the road shoulder • prototype
+A|Material_76,True,0,0,0,0,,
+A|Material_77,True,0,0,0,0,,
+A|Material_78,True,0,0,0,0,,
+A|Material_79,True,0,0,0,0,,
+A|Material_8,True,1,1,1,1,Mesh:Mesh_22,VeiledSpring part.013
+A|Material_80,True,0,0,0,0,,
+A|Material_81,True,0,0,0,0,,
+A|Material_82,True,0,0,0,0,,
+A|Material_83,True,0,0,0,0,,
+A|Material_84,True,0,0,0,0,,
+A|Material_85,True,0,0,0,0,,
+A|Material_86,True,1,1,1,1,Object:Market Arcade and Stage #80924b,Market Arcade and Stage #80924b
+A|Material_87,True,0,0,0,0,,
+A|Material_88,True,0,0,0,0,,
+A|Material_89,True,0,0,0,0,,
+A|Material_9,True,1,1,1,1,Mesh:Mesh_9,VeiledSpring part
+A|Material_90,True,0,0,0,0,,
+A|Material_91,True,0,0,0,0,,
+A|Material_92,True,2,2,2,2,Mesh:Mesh_159 | Mesh:Mesh_197,Farm Tool Smithy #373c39 | Tea Firing Court #373c39
+A|Material_93,True,0,0,0,0,,
+A|Material_94,True,0,0,0,0,,
+A|Material_95,True,0,0,0,0,,
+A|Material_96,True,1,1,1,1,Mesh:Mesh_164,Tea Firing Court #71804c
+A|Material_97,True,0,0,0,0,,
+A|Material_98,True,1,1,1,1,Mesh:Mesh_181,Herbal Apothecary #798057
+A|Material_99,True,0,0,0,0,,
+A|North spring limestone • Color,True,1,1,1,1,Object:Dark river chamber · shaded inner rock,Dark river chamber · shaded inner rock
+A|Oxide red pool coping,True,0,0,0,0,,
+A|Oxidised iron fittings,True,0,0,0,0,,
+A|Sandstone • Color,True,5,5,5,5,Object:East map edge below the open canyon | Object:Jointed buttresses and overhanging rock brow | Object:West map edge below the open canyon | Object:West scree - joint fan | Object:West scree - ledge fan,East map edge below the open canyon | Jointed buttresses and overhanging rock brow | West map edge below the open canyon | West scree - joint fan | West scree - ledge fan
+A|Sunlit capstone,True,0,0,0,0,,
+A|Village water / foam,True,4,4,4,4,Mesh:Mesh_48 | Object:Aerated plunge | Object:Impact foam | Object:Water filament,Aerated plunge | Impact foam | Ledge spindrift | Water filament
+A|Village water / foam.001,True,1,1,1,1,Mesh:Mesh_348,Cascade white threads
+A|Village water / foam.002,True,1,1,1,1,Object:Plunge ripples,Plunge ripples
+A|Village water / foam.003,True,1,1,1,1,Mesh:Mesh_359,Broken plunge foam
+A|Village water / foam.004,True,7,7,7,7,Mesh:Mesh_1110 | Mesh:Mesh_1118 | Object:Calcite watershed v69 • Water_Systems | Object:Catch basin and splash rings | Object:Folded middle shelf | Object:Three shelves at the lake | Object:Upper shale lip,Aerated threads in the wheel spill | Calcite watershed v69 • Water_Systems | Catch basin and splash rings | Folded middle shelf | Tailrace · plunge and confluence foam | Three shelves at the lake | Upper shale lip
+A|Village water / foam.005,True,2,2,2,2,Object:CentralJet | Object:FountainRipple0,CentralJet | FountainRipple0
+A|Village water / foam.006,True,1,1,1,1,Mesh:Mesh_1525,Circular splash front
+A|Village water / glint,True,3,3,3,3,Mesh:Mesh_1072 | Object:Lower valley rice terraces 1 | Object:Lower valley rice terraces 2,Broken reflections and water rings | Lower valley rice terraces 1 | Lower valley rice terraces 2
+A|Village water / glint.001,True,1,1,1,1,Mesh:Mesh_1141,Surface rings below three drip points
+A|Village water / lake,True,1,1,1,1,Mesh:Mesh_1500,TranquilityLakeWater
+A|Village water / paddy,True,2,2,2,2,Object:Lower valley rice terraces 1 | Object:Lower valley rice terraces 2,Lower valley rice terraces 1 | Lower valley rice terraces 2
+A|Village water / pond,True,1,1,1,1,Mesh:Mesh_401,Pine Hollow Spring
+A|Village water / pond.001,True,1,1,1,1,Mesh:Mesh_402,Tea Terrace Reservoir
+A|Village water / pond.002,True,1,1,1,1,Mesh:Mesh_1140,Quiet freshwater lens
+A|Village water / pool,True,1,1,1,1,Mesh:Mesh_33,Summit tarn · impounded spring
+A|Village water / pool.001,True,1,1,1,1,Mesh:Mesh_43,Spring pool
+A|Village water / pool.002,True,1,1,1,1,Mesh:Mesh_295,Rain pools
+A|Village water / pool.003,True,9,9,9,9,Mesh:Mesh_1033 | Mesh:Mesh_1044 | Mesh:Mesh_1050 | Mesh:Mesh_1064 | Mesh:Mesh_526 | Mesh:Mesh_791 | Object:Catch basin and splash rings | Object:Neighbourhood draw well and wash trough | Object:bath,Catch basin and splash rings | Farmhouse wall espalier and kitchen plots | Neighbourhood draw well and wash trough | Rain held inside the coopered barrel | Reed basin and sheltered water | Two perched rain pools | Water in the cracked spring trough | bath | paper
+A|Village water / pool.004,True,1,1,1,1,Mesh:Mesh_1092,Sheltered library mirror pool
+A|Village water / pool.005,True,1,1,1,1,Object:Main pool,Main pool
+A|Village water / spill,True,1,1,1,1,Object:洞窟泉瀑 · 水簾與青石 • Water_Systems,洞窟泉瀑 · 水簾與青石 • Water_Systems
+A|Village water / spill.001,True,6,6,6,6,Mesh:Mesh_1115 | Mesh:Mesh_1193 | Mesh:Mesh_1199 | Mesh:Mesh_1205 | Mesh:Mesh_1215 | Object:Calcite watershed v69 • Water_Systems,Aqueduct water 04 | Aqueduct water 10 | Aqueduct water 16 | Aqueduct water 26 | Calcite watershed v69 • Water_Systems | Clock tailrace · aerated spill at chute foot
+A|Village water / stream,True,2,2,2,2,Mesh:Mesh_34 | Object:Headwater runnel,Headwater runnel | Tarn overflow · low rock sill
+A|Village water / stream.001,True,8,8,8,8,Object:Translucent waterfall 1 | Object:Translucent waterfall 2 | Object:Translucent waterfall 3 | Object:Translucent waterfall 4 | Object:Translucent waterfall 5 | Object:Translucent waterfall 6 | Object:Translucent waterfall 7 | Object:Translucent waterfall 8,Translucent waterfall 1 | Translucent waterfall 2 | Translucent waterfall 3 | Translucent waterfall 4 | Translucent waterfall 5 | Translucent waterfall 6 | Translucent waterfall 7 | Translucent waterfall 8
+A|Village water / stream.002,True,1,1,1,1,Mesh:Mesh_347,Water over the lip
+A|Village water / stream.003,True,1,1,1,1,Mesh:Mesh_350,Spring pool and outlet
+A|Village water / stream.004,True,1,1,1,1,Mesh:Mesh_390,Spring feeder water
+A|Village water / stream.005,True,1,1,1,1,Mesh:Mesh_392,Pine brook water
+A|Village water / stream.006,True,1,1,1,1,Mesh:Mesh_394,Field leat water
+A|Village water / stream.007,True,1,1,1,1,Mesh:Mesh_396,Terrace irrigation race water
+A|Village water / stream.008,True,1,1,1,1,Mesh:Mesh_398,Lower field turnout water
+A|Village water / stream.009,True,1,1,1,1,Mesh:Mesh_400,Wetland drain water
+A|Village water / stream.010,True,5,5,5,5,Mesh:Mesh_1050 | Object:Banded water tank and field leat outlet | Object:Folded middle shelf | Object:Three shelves at the lake | Object:Upper shale lip,Banded water tank and field leat outlet | Folded middle shelf | Three shelves at the lake | Upper shale lip | Water in the cracked spring trough
+A|Village water / stream.011,True,1,1,1,1,Object:Calcite watershed v69 • Water_Systems,Calcite watershed v69 • Water_Systems
+A|Village water / stream.012,True,22,22,22,22,Mesh:Mesh_1113 | Mesh:Mesh_1192 | Mesh:Mesh_1194 | Mesh:Mesh_1195 | Mesh:Mesh_1196 | Mesh:Mesh_1197 | Mesh:Mesh_1198 | Mesh:Mesh_1200 | Mesh:Mesh_1201 | Mesh:Mesh_1202,Aqueduct water 03 | Aqueduct water 05 | Aqueduct water 06 | Aqueduct water 07 | Aqueduct water 08 | Aqueduct water 09 | Aqueduct water 11 | Aqueduct water 12 | Aqueduct water 13 | Aqueduct water 14
+A|Village water / stream.013,True,1,1,1,1,Mesh:Mesh_1114,Clock tailrace · notch to calcite confluence
+A|Village water / stream.014,True,1,1,1,1,Mesh:Mesh_1189,Aqueduct water 00
+A|Village water / stream.015,True,1,1,1,1,Mesh:Mesh_1190,Aqueduct water 01
+A|Village water / stream.016,True,1,1,1,1,Mesh:Mesh_1191,Aqueduct water 02
+A|Warm checker paving,True,3,3,3,3,Mesh:Mesh_1512 | Object:Checker tile apron | Object:Three descending rear steps,Checker tile apron | Plaza bevel | Three descending rear steps
+A|Wayside huts_Plinth,True,0,0,0,0,,
+A|Wayside huts_Props,True,9,9,9,9,Mesh:Mesh_1448 | Mesh:Mesh_1453 | Mesh:Mesh_1458 | Mesh:Mesh_1464 | Mesh:Mesh_1470 | Mesh:Mesh_1476 | Mesh:Mesh_1482 | Mesh:Mesh_1488 | Mesh:Mesh_1494,"South road shelter • earth plinth, frame and thatch_Props | 北環歇腳亭_Props | 北麓採藥寮_Props | 南灣漁樵寮_Props | 東南漁寮_Props | 東原守田屋_Props | 草坡巡牧屋_Props | 西南牧草屋_Props | 西口岔路亭_Props"
+A|Wayside huts_ThatchRoof,True,0,0,0,0,,
+A|Wayside huts_TimberFrame,True,0,0,0,0,,
+A|Wayside huts_Wall,True,0,0,0,0,,
+A|Weathered taupe granite,True,0,0,0,0,,
+A|Weathered washed campus concrete,True,0,0,0,0,,
+A|Weathered washed campus concrete.001,True,0,0,0,0,,
+A|Weathered washed campus concrete.002,True,0,0,0,0,,
+A|West falls limestone • Color,True,10,10,10,10,Mesh:Mesh_26 | Mesh:Mesh_27 | Mesh:Mesh_28 | Mesh:Mesh_29 | Mesh:Mesh_30 | Mesh:Mesh_31 | Mesh:Mesh_44 | Object:Cliff brow | Object:Layered ridge | Object:Vaulted chamber,Cliff brow | Layered ridge | Spring gravel shore | Vaulted chamber | Weathered buttress | Weathered buttress.001 | Weathered buttress.002 | Weathered buttress.003 | Weathered buttress.004 | Weathered buttress.005
+Hidden_Village_Derived_LOD|B42 · bamboo · .gs_pl1_img.032,True,4,0,0,4,Mesh:HVE1_004.L1 | Mesh:HVE1_004.L2 | Mesh:HVE1_005.L1 | Mesh:HVE1_005.L2,HVE1_004.L1 | HVE1_004.L2 | HVE1_005.L1 | HVE1_005.L2
+Hidden_Village_Derived_LOD|B42 · crop · .gs_pl1_img.032,True,2,0,0,2,Mesh:HVE1_014.L1 | Mesh:HVE1_014.L2,HVE1_014.L1 | HVE1_014.L2
+Hidden_Village_Derived_LOD|B42 · crop · .gs_pl1_img.178,True,2,0,0,2,Mesh:HVE1_015.L1 | Mesh:HVE1_015.L2,HVE1_015.L1 | HVE1_015.L2
+Hidden_Village_Derived_LOD|B42 · fern · .gs_pl1_img.141,True,4,0,0,4,Mesh:HVE1_029.L1 | Mesh:HVE1_029.L2 | Mesh:HVE1_030.L1 | Mesh:HVE1_030.L2,HVE1_029.L1 | HVE1_029.L2 | HVE1_030.L1 | HVE1_030.L2
+Hidden_Village_Derived_LOD|B42 · flower · .gs_pl1_img.149,True,8,0,0,8,Mesh:HVE1_025.L1 | Mesh:HVE1_025.L2 | Mesh:HVE1_027.L1 | Mesh:HVE1_027.L2 | Mesh:HVE1_040.L1 | Mesh:HVE1_040.L2 | Mesh:HVE1_042.L1 | Mesh:HVE1_042.L2,HVE1_025.L1 | HVE1_025.L2 | HVE1_027.L1 | HVE1_027.L2 | HVE1_040.L1 | HVE1_040.L2 | HVE1_042.L1 | HVE1_042.L2
+Hidden_Village_Derived_LOD|B42 · flower · .gs_pl1_img.159,True,2,0,0,2,Mesh:HVE1_007.L1 | Mesh:HVE1_007.L2,HVE1_007.L1 | HVE1_007.L2
+Hidden_Village_Derived_LOD|B42 · flower · pigment,True,14,0,0,14,Mesh:HVE1_007.L1 | Mesh:HVE1_007.L2 | Mesh:HVE1_012.L1 | Mesh:HVE1_012.L2 | Mesh:HVE1_018.L1 | Mesh:HVE1_018.L2 | Mesh:HVE1_020.L1 | Mesh:HVE1_020.L2 | Mesh:HVE1_025.L1 | Mesh:HVE1_025.L2,HVE1_007.L1 | HVE1_007.L2 | HVE1_012.L1 | HVE1_012.L2 | HVE1_018.L1 | HVE1_018.L2 | HVE1_020.L1 | HVE1_020.L2 | HVE1_025.L1 | HVE1_025.L2
+Hidden_Village_Derived_LOD|B42 · grain · .gs_pl1_img.156,True,4,0,0,4,Mesh:HVE1_017.L1 | Mesh:HVE1_017.L2 | Mesh:HVE1_031.L1 | Mesh:HVE1_031.L2,HVE1_017.L1 | HVE1_017.L2 | HVE1_031.L1 | HVE1_031.L2
+Hidden_Village_Derived_LOD|B42 · grain · .gs_pl1_img.171,True,2,0,0,2,Mesh:HVE1_016.L1 | Mesh:HVE1_016.L2,HVE1_016.L1 | HVE1_016.L2
+Hidden_Village_Derived_LOD|B42 · ground · .gs_pl1_img.050,True,2,0,0,3,GeometryNodeTree:HV E1 • Grass tussocks at the retaining walls | Mesh:HVE1_022.L1 | Mesh:HVE1_022.L2,HVE1_022.L1 | HVE1_022.L2
+Hidden_Village_Derived_LOD|B42 · herb · .gs_pl1_img.002,True,4,0,0,4,Mesh:HVE1_021.L1 | Mesh:HVE1_021.L2 | Mesh:HVE1_041.L1 | Mesh:HVE1_041.L2,HVE1_021.L1 | HVE1_021.L2 | HVE1_041.L1 | HVE1_041.L2
+Hidden_Village_Derived_LOD|B42 · herb · .gs_pl1_img.036,True,2,0,0,2,Mesh:HVE1_013.L1 | Mesh:HVE1_013.L2,HVE1_013.L1 | HVE1_013.L2
+Hidden_Village_Derived_LOD|B42 · herb · .gs_pl1_img.050,True,6,0,0,6,Mesh:HVE1_013.L1 | Mesh:HVE1_013.L2 | Mesh:HVE1_038.L1 | Mesh:HVE1_038.L2 | Mesh:HVE1_044.L1 | Mesh:HVE1_044.L2,HVE1_013.L1 | HVE1_013.L2 | HVE1_038.L1 | HVE1_038.L2 | HVE1_044.L1 | HVE1_044.L2
+Hidden_Village_Derived_LOD|B42 · herb · .gs_pl1_img.156,True,6,0,0,6,Mesh:HVE1_008.L1 | Mesh:HVE1_008.L2 | Mesh:HVE1_019.L1 | Mesh:HVE1_019.L2 | Mesh:HVE1_026.L1 | Mesh:HVE1_026.L2,HVE1_008.L1 | HVE1_008.L2 | HVE1_019.L1 | HVE1_019.L2 | HVE1_026.L1 | HVE1_026.L2
+Hidden_Village_Derived_LOD|B42 · herb · .gs_pl1_img.203,True,6,0,0,6,Mesh:HVE1_008.L1 | Mesh:HVE1_008.L2 | Mesh:HVE1_041.L1 | Mesh:HVE1_041.L2 | Mesh:HVE1_043.L1 | Mesh:HVE1_043.L2,HVE1_008.L1 | HVE1_008.L2 | HVE1_041.L1 | HVE1_041.L2 | HVE1_043.L1 | HVE1_043.L2
+Hidden_Village_Derived_LOD|B42 · herb · .gs_pl1_img.227,True,2,0,0,2,Mesh:HVE1_041.L1 | Mesh:HVE1_041.L2,HVE1_041.L1 | HVE1_041.L2
+Hidden_Village_Derived_LOD|B42 · herb · pigment,True,22,0,0,22,Mesh:HVE1_008.L1 | Mesh:HVE1_008.L2 | Mesh:HVE1_013.L1 | Mesh:HVE1_013.L2 | Mesh:HVE1_019.L1 | Mesh:HVE1_019.L2 | Mesh:HVE1_021.L1 | Mesh:HVE1_021.L2 | Mesh:HVE1_026.L1 | Mesh:HVE1_026.L2,HVE1_008.L1 | HVE1_008.L2 | HVE1_013.L1 | HVE1_013.L2 | HVE1_019.L1 | HVE1_019.L2 | HVE1_021.L1 | HVE1_021.L2 | HVE1_026.L1 | HVE1_026.L2
+Hidden_Village_Derived_LOD|B42 · plume · .gs_pl1_img.156,True,2,0,0,2,Mesh:HVE1_031.L1 | Mesh:HVE1_031.L2,HVE1_031.L1 | HVE1_031.L2
+Hidden_Village_Derived_LOD|B42 · reed · .gs_pl1_img.050,True,4,0,0,4,Mesh:HVE1_035.L1 | Mesh:HVE1_035.L2 | Mesh:HVE1_039.L1 | Mesh:HVE1_039.L2,HVE1_035.L1 | HVE1_035.L2 | HVE1_039.L1 | HVE1_039.L2
+Hidden_Village_Derived_LOD|B42 · reed · .gs_pl1_img.156,True,6,0,0,6,Mesh:HVE1_023.L1 | Mesh:HVE1_023.L2 | Mesh:HVE1_024.L1 | Mesh:HVE1_024.L2 | Mesh:HVE1_036.L1 | Mesh:HVE1_036.L2,HVE1_023.L1 | HVE1_023.L2 | HVE1_024.L1 | HVE1_024.L2 | HVE1_036.L1 | HVE1_036.L2
+Hidden_Village_Derived_LOD|B42 · reed · .gs_pl1_img.169,True,2,0,0,2,Mesh:HVE1_006.L1 | Mesh:HVE1_006.L2,HVE1_006.L1 | HVE1_006.L2
+Hidden_Village_Derived_LOD|B42 · silver · .gs_pl1_img.156,True,2,0,0,2,Mesh:HVE1_031.L1 | Mesh:HVE1_031.L2,HVE1_031.L1 | HVE1_031.L2
+Hidden_Village_Derived_LOD|B42 · tea · .gs_pl1_img.102,True,18,0,0,18,Mesh:HVE1_001.L1 | Mesh:HVE1_001.L2 | Mesh:HVE1_002.L1 | Mesh:HVE1_002.L2 | Mesh:HVE1_003.L1 | Mesh:HVE1_003.L2 | Mesh:HVE1_009.L1 | Mesh:HVE1_009.L2 | Mesh:HVE1_010.L1 | Mesh:HVE1_010.L2,HVE1_001.L1 | HVE1_001.L2 | HVE1_002.L1 | HVE1_002.L2 | HVE1_003.L1 | HVE1_003.L2 | HVE1_009.L1 | HVE1_009.L2 | HVE1_010.L1 | HVE1_010.L2
+Hidden_Village_Derived_LOD|B42 · tea · pigment,True,18,0,0,18,Mesh:HVE1_001.L1 | Mesh:HVE1_001.L2 | Mesh:HVE1_002.L1 | Mesh:HVE1_002.L2 | Mesh:HVE1_003.L1 | Mesh:HVE1_003.L2 | Mesh:HVE1_009.L1 | Mesh:HVE1_009.L2 | Mesh:HVE1_010.L1 | Mesh:HVE1_010.L2,HVE1_001.L1 | HVE1_001.L2 | HVE1_002.L1 | HVE1_002.L2 | HVE1_003.L1 | HVE1_003.L2 | HVE1_009.L1 | HVE1_009.L2 | HVE1_010.L1 | HVE1_010.L2
+Hidden_Village_Nature_Bank|.gs_autumn_dead_leaves_01.001,True,3,0,0,3,Mesh:NV2_064_GS_Autumn_dead_leaves_01.L1 | Mesh:NV2_064_GS_Autumn_dead_leaves_01.L2 | Mesh:gs_autumn_dead_leaves_01,NV2_064_GS_Autumn_dead_leaves_01.L0 | NV2_064_GS_Autumn_dead_leaves_01.L1 | NV2_064_GS_Autumn_dead_leaves_01.L2
+Hidden_Village_Nature_Bank|.gs_autumn_dead_leaves_02.001,True,3,0,0,3,Mesh:NV2_065_GS_Autumn_dead_leaves_03.L1 | Mesh:NV2_065_GS_Autumn_dead_leaves_03.L2 | Mesh:gs_autumn_dead_leaves_03,NV2_065_GS_Autumn_dead_leaves_03.L0 | NV2_065_GS_Autumn_dead_leaves_03.L1 | NV2_065_GS_Autumn_dead_leaves_03.L2
+Hidden_Village_Nature_Bank|.gs_autumn_dead_leaves_03.001,True,6,2,2,4,Mesh:NV2_001_GS_Autumn_bush_full_01.L1 | Mesh:NV2_002_GS_Autumn_bush_full_02.L1 | Mesh:gs_autumn_bush_full_01 | Mesh:gs_autumn_bush_full_02,GS Autumn bush full 01 | GS Autumn bush full 02 | NV2_001_GS_Autumn_bush_full_01.L0 | NV2_001_GS_Autumn_bush_full_01.L1 | NV2_002_GS_Autumn_bush_full_02.L0 | NV2_002_GS_Autumn_bush_full_02.L1
+Hidden_Village_Nature_Bank|.gs_autumn_leaves,True,3,0,0,2,Mesh:NV2_075_GS_type_F_leaves.L2 | Mesh:gs_type_f_leaves,NV2_075_GS_type_F_leaves.L0 | NV2_075_GS_type_F_leaves.L1 | NV2_075_GS_type_F_leaves.L2
+Hidden_Village_Nature_Bank|.gs_autumn_plant_a_branch.001,True,6,0,0,4,Mesh:NV2_003_GS_Autumn_plant_A_01.L2 | Mesh:NV2_004_GS_Autumn_plant_A_03.L2 | Mesh:gs_autumn_plant_a_01 | Mesh:gs_autumn_plant_a_03,NV2_003_GS_Autumn_plant_A_01.L0 | NV2_003_GS_Autumn_plant_A_01.L1 | NV2_003_GS_Autumn_plant_A_01.L2 | NV2_004_GS_Autumn_plant_A_03.L0 | NV2_004_GS_Autumn_plant_A_03.L1 | NV2_004_GS_Autumn_plant_A_03.L2
+Hidden_Village_Nature_Bank|.gs_autumn_plant_a_petal.001,True,6,0,0,4,Mesh:NV2_003_GS_Autumn_plant_A_01.L2 | Mesh:NV2_004_GS_Autumn_plant_A_03.L2 | Mesh:gs_autumn_plant_a_01 | Mesh:gs_autumn_plant_a_03,NV2_003_GS_Autumn_plant_A_01.L0 | NV2_003_GS_Autumn_plant_A_01.L1 | NV2_003_GS_Autumn_plant_A_01.L2 | NV2_004_GS_Autumn_plant_A_03.L0 | NV2_004_GS_Autumn_plant_A_03.L1 | NV2_004_GS_Autumn_plant_A_03.L2
+Hidden_Village_Nature_Bank|.gs_autumn_plant_a_stem.001,True,6,0,0,4,Mesh:NV2_003_GS_Autumn_plant_A_01.L2 | Mesh:NV2_004_GS_Autumn_plant_A_03.L2 | Mesh:gs_autumn_plant_a_01 | Mesh:gs_autumn_plant_a_03,NV2_003_GS_Autumn_plant_A_01.L0 | NV2_003_GS_Autumn_plant_A_01.L1 | NV2_003_GS_Autumn_plant_A_01.L2 | NV2_004_GS_Autumn_plant_A_03.L0 | NV2_004_GS_Autumn_plant_A_03.L1 | NV2_004_GS_Autumn_plant_A_03.L2
+Hidden_Village_Nature_Bank|.gs_bark_02,True,4,0,0,4,Mesh:NV2_058_GS_Conifer_bush_A_2.L1 | Mesh:NV2_059_GS_Conifer_small_A_1.L1 | Mesh:gs_conifer_bush_a_2 | Mesh:gs_conifer_small_a_1,NV2_058_GS_Conifer_bush_A_2.L0 | NV2_058_GS_Conifer_bush_A_2.L1 | NV2_059_GS_Conifer_small_A_1.L0 | NV2_059_GS_Conifer_small_A_1.L1
+Hidden_Village_Nature_Bank|.gs_bark_02.001,True,6,0,0,6,Mesh:NV2_062_GS_Forest_branches_01.L1 | Mesh:NV2_062_GS_Forest_branches_01.L2 | Mesh:NV2_063_GS_Forest_branches_02.L1 | Mesh:NV2_063_GS_Forest_branches_02.L2 | Mesh:gs_forest_branches_01 | Mesh:gs_forest_branches_02,NV2_062_GS_Forest_branches_01.L0 | NV2_062_GS_Forest_branches_01.L1 | NV2_062_GS_Forest_branches_01.L2 | NV2_063_GS_Forest_branches_02.L0 | NV2_063_GS_Forest_branches_02.L1 | NV2_063_GS_Forest_branches_02.L2
+Hidden_Village_Nature_Bank|.gs_bark_autumn,True,6,0,0,5,Mesh:NV2_056_GS_Autumn_branches_01.L2 | Mesh:NV2_057_GS_Autumn_branches_02.L1 | Mesh:NV2_057_GS_Autumn_branches_02.L2 | Mesh:gs_autumn_branches_01 | Mesh:gs_autumn_branches_02,NV2_056_GS_Autumn_branches_01.L0 | NV2_056_GS_Autumn_branches_01.L1 | NV2_056_GS_Autumn_branches_01.L2 | NV2_057_GS_Autumn_branches_02.L0 | NV2_057_GS_Autumn_branches_02.L1 | NV2_057_GS_Autumn_branches_02.L2
+Hidden_Village_Nature_Bank|.gs_bark_autumn.001,True,6,2,2,4,Mesh:NV2_001_GS_Autumn_bush_full_01.L1 | Mesh:NV2_002_GS_Autumn_bush_full_02.L1 | Mesh:gs_autumn_bush_full_01 | Mesh:gs_autumn_bush_full_02,GS Autumn bush full 01 | GS Autumn bush full 02 | NV2_001_GS_Autumn_bush_full_01.L0 | NV2_001_GS_Autumn_bush_full_01.L1 | NV2_002_GS_Autumn_bush_full_02.L0 | NV2_002_GS_Autumn_bush_full_02.L1
+Hidden_Village_Nature_Bank|.gs_bark_bush,True,4,0,0,4,Mesh:NV2_060_GS_Deciduous_bush_A_1.L1 | Mesh:NV2_061_GS_Deciduous_bush_A_3.L1 | Mesh:gs_deciduous_bush_a_1 | Mesh:gs_deciduous_bush_a_3,NV2_060_GS_Deciduous_bush_A_1.L0 | NV2_060_GS_Deciduous_bush_A_1.L1 | NV2_061_GS_Deciduous_bush_A_3.L0 | NV2_061_GS_Deciduous_bush_A_3.L1
+Hidden_Village_Nature_Bank|.gs_bush_leaf.001,True,2,0,0,2,Mesh:NV2_046_GS_Rosemary_1.L1 | Mesh:gs_rosemary_1,NV2_046_GS_Rosemary_1.L0 | NV2_046_GS_Rosemary_1.L1
+Hidden_Village_Nature_Bank|.gs_clover_leave_01.001,True,4,0,0,4,Mesh:NV2_005_GS_Clovers_01.L1 | Mesh:NV2_006_GS_Clovers_02.L1 | Mesh:gs_clovers_01 | Mesh:gs_clovers_02,NV2_005_GS_Clovers_01.L0 | NV2_005_GS_Clovers_01.L1 | NV2_006_GS_Clovers_02.L0 | NV2_006_GS_Clovers_02.L1
+Hidden_Village_Nature_Bank|.gs_conifer_branch.006,True,2,0,0,2,Mesh:NV2_059_GS_Conifer_small_A_1.L1 | Mesh:gs_conifer_small_a_1,NV2_059_GS_Conifer_small_A_1.L0 | NV2_059_GS_Conifer_small_A_1.L1
+Hidden_Village_Nature_Bank|.gs_conifer_bush_01.001,True,2,0,0,2,Mesh:NV2_058_GS_Conifer_bush_A_2.L1 | Mesh:gs_conifer_bush_a_2,NV2_058_GS_Conifer_bush_A_2.L0 | NV2_058_GS_Conifer_bush_A_2.L1
+Hidden_Village_Nature_Bank|.gs_conifer_bush_02.003,True,2,0,0,2,Mesh:NV2_058_GS_Conifer_bush_A_2.L1 | Mesh:gs_conifer_bush_a_2,NV2_058_GS_Conifer_bush_A_2.L0 | NV2_058_GS_Conifer_bush_A_2.L1
+Hidden_Village_Nature_Bank|.gs_dandelion_01_head_yellow.001,True,2,0,0,2,Mesh:NV2_008_GS_Dandelion_03.L1 | Mesh:gs_dandelion_03,NV2_008_GS_Dandelion_03.L0 | NV2_008_GS_Dandelion_03.L1
+Hidden_Village_Nature_Bank|.gs_dandelion_01_leaves.001,True,2,0,0,2,Mesh:NV2_008_GS_Dandelion_03.L1 | Mesh:gs_dandelion_03,NV2_008_GS_Dandelion_03.L0 | NV2_008_GS_Dandelion_03.L1
+Hidden_Village_Nature_Bank|.gs_dandelion_01_leaves.002,True,4,1,1,3,Mesh:NV2_036_GS_PaperWhite.L1 | Mesh:NV2_036_GS_PaperWhite.L2 | Mesh:gs_paperwhite,GS PaperWhite | NV2_036_GS_PaperWhite.L0 | NV2_036_GS_PaperWhite.L1 | NV2_036_GS_PaperWhite.L2
+Hidden_Village_Nature_Bank|.gs_dandelion_01_pollen.001,True,2,0,0,2,Mesh:NV2_008_GS_Dandelion_03.L1 | Mesh:gs_dandelion_03,NV2_008_GS_Dandelion_03.L0 | NV2_008_GS_Dandelion_03.L1
+Hidden_Village_Nature_Bank|.gs_dead_leaves.001,True,3,0,0,2,Mesh:NV2_073_GS_Leaves_02.L2 | Mesh:gs_leaves_02,NV2_073_GS_Leaves_02.L0 | NV2_073_GS_Leaves_02.L1 | NV2_073_GS_Leaves_02.L2
+Hidden_Village_Nature_Bank|.gs_deciduous_bush_a_leaves.002,True,4,0,0,4,Mesh:NV2_060_GS_Deciduous_bush_A_1.L1 | Mesh:NV2_061_GS_Deciduous_bush_A_3.L1 | Mesh:gs_deciduous_bush_a_1 | Mesh:gs_deciduous_bush_a_3,NV2_060_GS_Deciduous_bush_A_1.L0 | NV2_060_GS_Deciduous_bush_A_1.L1 | NV2_061_GS_Deciduous_bush_A_3.L0 | NV2_061_GS_Deciduous_bush_A_3.L1
+Hidden_Village_Nature_Bank|.gs_dry_leaves,True,3,0,0,2,Mesh:NV2_075_GS_type_F_leaves.L2 | Mesh:gs_type_f_leaves,NV2_075_GS_type_F_leaves.L0 | NV2_075_GS_type_F_leaves.L1 | NV2_075_GS_type_F_leaves.L2
+Hidden_Village_Nature_Bank|.gs_dryland_clump_bush.001,True,2,0,0,2,Mesh:NV2_066_GS_Dryland_clump_bush.L1 | Mesh:gs_dryland_clump_bush,NV2_066_GS_Dryland_clump_bush.L0 | NV2_066_GS_Dryland_clump_bush.L1
+Hidden_Village_Nature_Bank|.gs_dryland_field.001,True,2,0,0,2,Mesh:NV2_067_GS_Dryland_field.L1 | Mesh:gs_dryland_field,NV2_067_GS_Dryland_field.L0 | NV2_067_GS_Dryland_field.L1
+Hidden_Village_Nature_Bank|.gs_dryland_thin.002,True,2,0,0,2,Mesh:NV2_013_GS_Dryland_thin_02.L1 | Mesh:gs_dryland_thin_02,NV2_013_GS_Dryland_thin_02.L0 | NV2_013_GS_Dryland_thin_02.L1
+Hidden_Village_Nature_Bank|.gs_flower_petal,True,3,1,1,2,Mesh:NV2_045_GS_Rockplain_wildflowers_03.L1 | Mesh:gs_rockplain_wildflowers_03,GS Rockplain wildflowers 03 | NV2_045_GS_Rockplain_wildflowers_03.L0 | NV2_045_GS_Rockplain_wildflowers_03.L1
+Hidden_Village_Nature_Bank|.gs_flowers_01_petal.001,True,2,0,0,2,Mesh:NV2_007_GS_Daisies.L1 | Mesh:gs_daisies,NV2_007_GS_Daisies.L0 | NV2_007_GS_Daisies.L1
+Hidden_Village_Nature_Bank|.gs_flowers_01_pollen,True,2,0,0,2,Mesh:NV2_007_GS_Daisies.L1 | Mesh:gs_daisies,NV2_007_GS_Daisies.L0 | NV2_007_GS_Daisies.L1
+Hidden_Village_Nature_Bank|.gs_forest_clover.001,True,6,0,0,5,Mesh:NV2_014_GS_Forest_clover_01.L2 | Mesh:NV2_015_GS_Forest_clover_02.L1 | Mesh:NV2_015_GS_Forest_clover_02.L2 | Mesh:gs_forest_clover_01 | Mesh:gs_forest_clover_02,NV2_014_GS_Forest_clover_01.L0 | NV2_014_GS_Forest_clover_01.L1 | NV2_014_GS_Forest_clover_01.L2 | NV2_015_GS_Forest_clover_02.L0 | NV2_015_GS_Forest_clover_02.L1 | NV2_015_GS_Forest_clover_02.L2
+Hidden_Village_Nature_Bank|.gs_forest_dead_leaves.001,True,6,0,0,6,Mesh:NV2_070_GS_Forest_dead_leaves_01.L1 | Mesh:NV2_070_GS_Forest_dead_leaves_01.L2 | Mesh:NV2_071_GS_Forest_dead_leaves_02.L1 | Mesh:NV2_071_GS_Forest_dead_leaves_02.L2 | Mesh:gs_forest_dead_leaves_01 | Mesh:gs_forest_dead_leaves_02,NV2_070_GS_Forest_dead_leaves_01.L0 | NV2_070_GS_Forest_dead_leaves_01.L1 | NV2_070_GS_Forest_dead_leaves_01.L2 | NV2_071_GS_Forest_dead_leaves_02.L0 | NV2_071_GS_Forest_dead_leaves_02.L1 | NV2_071_GS_Forest_dead_leaves_02.L2
+Hidden_Village_Nature_Bank|.gs_forest_ferns_a.001,True,7,1,1,6,Mesh:NV2_016_GS_Forest_ferns_A_01.L1 | Mesh:NV2_016_GS_Forest_ferns_A_01.L2 | Mesh:NV2_017_GS_Forest_ferns_A_02.L1 | Mesh:NV2_017_GS_Forest_ferns_A_02.L2 | Mesh:gs_forest_ferns_a_01 | Mesh:gs_forest_ferns_a_02,GS Forest ferns A 01 | NV2_016_GS_Forest_ferns_A_01.L0 | NV2_016_GS_Forest_ferns_A_01.L1 | NV2_016_GS_Forest_ferns_A_01.L2 | NV2_017_GS_Forest_ferns_A_02.L0 | NV2_017_GS_Forest_ferns_A_02.L1 | NV2_017_GS_Forest_ferns_A_02.L2
+Hidden_Village_Nature_Bank|.gs_forest_ferns_b.001,True,7,1,1,6,Mesh:NV2_018_GS_Forest_ferns_B_01.L1 | Mesh:NV2_018_GS_Forest_ferns_B_01.L2 | Mesh:NV2_019_GS_Forest_ferns_B_02.L1 | Mesh:NV2_019_GS_Forest_ferns_B_02.L2 | Mesh:gs_forest_ferns_b_01 | Mesh:gs_forest_ferns_b_02,GS Forest ferns B 01 | NV2_018_GS_Forest_ferns_B_01.L0 | NV2_018_GS_Forest_ferns_B_01.L1 | NV2_018_GS_Forest_ferns_B_01.L2 | NV2_019_GS_Forest_ferns_B_02.L0 | NV2_019_GS_Forest_ferns_B_02.L1 | NV2_019_GS_Forest_ferns_B_02.L2
+Hidden_Village_Nature_Bank|.gs_forest_young_a_leaves.001,True,5,0,0,5,Mesh:NV2_025_GS_Forest_young_A_01.L1 | Mesh:NV2_025_GS_Forest_young_A_01.L2 | Mesh:NV2_026_GS_Forest_young_A_02.L1 | Mesh:gs_forest_young_a_01 | Mesh:gs_forest_young_a_02,NV2_025_GS_Forest_young_A_01.L0 | NV2_025_GS_Forest_young_A_01.L1 | NV2_025_GS_Forest_young_A_01.L2 | NV2_026_GS_Forest_young_A_02.L0 | NV2_026_GS_Forest_young_A_02.L1
+Hidden_Village_Nature_Bank|.gs_forest_young_stem.001,True,5,0,0,5,Mesh:NV2_025_GS_Forest_young_A_01.L1 | Mesh:NV2_025_GS_Forest_young_A_01.L2 | Mesh:NV2_026_GS_Forest_young_A_02.L1 | Mesh:gs_forest_young_a_01 | Mesh:gs_forest_young_a_02,NV2_025_GS_Forest_young_A_01.L0 | NV2_025_GS_Forest_young_A_01.L1 | NV2_025_GS_Forest_young_A_01.L2 | NV2_026_GS_Forest_young_A_02.L0 | NV2_026_GS_Forest_young_A_02.L1
+Hidden_Village_Nature_Bank|.gs_grass_01.002,True,6,1,1,5,Mesh:NV2_028_GS_Grass_Clump_01.L1 | Mesh:NV2_028_GS_Grass_Clump_01.L2 | Mesh:NV2_029_GS_Grass_Clump_03.L1 | Mesh:gs_grass_clump_01 | Mesh:gs_grass_clump_03,GS Grass Clump 01 | NV2_028_GS_Grass_Clump_01.L0 | NV2_028_GS_Grass_Clump_01.L1 | NV2_028_GS_Grass_Clump_01.L2 | NV2_029_GS_Grass_Clump_03.L0 | NV2_029_GS_Grass_Clump_03.L1
+Hidden_Village_Nature_Bank|.gs_grass_2,True,8,2,2,5,Mesh:NV2_047_GS_type_A_border.L1 | Mesh:NV2_047_GS_type_A_border.L2 | Mesh:NV2_048_GS_type_A_small.L2 | Mesh:gs_type_a_border | Mesh:gs_type_a_small,GS type A border | GS type A small | NV2_047_GS_type_A_border.L0 | NV2_047_GS_type_A_border.L1 | NV2_047_GS_type_A_border.L2 | NV2_048_GS_type_A_small.L0 | NV2_048_GS_type_A_small.L1 | NV2_048_GS_type_A_small.L2
+Hidden_Village_Nature_Bank|.gs_grass__06,True,2,0,0,2,Mesh:NV2_032_GS_Grass_Wild_Clump_02.L1 | Mesh:gs_grass_wild_clump_02,NV2_032_GS_Grass_Wild_Clump_02.L0 | NV2_032_GS_Grass_Wild_Clump_02.L1
+Hidden_Village_Nature_Bank|.gs_grass__dead_02,True,3,1,1,2,Mesh:NV2_033_GS_Grass_Wild_Clump_Dry_01.L1 | Mesh:gs_grass_wild_clump_dry_01,GS Grass Wild Clump Dry 01 | NV2_033_GS_Grass_Wild_Clump_Dry_01.L0 | NV2_033_GS_Grass_Wild_Clump_Dry_01.L1
+Hidden_Village_Nature_Bank|.gs_grass__dryland,True,10,1,1,8,Mesh:NV2_010_GS_Dryland_meadow_02.L1 | Mesh:NV2_010_GS_Dryland_meadow_02.L2 | Mesh:NV2_011_GS_Dryland_meadow_flower_01.L1 | Mesh:NV2_011_GS_Dryland_meadow_flower_01.L2 | Mesh:NV2_012_GS_Dryland_meadow_flower_02.L2 | Mesh:gs_dryland_meadow_02 | Mesh:gs_dryland_meadow_flower_01 | Mesh:gs_dryland_meadow_flower_02,GS Dryland meadow 02 | NV2_010_GS_Dryland_meadow_02.L0 | NV2_010_GS_Dryland_meadow_02.L1 | NV2_010_GS_Dryland_meadow_02.L2 | NV2_011_GS_Dryland_meadow_flower_01.L0 | NV2_011_GS_Dryland_meadow_flower_01.L1 | NV2_011_GS_Dryland_meadow_flower_01.L2 | NV2_012_GS_Dryland_meadow_flower_02.L0 | NV2_012_GS_Dryland_meadow_flower_02.L1 | NV2_012_GS_Dryland_meadow_flower_02.L2
+Hidden_Village_Nature_Bank|.gs_grass__dryland.001,True,3,1,1,2,Mesh:NV2_009_GS_Dryland_meadow_01.L1 | Mesh:gs_dryland_meadow_01,GS Dryland meadow 01 | NV2_009_GS_Dryland_meadow_01.L0 | NV2_009_GS_Dryland_meadow_01.L1
+Hidden_Village_Nature_Bank|.gs_grass_duo.001,True,7,1,1,5,Mesh:NV2_030_GS_Grass_Duo_01.L2 | Mesh:NV2_031_GS_Grass_Duo_02.L1 | Mesh:NV2_031_GS_Grass_Duo_02.L2 | Mesh:gs_grass_duo_01 | Mesh:gs_grass_duo_02,GS Grass Duo 01 | NV2_030_GS_Grass_Duo_01.L0 | NV2_030_GS_Grass_Duo_01.L1 | NV2_030_GS_Grass_Duo_01.L2 | NV2_031_GS_Grass_Duo_02.L0 | NV2_031_GS_Grass_Duo_02.L1 | NV2_031_GS_Grass_Duo_02.L2
+Hidden_Village_Nature_Bank|.gs_grass_flower,True,6,0,0,5,Mesh:NV2_011_GS_Dryland_meadow_flower_01.L1 | Mesh:NV2_011_GS_Dryland_meadow_flower_01.L2 | Mesh:NV2_012_GS_Dryland_meadow_flower_02.L2 | Mesh:gs_dryland_meadow_flower_01 | Mesh:gs_dryland_meadow_flower_02,NV2_011_GS_Dryland_meadow_flower_01.L0 | NV2_011_GS_Dryland_meadow_flower_01.L1 | NV2_011_GS_Dryland_meadow_flower_01.L2 | NV2_012_GS_Dryland_meadow_flower_02.L0 | NV2_012_GS_Dryland_meadow_flower_02.L1 | NV2_012_GS_Dryland_meadow_flower_02.L2
+Hidden_Village_Nature_Bank|.gs_leaf_set,True,7,1,1,6,Mesh:NV2_043_GS_Rockplain_wildflowers_01.L1 | Mesh:NV2_044_GS_Rockplain_wildflowers_02.L1 | Mesh:NV2_045_GS_Rockplain_wildflowers_03.L1 | Mesh:gs_rockplain_wildflowers_01 | Mesh:gs_rockplain_wildflowers_02 | Mesh:gs_rockplain_wildflowers_03,GS Rockplain wildflowers 03 | NV2_043_GS_Rockplain_wildflowers_01.L0 | NV2_043_GS_Rockplain_wildflowers_01.L1 | NV2_044_GS_Rockplain_wildflowers_02.L0 | NV2_044_GS_Rockplain_wildflowers_02.L1 | NV2_045_GS_Rockplain_wildflowers_03.L0 | NV2_045_GS_Rockplain_wildflowers_03.L1
+Hidden_Village_Nature_Bank|.gs_moss_2,True,4,0,0,4,Mesh:NV2_020_GS_Forest_moss_01.L1 | Mesh:NV2_021_GS_Forest_moss_02.L1 | Mesh:gs_forest_moss_01 | Mesh:gs_forest_moss_02,NV2_020_GS_Forest_moss_01.L0 | NV2_020_GS_Forest_moss_01.L1 | NV2_021_GS_Forest_moss_02.L0 | NV2_021_GS_Forest_moss_02.L1
+Hidden_Village_Nature_Bank|.gs_moss_2.001,True,2,0,0,2,Mesh:NV2_072_GS_Forest_mossy_rock_01.L1 | Mesh:gs_forest_mossy_rock_01,NV2_072_GS_Forest_mossy_rock_01.L0 | NV2_072_GS_Forest_mossy_rock_01.L1
+Hidden_Village_Nature_Bank|.gs_nettle-basecolor.001,True,6,0,0,6,Mesh:NV2_034_GS_Nettle_01.L1 | Mesh:NV2_034_GS_Nettle_01.L2 | Mesh:NV2_035_GS_Nettle_02.L1 | Mesh:NV2_035_GS_Nettle_02.L2 | Mesh:gs_nettle_01 | Mesh:gs_nettle_02,NV2_034_GS_Nettle_01.L0 | NV2_034_GS_Nettle_01.L1 | NV2_034_GS_Nettle_01.L2 | NV2_035_GS_Nettle_02.L0 | NV2_035_GS_Nettle_02.L1 | NV2_035_GS_Nettle_02.L2
+Hidden_Village_Nature_Bank|.gs_nettle_stem.001,True,6,0,0,6,Mesh:NV2_034_GS_Nettle_01.L1 | Mesh:NV2_034_GS_Nettle_01.L2 | Mesh:NV2_035_GS_Nettle_02.L1 | Mesh:NV2_035_GS_Nettle_02.L2 | Mesh:gs_nettle_01 | Mesh:gs_nettle_02,NV2_034_GS_Nettle_01.L0 | NV2_034_GS_Nettle_01.L1 | NV2_034_GS_Nettle_01.L2 | NV2_035_GS_Nettle_02.L0 | NV2_035_GS_Nettle_02.L1 | NV2_035_GS_Nettle_02.L2
+Hidden_Village_Nature_Bank|.gs_paperwhite_leaf,True,4,1,1,3,Mesh:NV2_036_GS_PaperWhite.L1 | Mesh:NV2_036_GS_PaperWhite.L2 | Mesh:gs_paperwhite,GS PaperWhite | NV2_036_GS_PaperWhite.L0 | NV2_036_GS_PaperWhite.L1 | NV2_036_GS_PaperWhite.L2
+Hidden_Village_Nature_Bank|.gs_poppy_pollen.001,True,4,1,1,3,Mesh:NV2_036_GS_PaperWhite.L1 | Mesh:NV2_036_GS_PaperWhite.L2 | Mesh:gs_paperwhite,GS PaperWhite | NV2_036_GS_PaperWhite.L0 | NV2_036_GS_PaperWhite.L1 | NV2_036_GS_PaperWhite.L2
+Hidden_Village_Nature_Bank|.gs_r1,True,4,0,0,4,Mesh:NV2_068_GS_Dryland_gravel_01.L1 | Mesh:NV2_069_GS_Dryland_gravel_02.L1 | Mesh:gs_dryland_gravel_01 | Mesh:gs_dryland_gravel_02,NV2_068_GS_Dryland_gravel_01.L0 | NV2_068_GS_Dryland_gravel_01.L1 | NV2_069_GS_Dryland_gravel_02.L0 | NV2_069_GS_Dryland_gravel_02.L1
+Hidden_Village_Nature_Bank|.gs_r1.001,True,2,0,0,2,Mesh:NV2_074_GS_Rockplain_rocks_01.L1 | Mesh:gs_rockplain_rocks_01,NV2_074_GS_Rockplain_rocks_01.L0 | NV2_074_GS_Rockplain_rocks_01.L1
+Hidden_Village_Nature_Bank|.gs_r1_mossy,True,2,0,0,2,Mesh:NV2_072_GS_Forest_mossy_rock_01.L1 | Mesh:gs_forest_mossy_rock_01,NV2_072_GS_Forest_mossy_rock_01.L0 | NV2_072_GS_Forest_mossy_rock_01.L1
+Hidden_Village_Nature_Bank|.gs_r2,True,4,0,0,4,Mesh:NV2_068_GS_Dryland_gravel_01.L1 | Mesh:NV2_069_GS_Dryland_gravel_02.L1 | Mesh:gs_dryland_gravel_01 | Mesh:gs_dryland_gravel_02,NV2_068_GS_Dryland_gravel_01.L0 | NV2_068_GS_Dryland_gravel_01.L1 | NV2_069_GS_Dryland_gravel_02.L0 | NV2_069_GS_Dryland_gravel_02.L1
+Hidden_Village_Nature_Bank|.gs_r2.001,True,2,0,0,2,Mesh:NV2_072_GS_Forest_mossy_rock_01.L1 | Mesh:gs_forest_mossy_rock_01,NV2_072_GS_Forest_mossy_rock_01.L0 | NV2_072_GS_Forest_mossy_rock_01.L1
+Hidden_Village_Nature_Bank|.gs_r2.002,True,2,0,0,2,Mesh:NV2_074_GS_Rockplain_rocks_01.L1 | Mesh:gs_rockplain_rocks_01,NV2_074_GS_Rockplain_rocks_01.L0 | NV2_074_GS_Rockplain_rocks_01.L1
+Hidden_Village_Nature_Bank|.gs_r2_mossy,True,2,0,0,2,Mesh:NV2_072_GS_Forest_mossy_rock_01.L1 | Mesh:gs_forest_mossy_rock_01,NV2_072_GS_Forest_mossy_rock_01.L0 | NV2_072_GS_Forest_mossy_rock_01.L1
+Hidden_Village_Nature_Bank|.gs_r3,True,2,0,0,2,Mesh:NV2_074_GS_Rockplain_rocks_01.L1 | Mesh:gs_rockplain_rocks_01,NV2_074_GS_Rockplain_rocks_01.L0 | NV2_074_GS_Rockplain_rocks_01.L1
+Hidden_Village_Nature_Bank|.gs_r3_mossy,True,2,0,0,2,Mesh:NV2_072_GS_Forest_mossy_rock_01.L1 | Mesh:gs_forest_mossy_rock_01,NV2_072_GS_Forest_mossy_rock_01.L0 | NV2_072_GS_Forest_mossy_rock_01.L1
+Hidden_Village_Nature_Bank|.gs_rock_big,True,4,0,0,4,Mesh:NV2_068_GS_Dryland_gravel_01.L1 | Mesh:NV2_069_GS_Dryland_gravel_02.L1 | Mesh:gs_dryland_gravel_01 | Mesh:gs_dryland_gravel_02,NV2_068_GS_Dryland_gravel_01.L0 | NV2_068_GS_Dryland_gravel_01.L1 | NV2_069_GS_Dryland_gravel_02.L0 | NV2_069_GS_Dryland_gravel_02.L1
+Hidden_Village_Nature_Bank|.gs_rock_big_mossy,True,2,0,0,2,Mesh:NV2_072_GS_Forest_mossy_rock_01.L1 | Mesh:gs_forest_mossy_rock_01,NV2_072_GS_Forest_mossy_rock_01.L0 | NV2_072_GS_Forest_mossy_rock_01.L1
+Hidden_Village_Nature_Bank|.gs_rockplain_clover_creeper_leaves.001,True,6,0,0,6,Mesh:NV2_037_GS_Rockplain_clover_creeper_01.L1 | Mesh:NV2_037_GS_Rockplain_clover_creeper_01.L2 | Mesh:NV2_038_GS_Rockplain_clover_creeper_03.L1 | Mesh:NV2_038_GS_Rockplain_clover_creeper_03.L2 | Mesh:gs_rockplain_clover_creeper_01 | Mesh:gs_rockplain_clover_creeper_03,NV2_037_GS_Rockplain_clover_creeper_01.L0 | NV2_037_GS_Rockplain_clover_creeper_01.L1 | NV2_037_GS_Rockplain_clover_creeper_01.L2 | NV2_038_GS_Rockplain_clover_creeper_03.L0 | NV2_038_GS_Rockplain_clover_creeper_03.L1 | NV2_038_GS_Rockplain_clover_creeper_03.L2
+Hidden_Village_Nature_Bank|.gs_rockplain_clover_creeper_leaves.002,True,6,2,2,4,Mesh:NV2_039_GS_Rockplain_creeper_01.L1 | Mesh:NV2_040_GS_Rockplain_creeper_02.L1 | Mesh:gs_rockplain_creeper_01 | Mesh:gs_rockplain_creeper_02,GS Rockplain creeper 01 | GS Rockplain creeper 02 | NV2_039_GS_Rockplain_creeper_01.L0 | NV2_039_GS_Rockplain_creeper_01.L1 | NV2_040_GS_Rockplain_creeper_02.L0 | NV2_040_GS_Rockplain_creeper_02.L1
+Hidden_Village_Nature_Bank|.gs_rockplain_clover_creeper_stem.001,True,12,2,2,10,Mesh:NV2_037_GS_Rockplain_clover_creeper_01.L1 | Mesh:NV2_037_GS_Rockplain_clover_creeper_01.L2 | Mesh:NV2_038_GS_Rockplain_clover_creeper_03.L1 | Mesh:NV2_038_GS_Rockplain_clover_creeper_03.L2 | Mesh:NV2_039_GS_Rockplain_creeper_01.L1 | Mesh:NV2_040_GS_Rockplain_creeper_02.L1 | Mesh:gs_rockplain_clover_creeper_01 | Mesh:gs_rockplain_clover_creeper_03 | Mesh:gs_rockplain_creeper_01 | Mesh:gs_rockplain_creeper_02,GS Rockplain creeper 01 | GS Rockplain creeper 02 | NV2_037_GS_Rockplain_clover_creeper_01.L0 | NV2_037_GS_Rockplain_clover_creeper_01.L1 | NV2_037_GS_Rockplain_clover_creeper_01.L2 | NV2_038_GS_Rockplain_clover_creeper_03.L0 | NV2_038_GS_Rockplain_clover_creeper_03.L1 | NV2_038_GS_Rockplain_clover_creeper_03.L2 | NV2_039_GS_Rockplain_creeper_01.L0 | NV2_039_GS_Rockplain_creeper_01.L1
+Hidden_Village_Nature_Bank|.gs_rockplain_clover_creeper_stem.002,True,7,1,1,6,Mesh:NV2_043_GS_Rockplain_wildflowers_01.L1 | Mesh:NV2_044_GS_Rockplain_wildflowers_02.L1 | Mesh:NV2_045_GS_Rockplain_wildflowers_03.L1 | Mesh:gs_rockplain_wildflowers_01 | Mesh:gs_rockplain_wildflowers_02 | Mesh:gs_rockplain_wildflowers_03,GS Rockplain wildflowers 03 | NV2_043_GS_Rockplain_wildflowers_01.L0 | NV2_043_GS_Rockplain_wildflowers_01.L1 | NV2_044_GS_Rockplain_wildflowers_02.L0 | NV2_044_GS_Rockplain_wildflowers_02.L1 | NV2_045_GS_Rockplain_wildflowers_03.L0 | NV2_045_GS_Rockplain_wildflowers_03.L1
+Hidden_Village_Nature_Bank|.gs_rockplain_fuchsia_flower.001,True,2,0,0,2,Mesh:NV2_041_GS_Rockplain_fuchsia_01.L1 | Mesh:gs_rockplain_fuchsia_01,NV2_041_GS_Rockplain_fuchsia_01.L0 | NV2_041_GS_Rockplain_fuchsia_01.L1
+Hidden_Village_Nature_Bank|.gs_rockplain_fuchsia_leaves.002,True,2,0,0,2,Mesh:NV2_041_GS_Rockplain_fuchsia_01.L1 | Mesh:gs_rockplain_fuchsia_01,NV2_041_GS_Rockplain_fuchsia_01.L0 | NV2_041_GS_Rockplain_fuchsia_01.L1
+Hidden_Village_Nature_Bank|.gs_rockplain_fuchsia_stem.002,True,2,0,0,2,Mesh:NV2_041_GS_Rockplain_fuchsia_01.L1 | Mesh:gs_rockplain_fuchsia_01,NV2_041_GS_Rockplain_fuchsia_01.L0 | NV2_041_GS_Rockplain_fuchsia_01.L1
+Hidden_Village_Nature_Bank|.gs_rockplain_moss_medium.001,True,2,0,0,2,Mesh:NV2_042_GS_Rockplain_moss_medium.L1 | Mesh:gs_rockplain_moss_medium,NV2_042_GS_Rockplain_moss_medium.L0 | NV2_042_GS_Rockplain_moss_medium.L1
+Hidden_Village_Nature_Bank|.gs_rosemary_1_bark.001,True,2,0,0,2,Mesh:NV2_046_GS_Rosemary_1.L1 | Mesh:gs_rosemary_1,NV2_046_GS_Rosemary_1.L0 | NV2_046_GS_Rosemary_1.L1
+Hidden_Village_Nature_Bank|.gs_seedling_01,True,6,0,0,5,Mesh:NV2_022_GS_Forest_seedlings_01.L2 | Mesh:NV2_024_GS_Forest_seedlings_03.L1 | Mesh:NV2_024_GS_Forest_seedlings_03.L2 | Mesh:gs_forest_seedlings_01 | Mesh:gs_forest_seedlings_03,NV2_022_GS_Forest_seedlings_01.L0 | NV2_022_GS_Forest_seedlings_01.L1 | NV2_022_GS_Forest_seedlings_01.L2 | NV2_024_GS_Forest_seedlings_03.L0 | NV2_024_GS_Forest_seedlings_03.L1 | NV2_024_GS_Forest_seedlings_03.L2
+Hidden_Village_Nature_Bank|.gs_seedling_01_stem,True,6,0,0,5,Mesh:NV2_022_GS_Forest_seedlings_01.L2 | Mesh:NV2_024_GS_Forest_seedlings_03.L1 | Mesh:NV2_024_GS_Forest_seedlings_03.L2 | Mesh:gs_forest_seedlings_01 | Mesh:gs_forest_seedlings_03,NV2_022_GS_Forest_seedlings_01.L0 | NV2_022_GS_Forest_seedlings_01.L1 | NV2_022_GS_Forest_seedlings_01.L2 | NV2_024_GS_Forest_seedlings_03.L0 | NV2_024_GS_Forest_seedlings_03.L1 | NV2_024_GS_Forest_seedlings_03.L2
+Hidden_Village_Nature_Bank|.gs_seedling_02,True,3,0,0,3,Mesh:NV2_023_GS_Forest_seedlings_02.L1 | Mesh:NV2_023_GS_Forest_seedlings_02.L2 | Mesh:gs_forest_seedlings_02,NV2_023_GS_Forest_seedlings_02.L0 | NV2_023_GS_Forest_seedlings_02.L1 | NV2_023_GS_Forest_seedlings_02.L2
+Hidden_Village_Nature_Bank|.gs_seedling_02_stem,True,3,0,0,3,Mesh:NV2_023_GS_Forest_seedlings_02.L1 | Mesh:NV2_023_GS_Forest_seedlings_02.L2 | Mesh:gs_forest_seedlings_02,NV2_023_GS_Forest_seedlings_02.L0 | NV2_023_GS_Forest_seedlings_02.L1 | NV2_023_GS_Forest_seedlings_02.L2
+Hidden_Village_Nature_Bank|.gs_stem_01,True,4,0,0,4,Mesh:NV2_005_GS_Clovers_01.L1 | Mesh:NV2_006_GS_Clovers_02.L1 | Mesh:gs_clovers_01 | Mesh:gs_clovers_02,NV2_005_GS_Clovers_01.L0 | NV2_005_GS_Clovers_01.L1 | NV2_006_GS_Clovers_02.L0 | NV2_006_GS_Clovers_02.L1
+Hidden_Village_Nature_Bank|.gs_stem_01.001,True,2,0,0,2,Mesh:NV2_007_GS_Daisies.L1 | Mesh:gs_daisies,NV2_007_GS_Daisies.L0 | NV2_007_GS_Daisies.L1
+Hidden_Village_Nature_Bank|.gs_tropical_bark,True,3,0,0,3,Mesh:NV2_027_GS_Forest_young_B_01.L1 | Mesh:NV2_027_GS_Forest_young_B_01.L2 | Mesh:gs_forest_young_b_01,NV2_027_GS_Forest_young_B_01.L0 | NV2_027_GS_Forest_young_B_01.L1 | NV2_027_GS_Forest_young_B_01.L2
+Hidden_Village_Nature_Bank|.gs_tropical_leaves,True,3,0,0,3,Mesh:NV2_027_GS_Forest_young_B_01.L1 | Mesh:NV2_027_GS_Forest_young_B_01.L2 | Mesh:gs_forest_young_b_01,NV2_027_GS_Forest_young_B_01.L0 | NV2_027_GS_Forest_young_B_01.L1 | NV2_027_GS_Forest_young_B_01.L2
+Hidden_Village_Nature_Bank|.gs_type_a_weed_.001,True,6,0,0,4,Mesh:NV2_049_GS_type_A_weed_01.L2 | Mesh:NV2_050_GS_type_A_weed_02.L2 | Mesh:gs_type_a_weed_01 | Mesh:gs_type_a_weed_02,NV2_049_GS_type_A_weed_01.L0 | NV2_049_GS_type_A_weed_01.L1 | NV2_049_GS_type_A_weed_01.L2 | NV2_050_GS_type_A_weed_02.L0 | NV2_050_GS_type_A_weed_02.L1 | NV2_050_GS_type_A_weed_02.L2
+Hidden_Village_Nature_Bank|.gs_type_e.001,True,3,0,0,3,Mesh:NV2_052_GS_type_E_border.L1 | Mesh:NV2_052_GS_type_E_border.L2 | Mesh:gs_type_e_border,NV2_052_GS_type_E_border.L0 | NV2_052_GS_type_E_border.L1 | NV2_052_GS_type_E_border.L2
+Hidden_Village_Nature_Bank|.gs_type_f.002,True,3,0,0,3,Mesh:NV2_053_GS_type_F_clover_flower.L1 | Mesh:NV2_053_GS_type_F_clover_flower.L2 | Mesh:gs_type_f_clover_flower,NV2_053_GS_type_F_clover_flower.L0 | NV2_053_GS_type_F_clover_flower.L1 | NV2_053_GS_type_F_clover_flower.L2
+Hidden_Village_Nature_Bank|.gs_weed,True,8,2,2,4,Mesh:NV2_054_GS_Weed_01.L2 | Mesh:NV2_055_GS_Weed_02.L2 | Mesh:gs_weed_01 | Mesh:gs_weed_02,GS Weed 01 | GS Weed 02 | NV2_054_GS_Weed_01.L0 | NV2_054_GS_Weed_01.L1 | NV2_054_GS_Weed_01.L2 | NV2_055_GS_Weed_02.L0 | NV2_055_GS_Weed_02.L1 | NV2_055_GS_Weed_02.L2
+Hidden_Village_Nature_Bank|.gs_weed_leaf,True,3,0,0,2,Mesh:NV2_051_GS_type_C_weed.L2 | Mesh:gs_type_c_weed,NV2_051_GS_type_C_weed.L0 | NV2_051_GS_type_C_weed.L1 | NV2_051_GS_type_C_weed.L2
+Hidden_Village_Nature_Bank|.gs_wild_flower_white.001,True,4,1,1,3,Mesh:NV2_036_GS_PaperWhite.L1 | Mesh:NV2_036_GS_PaperWhite.L2 | Mesh:gs_paperwhite,GS PaperWhite | NV2_036_GS_PaperWhite.L0 | NV2_036_GS_PaperWhite.L1 | NV2_036_GS_PaperWhite.L2
+Hidden_Village_Nature_Bank|GS Ground 02,False,0,0,0,0,,
+Hidden_Village_Nature_Bank|GS Ground 03,False,0,0,0,0,,
+Hidden_Village_Nature_Bank|GS Ground 04,False,0,0,0,0,,
+Hidden_Village_Nature_Bank|GS Ground 05,False,0,0,0,0,,
+Hidden_Village_Nature_Bank|GS Ground 06,False,0,0,0,0,,
+Hidden_Village_Nature_Bank|GS Ground 07,False,0,0,0,0,,
+Hidden_Village_Nature_Bank|GS Ground 10,False,0,0,0,0,,
+Hidden_Village_Nature_Bank|NV2 · Ortho 0,True,34,0,0,34,Mesh:NV2_001_GS_Autumn_bush_full_01.L2 | Mesh:NV2_002_GS_Autumn_bush_full_02.L2 | Mesh:NV2_005_GS_Clovers_01.L2 | Mesh:NV2_006_GS_Clovers_02.L2 | Mesh:NV2_007_GS_Daisies.L2 | Mesh:NV2_008_GS_Dandelion_03.L2 | Mesh:NV2_009_GS_Dryland_meadow_01.L2 | Mesh:NV2_013_GS_Dryland_thin_02.L2 | Mesh:NV2_020_GS_Forest_moss_01.L2 | Mesh:NV2_021_GS_Forest_moss_02.L2,NV2_001_GS_Autumn_bush_full_01.L2 | NV2_002_GS_Autumn_bush_full_02.L2 | NV2_005_GS_Clovers_01.L2 | NV2_006_GS_Clovers_02.L2 | NV2_007_GS_Daisies.L2 | NV2_008_GS_Dandelion_03.L2 | NV2_009_GS_Dryland_meadow_01.L2 | NV2_013_GS_Dryland_thin_02.L2 | NV2_020_GS_Forest_moss_01.L2 | NV2_021_GS_Forest_moss_02.L2
+Hidden_Village_Nature_Bank|NV2 · Ortho 1,True,34,0,0,34,Mesh:NV2_001_GS_Autumn_bush_full_01.L2 | Mesh:NV2_002_GS_Autumn_bush_full_02.L2 | Mesh:NV2_005_GS_Clovers_01.L2 | Mesh:NV2_006_GS_Clovers_02.L2 | Mesh:NV2_007_GS_Daisies.L2 | Mesh:NV2_008_GS_Dandelion_03.L2 | Mesh:NV2_009_GS_Dryland_meadow_01.L2 | Mesh:NV2_013_GS_Dryland_thin_02.L2 | Mesh:NV2_020_GS_Forest_moss_01.L2 | Mesh:NV2_021_GS_Forest_moss_02.L2,NV2_001_GS_Autumn_bush_full_01.L2 | NV2_002_GS_Autumn_bush_full_02.L2 | NV2_005_GS_Clovers_01.L2 | NV2_006_GS_Clovers_02.L2 | NV2_007_GS_Daisies.L2 | NV2_008_GS_Dandelion_03.L2 | NV2_009_GS_Dryland_meadow_01.L2 | NV2_013_GS_Dryland_thin_02.L2 | NV2_020_GS_Forest_moss_01.L2 | NV2_021_GS_Forest_moss_02.L2
+Hidden_Village_Nature_Bank|NV2 · Ortho 2,True,34,0,0,34,Mesh:NV2_001_GS_Autumn_bush_full_01.L2 | Mesh:NV2_002_GS_Autumn_bush_full_02.L2 | Mesh:NV2_005_GS_Clovers_01.L2 | Mesh:NV2_006_GS_Clovers_02.L2 | Mesh:NV2_007_GS_Daisies.L2 | Mesh:NV2_008_GS_Dandelion_03.L2 | Mesh:NV2_009_GS_Dryland_meadow_01.L2 | Mesh:NV2_013_GS_Dryland_thin_02.L2 | Mesh:NV2_020_GS_Forest_moss_01.L2 | Mesh:NV2_021_GS_Forest_moss_02.L2,NV2_001_GS_Autumn_bush_full_01.L2 | NV2_002_GS_Autumn_bush_full_02.L2 | NV2_005_GS_Clovers_01.L2 | NV2_006_GS_Clovers_02.L2 | NV2_007_GS_Daisies.L2 | NV2_008_GS_Dandelion_03.L2 | NV2_009_GS_Dryland_meadow_01.L2 | NV2_013_GS_Dryland_thin_02.L2 | NV2_020_GS_Forest_moss_01.L2 | NV2_021_GS_Forest_moss_02.L2
+Hidden_Village_Trees_Bank|B3 bark old,True,2349,2349,2349,39,Mesh:B3.Frame1009.L0 | Mesh:B3.Frame1009.L1 | Mesh:B3.Frame1009.L2 | Mesh:B3.Frame1263.L0 | Mesh:B3.Frame1263.L1 | Mesh:B3.Frame1263.L2 | Mesh:B3.Frame319.L0 | Mesh:B3.Frame319.L1 | Mesh:B3.Frame319.L2 | Mesh:B3.Frame320.L0,B3.Frame1009.L0 | B3.Frame1009.L1 | B3.Frame1009.L2 | B3.Frame1263.L0 | B3.Frame1263.L1 | B3.Frame1263.L2 | B3.Frame319.L0 | B3.Frame319.L0 | B3.Frame319.L0 | B3.Frame319.L0
+Hidden_Village_Trees_Bank|B3 bark pine,True,12,12,12,12,Mesh:B3.Frame598.L0 | Mesh:B3.Frame598.L1 | Mesh:B3.Frame598.L2 | Mesh:B3.Frame599.L0 | Mesh:B3.Frame599.L1 | Mesh:B3.Frame599.L2 | Mesh:B3.Frame600.L0 | Mesh:B3.Frame600.L1 | Mesh:B3.Frame600.L2 | Mesh:Mesh_515,B3.Frame598.L0 | B3.Frame598.L1 | B3.Frame598.L2 | B3.Frame599.L0 | B3.Frame599.L1 | B3.Frame599.L2 | B3.Frame600.L0 | B3.Frame600.L1 | B3.Frame600.L2 | Wind-shaped pine 1
+Hidden_Village_Trees_Bank|B3 board plain,True,3,3,3,3,Mesh:B3.Frame1261.L0 | Mesh:B3.Frame1261.L1 | Mesh:B3.Frame1261.L2,B3.Frame1261.L0 | B3.Frame1261.L1 | B3.Frame1261.L2
+Hidden_Village_Trees_Bank|B3 green plain 1294,True,2,2,2,2,Mesh:B3.Field1294.L1 | Mesh:B3.Field1294.L2,B3.Field1294.L1 | B3.Field1294.L2
+Hidden_Village_Trees_Bank|B3 green plain 1297,True,2,2,2,2,Mesh:B3.Field1297.L1 | Mesh:B3.Field1297.L2,B3.Field1297.L1 | B3.Field1297.L2
+Hidden_Village_Trees_Bank|B3 green plain 1298,True,2,2,2,2,Mesh:B3.Field1298.L1 | Mesh:B3.Field1298.L2,B3.Field1298.L1 | B3.Field1298.L2
+Hidden_Village_Trees_Bank|B3 green plain 1601,True,3,3,3,3,Mesh:B3.Field1601.L0 | Mesh:B3.Field1601.L1 | Mesh:B3.Field1601.L2,B3.Field1601.L0 | B3.Field1601.L1 | B3.Field1601.L2
+Hidden_Village_Trees_Bank|B3 green plain 1609,True,2,2,2,2,Mesh:B3.Field1609.L1 | Mesh:B3.Field1609.L2,B3.Field1609.L1 | B3.Field1609.L2
+Hidden_Village_Trees_Bank|B3 green plain 1614,True,2,2,2,2,Mesh:B3.Field1614.L1 | Mesh:B3.Field1614.L2,B3.Field1614.L1 | B3.Field1614.L2
+Hidden_Village_Trees_Bank|B3 green plain 1615,True,2,2,2,2,Mesh:B3.Field1615.L1 | Mesh:B3.Field1615.L2,B3.Field1615.L1 | B3.Field1615.L2
+Hidden_Village_Trees_Bank|B3 green plain 1616,True,2,2,2,2,Mesh:B3.Field1616.L1 | Mesh:B3.Field1616.L2,B3.Field1616.L1 | B3.Field1616.L2
+Hidden_Village_Trees_Bank|B3 green plain 1618,True,2,2,2,2,Mesh:B3.Field1618.L1 | Mesh:B3.Field1618.L2,B3.Field1618.L1 | B3.Field1618.L2
+Hidden_Village_Trees_Bank|B3 green plain 1620,True,2,2,2,2,Mesh:B3.Field1620.L1 | Mesh:B3.Field1620.L2,B3.Field1620.L1 | B3.Field1620.L2
+Hidden_Village_Trees_Bank|B3 green plain 1622,True,2,2,2,2,Mesh:B3.Field1622.L1 | Mesh:B3.Field1622.L2,B3.Field1622.L1 | B3.Field1622.L2
+Hidden_Village_Trees_Bank|B3 green plain 1624,True,2,2,2,2,Mesh:B3.Field1624.L1 | Mesh:B3.Field1624.L2,B3.Field1624.L1 | B3.Field1624.L2
+Hidden_Village_Trees_Bank|B3 green plain 1626,True,3,3,3,3,Mesh:B3.Field1626.L0 | Mesh:B3.Field1626.L1 | Mesh:B3.Field1626.L2,B3.Field1626.L0 | B3.Field1626.L1 | B3.Field1626.L2
+Hidden_Village_Trees_Bank|B3 green plain 1628,True,2,2,2,2,Mesh:B3.Field1628.L1 | Mesh:B3.Field1628.L2,B3.Field1628.L1 | B3.Field1628.L2
+Hidden_Village_Trees_Bank|B3 green plain 1630,True,2,2,2,2,Mesh:B3.Field1630.L1 | Mesh:B3.Field1630.L2,B3.Field1630.L1 | B3.Field1630.L2
+Hidden_Village_Trees_Bank|B3 green plain 1632,True,3,3,3,3,Mesh:B3.Field1632.L0 | Mesh:B3.Field1632.L1 | Mesh:B3.Field1632.L2,B3.Field1632.L0 | B3.Field1632.L1 | B3.Field1632.L2
+Hidden_Village_Trees_Bank|B3 green plain 553,True,3,3,3,3,Mesh:B3.Field553.L0 | Mesh:B3.Field553.L1 | Mesh:B3.Field553.L2,B3.Field553.L0 | B3.Field553.L1 | B3.Field553.L2
+Hidden_Village_Trees_Bank|B3 green plain 554,True,3,3,3,3,Mesh:B3.Field554.L0 | Mesh:B3.Field554.L1 | Mesh:B3.Field554.L2,B3.Field554.L0 | B3.Field554.L1 | B3.Field554.L2
+Hidden_Village_Trees_Bank|B3 green plain 556,True,3,3,3,3,Mesh:B3.Field556.L0 | Mesh:B3.Field556.L1 | Mesh:B3.Field556.L2,B3.Field556.L0 | B3.Field556.L1 | B3.Field556.L2
+Hidden_Village_Trees_Bank|B3 green plain 564,True,3,3,3,3,Mesh:B3.Field564.L0 | Mesh:B3.Field564.L1 | Mesh:B3.Field564.L2,B3.Field564.L0 | B3.Field564.L1 | B3.Field564.L2
+Hidden_Village_Trees_Bank|B3 leaf 0ba2972,True,75,75,75,75,Mesh:B3.Almond_A.L0 | Mesh:B3.Almond_A.L1 | Mesh:B3.Almond_A.L2 | Mesh:B3.Almond_B.L0 | Mesh:B3.Almond_B.L1 | Mesh:B3.Almond_B.L2 | Mesh:B3.Almond_C.L0 | Mesh:B3.Almond_C.L1 | Mesh:B3.Almond_C.L2 | Mesh:B3.Banyan_A.L0,B3.Almond_A.L0 | B3.Almond_A.L1 | B3.Almond_A.L2 | B3.Almond_B.L0 | B3.Almond_B.L1 | B3.Almond_B.L2 | B3.Almond_C.L0 | B3.Almond_C.L1 | B3.Almond_C.L2 | B3.Banyan_A.L0
+Hidden_Village_Trees_Bank|B3 leaf 1257553,True,42,42,42,42,Mesh:B3.Canopy_A.L0 | Mesh:B3.Canopy_A.L1 | Mesh:B3.Canopy_A.L2 | Mesh:B3.Canopy_C.L0 | Mesh:B3.Canopy_C.L1 | Mesh:B3.Canopy_C.L2 | Mesh:B3.Grove_1A.L0 | Mesh:B3.Grove_1A.L1 | Mesh:B3.Grove_1A.L2 | Mesh:B3.Grove_2A.L0,B3.Canopy_A.L0 | B3.Canopy_A.L1 | B3.Canopy_A.L2 | B3.Canopy_C.L0 | B3.Canopy_C.L1 | B3.Canopy_C.L2 | B3.Grove_1A.L0 | B3.Grove_1A.L1 | B3.Grove_1A.L2 | B3.Grove_2A.L0
+Hidden_Village_Trees_Bank|B3 leaf 27fc191,True,33,33,33,33,Mesh:B3.Grove_1C.L0 | Mesh:B3.Grove_1C.L1 | Mesh:B3.Grove_1C.L2 | Mesh:B3.Grove_2C.L0 | Mesh:B3.Grove_2C.L1 | Mesh:B3.Grove_2C.L2 | Mesh:B3.Grove_3C.L0 | Mesh:B3.Grove_3C.L1 | Mesh:B3.Grove_3C.L2 | Mesh:B3.Grove_4C.L0,B3.Grove_1C.L0 | B3.Grove_1C.L1 | B3.Grove_1C.L2 | B3.Grove_2C.L0 | B3.Grove_2C.L1 | B3.Grove_2C.L2 | B3.Grove_3C.L0 | B3.Grove_3C.L1 | B3.Grove_3C.L2 | B3.Grove_4C.L0
+Hidden_Village_Trees_Bank|B3 leaf 45df50b,True,9,9,9,9,Mesh:B3.Maple_A.L0 | Mesh:B3.Maple_A.L1 | Mesh:B3.Maple_A.L2 | Mesh:B3.Maple_B.L0 | Mesh:B3.Maple_B.L1 | Mesh:B3.Maple_B.L2 | Mesh:B3.Maple_C.L0 | Mesh:B3.Maple_C.L1 | Mesh:B3.Maple_C.L2,B3.Maple_A.L0 | B3.Maple_A.L1 | B3.Maple_A.L2 | B3.Maple_B.L0 | B3.Maple_B.L1 | B3.Maple_B.L2 | B3.Maple_C.L0 | B3.Maple_C.L1 | B3.Maple_C.L2
+Hidden_Village_Trees_Bank|B3 leaf 6790209,True,12,12,12,12,Mesh:B3.SedgeWillow_Crown.L0 | Mesh:B3.SedgeWillow_Crown.L1 | Mesh:B3.SedgeWillow_Crown.L2 | Mesh:B3.Willow_A.L0 | Mesh:B3.Willow_A.L1 | Mesh:B3.Willow_A.L2 | Mesh:B3.Willow_B.L0 | Mesh:B3.Willow_B.L1 | Mesh:B3.Willow_B.L2 | Mesh:B3.Willow_C.L0,B3.SedgeWillow_Crown.L0 | B3.SedgeWillow_Crown.L1 | B3.SedgeWillow_Crown.L2 | B3.Willow_A.L0 | B3.Willow_A.L1 | B3.Willow_A.L2 | B3.Willow_B.L0 | B3.Willow_B.L1 | B3.Willow_B.L2 | B3.Willow_C.L0
+Hidden_Village_Trees_Bank|B3 leaf 74ea515,True,21,21,21,21,Mesh:B3.Cherry_D.L0 | Mesh:B3.Cherry_D.L1 | Mesh:B3.Cherry_D.L2 | Mesh:B3.Cherry_E.L0 | Mesh:B3.Cherry_E.L1 | Mesh:B3.Cherry_E.L2 | Mesh:B3.Cherry_F.L0 | Mesh:B3.Cherry_F.L1 | Mesh:B3.Cherry_F.L2 | Mesh:B3.Cherry_G.L0,B3.Cherry_D.L0 | B3.Cherry_D.L1 | B3.Cherry_D.L2 | B3.Cherry_E.L0 | B3.Cherry_E.L1 | B3.Cherry_E.L2 | B3.Cherry_F.L0 | B3.Cherry_F.L1 | B3.Cherry_F.L2 | B3.Cherry_G.L0
+Hidden_Village_Trees_Bank|B3 leaf 7e36460,True,9,9,9,9,Mesh:B3.Cherry_A.L0 | Mesh:B3.Cherry_A.L1 | Mesh:B3.Cherry_A.L2 | Mesh:B3.Cherry_B.L0 | Mesh:B3.Cherry_B.L1 | Mesh:B3.Cherry_B.L2 | Mesh:B3.Cherry_C.L0 | Mesh:B3.Cherry_C.L1 | Mesh:B3.Cherry_C.L2,B3.Cherry_A.L0 | B3.Cherry_A.L1 | B3.Cherry_A.L2 | B3.Cherry_B.L0 | B3.Cherry_B.L1 | B3.Cherry_B.L2 | B3.Cherry_C.L0 | B3.Cherry_C.L1 | B3.Cherry_C.L2
+Hidden_Village_Trees_Bank|B3 leaf a3d08ec,True,27,27,27,27,Mesh:B3.Ginkgo_A.L0 | Mesh:B3.Ginkgo_A.L1 | Mesh:B3.Ginkgo_A.L2 | Mesh:B3.Ginkgo_B.L0 | Mesh:B3.Ginkgo_B.L1 | Mesh:B3.Ginkgo_B.L2 | Mesh:B3.Ginkgo_C.L0 | Mesh:B3.Ginkgo_C.L1 | Mesh:B3.Ginkgo_C.L2 | Mesh:B3.Hackberry_A.L0,B3.Ginkgo_A.L0 | B3.Ginkgo_A.L1 | B3.Ginkgo_A.L2 | B3.Ginkgo_B.L0 | B3.Ginkgo_B.L1 | B3.Ginkgo_B.L2 | B3.Ginkgo_C.L0 | B3.Ginkgo_C.L1 | B3.Ginkgo_C.L2 | B3.Hackberry_A.L0
+Hidden_Village_Trees_Bank|B3 leaf b2c0f99,True,54,54,54,54,Mesh:B3.Fruit_A.L0 | Mesh:B3.Fruit_A.L1 | Mesh:B3.Fruit_A.L2 | Mesh:B3.Fruit_B.L0 | Mesh:B3.Fruit_B.L1 | Mesh:B3.Fruit_B.L2 | Mesh:B3.Fruit_C.L0 | Mesh:B3.Fruit_C.L1 | Mesh:B3.Fruit_C.L2 | Mesh:B3.Longan_A.L0,B3.Fruit_A.L0 | B3.Fruit_A.L1 | B3.Fruit_A.L2 | B3.Fruit_B.L0 | B3.Fruit_B.L1 | B3.Fruit_B.L2 | B3.Fruit_C.L0 | B3.Fruit_C.L1 | B3.Fruit_C.L2 | B3.Longan_A.L0
+Hidden_Village_Trees_Bank|B3 leaf f873188,True,45,45,45,45,Mesh:B3.Cedar_A.L0 | Mesh:B3.Cedar_A.L1 | Mesh:B3.Cedar_A.L2 | Mesh:B3.Cedar_B.L0 | Mesh:B3.Cedar_B.L1 | Mesh:B3.Cedar_B.L2 | Mesh:B3.Cedar_C.L0 | Mesh:B3.Cedar_C.L1 | Mesh:B3.Cedar_C.L2 | Mesh:B3.Cypress_A.L0,B3.Cedar_A.L0 | B3.Cedar_A.L1 | B3.Cedar_A.L2 | B3.Cedar_B.L0 | B3.Cedar_B.L1 | B3.Cedar_B.L2 | B3.Cedar_C.L0 | B3.Cedar_C.L1 | B3.Cedar_C.L2 | B3.Cypress_A.L0
+Hidden_Village_Trees_Bank|B3 natlitter 4d82436,True,3,3,3,3,Mesh:B3.GS29.L0 | Mesh:B3.GS29.L1 | Mesh:B3.GS29.L2,B3.GS29.L0 | B3.GS29.L1 | B3.GS29.L2
+Hidden_Village_Trees_Bank|B3 natlitter 5d45d53,True,6,6,6,6,Mesh:B3.GS25.L0 | Mesh:B3.GS25.L1 | Mesh:B3.GS25.L2 | Mesh:B3.GS26.L0 | Mesh:B3.GS26.L1 | Mesh:B3.GS26.L2,B3.GS25.L0 | B3.GS25.L1 | B3.GS25.L2 | B3.GS26.L0 | B3.GS26.L1 | B3.GS26.L2
+Hidden_Village_Trees_Bank|B3 natplant 0d7d85b,True,3,3,3,3,Mesh:B3.GS27.L0 | Mesh:B3.GS27.L1 | Mesh:B3.GS27.L2,B3.GS27.L0 | B3.GS27.L1 | B3.GS27.L2
+Hidden_Village_Trees_Bank|B3 natplant 2038339,True,6,6,6,6,Mesh:B3.GS22.L0 | Mesh:B3.GS22.L1 | Mesh:B3.GS22.L2 | Mesh:B3.GS23.L0 | Mesh:B3.GS23.L1 | Mesh:B3.GS23.L2,B3.GS22.L0 | B3.GS22.L1 | B3.GS22.L2 | B3.GS23.L0 | B3.GS23.L1 | B3.GS23.L2
+Hidden_Village_Trees_Bank|B3 natplant 257a0fd,True,3,3,3,3,Mesh:B3.GS43.L0 | Mesh:B3.GS43.L1 | Mesh:B3.GS43.L2,B3.GS43.L0 | B3.GS43.L1 | B3.GS43.L2
+Hidden_Village_Trees_Bank|B3 natplant 324ada5,True,3,3,3,3,Mesh:B3.GS41.L0 | Mesh:B3.GS41.L1 | Mesh:B3.GS41.L2,B3.GS41.L0 | B3.GS41.L1 | B3.GS41.L2
+Hidden_Village_Trees_Bank|B3 natplant 4e43fc9,True,6,6,6,6,Mesh:B3.GS22.L0 | Mesh:B3.GS22.L1 | Mesh:B3.GS22.L2 | Mesh:B3.GS23.L0 | Mesh:B3.GS23.L1 | Mesh:B3.GS23.L2,B3.GS22.L0 | B3.GS22.L1 | B3.GS22.L2 | B3.GS23.L0 | B3.GS23.L1 | B3.GS23.L2
+Hidden_Village_Trees_Bank|B3 natplant 67ce48a,True,3,3,3,3,Mesh:B3.GS46.L0 | Mesh:B3.GS46.L1 | Mesh:B3.GS46.L2,B3.GS46.L0 | B3.GS46.L1 | B3.GS46.L2
+Hidden_Village_Trees_Bank|B3 natplant a2a93f6,True,6,6,6,6,Mesh:B3.GS41.L0 | Mesh:B3.GS41.L1 | Mesh:B3.GS41.L2 | Mesh:B3.GS43.L0 | Mesh:B3.GS43.L1 | Mesh:B3.GS43.L2,B3.GS41.L0 | B3.GS41.L1 | B3.GS41.L2 | B3.GS43.L0 | B3.GS43.L1 | B3.GS43.L2
+Hidden_Village_Trees_Bank|B3 natplant b4b759a,True,3,3,3,3,Mesh:B3.GS08.L0 | Mesh:B3.GS08.L1 | Mesh:B3.GS08.L2,B3.GS08.L0 | B3.GS08.L1 | B3.GS08.L2
+Hidden_Village_Trees_Bank|B3 natplant bc49937,True,3,3,3,3,Mesh:B3.GS38.L0 | Mesh:B3.GS38.L1 | Mesh:B3.GS38.L2,B3.GS38.L0 | B3.GS38.L1 | B3.GS38.L2
+Hidden_Village_Trees_Bank|B3 natplant d5c3a2f,True,9,9,9,9,Mesh:B3.GS31.L0 | Mesh:B3.GS31.L1 | Mesh:B3.GS31.L2 | Mesh:B3.GS33.L0 | Mesh:B3.GS33.L1 | Mesh:B3.GS33.L2 | Mesh:B3.GS34.L0 | Mesh:B3.GS34.L1 | Mesh:B3.GS34.L2,B3.GS31.L0 | B3.GS31.L1 | B3.GS31.L2 | B3.GS33.L0 | B3.GS33.L1 | B3.GS33.L2 | B3.GS34.L0 | B3.GS34.L1 | B3.GS34.L2
+Hidden_Village_Trees_Bank|B3 natplant ef06f3a,True,3,3,3,3,Mesh:B3.GS35.L0 | Mesh:B3.GS35.L1 | Mesh:B3.GS35.L2,B3.GS35.L0 | B3.GS35.L1 | B3.GS35.L2
+Hidden_Village_Trees_Bank|B3 natplant plain,True,6,6,6,6,Mesh:B3.GS08.L0 | Mesh:B3.GS08.L1 | Mesh:B3.GS08.L2 | Mesh:B3.GS38.L0 | Mesh:B3.GS38.L1 | Mesh:B3.GS38.L2,B3.GS08.L0 | B3.GS08.L1 | B3.GS08.L2 | B3.GS38.L0 | B3.GS38.L1 | B3.GS38.L2
+Hidden_Village_Trees_Bank|B3 natrock 78d6587,True,15,15,15,6,Mesh:B3.GS18.L0 | Mesh:B3.GS18.L1 | Mesh:B3.GS18.L2 | Mesh:B3.GS37.L0 | Mesh:B3.GS37.L1 | Mesh:B3.GS37.L2,B3.GS18.L0 | B3.GS18.L0 | B3.GS18.L1 | B3.GS18.L1 | B3.GS18.L2 | B3.GS18.L2 | B3.GS37.L0 | B3.GS37.L0 | B3.GS37.L0 | B3.GS37.L1
+Hidden_Village_Trees_Bank|B3 natrock cdfb4f7,True,3,3,3,3,Mesh:B3.GS18.L0 | Mesh:B3.GS18.L1 | Mesh:B3.GS18.L2,B3.GS18.L0 | B3.GS18.L1 | B3.GS18.L2
+Hidden_Village_Trees_Bank|B3 natrock dd9f5fe,True,6,6,6,3,Mesh:B3.GS37.L0 | Mesh:B3.GS37.L1 | Mesh:B3.GS37.L2,B3.GS37.L0 | B3.GS37.L0 | B3.GS37.L1 | B3.GS37.L1 | B3.GS37.L2 | B3.GS37.L2
+Hidden_Village_Trees_Bank|B3 natrock ef06f3a,True,3,3,3,3,Mesh:B3.GS37.L0 | Mesh:B3.GS37.L1 | Mesh:B3.GS37.L2,B3.GS37.L0 | B3.GS37.L1 | B3.GS37.L2
+Hidden_Village_Trees_Bank|B3 petal plain 1619,True,2,2,2,2,Mesh:B3.Field1619.L1 | Mesh:B3.Field1619.L2,B3.Field1619.L1 | B3.Field1619.L2
+Hidden_Village_Trees_Bank|B3 petal plain 1621,True,2,2,2,2,Mesh:B3.Field1621.L1 | Mesh:B3.Field1621.L2,B3.Field1621.L1 | B3.Field1621.L2
+Hidden_Village_Trees_Bank|B3 petal plain 1623,True,2,2,2,2,Mesh:B3.Field1623.L1 | Mesh:B3.Field1623.L2,B3.Field1623.L1 | B3.Field1623.L2
+Hidden_Village_Trees_Bank|B3 petal plain 1625,True,2,2,2,2,Mesh:B3.Field1625.L1 | Mesh:B3.Field1625.L2,B3.Field1625.L1 | B3.Field1625.L2
+Hidden_Village_Trees_Bank|B3 petal plain 1627,True,2,2,2,2,Mesh:B3.Field1627.L1 | Mesh:B3.Field1627.L2,B3.Field1627.L1 | B3.Field1627.L2
+Hidden_Village_Trees_Bank|B3 petal plain 1629,True,2,2,2,2,Mesh:B3.Field1629.L1 | Mesh:B3.Field1629.L2,B3.Field1629.L1 | B3.Field1629.L2
+Hidden_Village_Trees_Bank|B3 petal plain 1631,True,2,2,2,2,Mesh:B3.Field1631.L1 | Mesh:B3.Field1631.L2,B3.Field1631.L1 | B3.Field1631.L2
+Hidden_Village_Trees_Bank|B3 petal plain 1633,True,2,2,2,2,Mesh:B3.Field1633.L1 | Mesh:B3.Field1633.L2,B3.Field1633.L1 | B3.Field1633.L2
+Hidden_Village_Trees_Bank|B3 rock plain 1291,True,3,3,3,3,Mesh:B3.Field1291.L0 | Mesh:B3.Field1291.L1 | Mesh:B3.Field1291.L2,B3.Field1291.L0 | B3.Field1291.L1 | B3.Field1291.L2
+Hidden_Village_Trees_Bank|B3 rock plain 1304,True,3,3,3,3,Mesh:B3.Field1304.L0 | Mesh:B3.Field1304.L1 | Mesh:B3.Field1304.L2,B3.Field1304.L0 | B3.Field1304.L1 | B3.Field1304.L2
+Hidden_Village_Trees_Bank|B3 rock plain 1305,True,3,3,3,3,Mesh:B3.Field1305.L0 | Mesh:B3.Field1305.L1 | Mesh:B3.Field1305.L2,B3.Field1305.L0 | B3.Field1305.L1 | B3.Field1305.L2
+Hidden_Village_Trees_Bank|B3 rock plain 1599,True,3,3,3,3,Mesh:B3.Field1599.L0 | Mesh:B3.Field1599.L1 | Mesh:B3.Field1599.L2,B3.Field1599.L0 | B3.Field1599.L1 | B3.Field1599.L2
+Hidden_Village_Trees_Bank|B3 rock plain 1612,True,3,3,3,3,Mesh:B3.Field1612.L0 | Mesh:B3.Field1612.L1 | Mesh:B3.Field1612.L2,B3.Field1612.L0 | B3.Field1612.L1 | B3.Field1612.L2
+Hidden_Village_Trees_Bank|B3 rock plain 1613,True,3,3,3,3,Mesh:B3.Field1613.L0 | Mesh:B3.Field1613.L1 | Mesh:B3.Field1613.L2,B3.Field1613.L0 | B3.Field1613.L1 | B3.Field1613.L2
+Hidden_Village_Trees_Bank|B3 rock plain 1617,True,3,3,3,3,Mesh:B3.Field1617.L0 | Mesh:B3.Field1617.L1 | Mesh:B3.Field1617.L2,B3.Field1617.L0 | B3.Field1617.L1 | B3.Field1617.L2
+Hidden_Village_Trees_Bank|B3 rock plain 1634,True,3,3,3,3,Mesh:B3.Field1634.L0 | Mesh:B3.Field1634.L1 | Mesh:B3.Field1634.L2,B3.Field1634.L0 | B3.Field1634.L1 | B3.Field1634.L2
+Hidden_Village_Trees_Bank|B3 wood old,True,96,96,96,96,Mesh:B3.Almond_A.L0 | Mesh:B3.Almond_A.L1 | Mesh:B3.Almond_A.L2 | Mesh:B3.Almond_B.L0 | Mesh:B3.Almond_B.L1 | Mesh:B3.Almond_B.L2 | Mesh:B3.Almond_C.L0 | Mesh:B3.Almond_C.L1 | Mesh:B3.Almond_C.L2 | Mesh:B3.Banyan_A.L0,B3.Almond_A.L0 | B3.Almond_A.L1 | B3.Almond_A.L2 | B3.Almond_B.L0 | B3.Almond_B.L1 | B3.Almond_B.L2 | B3.Almond_C.L0 | B3.Almond_C.L1 | B3.Almond_C.L2 | B3.Banyan_A.L0
+Hidden_Village_Trees_Bank|B3 wood pine,True,36,36,36,36,Mesh:B3.Cedar_A.L0 | Mesh:B3.Cedar_A.L1 | Mesh:B3.Cedar_A.L2 | Mesh:B3.Cedar_B.L0 | Mesh:B3.Cedar_B.L1 | Mesh:B3.Cedar_B.L2 | Mesh:B3.Cedar_C.L0 | Mesh:B3.Cedar_C.L1 | Mesh:B3.Cedar_C.L2 | Mesh:B3.Cypress_A.L0,B3.Cedar_A.L0 | B3.Cedar_A.L1 | B3.Cedar_A.L2 | B3.Cedar_B.L0 | B3.Cedar_B.L1 | B3.Cedar_B.L2 | B3.Cedar_C.L0 | B3.Cedar_C.L1 | B3.Cedar_C.L2 | B3.Cypress_A.L0
+Hidden_Village_Trees_Bank|B3 wood plum,True,66,66,66,66,Mesh:B3.Cherry_A.L0 | Mesh:B3.Cherry_A.L1 | Mesh:B3.Cherry_A.L2 | Mesh:B3.Cherry_B.L0 | Mesh:B3.Cherry_B.L1 | Mesh:B3.Cherry_B.L2 | Mesh:B3.Cherry_C.L0 | Mesh:B3.Cherry_C.L1 | Mesh:B3.Cherry_C.L2 | Mesh:B3.Cherry_D.L0,B3.Cherry_A.L0 | B3.Cherry_A.L1 | B3.Cherry_A.L2 | B3.Cherry_B.L0 | B3.Cherry_B.L1 | B3.Cherry_B.L2 | B3.Cherry_C.L0 | B3.Cherry_C.L1 | B3.Cherry_C.L2 | B3.Cherry_D.L0
+Hidden_Village_Trees_Bank|B3 wood willow,True,9,9,9,9,Mesh:B3.Willow_A.L0 | Mesh:B3.Willow_A.L1 | Mesh:B3.Willow_A.L2 | Mesh:B3.Willow_B.L0 | Mesh:B3.Willow_B.L1 | Mesh:B3.Willow_B.L2 | Mesh:B3.Willow_C.L0 | Mesh:B3.Willow_C.L1 | Mesh:B3.Willow_C.L2,B3.Willow_A.L0 | B3.Willow_A.L1 | B3.Willow_A.L2 | B3.Willow_B.L0 | B3.Willow_B.L1 | B3.Willow_B.L2 | B3.Willow_C.L0 | B3.Willow_C.L1 | B3.Willow_C.L2
+Hidden_Village_Trees_Bank|B42 · fern · .gs_pl1_img.141,True,2,2,2,2,Mesh:NV42 · B3.Field1294.L0 | Mesh:NV42 · B3.Field1609.L0,B3.Field1294.L0 | B3.Field1609.L0
+Hidden_Village_Trees_Bank|B42 · flower · .gs_pl1_img.149,True,5,5,5,5,Mesh:NV42 · B3.Field1614.L0 | Mesh:NV42 · B3.Field1623.L0 | Mesh:NV42 · B3.Field1629.L0 | Mesh:NV42 · B3.Field1633.L0 | Object:B42 · 1220 · Notched lily pads and waterlily,B3.Field1614.L0 | B3.Field1623.L0 | B3.Field1629.L0 | B3.Field1633.L0 | B42 · 1220 · Notched lily pads and waterlily
+Hidden_Village_Trees_Bank|B42 · flower · .gs_pl1_img.159,True,1,1,1,1,Mesh:NV42 · B3.Field1627.L0,B3.Field1627.L0
+Hidden_Village_Trees_Bank|B42 · flower · pigment,True,7,7,7,7,Mesh:NV42 · B3.Field1616.L0 | Mesh:NV42 · B3.Field1619.L0 | Mesh:NV42 · B3.Field1621.L0 | Mesh:NV42 · B3.Field1625.L0 | Mesh:NV42 · B3.Field1627.L0 | Mesh:NV42 · B3.Field1629.L0 | Mesh:NV42 · B3.Field1631.L0,B3.Field1616.L0 | B3.Field1619.L0 | B3.Field1621.L0 | B3.Field1625.L0 | B3.Field1627.L0 | B3.Field1629.L0 | B3.Field1631.L0
+Hidden_Village_Trees_Bank|B42 · grain · .gs_pl1_img.156,True,2,2,2,2,Mesh:NV42 · B3.Field1615.L0 | Mesh:NV42 · B41.grain.561,B3.Field1615.L0 | B41.grain.561
+Hidden_Village_Trees_Bank|B42 · herb · .gs_pl1_img.002,True,10,10,10,11,"Mesh:NV42 · B3.Field1620.L0 | Mesh:NV42 · B41.Azalea • eight open sprays | Object:B41.Azalea • eight open sprays | Object:B42 · 1022 · Surface lichen, rambling ivy an | Object:B42 · 1032 · Leaf fans and hanging vines 448 | Object:B42 · 1035 · Leaf fans and hanging vines 494 | Object:B42 · 1157 · Trailing ivy and edge pines | Object:B42 · 1172 · Apothecary ferns, yarrow and sa | Object:B42 · 1273 · Broadleaf crowns ferns and vine | Object:B42 · 229 · Paired-leaf bed","B3.Field1620.L0 | B41.Azalea • eight open sprays | B42 · 1022 · Surface lichen, rambling ivy an | B42 · 1032 · Leaf fans and hanging vines 448 | B42 · 1035 · Leaf fans and hanging vines 494 | B42 · 1157 · Trailing ivy and edge pines | B42 · 1172 · Apothecary ferns, yarrow and sa | B42 · 1273 · Broadleaf crowns ferns and vine | B42 · 229 · Paired-leaf bed | B42 · 230 · Flowering herb bed"
+Hidden_Village_Trees_Bank|B42 · herb · .gs_pl1_img.036,True,13,13,13,13,"Mesh:NV42 · B3.Field1618.L0 | Object:B42 · 1003 · Unlit wood lantern, burls, torn | Object:B42 · 1016 · Hedgerow understory - fern fans | Object:B42 · 1022 · Surface lichen, rambling ivy an | Object:B42 · 1032 · Leaf fans and hanging vines 448 | Object:B42 · 1035 · Leaf fans and hanging vines 494 | Object:B42 · 1037 · Alders ferns and creek gravel | Object:B42 · 1172 · Apothecary ferns, yarrow and sa | Object:B42 · 1210 · Moss cushions and stone-rooted  | Object:B42 · 1245 · North water · bank ferns and sw","B3.Field1618.L0 | B42 · 1003 · Unlit wood lantern, burls, torn | B42 · 1016 · Hedgerow understory - fern fans | B42 · 1022 · Surface lichen, rambling ivy an | B42 · 1032 · Leaf fans and hanging vines 448 | B42 · 1035 · Leaf fans and hanging vines 494 | B42 · 1037 · Alders ferns and creek gravel | B42 · 1172 · Apothecary ferns, yarrow and sa | B42 · 1210 · Moss cushions and stone-rooted  | B42 · 1245 · North water · bank ferns and sw"
+Hidden_Village_Trees_Bank|B42 · herb · .gs_pl1_img.050,True,3,3,3,3,Mesh:NV42 · B3.Field1297.L0 | Mesh:NV42 · B3.Field1618.L0 | Mesh:NV42 · B3.Field1624.L0,B3.Field1297.L0 | B3.Field1618.L0 | B3.Field1624.L0
+Hidden_Village_Trees_Bank|B42 · herb · .gs_pl1_img.156,True,3,3,3,3,Mesh:NV42 · B3.Field1628.L0 | Mesh:NV42 · B3.Field1630.L0 | Mesh:NV42 · B41.plantain.1626,B3.Field1628.L0 | B3.Field1630.L0 | B41.plantain.1626
+Hidden_Village_Trees_Bank|B42 · herb · .gs_pl1_img.203,True,4,4,4,5,Mesh:NV42 · B3.Field1622.L0 | Mesh:NV42 · B41.Azalea • eight open sprays | Mesh:NV42 · B41.plantain.1626 | Object:B41.Azalea • eight open sprays | Object:B42 · 228 · Broad-leaf bed,B3.Field1622.L0 | B41.Azalea • eight open sprays | B41.plantain.1626 | B42 · 228 · Broad-leaf bed
+Hidden_Village_Trees_Bank|B42 · herb · pigment,True,12,12,12,13,Mesh:NV42 · B3.Field1297.L0 | Mesh:NV42 · B3.Field1614.L0 | Mesh:NV42 · B3.Field1616.L0 | Mesh:NV42 · B3.Field1618.L0 | Mesh:NV42 · B3.Field1620.L0 | Mesh:NV42 · B3.Field1622.L0 | Mesh:NV42 · B3.Field1624.L0 | Mesh:NV42 · B3.Field1628.L0 | Mesh:NV42 · B3.Field1630.L0 | Mesh:NV42 · B41.Azalea • eight open sprays,B3.Field1297.L0 | B3.Field1614.L0 | B3.Field1616.L0 | B3.Field1618.L0 | B3.Field1620.L0 | B3.Field1622.L0 | B3.Field1624.L0 | B3.Field1628.L0 | B3.Field1630.L0 | B41.Azalea • eight open sprays
+Hidden_Village_Trees_Bank|B42 · plume · .gs_pl1_img.156,True,1,1,1,1,Mesh:NV42 · B3.Field1615.L0,B3.Field1615.L0
+Hidden_Village_Trees_Bank|B42 · reed · .gs_pl1_img.050,True,6,6,6,6,Mesh:NV42 · B3.Field1298.L0 | Mesh:NV42 · B41.sedge.556 | Mesh:NV42 · sedge_sedge_0 | Mesh:NV42 · sedge_sedge_1 | Object:B42 · 872 · Lower valley rice terraces 1 | Object:B42 · 873 · Lower valley rice terraces 2,B3.Field1298.L0 | B41.sedge.556 | B42 · 872 · Lower valley rice terraces 1 | B42 · 873 · Lower valley rice terraces 2 | NV42 · sedge_sedge_0 | NV42 · sedge_sedge_1
+Hidden_Village_Trees_Bank|B42 · silver · .gs_pl1_img.156,True,3,3,3,3,Mesh:NV42 · B3.Field1615.L0 | Mesh:NV42 · silver_silver_0 | Mesh:NV42 · silver_silver_1,B3.Field1615.L0 | NV42 · silver_silver_0 | NV42 · silver_silver_1

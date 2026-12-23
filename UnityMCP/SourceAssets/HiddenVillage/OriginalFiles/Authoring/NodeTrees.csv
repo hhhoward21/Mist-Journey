@@ -1,0 +1,1570 @@
+﻿原節點樹,資料類別,節點樹類型,來源分類,節點總數,連結數,非靜音且接原輸出的節點,修改器引用數
+A|.gs_autumn_dead_leaves_03.001,material,ShaderNodeTree,未用備用材質,13,15,13,0
+A|.gs_bark_autumn.001,material,ShaderNodeTree,未用備用材質,28,33,11,0
+A|.gs_dandelion_01_leaves.002,material,ShaderNodeTree,未用備用材質,14,17,14,0
+A|.gs_flower_petal,material,ShaderNodeTree,未用備用材質,8,10,8,0
+A|.gs_forest_ferns_a.001,material,ShaderNodeTree,未用備用材質,26,31,26,0
+A|.gs_grass_01.002,material,ShaderNodeTree,未用備用材質,33,39,33,0
+A|.gs_grass__dead_02,material,ShaderNodeTree,未用備用材質,20,25,20,0
+A|.gs_grass__dryland.001,material,ShaderNodeTree,未用備用材質,20,25,19,0
+A|.gs_leaf_set,material,ShaderNodeTree,未用備用材質,8,11,8,0
+A|.gs_paperwhite_leaf,material,ShaderNodeTree,未用備用材質,21,24,19,0
+A|.gs_poppy_pollen.001,material,ShaderNodeTree,未用備用材質,4,3,2,0
+A|.gs_rockplain_clover_creeper_leaves.002,material,ShaderNodeTree,未用備用材質,13,18,11,0
+A|.gs_rockplain_clover_creeper_stem.001,material,ShaderNodeTree,未用備用材質,6,4,5,0
+A|.gs_rockplain_clover_creeper_stem.002,material,ShaderNodeTree,未用備用材質,6,4,5,0
+A|.gs_translucency.008,group,ShaderNodeTree,未由現用材質輸出連接,7,11,7,0
+A|.gs_translucency.012,group,ShaderNodeTree,未由現用材質輸出連接,7,11,7,0
+A|.gs_translucency.021,group,ShaderNodeTree,未由現用材質輸出連接,8,14,8,0
+A|.gs_translucency.022,group,ShaderNodeTree,未由現用材質輸出連接,7,11,7,0
+A|.gs_translucency.023,group,ShaderNodeTree,未由現用材質輸出連接,7,11,7,0
+A|.gs_wild_flower_white.001,material,ShaderNodeTree,未用備用材質,8,10,8,0
+A|AW4_Optics_cave,group,ShaderNodeTree,現用原材質引用，著色器轉譯,75,116,74,0
+A|AW4_Optics_estuary,group,ShaderNodeTree,現用原材質引用，著色器轉譯,94,156,94,0
+A|AW4_Optics_foam,group,ShaderNodeTree,現用原材質引用，著色器轉譯,40,53,39,0
+A|AW4_Optics_forebay,group,ShaderNodeTree,現用原材質引用，著色器轉譯,89,150,88,0
+A|AW4_Optics_glint,group,ShaderNodeTree,現用原材質引用，著色器轉譯,40,53,39,0
+A|AW4_Optics_indigo,group,ShaderNodeTree,現用原材質引用，著色器轉譯,46,64,45,0
+A|AW4_Optics_lace,group,ShaderNodeTree,現用原材質引用，著色器轉譯,54,87,51,0
+A|AW4_Optics_lake,group,ShaderNodeTree,現用原材質引用，著色器轉譯,56,77,55,0
+A|AW4_Optics_leat,group,ShaderNodeTree,現用原材質引用，著色器轉譯,89,150,88,0
+A|AW4_Optics_mineral,group,ShaderNodeTree,現用原材質引用，著色器轉譯,46,64,45,0
+A|AW4_Optics_mouth,group,ShaderNodeTree,現用原材質引用，著色器轉譯,79,120,77,0
+A|AW4_Optics_paddy,group,ShaderNodeTree,現用原材質引用，著色器轉譯,45,61,44,0
+A|AW4_Optics_plunge,group,ShaderNodeTree,現用原材質引用，著色器轉譯,45,61,44,0
+A|AW4_Optics_pond,group,ShaderNodeTree,現用原材質引用，著色器轉譯,45,61,44,0
+A|AW4_Optics_pool,group,ShaderNodeTree,現用原材質引用，著色器轉譯,45,61,44,0
+A|AW4_Optics_river,group,ShaderNodeTree,現用原材質引用，著色器轉譯,74,98,73,0
+A|AW4_Optics_spill,group,ShaderNodeTree,現用原材質引用，著色器轉譯,57,89,53,0
+A|AW4_Optics_stream,group,ShaderNodeTree,現用原材質引用，著色器轉譯,89,150,88,0
+A|AW4_Optics_tarn,group,ShaderNodeTree,現用原材質引用，著色器轉譯,66,107,66,0
+A|AW4_Optics_waterfall,group,ShaderNodeTree,現用原材質引用，著色器轉譯,54,87,51,0
+A|AW4_Optics_weir,group,ShaderNodeTree,現用原材質引用，著色器轉譯,43,55,39,0
+A|AW4_SunGlints,group,ShaderNodeTree,現用原材質引用，著色器轉譯,74,85,74,0
+A|AW4_Waves_Channel,group,ShaderNodeTree,現用原材質引用，著色器轉譯,27,30,27,0
+A|AW4_Waves_Foam,group,ShaderNodeTree,現用原材質引用，著色器轉譯,27,30,27,0
+A|AW4_Waves_Indigo,group,ShaderNodeTree,現用原材質引用，著色器轉譯,32,37,32,0
+A|AW4_Waves_Lake,group,ShaderNodeTree,現用原材質引用，著色器轉譯,32,37,32,0
+A|AW4_Waves_Pond,group,ShaderNodeTree,現用原材質引用，著色器轉譯,32,37,32,0
+A|AW4_Waves_River,group,ShaderNodeTree,現用原材質引用，著色器轉譯,27,30,27,0
+A|AW4_Waves_Stream,group,ShaderNodeTree,現用原材質引用，著色器轉譯,27,30,27,0
+A|AW4_Waves_Tarn,group,ShaderNodeTree,現用原材質引用，著色器轉譯,32,37,32,0
+A|AW4_Waves_Travertine,group,ShaderNodeTree,現用原材質引用，著色器轉譯,32,37,32,0
+A|AW4_Waves_Waterfall,group,ShaderNodeTree,現用原材質引用，著色器轉譯,27,30,27,0
+A|AW4_Waves_Weir,group,ShaderNodeTree,現用原材質引用，著色器轉譯,27,30,27,0
+A|AW4_Wet_Grass,group,ShaderNodeTree,現用原材質引用，著色器轉譯,87,111,79,0
+A|AW4_Wet_Road,group,ShaderNodeTree,現用原材質引用，著色器轉譯,87,113,87,0
+A|AW4_Wet_Rock,group,ShaderNodeTree,現用原材質引用，著色器轉譯,87,111,79,0
+A|AW4_Wet_Stone,group,ShaderNodeTree,現用原材質引用，著色器轉譯,87,111,79,0
+A|AW4_Wet_Tile,group,ShaderNodeTree,現用原材質引用，著色器轉譯,96,121,88,0
+A|AW4_Wet_Wood,group,ShaderNodeTree,現用原材質引用，著色器轉譯,87,111,79,0
+A|AW_RainSurface,group,ShaderNodeTree,現用原材質引用，著色器轉譯,35,42,35,0
+A|AW_WaterTransition,group,ShaderNodeTree,現用原材質引用，著色器轉譯,41,78,41,0
+A|Afternoon sun,light,ShaderNodeTree,世界或燈光轉換,2,1,2,0
+A|Alluvial gravel • mineral.001,material,ShaderNodeTree,未用備用材質,86,112,83,0
+A|B2 wet · Karst limestone • Color,material,ShaderNodeTree,未用備用材質,39,48,38,0
+A|B2 wet · Material_29,material,ShaderNodeTree,遊戲網格,8,9,8,0
+A|B2 wet · Material_350,material,ShaderNodeTree,遊戲網格,8,9,8,0
+A|B2 wet · Material_394,material,ShaderNodeTree,遊戲網格,11,12,11,0
+A|B2 wet · Material_444,material,ShaderNodeTree,遊戲網格,11,12,11,0
+A|B2 wet · Material_75,material,ShaderNodeTree,遊戲網格,9,10,9,0
+A|B2 wet · West falls limestone • Color,material,ShaderNodeTree,遊戲網格,365,458,364,0
+A|B2 · cave,material,ShaderNodeTree,遊戲網格,41,48,39,0
+A|B2 · estuary,material,ShaderNodeTree,遊戲網格,60,73,58,0
+A|B2 · foam,material,ShaderNodeTree,遊戲網格,40,47,40,0
+A|B2 · foam.001,material,ShaderNodeTree,遊戲網格,16,22,16,0
+A|B2 · forebay,material,ShaderNodeTree,遊戲網格,43,50,41,0
+A|B2 · glint,material,ShaderNodeTree,遊戲網格,17,23,17,0
+A|B2 · indigo,material,ShaderNodeTree,遊戲網格,41,50,40,0
+A|B2 · lace,material,ShaderNodeTree,遊戲網格,41,51,23,0
+A|B2 · lake,material,ShaderNodeTree,遊戲網格,53,64,52,0
+A|B2 · leat,material,ShaderNodeTree,遊戲網格,43,50,41,0
+A|B2 · mineral,material,ShaderNodeTree,遊戲網格,44,52,43,0
+A|B2 · paddy,material,ShaderNodeTree,遊戲網格,31,38,30,0
+A|B2 · plunge,material,ShaderNodeTree,遊戲網格,31,38,30,0
+A|B2 · pond,material,ShaderNodeTree,遊戲網格,31,38,30,0
+A|B2 · pond.001,material,ShaderNodeTree,遊戲網格,30,36,29,0
+A|B2 · pool,material,ShaderNodeTree,遊戲網格,30,36,29,0
+A|B2 · pool.001,material,ShaderNodeTree,遊戲網格,31,38,30,0
+A|B2 · river,material,ShaderNodeTree,遊戲網格,59,68,57,0
+A|B2 · spill,material,ShaderNodeTree,遊戲網格,41,51,23,0
+A|B2 · stream,material,ShaderNodeTree,遊戲網格,77,89,75,0
+A|B2 · stream.001,material,ShaderNodeTree,遊戲網格,41,48,39,0
+A|B2 · tarn,material,ShaderNodeTree,遊戲網格,31,39,30,0
+A|B2 · waterfall,material,ShaderNodeTree,遊戲網格,41,51,23,0
+A|B2 · weir,material,ShaderNodeTree,遊戲網格,58,69,40,0
+A|B2 · 潭面水氣,material,ShaderNodeTree,遊戲網格,22,26,22,0
+A|B2 河口 · 溪湖共用水紋,group,ShaderNodeTree,現用原材質引用，著色器轉譯,34,43,34,0
+A|B2.1 • basin recess,light,ShaderNodeTree,世界或燈光轉換,2,1,2,0
+A|B2.1 • canyon bounce,light,ShaderNodeTree,世界或燈光轉換,2,1,2,0
+A|B2.1 • south wall skylight,light,ShaderNodeTree,世界或燈光轉換,2,1,2,0
+A|B24_Dream_indigo,group,ShaderNodeTree,現用原材質引用，著色器轉譯,31,35,31,0
+A|B24_Dream_lake,group,ShaderNodeTree,現用原材質引用，著色器轉譯,144,174,144,0
+A|B24_Dream_mineral,group,ShaderNodeTree,現用原材質引用，著色器轉譯,31,35,31,0
+A|B24_Dream_tarn,group,ShaderNodeTree,現用原材質引用，著色器轉譯,108,129,108,0
+A|B3 Weathering Bedded rock spur 1,material,ShaderNodeTree,遊戲網格,118,161,118,0
+A|B3 Weathering Bedded rock spur 2,material,ShaderNodeTree,遊戲網格,118,161,118,0
+A|B3 Weathering Bedded rock spur 3,material,ShaderNodeTree,遊戲網格,118,161,118,0
+A|B3 Weathering Bedded rock spur 4,material,ShaderNodeTree,遊戲網格,118,161,118,0
+A|B3 Weathering Bedded rock spur 5,material,ShaderNodeTree,遊戲網格,118,161,118,0
+A|B3 Weathering Bedded rock spur 6,material,ShaderNodeTree,遊戲網格,118,161,118,0
+A|B3 Weathering Bedrock · cave vault and cliff should,material,ShaderNodeTree,遊戲網格,75,97,74,0
+A|B3 Weathering Dry stone wall with coursed rubble an,material,ShaderNodeTree,遊戲網格,8,8,8,0
+A|B3 Weathering Fractured moss ledges on the two bank,material,ShaderNodeTree,遊戲網格,8,8,8,0
+A|B3 Weathering Fractured ridge outcrops,material,ShaderNodeTree,遊戲網格,8,8,8,0
+A|B3 Weathering Half-buried moss ledges and broken fi,material,ShaderNodeTree,遊戲網格,8,8,8,0
+A|B3 Weathering North ridge exposed boulder lens,material,ShaderNodeTree,遊戲網格,8,8,8,0
+A|B3 Weathering Outer mossy ledge,material,ShaderNodeTree,遊戲網格,8,8,8,0
+A|B3 Weathering Rockfall and gravel bar cobbles • pro,material,ShaderNodeTree,未用備用材質,91,118,88,0
+A|B3 Weathering Sandstone cliffs and alluvial banks,material,ShaderNodeTree,遊戲網格,118,161,118,0
+A|B3 Weathering Sheltered backwater outcrops and wood,material,ShaderNodeTree,遊戲網格,8,8,8,0
+A|B3 Weathering Split foundation boulder 448,material,ShaderNodeTree,遊戲網格,8,8,8,0
+A|B3 Weathering Split foundation boulder 494,material,ShaderNodeTree,遊戲網格,8,8,8,0
+A|B3 Weathering Waterworn rock shoulders and planted ,material,ShaderNodeTree,遊戲網格,10,10,10,0
+A|B3 canopy skylight 00,light,ShaderNodeTree,世界或燈光轉換,2,1,2,0
+A|B3 canopy skylight 01,light,ShaderNodeTree,世界或燈光轉換,2,1,2,0
+A|B3 canopy skylight 02,light,ShaderNodeTree,世界或燈光轉換,2,1,2,0
+A|B3 canopy skylight 03,light,ShaderNodeTree,世界或燈光轉換,2,1,2,0
+A|B3 canopy skylight 04,light,ShaderNodeTree,世界或燈光轉換,2,1,2,0
+A|B3 canopy skylight 05,light,ShaderNodeTree,世界或燈光轉換,2,1,2,0
+A|B3 • Linked crowns and ground flora,group,GeometryNodeTree,生成器轉為模型、散布或特效資料,27,37,27,15
+A|B4 Aqueduct • Material_397,material,ShaderNodeTree,遊戲網格,7,8,7,0
+A|B4 Aqueduct • Material_430,material,ShaderNodeTree,遊戲網格,7,8,7,0
+A|B4 Aqueduct • Material_431,material,ShaderNodeTree,遊戲網格,7,8,7,0
+A|B4 Aqueduct • Material_432,material,ShaderNodeTree,遊戲網格,7,8,7,0
+A|B4 Aqueduct • Material_433,material,ShaderNodeTree,遊戲網格,7,8,7,0
+A|B4 Aqueduct • Material_434,material,ShaderNodeTree,遊戲網格,7,8,7,0
+A|B4 Aqueduct • Material_437,material,ShaderNodeTree,遊戲網格,7,8,7,0
+A|B4 Aqueduct • Material_438,material,ShaderNodeTree,遊戲網格,7,8,7,0
+A|B4 Aqueduct • Material_447,material,ShaderNodeTree,遊戲網格,7,8,7,0
+A|B4 Aqueduct • Material_448,material,ShaderNodeTree,遊戲網格,7,8,7,0
+A|B4 Aqueduct • Material_75,material,ShaderNodeTree,遊戲網格,5,6,5,0
+A|B4 Aqueduct • Sandstone • Color,material,ShaderNodeTree,遊戲網格,114,158,114,0
+A|B4 Bamboo • Wayside huts_Props,material,ShaderNodeTree,遊戲網格,5,6,5,0
+A|B4 Bark • B3 bark old,material,ShaderNodeTree,遊戲網格,25,32,24,0
+A|B4 Block • Material_252,material,ShaderNodeTree,遊戲網格,4,5,4,0
+A|B4 Block • Material_378,material,ShaderNodeTree,遊戲網格,7,8,7,0
+A|B4 Block • Material_454,material,ShaderNodeTree,遊戲網格,7,8,7,0
+A|B4 Block • Material_504,material,ShaderNodeTree,遊戲網格,4,5,4,0
+A|B4 Block • Material_522.001,material,ShaderNodeTree,遊戲網格,7,9,7,0
+A|B4 Block • Material_75,material,ShaderNodeTree,遊戲網格,5,6,5,0
+A|B4 Block • Wayside huts_Plinth,material,ShaderNodeTree,遊戲網格,5,6,5,0
+A|B4 Bronze • Material_108,material,ShaderNodeTree,遊戲網格,4,5,4,0
+A|B4 Bronze • Material_109,material,ShaderNodeTree,遊戲網格,4,5,4,0
+A|B4 Bronze • Material_374,material,ShaderNodeTree,遊戲網格,5,6,5,0
+A|B4 Bronze • Material_375,material,ShaderNodeTree,遊戲網格,5,6,5,0
+A|B4 Bronze • Material_376,material,ShaderNodeTree,遊戲網格,5,6,5,0
+A|B4 Bronze • Material_377,material,ShaderNodeTree,遊戲網格,5,6,5,0
+A|B4 Bronze • Material_379,material,ShaderNodeTree,遊戲網格,7,8,7,0
+A|B4 Bronze • Material_389,material,ShaderNodeTree,遊戲網格,7,8,7,0
+A|B4 Bronze • Material_390,material,ShaderNodeTree,遊戲網格,5,6,5,0
+A|B4 Bronze • Material_391,material,ShaderNodeTree,遊戲網格,5,6,5,0
+A|B4 Bronze • Material_392,material,ShaderNodeTree,遊戲網格,5,6,5,0
+A|B4 Bronze • Material_393,material,ShaderNodeTree,遊戲網格,5,6,5,0
+A|B4 Bronze • Material_395,material,ShaderNodeTree,遊戲網格,5,6,5,0
+A|B4 Bronze • Material_396,material,ShaderNodeTree,遊戲網格,5,6,5,0
+A|B4 Bronze • Material_518,material,ShaderNodeTree,遊戲網格,4,5,4,0
+A|B4 Bronze • Material_520,material,ShaderNodeTree,遊戲網格,4,5,4,0
+A|B4 Bronze • Material_523.003,material,ShaderNodeTree,遊戲網格,6,8,6,0
+A|B4 Bronze • Material_75,material,ShaderNodeTree,遊戲網格,5,6,5,0
+A|B4 Calcite • B2 wet · Karst limestone • Color,material,ShaderNodeTree,遊戲網格,40,51,39,0
+A|B4 Ceramic • Material_255,material,ShaderNodeTree,遊戲網格,5,8,5,0
+A|B4 Ceramic • Material_256,material,ShaderNodeTree,遊戲網格,4,5,4,0
+A|B4 Ceramic • Material_262,material,ShaderNodeTree,遊戲網格,5,8,5,0
+A|B4 Ceramic • Material_266,material,ShaderNodeTree,遊戲網格,5,8,5,0
+A|B4 Ceramic • Material_268,material,ShaderNodeTree,遊戲網格,4,5,4,0
+A|B4 Ceramic • Material_276,material,ShaderNodeTree,未用備用材質,4,5,4,0
+A|B4 Ceramic • Material_486.001,material,ShaderNodeTree,遊戲網格,6,8,6,0
+A|B4 Ceramic • Material_489.001,material,ShaderNodeTree,遊戲網格,6,8,6,0
+A|B4 Ceramic • Material_490.001,material,ShaderNodeTree,遊戲網格,6,8,6,0
+A|B4 Ceramic • Material_491.001,material,ShaderNodeTree,遊戲網格,6,8,6,0
+A|B4 Ceramic • Material_6,material,ShaderNodeTree,遊戲網格,4,5,4,0
+A|B4 Ceramic • Wayside huts_Props,material,ShaderNodeTree,遊戲網格,5,6,5,0
+A|B4 Daub • Wayside huts_Wall,material,ShaderNodeTree,遊戲網格,5,6,5,0
+A|B4 Earth • Material_267,material,ShaderNodeTree,遊戲網格,4,5,4,0
+A|B4 Floor • Material_436,material,ShaderNodeTree,遊戲網格,7,8,7,0
+A|B4 Glass • Material_353,material,ShaderNodeTree,遊戲網格,4,5,4,0
+A|B4 Glass • Material_385,material,ShaderNodeTree,遊戲網格,6,8,6,0
+A|B4 Glass • Material_510,material,ShaderNodeTree,遊戲網格,4,5,4,0
+A|B4 Glass • Material_511,material,ShaderNodeTree,遊戲網格,4,5,4,0
+A|B4 Glass • Material_519,material,ShaderNodeTree,遊戲網格,4,5,4,0
+A|B4 Hemp • Material_75,material,ShaderNodeTree,遊戲網格,5,6,5,0
+A|B4 Iron • Material_384,material,ShaderNodeTree,遊戲網格,5,6,5,0
+A|B4 Iron • Material_461.001,material,ShaderNodeTree,遊戲網格,6,8,6,0
+A|B4 Iron • Material_75,material,ShaderNodeTree,遊戲網格,5,6,5,0
+A|B4 Iron • Material_92,material,ShaderNodeTree,遊戲網格,4,5,4,0
+A|B4 Iron • Oxidised iron fittings,material,ShaderNodeTree,遊戲網格,5,6,5,0
+A|B4 Joined oak • Material_100,material,ShaderNodeTree,遊戲網格,4,5,4,0
+A|B4 Joined oak • Material_101,material,ShaderNodeTree,遊戲網格,4,5,4,0
+A|B4 Joined oak • Material_294,material,ShaderNodeTree,遊戲網格,4,5,4,0
+A|B4 Joined oak • Material_295,material,ShaderNodeTree,遊戲網格,4,5,4,0
+A|B4 Joined oak • Material_3,material,ShaderNodeTree,遊戲網格,4,5,4,0
+A|B4 Joined oak • Material_32,material,ShaderNodeTree,遊戲網格,4,5,4,0
+A|B4 Joined oak • Material_33,material,ShaderNodeTree,遊戲網格,4,5,4,0
+A|B4 Joined oak • Material_38,material,ShaderNodeTree,遊戲網格,4,5,4,0
+A|B4 Joined oak • Material_4,material,ShaderNodeTree,遊戲網格,4,5,4,0
+A|B4 Joined oak • Material_41,material,ShaderNodeTree,遊戲網格,4,5,4,0
+A|B4 Joined oak • Material_42,material,ShaderNodeTree,遊戲網格,4,5,4,0
+A|B4 Joined oak • Material_43,material,ShaderNodeTree,遊戲網格,4,5,4,0
+A|B4 Joined oak • Material_44,material,ShaderNodeTree,遊戲網格,5,6,5,0
+A|B4 Joined oak • Material_45,material,ShaderNodeTree,遊戲網格,4,5,4,0
+A|B4 Joined oak • Material_48,material,ShaderNodeTree,遊戲網格,4,5,4,0
+A|B4 Joined oak • Material_493,material,ShaderNodeTree,遊戲網格,8,11,8,0
+A|B4 Joined oak • Material_5,material,ShaderNodeTree,遊戲網格,4,5,4,0
+A|B4 Joined oak • Material_506,material,ShaderNodeTree,遊戲網格,5,6,5,0
+A|B4 Joined oak • Material_507,material,ShaderNodeTree,遊戲網格,5,6,5,0
+A|B4 Joined oak • Material_509,material,ShaderNodeTree,遊戲網格,4,5,4,0
+A|B4 Joined oak • Material_53,material,ShaderNodeTree,遊戲網格,4,5,4,0
+A|B4 Joined oak • Material_62,material,ShaderNodeTree,遊戲網格,4,5,4,0
+A|B4 Joined oak • Material_63,material,ShaderNodeTree,遊戲網格,4,5,4,0
+A|B4 Joined oak • Material_70,material,ShaderNodeTree,遊戲網格,4,5,4,0
+A|B4 Joined oak • Material_73,material,ShaderNodeTree,遊戲網格,4,5,4,0
+A|B4 Joined oak • Material_74,material,ShaderNodeTree,遊戲網格,4,5,4,0
+A|B4 Joined oak • Material_75,material,ShaderNodeTree,遊戲網格,5,6,5,0
+A|B4 Joined oak • Material_8,material,ShaderNodeTree,遊戲網格,4,5,4,0
+A|B4 Joined oak • Material_80,material,ShaderNodeTree,遊戲網格,4,5,4,0
+A|B4 Joined oak • Material_81,material,ShaderNodeTree,遊戲網格,4,5,4,0
+A|B4 Joined oak • Material_82,material,ShaderNodeTree,遊戲網格,4,5,4,0
+A|B4 Joined oak • Material_83,material,ShaderNodeTree,遊戲網格,4,5,4,0
+A|B4 Joined oak • Material_87,material,ShaderNodeTree,遊戲網格,4,5,4,0
+A|B4 Joined oak • Material_88,material,ShaderNodeTree,遊戲網格,4,5,4,0
+A|B4 Joined oak • Material_91,material,ShaderNodeTree,遊戲網格,4,5,4,0
+A|B4 Joined oak • Material_93,material,ShaderNodeTree,遊戲網格,4,5,4,0
+A|B4 Joined oak • Material_94,material,ShaderNodeTree,遊戲網格,4,5,4,0
+A|B4 Joined oak • Material_97,material,ShaderNodeTree,遊戲網格,4,5,4,0
+A|B4 Joined oak • Material_99,material,ShaderNodeTree,遊戲網格,4,5,4,0
+A|B4 Joined oak • Warm checker paving,material,ShaderNodeTree,遊戲網格,5,6,5,0
+A|B4 Joined oak • Wayside huts_Props,material,ShaderNodeTree,遊戲網格,5,6,5,0
+A|B4 Joined oak • Wayside huts_TimberFrame,material,ShaderNodeTree,遊戲網格,5,6,5,0
+A|B4 Lacquer • Material_1,material,ShaderNodeTree,遊戲網格,4,5,4,0
+A|B4 Lacquer • Material_102,material,ShaderNodeTree,遊戲網格,4,5,4,0
+A|B4 Lacquer • Material_36,material,ShaderNodeTree,遊戲網格,4,5,4,0
+A|B4 Lacquer • Material_52,material,ShaderNodeTree,遊戲網格,4,5,4,0
+A|B4 Lacquer • Material_54,material,ShaderNodeTree,遊戲網格,4,5,4,0
+A|B4 Lacquer • Material_64,material,ShaderNodeTree,遊戲網格,4,5,4,0
+A|B4 Lacquer • Material_75,material,ShaderNodeTree,遊戲網格,5,6,5,0
+A|B4 Lacquer • Material_77,material,ShaderNodeTree,遊戲網格,4,5,4,0
+A|B4 Lacquer • Material_78,material,ShaderNodeTree,遊戲網格,4,5,4,0
+A|B4 Lacquer • Material_79,material,ShaderNodeTree,遊戲網格,4,5,4,0
+A|B4 Lacquer • Material_85,material,ShaderNodeTree,遊戲網格,4,5,4,0
+A|B4 Lime local • Material_104,material,ShaderNodeTree,遊戲網格,4,5,4,0
+A|B4 Lime local • Material_2,material,ShaderNodeTree,遊戲網格,4,5,4,0
+A|B4 Lime local • Material_253,material,ShaderNodeTree,遊戲網格,4,5,4,0
+A|B4 Lime local • Material_261,material,ShaderNodeTree,遊戲網格,4,5,4,0
+A|B4 Lime local • Material_265,material,ShaderNodeTree,遊戲網格,4,5,4,0
+A|B4 Lime local • Material_31,material,ShaderNodeTree,遊戲網格,4,5,4,0
+A|B4 Lime local • Material_39,material,ShaderNodeTree,遊戲網格,4,5,4,0
+A|B4 Lime local • Material_40,material,ShaderNodeTree,遊戲網格,4,5,4,0
+A|B4 Lime local • Material_47,material,ShaderNodeTree,遊戲網格,4,5,4,0
+A|B4 Lime local • Material_49,material,ShaderNodeTree,遊戲網格,4,5,4,0
+A|B4 Lime local • Material_50,material,ShaderNodeTree,遊戲網格,4,5,4,0
+A|B4 Lime local • Material_508,material,ShaderNodeTree,遊戲網格,4,5,4,0
+A|B4 Lime local • Material_51,material,ShaderNodeTree,遊戲網格,4,5,4,0
+A|B4 Lime local • Material_513,material,ShaderNodeTree,遊戲網格,4,5,4,0
+A|B4 Lime local • Material_514,material,ShaderNodeTree,遊戲網格,4,5,4,0
+A|B4 Lime local • Material_515,material,ShaderNodeTree,遊戲網格,4,5,4,0
+A|B4 Lime local • Material_69,material,ShaderNodeTree,遊戲網格,4,5,4,0
+A|B4 Lime local • Material_75,material,ShaderNodeTree,遊戲網格,5,6,5,0
+A|B4 Lime local • Material_84,material,ShaderNodeTree,遊戲網格,4,5,4,0
+A|B4 Lime local • Material_89,material,ShaderNodeTree,遊戲網格,4,5,4,0
+A|B4 Lime local • Material_90,material,ShaderNodeTree,遊戲網格,4,5,4,0
+A|B4 Lime local • Material_95,material,ShaderNodeTree,遊戲網格,4,5,4,0
+A|B4 Lime local • Warm checker paving,material,ShaderNodeTree,遊戲網格,5,6,5,0
+A|B4 Lime • Material_253,material,ShaderNodeTree,遊戲網格,4,5,4,0
+A|B4 Lime • Material_261,material,ShaderNodeTree,遊戲網格,4,5,4,0
+A|B4 Lime • Material_265,material,ShaderNodeTree,遊戲網格,4,5,4,0
+A|B4 Oak X • Material_241,material,ShaderNodeTree,遊戲網格,5,8,5,0
+A|B4 Oak X • Material_242,material,ShaderNodeTree,遊戲網格,5,8,5,0
+A|B4 Oak X • Material_254,material,ShaderNodeTree,遊戲網格,4,5,4,0
+A|B4 Oak X • Material_257,material,ShaderNodeTree,遊戲網格,4,5,4,0
+A|B4 Oak X • Material_260,material,ShaderNodeTree,遊戲網格,4,5,4,0
+A|B4 Oak X • Material_263,material,ShaderNodeTree,遊戲網格,4,5,4,0
+A|B4 Oak X • Material_275,material,ShaderNodeTree,遊戲網格,4,5,4,0
+A|B4 Oak X • Material_467.001,material,ShaderNodeTree,遊戲網格,7,9,7,0
+A|B4 Oak X • Material_468.001,material,ShaderNodeTree,遊戲網格,7,9,7,0
+A|B4 Oak X • Material_473.001,material,ShaderNodeTree,遊戲網格,7,9,7,0
+A|B4 Oak X • Material_476.001,material,ShaderNodeTree,遊戲網格,7,9,7,0
+A|B4 Oak X • Material_477.001,material,ShaderNodeTree,遊戲網格,7,9,7,0
+A|B4 Oak X • Material_479.001,material,ShaderNodeTree,遊戲網格,7,9,7,0
+A|B4 Oak Y • Material_238,material,ShaderNodeTree,遊戲網格,4,5,4,0
+A|B4 Oak Y • Material_466.001,material,ShaderNodeTree,遊戲網格,7,9,7,0
+A|B4 Oak Z • Material_240,material,ShaderNodeTree,遊戲網格,4,5,4,0
+A|B4 Oak Z • Material_254,material,ShaderNodeTree,遊戲網格,4,5,4,0
+A|B4 Oak Z • Material_258,material,ShaderNodeTree,遊戲網格,4,5,4,0
+A|B4 Oak Z • Material_264,material,ShaderNodeTree,遊戲網格,4,5,4,0
+A|B4 Oak Z • Material_273,material,ShaderNodeTree,遊戲網格,4,5,4,0
+A|B4 Oak Z • Material_457.001,material,ShaderNodeTree,遊戲網格,7,9,7,0
+A|B4 Oak Z • Material_458.001,material,ShaderNodeTree,遊戲網格,7,9,7,0
+A|B4 Oak Z • Material_459.001,material,ShaderNodeTree,遊戲網格,7,9,7,0
+A|B4 Oak Z • Material_460.001,material,ShaderNodeTree,遊戲網格,7,9,7,0
+A|B4 Oak Z • Material_462.001,material,ShaderNodeTree,遊戲網格,7,9,7,0
+A|B4 Oak Z • Material_463.001,material,ShaderNodeTree,遊戲網格,7,9,7,0
+A|B4 Oak Z • Material_464.001,material,ShaderNodeTree,遊戲網格,7,9,7,0
+A|B4 Oak Z • Material_465.001,material,ShaderNodeTree,遊戲網格,7,9,7,0
+A|B4 Oak Z • Material_469.001,material,ShaderNodeTree,遊戲網格,7,9,7,0
+A|B4 Oak Z • Material_470.001,material,ShaderNodeTree,遊戲網格,7,9,7,0
+A|B4 Oak Z • Material_472.001,material,ShaderNodeTree,遊戲網格,7,9,7,0
+A|B4 Oak Z • Material_474.001,material,ShaderNodeTree,遊戲網格,7,9,7,0
+A|B4 Oak Z • Material_475.001,material,ShaderNodeTree,遊戲網格,7,9,7,0
+A|B4 Oak Z • Material_478.001,material,ShaderNodeTree,遊戲網格,7,9,7,0
+A|B4 Oak Z • Material_480.001,material,ShaderNodeTree,遊戲網格,7,9,7,0
+A|B4 Oak Z • Material_481.001,material,ShaderNodeTree,遊戲網格,7,9,7,0
+A|B4 Oak Z • Material_482.001,material,ShaderNodeTree,遊戲網格,7,9,7,0
+A|B4 Oak Z • Material_483.001,material,ShaderNodeTree,遊戲網格,7,9,7,0
+A|B4 Oak Z • Material_485.001,material,ShaderNodeTree,遊戲網格,7,9,7,0
+A|B4 Oak Z • Material_487.001,material,ShaderNodeTree,遊戲網格,7,9,7,0
+A|B4 Oak Z • Material_488.001,material,ShaderNodeTree,遊戲網格,7,9,7,0
+A|B4 Oak Z • Material_523.002,material,ShaderNodeTree,遊戲網格,6,8,6,0
+A|B4 Pantile • Material_243,material,ShaderNodeTree,遊戲網格,4,5,4,0
+A|B4 Pantile • Material_255,material,ShaderNodeTree,遊戲網格,5,8,5,0
+A|B4 Pantile • Material_262,material,ShaderNodeTree,遊戲網格,5,8,5,0
+A|B4 Pantile • Material_266,material,ShaderNodeTree,遊戲網格,5,8,5,0
+A|B4 Radial • Material_367,material,ShaderNodeTree,遊戲網格,7,8,7,0
+A|B4 Radial • Material_411.001,material,ShaderNodeTree,遊戲網格,9,11,9,0
+A|B4 Radial • Material_412,material,ShaderNodeTree,遊戲網格,6,7,6,0
+A|B4 Radial • Material_429,material,ShaderNodeTree,遊戲網格,7,8,7,0
+A|B4 Radial • Material_535,material,ShaderNodeTree,遊戲網格,4,5,4,0
+A|B4 Radial • Material_75,material,ShaderNodeTree,遊戲網格,5,6,5,0
+A|B4 Ruin • Material_122,material,ShaderNodeTree,遊戲網格,4,5,4,0
+A|B4 Ruin • Material_123,material,ShaderNodeTree,遊戲網格,4,5,4,0
+A|B4 Ruin • Material_124,material,ShaderNodeTree,遊戲網格,4,5,4,0
+A|B4 Ruin • Material_128,material,ShaderNodeTree,遊戲網格,4,5,4,0
+A|B4 Ruin • Material_131,material,ShaderNodeTree,遊戲網格,9,10,9,0
+A|B4 Ruin • Material_132,material,ShaderNodeTree,遊戲網格,9,10,9,0
+A|B4 Ruin • Material_135,material,ShaderNodeTree,遊戲網格,9,10,9,0
+A|B4 Ruin • Material_136,material,ShaderNodeTree,遊戲網格,9,10,9,0
+A|B4 Ruin • Material_140,material,ShaderNodeTree,遊戲網格,4,5,4,0
+A|B4 Ruin • Material_142,material,ShaderNodeTree,遊戲網格,4,5,4,0
+A|B4 Ruin • Material_143,material,ShaderNodeTree,遊戲網格,4,5,4,0
+A|B4 Ruin • Material_145,material,ShaderNodeTree,遊戲網格,4,5,4,0
+A|B4 Ruin • Material_146,material,ShaderNodeTree,遊戲網格,4,5,4,0
+A|B4 Ruin • Material_148,material,ShaderNodeTree,遊戲網格,4,5,4,0
+A|B4 Ruin • Material_151,material,ShaderNodeTree,遊戲網格,4,5,4,0
+A|B4 Ruin • Material_152,material,ShaderNodeTree,遊戲網格,9,10,9,0
+A|B4 Ruin • Material_158,material,ShaderNodeTree,遊戲網格,4,5,4,0
+A|B4 Ruin • Material_160,material,ShaderNodeTree,遊戲網格,4,5,4,0
+A|B4 Ruin • Material_162,material,ShaderNodeTree,遊戲網格,4,5,4,0
+A|B4 Ruin • Material_163,material,ShaderNodeTree,遊戲網格,4,5,4,0
+A|B4 Ruin • Material_75,material,ShaderNodeTree,遊戲網格,5,6,5,0
+A|B4 Ruin • Weathered washed campus concrete,material,ShaderNodeTree,遊戲網格,7,8,7,0
+A|B4 Ruin • Weathered washed campus concrete.001,material,ShaderNodeTree,遊戲網格,7,8,7,0
+A|B4 Ruin • Weathered washed campus concrete.002,material,ShaderNodeTree,遊戲網格,7,8,7,0
+A|B4 Rust • Material_125,material,ShaderNodeTree,遊戲網格,4,5,4,0
+A|B4 Rust • Material_129,material,ShaderNodeTree,遊戲網格,4,5,4,0
+A|B4 Slate • Material_516,material,ShaderNodeTree,遊戲網格,4,5,4,0
+A|B4 Slate • Material_521,material,ShaderNodeTree,遊戲網格,4,5,4,0
+A|B4 Stone • Basalt plinth,material,ShaderNodeTree,遊戲網格,4,5,4,0
+A|B4 Stone • Material_103,material,ShaderNodeTree,遊戲網格,4,5,4,0
+A|B4 Stone • Material_239,material,ShaderNodeTree,遊戲網格,4,5,4,0
+A|B4 Stone • Material_244,material,ShaderNodeTree,遊戲網格,4,5,4,0
+A|B4 Stone • Material_245,material,ShaderNodeTree,遊戲網格,4,5,4,0
+A|B4 Stone • Material_246,material,ShaderNodeTree,遊戲網格,4,5,4,0
+A|B4 Stone • Material_259,material,ShaderNodeTree,遊戲網格,4,5,4,0
+A|B4 Stone • Material_26,material,ShaderNodeTree,遊戲網格,5,6,5,0
+A|B4 Stone • Material_272,material,ShaderNodeTree,遊戲網格,4,5,4,0
+A|B4 Stone • Material_30,material,ShaderNodeTree,遊戲網格,4,5,4,0
+A|B4 Stone • Material_368,material,ShaderNodeTree,遊戲網格,7,8,7,0
+A|B4 Stone • Material_413.001,material,ShaderNodeTree,遊戲網格,6,8,6,0
+A|B4 Stone • Material_414.001,material,ShaderNodeTree,遊戲網格,7,9,7,0
+A|B4 Stone • Material_471.001,material,ShaderNodeTree,遊戲網格,6,8,6,0
+A|B4 Stone • Material_494,material,ShaderNodeTree,遊戲網格,6,9,6,0
+A|B4 Stone • Material_495,material,ShaderNodeTree,遊戲網格,5,6,5,0
+A|B4 Stone • Material_498.002,material,ShaderNodeTree,遊戲網格,7,9,7,0
+A|B4 Stone • Material_498.003,material,ShaderNodeTree,遊戲網格,7,9,7,0
+A|B4 Stone • Material_498.004,material,ShaderNodeTree,遊戲網格,7,9,7,0
+A|B4 Stone • Material_498.005,material,ShaderNodeTree,遊戲網格,7,9,7,0
+A|B4 Stone • Material_498.006,material,ShaderNodeTree,遊戲網格,7,9,7,0
+A|B4 Stone • Material_498.007,material,ShaderNodeTree,遊戲網格,7,9,7,0
+A|B4 Stone • Material_498.008,material,ShaderNodeTree,遊戲網格,7,9,7,0
+A|B4 Stone • Material_498.009,material,ShaderNodeTree,遊戲網格,7,9,7,0
+A|B4 Stone • Material_498.010,material,ShaderNodeTree,遊戲網格,7,9,7,0
+A|B4 Stone • Material_498.011,material,ShaderNodeTree,遊戲網格,7,9,7,0
+A|B4 Stone • Material_498.012,material,ShaderNodeTree,遊戲網格,7,9,7,0
+A|B4 Stone • Material_498.013,material,ShaderNodeTree,遊戲網格,7,9,7,0
+A|B4 Stone • Material_498.014,material,ShaderNodeTree,遊戲網格,7,9,7,0
+A|B4 Stone • Material_498.015,material,ShaderNodeTree,遊戲網格,7,9,7,0
+A|B4 Stone • Material_498.016,material,ShaderNodeTree,遊戲網格,7,9,7,0
+A|B4 Stone • Material_498.017,material,ShaderNodeTree,遊戲網格,7,9,7,0
+A|B4 Stone • Material_498.018,material,ShaderNodeTree,遊戲網格,7,9,7,0
+A|B4 Stone • Material_498.019,material,ShaderNodeTree,遊戲網格,7,9,7,0
+A|B4 Stone • Material_498.020,material,ShaderNodeTree,遊戲網格,7,9,7,0
+A|B4 Stone • Material_498.021,material,ShaderNodeTree,遊戲網格,7,9,7,0
+A|B4 Stone • Material_498.022,material,ShaderNodeTree,遊戲網格,7,9,7,0
+A|B4 Stone • Material_498.023,material,ShaderNodeTree,遊戲網格,7,9,7,0
+A|B4 Stone • Material_498.024,material,ShaderNodeTree,遊戲網格,7,9,7,0
+A|B4 Stone • Material_498.025,material,ShaderNodeTree,遊戲網格,7,9,7,0
+A|B4 Stone • Material_498.026,material,ShaderNodeTree,遊戲網格,7,9,7,0
+A|B4 Stone • Material_498.027,material,ShaderNodeTree,遊戲網格,7,9,7,0
+A|B4 Stone • Material_498.028,material,ShaderNodeTree,遊戲網格,7,9,7,0
+A|B4 Stone • Material_498.029,material,ShaderNodeTree,遊戲網格,7,9,7,0
+A|B4 Stone • Material_498.030,material,ShaderNodeTree,遊戲網格,7,9,7,0
+A|B4 Stone • Material_498.031,material,ShaderNodeTree,遊戲網格,7,9,7,0
+A|B4 Stone • Material_498.032,material,ShaderNodeTree,遊戲網格,7,9,7,0
+A|B4 Stone • Material_498.033,material,ShaderNodeTree,遊戲網格,7,9,7,0
+A|B4 Stone • Material_498.034,material,ShaderNodeTree,遊戲網格,7,9,7,0
+A|B4 Stone • Material_498.035,material,ShaderNodeTree,遊戲網格,7,9,7,0
+A|B4 Stone • Material_498.036,material,ShaderNodeTree,遊戲網格,7,9,7,0
+A|B4 Stone • Material_498.037,material,ShaderNodeTree,遊戲網格,7,9,7,0
+A|B4 Stone • Material_498.038,material,ShaderNodeTree,遊戲網格,7,9,7,0
+A|B4 Stone • Material_498.039,material,ShaderNodeTree,遊戲網格,7,9,7,0
+A|B4 Stone • Material_498.040,material,ShaderNodeTree,遊戲網格,7,9,7,0
+A|B4 Stone • Material_498.041,material,ShaderNodeTree,遊戲網格,7,9,7,0
+A|B4 Stone • Material_498.042,material,ShaderNodeTree,遊戲網格,7,9,7,0
+A|B4 Stone • Material_498.043,material,ShaderNodeTree,遊戲網格,7,9,7,0
+A|B4 Stone • Material_498.044,material,ShaderNodeTree,遊戲網格,7,9,7,0
+A|B4 Stone • Material_498.045,material,ShaderNodeTree,遊戲網格,7,9,7,0
+A|B4 Stone • Material_498.046,material,ShaderNodeTree,遊戲網格,7,9,7,0
+A|B4 Stone • Material_498.047,material,ShaderNodeTree,遊戲網格,7,9,7,0
+A|B4 Stone • Material_498.048,material,ShaderNodeTree,遊戲網格,7,9,7,0
+A|B4 Stone • Material_498.049,material,ShaderNodeTree,遊戲網格,7,9,7,0
+A|B4 Stone • Material_498.050,material,ShaderNodeTree,遊戲網格,7,9,7,0
+A|B4 Stone • Material_498.051,material,ShaderNodeTree,遊戲網格,7,9,7,0
+A|B4 Stone • Material_498.052,material,ShaderNodeTree,遊戲網格,7,9,7,0
+A|B4 Stone • Material_498.053,material,ShaderNodeTree,遊戲網格,7,9,7,0
+A|B4 Stone • Material_498.054,material,ShaderNodeTree,遊戲網格,7,9,7,0
+A|B4 Stone • Material_498.055,material,ShaderNodeTree,遊戲網格,7,9,7,0
+A|B4 Stone • Material_498.056,material,ShaderNodeTree,遊戲網格,7,9,7,0
+A|B4 Stone • Material_498.057,material,ShaderNodeTree,遊戲網格,7,9,7,0
+A|B4 Stone • Material_498.058,material,ShaderNodeTree,遊戲網格,7,9,7,0
+A|B4 Stone • Material_498.059,material,ShaderNodeTree,遊戲網格,7,9,7,0
+A|B4 Stone • Material_498.060,material,ShaderNodeTree,遊戲網格,7,9,7,0
+A|B4 Stone • Material_498.061,material,ShaderNodeTree,遊戲網格,7,9,7,0
+A|B4 Stone • Material_498.062,material,ShaderNodeTree,遊戲網格,7,9,7,0
+A|B4 Stone • Material_498.063,material,ShaderNodeTree,遊戲網格,7,9,7,0
+A|B4 Stone • Material_498.064,material,ShaderNodeTree,遊戲網格,7,9,7,0
+A|B4 Stone • Material_498.065,material,ShaderNodeTree,遊戲網格,7,9,7,0
+A|B4 Stone • Material_498.066,material,ShaderNodeTree,遊戲網格,7,9,7,0
+A|B4 Stone • Material_498.067,material,ShaderNodeTree,遊戲網格,7,9,7,0
+A|B4 Stone • Material_498.068,material,ShaderNodeTree,遊戲網格,7,9,7,0
+A|B4 Stone • Material_498.069,material,ShaderNodeTree,遊戲網格,7,9,7,0
+A|B4 Stone • Material_498.070,material,ShaderNodeTree,遊戲網格,7,9,7,0
+A|B4 Stone • Material_498.071,material,ShaderNodeTree,遊戲網格,7,9,7,0
+A|B4 Stone • Material_498.072,material,ShaderNodeTree,遊戲網格,7,9,7,0
+A|B4 Stone • Material_498.073,material,ShaderNodeTree,遊戲網格,7,9,7,0
+A|B4 Stone • Material_498.074,material,ShaderNodeTree,遊戲網格,7,9,7,0
+A|B4 Stone • Material_498.075,material,ShaderNodeTree,遊戲網格,7,9,7,0
+A|B4 Stone • Material_498.076,material,ShaderNodeTree,遊戲網格,7,9,7,0
+A|B4 Stone • Material_498.077,material,ShaderNodeTree,遊戲網格,7,9,7,0
+A|B4 Stone • Material_498.078,material,ShaderNodeTree,遊戲網格,7,9,7,0
+A|B4 Stone • Material_498.079,material,ShaderNodeTree,遊戲網格,7,9,7,0
+A|B4 Stone • Material_498.080,material,ShaderNodeTree,遊戲網格,7,9,7,0
+A|B4 Stone • Material_498.081,material,ShaderNodeTree,遊戲網格,7,9,7,0
+A|B4 Stone • Material_498.082,material,ShaderNodeTree,遊戲網格,7,9,7,0
+A|B4 Stone • Material_498.083,material,ShaderNodeTree,遊戲網格,7,9,7,0
+A|B4 Stone • Material_498.084,material,ShaderNodeTree,遊戲網格,7,9,7,0
+A|B4 Stone • Material_498.085,material,ShaderNodeTree,遊戲網格,7,9,7,0
+A|B4 Stone • Material_498.086,material,ShaderNodeTree,遊戲網格,7,9,7,0
+A|B4 Stone • Material_498.087,material,ShaderNodeTree,遊戲網格,7,9,7,0
+A|B4 Stone • Material_498.088,material,ShaderNodeTree,遊戲網格,7,9,7,0
+A|B4 Stone • Material_498.089,material,ShaderNodeTree,遊戲網格,7,9,7,0
+A|B4 Stone • Material_499,material,ShaderNodeTree,遊戲網格,4,5,4,0
+A|B4 Stone • Material_500,material,ShaderNodeTree,遊戲網格,4,5,4,0
+A|B4 Stone • Material_501,material,ShaderNodeTree,遊戲網格,4,5,4,0
+A|B4 Stone • Material_505,material,ShaderNodeTree,遊戲網格,4,5,4,0
+A|B4 Stone • Material_512,material,ShaderNodeTree,遊戲網格,4,5,4,0
+A|B4 Stone • Material_517,material,ShaderNodeTree,遊戲網格,4,5,4,0
+A|B4 Stone • Material_523.001,material,ShaderNodeTree,遊戲網格,7,11,7,0
+A|B4 Stone • Material_534,material,ShaderNodeTree,遊戲網格,13,15,13,0
+A|B4 Stone • Material_535,material,ShaderNodeTree,遊戲網格,4,5,4,0
+A|B4 Stone • Material_536,material,ShaderNodeTree,遊戲網格,4,5,4,0
+A|B4 Stone • Material_57,material,ShaderNodeTree,遊戲網格,4,5,4,0
+A|B4 Stone • Material_61,material,ShaderNodeTree,遊戲網格,4,5,4,0
+A|B4 Stone • Material_65,material,ShaderNodeTree,遊戲網格,4,5,4,0
+A|B4 Stone • Material_67,material,ShaderNodeTree,遊戲網格,4,5,4,0
+A|B4 Stone • Material_68,material,ShaderNodeTree,遊戲網格,4,5,4,0
+A|B4 Stone • Material_72,material,ShaderNodeTree,遊戲網格,4,5,4,0
+A|B4 Stone • Material_75,material,ShaderNodeTree,遊戲網格,5,6,5,0
+A|B4 Stone • Oxide red pool coping,material,ShaderNodeTree,遊戲網格,4,5,4,0
+A|B4 Stone • Sunlit capstone,material,ShaderNodeTree,遊戲網格,4,5,4,0
+A|B4 Stone • Warm checker paving,material,ShaderNodeTree,遊戲網格,5,6,5,0
+A|B4 Stone • Wayside huts_Props,material,ShaderNodeTree,遊戲網格,5,6,5,0
+A|B4 Stone • Weathered taupe granite,material,ShaderNodeTree,遊戲網格,4,5,4,0
+A|B4 Straw • Wayside huts_ThatchRoof,material,ShaderNodeTree,遊戲網格,6,9,6,0
+A|B4 Tile • Material_34,material,ShaderNodeTree,遊戲網格,4,5,4,0
+A|B4 Tile • Material_455,material,ShaderNodeTree,遊戲網格,6,9,6,0
+A|B4 Tile • Material_46,material,ShaderNodeTree,遊戲網格,4,5,4,0
+A|B4 Tile • Material_56,material,ShaderNodeTree,遊戲網格,4,5,4,0
+A|B4 Tile • Material_7,material,ShaderNodeTree,遊戲網格,4,5,4,0
+A|B4 Tile • Material_71,material,ShaderNodeTree,遊戲網格,4,5,4,0
+A|B4 Tile • Material_75,material,ShaderNodeTree,遊戲網格,5,6,5,0
+A|B4 Tile • Material_76,material,ShaderNodeTree,遊戲網格,4,5,4,0
+A|B4 Wet oak • Material_75,material,ShaderNodeTree,遊戲網格,5,6,5,0
+A|B4 detail • bamboo,material,ShaderNodeTree,遊戲網格,2,1,2,0
+A|B4 detail • bell,material,ShaderNodeTree,遊戲網格,2,1,2,0
+A|B4 detail • chestnut,material,ShaderNodeTree,遊戲網格,2,1,2,0
+A|B4 detail • clay,material,ShaderNodeTree,遊戲網格,2,1,2,0
+A|B4 detail • coir,material,ShaderNodeTree,遊戲網格,2,1,2,0
+A|B4 detail • cypress,material,ShaderNodeTree,遊戲網格,2,1,2,0
+A|B4 detail • edge,material,ShaderNodeTree,遊戲網格,2,1,2,0
+A|B4 detail • goldwood,material,ShaderNodeTree,遊戲網格,2,1,2,0
+A|B4 detail • iron,material,ShaderNodeTree,遊戲網格,2,1,2,0
+A|B4 detail • jade,material,ShaderNodeTree,遊戲網格,2,1,2,0
+A|B4 detail • lacquer,material,ShaderNodeTree,遊戲網格,2,1,2,0
+A|B4 detail • oat,material,ShaderNodeTree,遊戲網格,2,1,2,0
+A|B4 detail • paper,material,ShaderNodeTree,遊戲網格,2,1,2,0
+A|B4 detail • reed,material,ShaderNodeTree,遊戲網格,2,1,2,0
+A|B4 detail • russet,material,ShaderNodeTree,遊戲網格,2,1,2,0
+A|B4 detail • sap,material,ShaderNodeTree,遊戲網格,2,1,2,0
+A|B4 detail • slip,material,ShaderNodeTree,遊戲網格,2,1,2,0
+A|B4 detail • stud,material,ShaderNodeTree,遊戲網格,2,1,2,0
+A|B4 detail • sumi,material,ShaderNodeTree,遊戲網格,2,1,2,0
+A|B4 • Ancestral • chestnut,group,GeometryNodeTree,生成器轉為模型、散布或特效資料,11,10,11,1
+A|B4 • Ancestral • goldwood,group,GeometryNodeTree,生成器轉為模型、散布或特效資料,11,10,11,1
+A|B4 • Ancestral • lotus end,group,GeometryNodeTree,生成器轉為模型、散布或特效資料,11,10,11,1
+A|B4 • Ancestral • pegs,group,GeometryNodeTree,生成器轉為模型、散布或特效資料,11,10,11,1
+A|B4 • Ancestral • rafter,group,GeometryNodeTree,生成器轉為模型、散布或特效資料,11,10,11,1
+A|B4 • Aqueduct,group,ShaderNodeTree,現用原材質引用，著色器轉譯,43,55,43,0
+A|B4 • Bamboo,group,ShaderNodeTree,現用原材質引用，著色器轉譯,29,35,29,0
+A|B4 • Bark,group,ShaderNodeTree,現用原材質引用，著色器轉譯,44,58,44,0
+A|B4 • Block,group,ShaderNodeTree,現用原材質引用，著色器轉譯,48,63,48,0
+A|B4 • Bronze,group,ShaderNodeTree,現用原材質引用，著色器轉譯,28,34,28,0
+A|B4 • Calcite,group,ShaderNodeTree,現用原材質引用，著色器轉譯,44,53,44,0
+A|B4 • Ceramic,group,ShaderNodeTree,現用原材質引用，著色器轉譯,27,33,27,0
+A|B4 • Column • lash,group,GeometryNodeTree,生成器轉為模型、散布或特效資料,11,10,11,1
+A|B4 • Daub,group,ShaderNodeTree,現用原材質引用，著色器轉譯,45,56,45,0
+A|B4 • Earth,group,ShaderNodeTree,現用原材質引用，著色器轉譯,41,51,41,0
+A|B4 • Floor,group,ShaderNodeTree,現用原材質引用，著色器轉譯,48,61,48,0
+A|B4 • Glass,group,ShaderNodeTree,現用原材質引用，著色器轉譯,22,26,22,0
+A|B4 • Hemp,group,ShaderNodeTree,現用原材質引用，著色器轉譯,29,35,29,0
+A|B4 • Houses • entry,group,GeometryNodeTree,生成器轉為模型、散布或特效資料,11,10,11,1
+A|B4 • Houses • paper screen,group,GeometryNodeTree,生成器轉為模型、散布或特效資料,11,10,11,1
+A|B4 • Houses • roof ribs blue,group,GeometryNodeTree,生成器轉為模型、散布或特效資料,11,10,11,1
+A|B4 • Houses • roof ribs kiln,group,GeometryNodeTree,生成器轉為模型、散布或特效資料,11,10,11,1
+A|B4 • Houses • roof ribs pewter,group,GeometryNodeTree,生成器轉為模型、散布或特效資料,11,10,11,1
+A|B4 • Iron,group,ShaderNodeTree,現用原材質引用，著色器轉譯,28,34,28,0
+A|B4 • Joined oak,group,ShaderNodeTree,現用原材質引用，著色器轉譯,35,46,35,0
+A|B4 • Joints • pegs,group,GeometryNodeTree,生成器轉為模型、散布或特效資料,11,10,11,1
+A|B4 • Lacquer,group,ShaderNodeTree,現用原材質引用，著色器轉譯,29,35,29,0
+A|B4 • Lean • bamboo,group,GeometryNodeTree,生成器轉為模型、散布或特效資料,11,10,11,1
+A|B4 • Lean • coir,group,GeometryNodeTree,生成器轉為模型、散布或特效資料,11,10,11,1
+A|B4 • Lean • lash,group,GeometryNodeTree,生成器轉為模型、散布或特效資料,11,10,11,1
+A|B4 • Lean • lash.001,group,GeometryNodeTree,生成器轉為模型、散布或特效資料,11,10,11,1
+A|B4 • Lean • reed00,group,GeometryNodeTree,生成器轉為模型、散布或特效資料,11,10,11,1
+A|B4 • Lean • reed01,group,GeometryNodeTree,生成器轉為模型、散布或特效資料,11,10,11,1
+A|B4 • Lean • reed02,group,GeometryNodeTree,生成器轉為模型、散布或特效資料,11,10,11,1
+A|B4 • Lean • reed03,group,GeometryNodeTree,生成器轉為模型、散布或特效資料,11,10,11,1
+A|B4 • Lime,group,ShaderNodeTree,現用原材質引用，著色器轉譯,43,52,43,0
+A|B4 • Lime local,group,ShaderNodeTree,現用原材質引用，著色器轉譯,30,36,30,0
+A|B4 • Oak X,group,ShaderNodeTree,現用原材質引用，著色器轉譯,90,122,90,0
+A|B4 • Oak Y,group,ShaderNodeTree,現用原材質引用，著色器轉譯,90,122,90,0
+A|B4 • Oak Z,group,ShaderNodeTree,現用原材質引用，著色器轉譯,90,122,90,0
+A|B4 • Pantile,group,ShaderNodeTree,現用原材質引用，著色器轉譯,53,63,53,0
+A|B4 • Radial,group,ShaderNodeTree,現用原材質引用，著色器轉譯,43,55,43,0
+A|B4 • Rest • bamboo,group,GeometryNodeTree,生成器轉為模型、散布或特效資料,11,10,11,1
+A|B4 • Rest • coir,group,GeometryNodeTree,生成器轉為模型、散布或特效資料,11,10,11,1
+A|B4 • Rest • lash,group,GeometryNodeTree,生成器轉為模型、散布或特效資料,11,10,11,1
+A|B4 • Rest • lash.001,group,GeometryNodeTree,生成器轉為模型、散布或特效資料,11,10,11,1
+A|B4 • Rest • reed00,group,GeometryNodeTree,生成器轉為模型、散布或特效資料,11,10,11,1
+A|B4 • Rest • reed01,group,GeometryNodeTree,生成器轉為模型、散布或特效資料,11,10,11,1
+A|B4 • Rest • reed02,group,GeometryNodeTree,生成器轉為模型、散布或特效資料,11,10,11,1
+A|B4 • Rest • reed03,group,GeometryNodeTree,生成器轉為模型、散布或特效資料,11,10,11,1
+A|B4 • Ridge • lotus end,group,GeometryNodeTree,生成器轉為模型、散布或特效資料,11,10,11,1
+A|B4 • Ruin,group,ShaderNodeTree,現用原材質引用，著色器轉譯,57,73,57,0
+A|B4 • Rust,group,ShaderNodeTree,現用原材質引用，著色器轉譯,28,34,28,0
+A|B4 • Slate,group,ShaderNodeTree,現用原材質引用，著色器轉譯,27,33,27,0
+A|B4 • Stone,group,ShaderNodeTree,現用原材質引用，著色器轉譯,41,52,41,0
+A|B4 • Straw,group,ShaderNodeTree,現用原材質引用，著色器轉譯,36,47,36,0
+A|B4 • Tile,group,ShaderNodeTree,現用原材質引用，著色器轉譯,45,56,45,0
+A|B4 • Watch • bamboo,group,GeometryNodeTree,生成器轉為模型、散布或特效資料,11,10,11,1
+A|B4 • Watch • coir,group,GeometryNodeTree,生成器轉為模型、散布或特效資料,11,10,11,1
+A|B4 • Watch • lash,group,GeometryNodeTree,生成器轉為模型、散布或特效資料,11,10,11,1
+A|B4 • Watch • lash.001,group,GeometryNodeTree,生成器轉為模型、散布或特效資料,11,10,11,1
+A|B4 • Watch • reed00,group,GeometryNodeTree,生成器轉為模型、散布或特效資料,11,10,11,1
+A|B4 • Watch • reed01,group,GeometryNodeTree,生成器轉為模型、散布或特效資料,11,10,11,1
+A|B4 • Watch • reed02,group,GeometryNodeTree,生成器轉為模型、散布或特效資料,11,10,11,1
+A|B4 • Watch • reed03,group,GeometryNodeTree,生成器轉為模型、散布或特效資料,11,10,11,1
+A|B4 • Wet oak,group,ShaderNodeTree,現用原材質引用，著色器轉譯,40,53,40,0
+A|B4 • Wheel • pegs,group,GeometryNodeTree,生成器轉為模型、散布或特效資料,11,10,11,1
+A|B41 • Bark grain,group,ShaderNodeTree,現用原材質引用，著色器轉譯,45,58,38,0
+A|B41 • Continuous fibre 319 18,material,ShaderNodeTree,遊戲網格,4,5,4,0
+A|B41 • Continuous fibre 319 78,material,ShaderNodeTree,遊戲網格,25,32,24,0
+A|B41 • Continuous fibre 323 1,material,ShaderNodeTree,遊戲網格,25,32,24,0
+"A|B41 • Folded lamina | cool root, sunlit vein",material,ShaderNodeTree,遊戲網格,14,15,14,0
+A|B41 • aqueduct hill verge,group,GeometryNodeTree,生成器轉為模型、散布或特效資料,14,15,14,1
+A|B41 • azalea • crown / twig,group,GeometryNodeTree,生成器轉為模型、散布或特效資料,48,66,48,1
+A|B41 • blade • crown / twig,group,GeometryNodeTree,生成器轉為模型、散布或特效資料,20,22,20,1
+A|B41 • ivy • crown / twig,group,GeometryNodeTree,生成器轉為模型、散布或特效資料,58,82,58,1
+A|B41 • laurel • crown / twig,group,GeometryNodeTree,生成器轉為模型、散布或特效資料,138,200,138,1
+A|B41 • pine • crown / twig,group,GeometryNodeTree,生成器轉為模型、散布或特效資料,14,16,14,1
+A|B41 • sedge • crown / twig,group,GeometryNodeTree,生成器轉為模型、散布或特效資料,20,22,20,1
+A|B41 • silver • crown / twig,group,GeometryNodeTree,生成器轉為模型、散布或特效資料,20,22,20,1
+A|B41 • tea0 • crown / twig,group,GeometryNodeTree,生成器轉為模型、散布或特效資料,39,56,37,1
+A|B41 • tea1 • crown / twig,group,GeometryNodeTree,生成器轉為模型、散布或特效資料,39,56,37,1
+A|B41 • tea2 • crown / twig,group,GeometryNodeTree,生成器轉為模型、散布或特效資料,39,56,37,1
+A|B42 · bamboo · .gs_pl1_img.032,material,ShaderNodeTree,遊戲網格,10,10,10,0
+A|B42 · bush · .gs_pl1_img.002,material,ShaderNodeTree,遊戲網格,14,17,14,0
+A|B42 · bush · pigment,material,ShaderNodeTree,遊戲網格,8,9,8,0
+A|B42 · crop · .gs_pl1_img.032,material,ShaderNodeTree,遊戲網格,10,10,10,0
+A|B42 · crop · .gs_pl1_img.178,material,ShaderNodeTree,遊戲網格,10,10,10,0
+A|B42 · fern · .gs_pl1_img.203,material,ShaderNodeTree,遊戲網格,14,17,14,0
+A|B42 · grain · .gs_pl1_img.171,material,ShaderNodeTree,遊戲網格,10,10,10,0
+A|B42 · ground · .gs_pl1_img.050,material,ShaderNodeTree,遊戲網格,19,21,19,0
+A|B42 · herb · .gs_pl1_img.227,material,ShaderNodeTree,遊戲網格,12,13,12,0
+A|B42 · ivy · .gs_pl1_img.002,material,ShaderNodeTree,遊戲網格,14,17,14,0
+A|B42 · ivy · pigment,material,ShaderNodeTree,遊戲網格,8,9,8,0
+A|B42 · moss · .gs_pl1_img.007,material,ShaderNodeTree,遊戲網格,14,17,14,0
+A|B42 · plume · .gs_pl1_img.159,material,ShaderNodeTree,遊戲網格,10,10,10,0
+A|B42 · reed · .gs_pl1_img.156,material,ShaderNodeTree,遊戲網格,10,10,10,0
+A|B42 · reed · .gs_pl1_img.169,material,ShaderNodeTree,遊戲網格,10,10,10,0
+A|B42 · tea · .gs_pl1_img.102,material,ShaderNodeTree,遊戲網格,14,17,14,0
+A|B42 · tea · pigment,material,ShaderNodeTree,遊戲網格,8,9,8,0
+A|B42 · thicket · .gs_pl1_img.154,material,ShaderNodeTree,遊戲網格,11,13,11,0
+A|B42 · thicket · .gs_pl1_img.203,material,ShaderNodeTree,遊戲網格,11,13,11,0
+A|B42 · thicket · .gs_pl1_img.227,material,ShaderNodeTree,遊戲網格,11,13,11,0
+A|B42 · thicket · pigment,material,ShaderNodeTree,遊戲網格,5,5,5,0
+A|B43.00 GS Autumn bush full 01,group,GeometryNodeTree,生成器轉為模型、散布或特效資料,14,19,12,1
+A|B43.01 GS Autumn bush full 02,group,GeometryNodeTree,生成器轉為模型、散布或特效資料,14,19,12,1
+A|B43.02 GS Forest ferns A 01,group,GeometryNodeTree,生成器轉為模型、散布或特效資料,14,19,12,1
+A|B43.03 GS Forest ferns B 01,group,GeometryNodeTree,生成器轉為模型、散布或特效資料,14,19,12,1
+A|B43.04 GS Grass Clump 01,group,GeometryNodeTree,生成器轉為模型、散布或特效資料,14,19,12,1
+A|B43.05 GS Grass Duo 01,group,GeometryNodeTree,生成器轉為模型、散布或特效資料,14,19,12,1
+A|B43.06 GS PaperWhite,group,GeometryNodeTree,生成器轉為模型、散布或特效資料,14,19,12,1
+A|B43.07 GS Rockplain wildflowers 03,group,GeometryNodeTree,生成器轉為模型、散布或特效資料,14,19,12,1
+A|B43.08 GS Weed 01,group,GeometryNodeTree,生成器轉為模型、散布或特效資料,14,19,12,1
+A|B43.09 GS Weed 02,group,GeometryNodeTree,生成器轉為模型、散布或特效資料,14,19,12,1
+A|B43.10 GS type A border,group,GeometryNodeTree,生成器轉為模型、散布或特效資料,14,19,12,1
+A|B43.11 GS type A small,group,GeometryNodeTree,生成器轉為模型、散布或特效資料,14,19,12,1
+A|B43C.00 GS Forest ferns A 01,group,GeometryNodeTree,生成器轉為模型、散布或特效資料,13,19,12,1
+A|B43C.01 GS Forest ferns B 01,group,GeometryNodeTree,生成器轉為模型、散布或特效資料,13,19,12,1
+A|B43C.02 GS Grass Clump 01,group,GeometryNodeTree,生成器轉為模型、散布或特效資料,13,19,12,1
+A|B43C.03 GS Rockplain creeper 01,group,GeometryNodeTree,生成器轉為模型、散布或特效資料,14,19,12,1
+A|B43C.04 GS Rockplain creeper 02,group,GeometryNodeTree,生成器轉為模型、散布或特效資料,14,19,12,1
+A|B43C.05 GS type A border,group,GeometryNodeTree,生成器轉為模型、散布或特效資料,13,19,12,1
+A|B43D.00 GS Grass Wild Clump Dry 01,group,GeometryNodeTree,生成器轉為模型、散布或特效資料,14,19,12,1
+A|B43E.00 GS Dryland meadow 01,group,GeometryNodeTree,生成器轉為模型、散布或特效資料,14,19,12,1
+A|B43E.01 GS Dryland meadow 02,group,GeometryNodeTree,生成器轉為模型、散布或特效資料,14,19,12,1
+A|B43F.00 GS Dryland meadow 01,group,GeometryNodeTree,生成器轉為模型、散布或特效資料,13,19,12,1
+A|B43F.01 GS Dryland meadow 02,group,GeometryNodeTree,生成器轉為模型、散布或特效資料,13,19,12,1
+A|B43F.02 GS Rockplain creeper 01,group,GeometryNodeTree,生成器轉為模型、散布或特效資料,13,19,12,1
+A|B43F.03 GS Rockplain creeper 02,group,GeometryNodeTree,生成器轉為模型、散布或特效資料,13,19,12,1
+A|B43J.00 GS Dryland meadow 01,group,GeometryNodeTree,生成器轉為模型、散布或特效資料,13,19,12,1
+A|B43J.01 GS Dryland meadow 02,group,GeometryNodeTree,生成器轉為模型、散布或特效資料,13,19,12,1
+A|B43J.02 GS Grass Clump 01,group,GeometryNodeTree,生成器轉為模型、散布或特效資料,13,19,12,1
+A|B43J.03 GS PaperWhite,group,GeometryNodeTree,生成器轉為模型、散布或特效資料,13,19,12,1
+A|B43J.04 GS Rockplain creeper 01,group,GeometryNodeTree,生成器轉為模型、散布或特效資料,13,19,12,1
+A|B43J.05 GS Rockplain creeper 02,group,GeometryNodeTree,生成器轉為模型、散布或特效資料,13,19,12,1
+A|B43J.06 GS Rockplain wildflowers 03,group,GeometryNodeTree,生成器轉為模型、散布或特效資料,13,19,12,1
+A|B43J.07 NV42 · azalea_ivyLeaf_0,group,GeometryNodeTree,生成器轉為模型、散布或特效資料,6,5,6,1
+A|B43J.08 NV42 · azalea_ivyLeaf_1,group,GeometryNodeTree,生成器轉為模型、散布或特效資料,6,5,6,1
+A|B43J.09 NV42 · azalea_leaflet_0,group,GeometryNodeTree,生成器轉為模型、散布或特效資料,6,5,6,1
+A|B43J.10 NV42 · azalea_leaflet_1,group,GeometryNodeTree,生成器轉為模型、散布或特效資料,6,5,6,1
+A|B43K • Petiole olive,material,ShaderNodeTree,遊戲網格,2,1,2,0
+A|B43K.00 GS Grass Clump 01,group,GeometryNodeTree,生成器轉為模型、散布或特效資料,13,19,12,1
+A|B43K.01 GS PaperWhite,group,GeometryNodeTree,生成器轉為模型、散布或特效資料,13,19,12,1
+A|B43K.02 GS Rockplain wildflowers 03,group,GeometryNodeTree,生成器轉為模型、散布或特效資料,13,19,12,1
+A|B43K.03 NV42 · azalea_ivyLeaf_0,group,GeometryNodeTree,生成器轉為模型、散布或特效資料,6,5,6,1
+A|B43K.04 NV42 · azalea_ivyLeaf_1,group,GeometryNodeTree,生成器轉為模型、散布或特效資料,6,5,6,1
+A|B43K.05 NV42 · azalea_leaflet_0,group,GeometryNodeTree,生成器轉為模型、散布或特效資料,6,5,6,1
+A|B43K.06 NV42 · azalea_leaflet_1,group,GeometryNodeTree,生成器轉為模型、散布或特效資料,6,5,6,1
+A|Basalt plinth,material,ShaderNodeTree,未用備用材質,2,1,2,0
+A|Blade flutter 1,group,GeometryNodeTree,生成器轉為模型、散布或特效資料,11,11,11,2
+A|Blade flutter 2,group,GeometryNodeTree,生成器轉為模型、散布或特效資料,11,11,11,2
+A|Blade flutter 3,group,GeometryNodeTree,生成器轉為模型、散布或特效資料,11,11,11,2
+A|Blade flutter 4,group,GeometryNodeTree,生成器轉為模型、散布或特效資料,11,11,11,2
+A|Calcite · mineral water,material,ShaderNodeTree,未用備用材質,3,2,3,0
+A|Calcite · mineral water.001,material,ShaderNodeTree,未用備用材質,3,2,3,0
+A|CampusGround • roadbed and meadow loam,material,ShaderNodeTree,遊戲網格,121,170,121,0
+A|Clipped evergreen,material,ShaderNodeTree,遊戲網格,4,3,4,0
+A|Compositing Nodetree,group,CompositorNodeTree,無相同後製節點樹,20,29,20,0
+A|Dusty wisteria petals,material,ShaderNodeTree,遊戲網格,3,2,3,0
+A|Foothill daylight,world,ShaderNodeTree,世界或燈光轉換,71,88,71,0
+A|GN_AW_EaveDrops,group,GeometryNodeTree,生成器轉為模型、散布或特效資料,125,156,121,1
+A|GN_B2_Drip_Drops,group,GeometryNodeTree,生成器轉為模型、散布或特效資料,107,139,107,1
+A|GN_B2_Waterfall_Spray,group,GeometryNodeTree,生成器轉為模型、散布或特效資料,107,139,107,1
+A|GN_B2_Weir_Spray,group,GeometryNodeTree,生成器轉為模型、散布或特效資料,107,139,107,1
+A|GN_Clock_Spray,group,GeometryNodeTree,生成器轉為模型、散布或特效資料,107,139,107,1
+A|GN_Fountain_Spray,group,GeometryNodeTree,生成器轉為模型、散布或特效資料,107,139,107,1
+A|GN_InstanceScatter,group,GeometryNodeTree,生成器轉為模型、散布或特效資料,6,6,6,327
+"A|GN_Meadow • active camera, wind and watershed mask",group,GeometryNodeTree,生成器轉為模型、散布或特效資料,145,181,145,1
+A|GN_Mill_Spray,group,GeometryNodeTree,生成器轉為模型、散布或特效資料,107,139,107,1
+A|GN_Rain_Field,group,GeometryNodeTree,生成器轉為模型、散布或特效資料,197,258,189,1
+A|HV E1 • BroadleafPlantain_Blossoms,group,GeometryNodeTree,生成器轉為模型、散布或特效資料,13,20,12,1
+A|HV E1 • BroadleafPlantain_Stems,group,GeometryNodeTree,生成器轉為模型、散布或特效資料,13,20,12,1
+A|HV E1 • Brookside tea #607847,group,GeometryNodeTree,生成器轉為模型、散布或特效資料,13,20,12,1
+A|HV E1 • Brookside tea #687b45,group,GeometryNodeTree,生成器轉為模型、散布或特效資料,13,20,12,1
+A|HV E1 • Brookside tea #788b4d,group,GeometryNodeTree,生成器轉為模型、散布或特效資料,13,20,12,1
+A|HV E1 • CreepingClover_Blossoms,group,GeometryNodeTree,生成器轉為模型、散布或特效資料,13,20,12,1
+A|HV E1 • CreepingClover_Stems,group,GeometryNodeTree,生成器轉為模型、散布或特效資料,13,20,12,1
+A|HV E1 • Flora distances,group,GeometryNodeTree,原生幾何節點，未見同名直接修改器,22,28,22,0
+A|HV E1 • FountainGrass_Blossoms,group,GeometryNodeTree,生成器轉為模型、散布或特效資料,13,20,12,1
+A|HV E1 • FountainGrass_Stems,group,GeometryNodeTree,生成器轉為模型、散布或特效資料,13,20,12,1
+A|HV E1 • GoldenButtercup_Blossoms,group,GeometryNodeTree,生成器轉為模型、散布或特效資料,13,20,12,1
+A|HV E1 • GoldenButtercup_Stems,group,GeometryNodeTree,生成器轉為模型、散布或特效資料,13,20,12,1
+A|HV E1 • Grass tussocks at the retaining walls,group,GeometryNodeTree,生成器轉為模型、散布或特效資料,15,22,14,1
+A|HV E1 • IrisCattail_Blossoms,group,GeometryNodeTree,生成器轉為模型、散布或特效資料,13,20,12,1
+A|HV E1 • IrisCattail_Stems,group,GeometryNodeTree,生成器轉為模型、散布或特效資料,13,20,12,1
+A|HV E1 • Mauve flower spikes 1,group,GeometryNodeTree,生成器轉為模型、散布或特效資料,13,20,12,1
+A|HV E1 • Meadow daisies 1,group,GeometryNodeTree,生成器轉為模型、散布或特效資料,13,20,12,1
+A|HV E1 • Shade ferns and leaf litter 1,group,GeometryNodeTree,生成器轉為模型、散布或特效資料,13,20,12,1
+A|HV E1 • Shore fern colonies,group,GeometryNodeTree,生成器轉為模型、散布或特效資料,13,20,12,1
+A|HV E1 • Silvergrass and seed plumes 1,group,GeometryNodeTree,生成器轉為模型、散布或特效資料,13,20,12,1
+A|HV E1 • Waterline sedge tussocks,group,GeometryNodeTree,生成器轉為模型、散布或特效資料,13,20,12,1
+A|HV E1 • Waterline sedges,group,GeometryNodeTree,生成器轉為模型、散布或特效資料,13,20,12,1
+A|HV E1 • WaysideCosmos_Blossoms,group,GeometryNodeTree,生成器轉為模型、散布或特效資料,13,20,12,1
+A|HV E1 • WaysideCosmos_Stems,group,GeometryNodeTree,生成器轉為模型、散布或特效資料,13,20,12,1
+A|HV E1 • WildAzalea_Blossoms,group,GeometryNodeTree,生成器轉為模型、散布或特效資料,13,20,12,1
+A|HV E1 • WildAzalea_Stems,group,GeometryNodeTree,生成器轉為模型、散布或特效資料,13,20,12,1
+A|HV E1 • WildSalvia_Blossoms,group,GeometryNodeTree,生成器轉為模型、散布或特效資料,13,20,12,1
+A|HV E1 • WildSalvia_Stems,group,GeometryNodeTree,生成器轉為模型、散布或特效資料,13,20,12,1
+A|HV E1 • Wind-leaning common reed panicles,group,GeometryNodeTree,生成器轉為模型、散布或特效資料,13,20,12,1
+A|HV E1 • bamboo spray #557848,group,GeometryNodeTree,生成器轉為模型、散布或特效資料,13,20,12,1
+A|HV E1 • bamboo spray #768e48,group,GeometryNodeTree,生成器轉為模型、散布或特效資料,13,20,12,1
+A|HV E1 • bank reeds #788f4c,group,GeometryNodeTree,生成器轉為模型、散布或特效資料,13,20,12,1
+A|HV E1 • crop row #6e9438,group,GeometryNodeTree,生成器轉為模型、散布或特效資料,13,20,12,1
+A|HV E1 • crop row #91af44,group,GeometryNodeTree,生成器轉為模型、散布或特效資料,13,20,12,1
+A|HV E1 • crop row #b4b951,group,GeometryNodeTree,生成器轉為模型、散布或特效資料,13,20,12,1
+A|HV E1 • crop row #c2a451,group,GeometryNodeTree,生成器轉為模型、散布或特效資料,13,20,12,1
+A|HV E1 • inlet reeds #6e854b,group,GeometryNodeTree,生成器轉為模型、散布或特效資料,13,20,12,1
+A|HV E1 • inlet reeds #889154,group,GeometryNodeTree,生成器轉為模型、散布或特效資料,13,20,12,1
+A|HV E1 • tea hedge #627d40,group,GeometryNodeTree,生成器轉為模型、散布或特效資料,13,20,12,1
+A|HV E1 • tea hedge #6f8940,group,GeometryNodeTree,生成器轉為模型、散布或特效資料,13,20,12,1
+A|HV E1 • tea hedge #778d46,group,GeometryNodeTree,生成器轉為模型、散布或特效資料,13,20,12,1
+A|HV E1 • wetland sedge #72894f,group,GeometryNodeTree,生成器轉為模型、散布或特效資料,13,20,12,1
+A|Karst limestone • Color,material,ShaderNodeTree,遊戲網格,33,40,32,0
+A|Mat_Waterfall_AW_EaveDrops_Light,material,ShaderNodeTree,獨立粒子,9,9,9,0
+A|Mat_Waterfall_B2_Drip_Drops_Light,material,ShaderNodeTree,獨立粒子,9,9,9,0
+A|Mat_Waterfall_B2_Drip_Rings_Rings,material,ShaderNodeTree,遊戲網格,20,20,20,0
+A|Mat_Waterfall_B2_Waterfall_Impact_Rings,material,ShaderNodeTree,遊戲網格,20,20,20,0
+A|Mat_Waterfall_B2_Waterfall_Spray_Light,material,ShaderNodeTree,獨立粒子,9,9,9,0
+A|Mat_Waterfall_B2_Weir_Spray_Light,material,ShaderNodeTree,獨立粒子,9,9,9,0
+A|Mat_Waterfall_Clock_Lift,material,ShaderNodeTree,遊戲網格,22,23,22,0
+A|Mat_Waterfall_Clock_Spray_Light,material,ShaderNodeTree,獨立粒子,9,9,9,0
+A|Mat_Waterfall_Clock_Wake_Rings,material,ShaderNodeTree,遊戲網格,20,20,20,0
+A|Mat_Waterfall_Fountain_RadialJets_Silk,material,ShaderNodeTree,遊戲網格,22,23,22,0
+A|Mat_Waterfall_Fountain_Ripples_Rings,material,ShaderNodeTree,遊戲網格,20,20,20,0
+A|Mat_Waterfall_Fountain_Spray_Light,material,ShaderNodeTree,獨立粒子,9,9,9,0
+A|Mat_Waterfall_Mill_Lift,material,ShaderNodeTree,遊戲網格,22,23,22,0
+A|Mat_Waterfall_Mill_Spray_Light,material,ShaderNodeTree,獨立粒子,9,9,9,0
+A|Mat_Waterfall_Mill_Wake_Rings,material,ShaderNodeTree,遊戲網格,20,20,20,0
+A|Mat_Waterfall_RainStreak,material,ShaderNodeTree,獨立粒子,6,5,6,0
+A|Material_0,material,ShaderNodeTree,遊戲網格,2,1,2,0
+A|Material_1,material,ShaderNodeTree,未用備用材質,2,1,2,0
+A|Material_10,material,ShaderNodeTree,遊戲網格,2,1,2,0
+A|Material_100,material,ShaderNodeTree,未用備用材質,2,1,2,0
+A|Material_101,material,ShaderNodeTree,未用備用材質,2,1,2,0
+A|Material_102,material,ShaderNodeTree,未用備用材質,2,1,2,0
+A|Material_103,material,ShaderNodeTree,未用備用材質,2,1,2,0
+A|Material_104,material,ShaderNodeTree,未用備用材質,2,1,2,0
+A|Material_107,material,ShaderNodeTree,遊戲網格,2,1,2,0
+A|Material_108,material,ShaderNodeTree,未用備用材質,2,1,2,0
+A|Material_109,material,ShaderNodeTree,未用備用材質,2,1,2,0
+A|Material_11,material,ShaderNodeTree,遊戲網格,2,1,2,0
+A|Material_110,material,ShaderNodeTree,遊戲網格,2,1,2,0
+A|Material_111,material,ShaderNodeTree,未用備用材質,2,1,2,0
+A|Material_112,material,ShaderNodeTree,未用備用材質,2,1,2,0
+A|Material_113,material,ShaderNodeTree,未用備用材質,2,1,2,0
+A|Material_114,material,ShaderNodeTree,未用備用材質,2,1,2,0
+A|Material_115,material,ShaderNodeTree,未用備用材質,2,1,2,0
+A|Material_116,material,ShaderNodeTree,未用備用材質,2,1,2,0
+A|Material_117,material,ShaderNodeTree,未用備用材質,2,1,2,0
+A|Material_118,material,ShaderNodeTree,未用備用材質,2,1,2,0
+A|Material_119,material,ShaderNodeTree,未用備用材質,2,1,2,0
+A|Material_120,material,ShaderNodeTree,未用備用材質,2,1,2,0
+A|Material_121,material,ShaderNodeTree,未用備用材質,2,1,2,0
+A|Material_122,material,ShaderNodeTree,未用備用材質,2,1,2,0
+A|Material_123,material,ShaderNodeTree,未用備用材質,2,1,2,0
+A|Material_124,material,ShaderNodeTree,未用備用材質,2,1,2,0
+A|Material_125,material,ShaderNodeTree,未用備用材質,2,1,2,0
+A|Material_126,material,ShaderNodeTree,遊戲網格,2,1,2,0
+A|Material_127,material,ShaderNodeTree,未用備用材質,2,1,2,0
+A|Material_128,material,ShaderNodeTree,未用備用材質,2,1,2,0
+A|Material_129,material,ShaderNodeTree,未用備用材質,2,1,2,0
+A|Material_130,material,ShaderNodeTree,未用備用材質,2,1,2,0
+A|Material_131,material,ShaderNodeTree,未用備用材質,2,1,2,0
+A|Material_132,material,ShaderNodeTree,未用備用材質,2,1,2,0
+A|Material_133,material,ShaderNodeTree,遊戲網格,2,1,2,0
+A|Material_134,material,ShaderNodeTree,未用備用材質,2,1,2,0
+A|Material_135,material,ShaderNodeTree,未用備用材質,2,1,2,0
+A|Material_136,material,ShaderNodeTree,未用備用材質,2,1,2,0
+A|Material_137,material,ShaderNodeTree,遊戲網格,2,1,2,0
+A|Material_138,material,ShaderNodeTree,遊戲網格,2,1,2,0
+A|Material_14,material,ShaderNodeTree,遊戲網格,2,1,2,0
+A|Material_140,material,ShaderNodeTree,未用備用材質,2,1,2,0
+A|Material_141,material,ShaderNodeTree,遊戲網格,2,1,2,0
+A|Material_142,material,ShaderNodeTree,未用備用材質,2,1,2,0
+A|Material_143,material,ShaderNodeTree,未用備用材質,2,1,2,0
+A|Material_144,material,ShaderNodeTree,遊戲網格,2,1,2,0
+A|Material_145,material,ShaderNodeTree,未用備用材質,2,1,2,0
+A|Material_146,material,ShaderNodeTree,未用備用材質,2,1,2,0
+A|Material_147,material,ShaderNodeTree,未用備用材質,2,1,2,0
+A|Material_148,material,ShaderNodeTree,未用備用材質,2,1,2,0
+A|Material_149,material,ShaderNodeTree,遊戲網格,2,1,2,0
+A|Material_15,material,ShaderNodeTree,遊戲網格,3,2,3,0
+A|Material_150,material,ShaderNodeTree,遊戲網格,2,1,2,0
+A|Material_151,material,ShaderNodeTree,未用備用材質,2,1,2,0
+A|Material_152,material,ShaderNodeTree,未用備用材質,2,1,2,0
+A|Material_153,material,ShaderNodeTree,遊戲網格,2,1,2,0
+A|Material_154,material,ShaderNodeTree,未用備用材質,2,1,2,0
+A|Material_155,material,ShaderNodeTree,遊戲網格,2,1,2,0
+A|Material_156,material,ShaderNodeTree,遊戲網格,2,1,2,0
+A|Material_157,material,ShaderNodeTree,遊戲網格,2,1,2,0
+A|Material_158,material,ShaderNodeTree,未用備用材質,2,1,2,0
+A|Material_159,material,ShaderNodeTree,遊戲網格,2,1,2,0
+A|Material_16,material,ShaderNodeTree,遊戲網格,3,2,3,0
+A|Material_160,material,ShaderNodeTree,未用備用材質,2,1,2,0
+A|Material_161,material,ShaderNodeTree,遊戲網格,2,1,2,0
+A|Material_162,material,ShaderNodeTree,未用備用材質,2,1,2,0
+A|Material_163,material,ShaderNodeTree,未用備用材質,2,1,2,0
+A|Material_164,material,ShaderNodeTree,遊戲網格,2,1,2,0
+A|Material_165,material,ShaderNodeTree,遊戲網格,2,1,2,0
+A|Material_166,material,ShaderNodeTree,遊戲網格,2,1,2,0
+A|Material_167,material,ShaderNodeTree,遊戲網格,2,1,2,0
+A|Material_168,material,ShaderNodeTree,遊戲網格,2,1,2,0
+A|Material_169,material,ShaderNodeTree,遊戲網格,2,1,2,0
+A|Material_17,material,ShaderNodeTree,遊戲網格,3,2,3,0
+A|Material_170,material,ShaderNodeTree,未用備用材質,2,1,2,0
+A|Material_171,material,ShaderNodeTree,未用備用材質,2,1,2,0
+A|Material_172,material,ShaderNodeTree,未用備用材質,2,1,2,0
+A|Material_173,material,ShaderNodeTree,遊戲網格,2,1,2,0
+A|Material_174,material,ShaderNodeTree,未用備用材質,2,1,2,0
+A|Material_175,material,ShaderNodeTree,未用備用材質,2,1,2,0
+A|Material_176,material,ShaderNodeTree,未用備用材質,2,1,2,0
+A|Material_177,material,ShaderNodeTree,未用備用材質,2,1,2,0
+A|Material_178,material,ShaderNodeTree,未用備用材質,2,1,2,0
+A|Material_179,material,ShaderNodeTree,未用備用材質,2,1,2,0
+A|Material_18,material,ShaderNodeTree,遊戲網格,2,1,2,0
+A|Material_180,material,ShaderNodeTree,未用備用材質,2,1,2,0
+A|Material_181,material,ShaderNodeTree,遊戲網格,2,1,2,0
+A|Material_182,material,ShaderNodeTree,遊戲網格,2,1,2,0
+A|Material_183,material,ShaderNodeTree,遊戲網格,2,1,2,0
+A|Material_184,material,ShaderNodeTree,遊戲網格,2,1,2,0
+A|Material_185,material,ShaderNodeTree,遊戲網格,2,1,2,0
+A|Material_186,material,ShaderNodeTree,遊戲網格,2,1,2,0
+A|Material_187,material,ShaderNodeTree,遊戲網格,2,1,2,0
+A|Material_188,material,ShaderNodeTree,遊戲網格,2,1,2,0
+A|Material_189,material,ShaderNodeTree,遊戲網格,2,1,2,0
+A|Material_19,material,ShaderNodeTree,遊戲網格,2,1,2,0
+A|Material_190,material,ShaderNodeTree,遊戲網格,2,1,2,0
+A|Material_193,material,ShaderNodeTree,遊戲網格,2,1,2,0
+A|Material_196,material,ShaderNodeTree,遊戲網格,2,1,2,0
+A|Material_198,material,ShaderNodeTree,遊戲網格,2,1,2,0
+A|Material_199,material,ShaderNodeTree,遊戲網格,2,1,2,0
+A|Material_2,material,ShaderNodeTree,未用備用材質,2,1,2,0
+A|Material_200,material,ShaderNodeTree,遊戲網格,2,1,2,0
+A|Material_201,material,ShaderNodeTree,未用備用材質,2,1,2,0
+A|Material_202,material,ShaderNodeTree,遊戲網格,2,1,2,0
+A|Material_204,material,ShaderNodeTree,遊戲網格,2,1,2,0
+A|Material_205,material,ShaderNodeTree,遊戲網格,2,1,2,0
+A|Material_206,material,ShaderNodeTree,遊戲網格,2,1,2,0
+A|Material_207,material,ShaderNodeTree,未用備用材質,2,1,2,0
+A|Material_208,material,ShaderNodeTree,未用備用材質,2,1,2,0
+A|Material_209,material,ShaderNodeTree,未用備用材質,2,1,2,0
+A|Material_210,material,ShaderNodeTree,未用備用材質,2,1,2,0
+A|Material_211,material,ShaderNodeTree,未用備用材質,2,1,2,0
+A|Material_212,material,ShaderNodeTree,未用備用材質,2,1,2,0
+A|Material_213,material,ShaderNodeTree,未用備用材質,2,1,2,0
+A|Material_214,material,ShaderNodeTree,未用備用材質,2,1,2,0
+A|Material_221,material,ShaderNodeTree,遊戲網格,3,2,3,0
+A|Material_223,material,ShaderNodeTree,遊戲網格,3,2,3,0
+A|Material_225,material,ShaderNodeTree,遊戲網格,3,2,3,0
+A|Material_227,material,ShaderNodeTree,遊戲網格,3,2,3,0
+A|Material_229,material,ShaderNodeTree,遊戲網格,3,2,3,0
+A|Material_231,material,ShaderNodeTree,遊戲網格,3,2,3,0
+A|Material_238,material,ShaderNodeTree,未用備用材質,2,1,2,0
+A|Material_239,material,ShaderNodeTree,未用備用材質,2,1,2,0
+A|Material_240,material,ShaderNodeTree,未用備用材質,2,1,2,0
+A|Material_241,material,ShaderNodeTree,未用備用材質,4,5,4,0
+A|Material_242,material,ShaderNodeTree,未用備用材質,4,5,4,0
+A|Material_243,material,ShaderNodeTree,未用備用材質,2,1,2,0
+A|Material_244,material,ShaderNodeTree,未用備用材質,2,1,2,0
+A|Material_245,material,ShaderNodeTree,未用備用材質,2,1,2,0
+A|Material_246,material,ShaderNodeTree,未用備用材質,2,1,2,0
+A|Material_247,material,ShaderNodeTree,遊戲網格,2,1,2,0
+A|Material_248,material,ShaderNodeTree,未用備用材質,2,1,2,0
+A|Material_249,material,ShaderNodeTree,未用備用材質,2,1,2,0
+A|Material_250,material,ShaderNodeTree,未用備用材質,2,1,2,0
+A|Material_251,material,ShaderNodeTree,未用備用材質,2,1,2,0
+A|Material_252,material,ShaderNodeTree,未用備用材質,2,1,2,0
+A|Material_253,material,ShaderNodeTree,未用備用材質,2,1,2,0
+A|Material_254,material,ShaderNodeTree,未用備用材質,2,1,2,0
+A|Material_255,material,ShaderNodeTree,未用備用材質,4,5,4,0
+A|Material_256,material,ShaderNodeTree,未用備用材質,2,1,2,0
+A|Material_257,material,ShaderNodeTree,未用備用材質,2,1,2,0
+A|Material_258,material,ShaderNodeTree,未用備用材質,2,1,2,0
+A|Material_259,material,ShaderNodeTree,未用備用材質,2,1,2,0
+A|Material_26,material,ShaderNodeTree,未用備用材質,3,2,3,0
+A|Material_260,material,ShaderNodeTree,未用備用材質,2,1,2,0
+A|Material_261,material,ShaderNodeTree,未用備用材質,2,1,2,0
+A|Material_262,material,ShaderNodeTree,未用備用材質,4,5,4,0
+A|Material_263,material,ShaderNodeTree,未用備用材質,2,1,2,0
+A|Material_264,material,ShaderNodeTree,未用備用材質,2,1,2,0
+A|Material_265,material,ShaderNodeTree,未用備用材質,2,1,2,0
+A|Material_266,material,ShaderNodeTree,未用備用材質,4,5,4,0
+A|Material_267,material,ShaderNodeTree,未用備用材質,2,1,2,0
+A|Material_268,material,ShaderNodeTree,未用備用材質,2,1,2,0
+A|Material_272,material,ShaderNodeTree,未用備用材質,2,1,2,0
+A|Material_273,material,ShaderNodeTree,未用備用材質,2,1,2,0
+A|Material_274,material,ShaderNodeTree,遊戲網格,2,1,2,0
+A|Material_275,material,ShaderNodeTree,未用備用材質,2,1,2,0
+A|Material_276,material,ShaderNodeTree,未用備用材質,2,1,2,0
+A|Material_277,material,ShaderNodeTree,未用備用材質,4,3,4,0
+A|Material_278,material,ShaderNodeTree,未用備用材質,2,1,2,0
+A|Material_279,material,ShaderNodeTree,未用備用材質,4,3,4,0
+A|Material_280,material,ShaderNodeTree,未用備用材質,2,1,2,0
+A|Material_281,material,ShaderNodeTree,未用備用材質,4,3,4,0
+A|Material_282,material,ShaderNodeTree,未用備用材質,2,1,2,0
+A|Material_283,material,ShaderNodeTree,未用備用材質,4,3,4,0
+A|Material_284,material,ShaderNodeTree,未用備用材質,2,1,2,0
+A|Material_285,material,ShaderNodeTree,未用備用材質,4,3,4,0
+A|Material_286,material,ShaderNodeTree,未用備用材質,2,1,2,0
+A|Material_287,material,ShaderNodeTree,未用備用材質,4,3,4,0
+A|Material_288,material,ShaderNodeTree,未用備用材質,2,1,2,0
+A|Material_289,material,ShaderNodeTree,未用備用材質,4,3,4,0
+A|Material_29,material,ShaderNodeTree,未用備用材質,2,1,2,0
+A|Material_290,material,ShaderNodeTree,未用備用材質,2,1,2,0
+A|Material_291,material,ShaderNodeTree,未用備用材質,2,1,2,0
+A|Material_292,material,ShaderNodeTree,未用備用材質,2,1,2,0
+A|Material_293,material,ShaderNodeTree,遊戲網格,2,1,2,0
+A|Material_294,material,ShaderNodeTree,未用備用材質,2,1,2,0
+A|Material_295,material,ShaderNodeTree,未用備用材質,2,1,2,0
+A|Material_296,material,ShaderNodeTree,遊戲網格,2,1,2,0
+A|Material_297,material,ShaderNodeTree,遊戲網格,2,1,2,0
+A|Material_3,material,ShaderNodeTree,遊戲網格,2,1,2,0
+A|Material_30,material,ShaderNodeTree,未用備用材質,2,1,2,0
+A|Material_300,material,ShaderNodeTree,遊戲網格,2,1,2,0
+A|Material_302,material,ShaderNodeTree,遊戲網格,2,1,2,0
+A|Material_303,material,ShaderNodeTree,遊戲網格,2,1,2,0
+A|Material_304,material,ShaderNodeTree,遊戲網格,2,1,2,0
+A|Material_31,material,ShaderNodeTree,未用備用材質,2,1,2,0
+A|Material_310,material,ShaderNodeTree,遊戲網格,2,1,2,0
+A|Material_311,material,ShaderNodeTree,遊戲網格,2,1,2,0
+A|Material_312,material,ShaderNodeTree,遊戲網格,2,1,2,0
+A|Material_315,material,ShaderNodeTree,遊戲網格,2,1,2,0
+A|Material_316,material,ShaderNodeTree,未用備用材質,2,1,2,0
+A|Material_317,material,ShaderNodeTree,未用備用材質,2,1,2,0
+A|Material_318,material,ShaderNodeTree,未用備用材質,2,1,2,0
+A|Material_319,material,ShaderNodeTree,遊戲網格,3,2,3,0
+A|Material_32,material,ShaderNodeTree,未用備用材質,2,1,2,0
+A|Material_321,material,ShaderNodeTree,遊戲網格,3,2,3,0
+A|Material_322,material,ShaderNodeTree,遊戲網格,3,2,3,0
+A|Material_324,material,ShaderNodeTree,未用備用材質,2,1,2,0
+A|Material_325,material,ShaderNodeTree,未用備用材質,2,1,2,0
+A|Material_326,material,ShaderNodeTree,未用備用材質,2,1,2,0
+A|Material_327,material,ShaderNodeTree,未用備用材質,2,1,2,0
+A|Material_328,material,ShaderNodeTree,未用備用材質,2,1,2,0
+A|Material_329,material,ShaderNodeTree,未用備用材質,4,3,4,0
+A|Material_33,material,ShaderNodeTree,未用備用材質,2,1,2,0
+A|Material_330,material,ShaderNodeTree,未用備用材質,2,1,2,0
+A|Material_331,material,ShaderNodeTree,未用備用材質,4,3,4,0
+A|Material_332,material,ShaderNodeTree,未用備用材質,2,1,2,0
+A|Material_333,material,ShaderNodeTree,未用備用材質,4,3,4,0
+A|Material_334,material,ShaderNodeTree,未用備用材質,2,1,2,0
+A|Material_335,material,ShaderNodeTree,未用備用材質,4,3,4,0
+A|Material_336,material,ShaderNodeTree,未用備用材質,2,1,2,0
+A|Material_337,material,ShaderNodeTree,未用備用材質,2,1,2,0
+A|Material_338,material,ShaderNodeTree,未用備用材質,2,1,2,0
+A|Material_339,material,ShaderNodeTree,未用備用材質,2,1,2,0
+A|Material_34,material,ShaderNodeTree,未用備用材質,2,1,2,0
+A|Material_340,material,ShaderNodeTree,未用備用材質,2,1,2,0
+A|Material_341,material,ShaderNodeTree,未用備用材質,2,1,2,0
+A|Material_342,material,ShaderNodeTree,未用備用材質,2,1,2,0
+A|Material_343,material,ShaderNodeTree,未用備用材質,2,1,2,0
+A|Material_344,material,ShaderNodeTree,未用備用材質,2,1,2,0
+A|Material_345,material,ShaderNodeTree,未用備用材質,2,1,2,0
+A|Material_346,material,ShaderNodeTree,未用備用材質,2,1,2,0
+A|Material_347,material,ShaderNodeTree,未用備用材質,2,1,2,0
+A|Material_348,material,ShaderNodeTree,未用備用材質,4,4,4,0
+A|Material_349,material,ShaderNodeTree,未用備用材質,2,1,2,0
+A|Material_35,material,ShaderNodeTree,遊戲網格,2,1,2,0
+A|Material_350,material,ShaderNodeTree,未用備用材質,2,1,2,0
+A|Material_353,material,ShaderNodeTree,未用備用材質,2,1,2,0
+A|Material_356,material,ShaderNodeTree,遊戲網格,3,2,3,0
+A|Material_357,material,ShaderNodeTree,遊戲網格,3,2,3,0
+A|Material_358,material,ShaderNodeTree,遊戲網格,3,2,3,0
+A|Material_359,material,ShaderNodeTree,遊戲網格,3,2,3,0
+A|Material_36,material,ShaderNodeTree,未用備用材質,2,1,2,0
+A|Material_360,material,ShaderNodeTree,遊戲網格,3,3,3,0
+A|Material_362,material,ShaderNodeTree,遊戲網格,3,2,3,0
+A|Material_367,material,ShaderNodeTree,未用備用材質,5,4,5,0
+A|Material_368,material,ShaderNodeTree,未用備用材質,5,4,5,0
+A|Material_37,material,ShaderNodeTree,遊戲網格,2,1,2,0
+A|Material_374,material,ShaderNodeTree,未用備用材質,3,2,3,0
+A|Material_375,material,ShaderNodeTree,未用備用材質,3,2,3,0
+A|Material_376,material,ShaderNodeTree,未用備用材質,3,2,3,0
+A|Material_377,material,ShaderNodeTree,未用備用材質,3,2,3,0
+A|Material_378,material,ShaderNodeTree,未用備用材質,5,4,5,0
+A|Material_379,material,ShaderNodeTree,未用備用材質,5,4,5,0
+A|Material_38,material,ShaderNodeTree,遊戲網格,2,1,2,0
+A|Material_380,material,ShaderNodeTree,遊戲網格,2,1,2,0
+A|Material_381,material,ShaderNodeTree,遊戲網格,2,1,2,0
+A|Material_382,material,ShaderNodeTree,遊戲網格,2,1,2,0
+A|Material_383,material,ShaderNodeTree,遊戲網格,2,1,2,0
+A|Material_384,material,ShaderNodeTree,未用備用材質,3,2,3,0
+A|Material_385,material,ShaderNodeTree,未用備用材質,4,4,4,0
+A|Material_386,material,ShaderNodeTree,遊戲網格,9,10,9,0
+A|Material_388,material,ShaderNodeTree,遊戲網格,3,2,3,0
+A|Material_389,material,ShaderNodeTree,未用備用材質,5,4,5,0
+A|Material_39,material,ShaderNodeTree,未用備用材質,2,1,2,0
+A|Material_390,material,ShaderNodeTree,未用備用材質,3,2,3,0
+A|Material_391,material,ShaderNodeTree,未用備用材質,3,2,3,0
+A|Material_392,material,ShaderNodeTree,未用備用材質,3,2,3,0
+A|Material_393,material,ShaderNodeTree,未用備用材質,3,2,3,0
+A|Material_394,material,ShaderNodeTree,未用備用材質,5,4,5,0
+A|Material_395,material,ShaderNodeTree,未用備用材質,3,2,3,0
+A|Material_396,material,ShaderNodeTree,未用備用材質,3,2,3,0
+A|Material_397,material,ShaderNodeTree,未用備用材質,5,4,5,0
+A|Material_4,material,ShaderNodeTree,未用備用材質,2,1,2,0
+A|Material_40,material,ShaderNodeTree,未用備用材質,2,1,2,0
+A|Material_400,material,ShaderNodeTree,遊戲網格,2,1,2,0
+A|Material_401,material,ShaderNodeTree,遊戲網格,2,1,2,0
+A|Material_402,material,ShaderNodeTree,遊戲網格,2,1,2,0
+A|Material_403,material,ShaderNodeTree,遊戲網格,2,1,2,0
+A|Material_404,material,ShaderNodeTree,遊戲網格,2,1,2,0
+A|Material_405,material,ShaderNodeTree,遊戲網格,3,2,3,0
+A|Material_408,material,ShaderNodeTree,遊戲網格,3,2,3,0
+A|Material_409,material,ShaderNodeTree,遊戲網格,5,4,5,0
+A|Material_41,material,ShaderNodeTree,未用備用材質,2,1,2,0
+A|Material_410,material,ShaderNodeTree,遊戲網格,3,2,3,0
+A|Material_411.001,material,ShaderNodeTree,未用備用材質,7,7,7,0
+A|Material_412,material,ShaderNodeTree,未用備用材質,4,3,4,0
+A|Material_413.001,material,ShaderNodeTree,未用備用材質,4,4,4,0
+A|Material_414.001,material,ShaderNodeTree,未用備用材質,5,5,5,0
+A|Material_416.001,material,ShaderNodeTree,未用備用材質,4,4,4,0
+A|Material_417.001,material,ShaderNodeTree,遊戲網格,5,5,5,0
+A|Material_419,material,ShaderNodeTree,遊戲網格,5,4,5,0
+A|Material_42,material,ShaderNodeTree,遊戲網格,2,1,2,0
+A|Material_427,material,ShaderNodeTree,未用備用材質,5,4,5,0
+A|Material_428.001,material,ShaderNodeTree,未用備用材質,4,4,4,0
+A|Material_429,material,ShaderNodeTree,未用備用材質,5,4,5,0
+A|Material_43,material,ShaderNodeTree,未用備用材質,2,1,2,0
+A|Material_430,material,ShaderNodeTree,未用備用材質,5,4,5,0
+A|Material_431,material,ShaderNodeTree,未用備用材質,5,4,5,0
+A|Material_432,material,ShaderNodeTree,未用備用材質,5,4,5,0
+A|Material_433,material,ShaderNodeTree,未用備用材質,5,4,5,0
+A|Material_434,material,ShaderNodeTree,未用備用材質,5,4,5,0
+A|Material_436,material,ShaderNodeTree,未用備用材質,5,4,5,0
+A|Material_437,material,ShaderNodeTree,未用備用材質,5,4,5,0
+A|Material_438,material,ShaderNodeTree,未用備用材質,5,4,5,0
+A|Material_44,material,ShaderNodeTree,遊戲網格,3,2,3,0
+A|Material_444,material,ShaderNodeTree,未用備用材質,5,4,5,0
+A|Material_445,material,ShaderNodeTree,遊戲網格,5,4,5,0
+A|Material_446,material,ShaderNodeTree,遊戲網格,5,4,5,0
+A|Material_447,material,ShaderNodeTree,未用備用材質,5,4,5,0
+A|Material_448,material,ShaderNodeTree,未用備用材質,5,4,5,0
+A|Material_449,material,ShaderNodeTree,遊戲網格,5,4,5,0
+A|Material_45,material,ShaderNodeTree,未用備用材質,2,1,2,0
+A|Material_450,material,ShaderNodeTree,遊戲網格,5,4,5,0
+A|Material_451,material,ShaderNodeTree,遊戲網格,5,4,5,0
+A|Material_452,material,ShaderNodeTree,遊戲網格,5,4,5,0
+A|Material_454,material,ShaderNodeTree,未用備用材質,5,4,5,0
+A|Material_455,material,ShaderNodeTree,未用備用材質,5,6,5,0
+A|Material_456,material,ShaderNodeTree,遊戲網格,5,4,5,0
+A|Material_457.001,material,ShaderNodeTree,未用備用材質,5,5,5,0
+A|Material_458.001,material,ShaderNodeTree,未用備用材質,5,5,5,0
+A|Material_459.001,material,ShaderNodeTree,未用備用材質,5,5,5,0
+A|Material_46,material,ShaderNodeTree,未用備用材質,2,1,2,0
+A|Material_460.001,material,ShaderNodeTree,未用備用材質,5,5,5,0
+A|Material_461.001,material,ShaderNodeTree,未用備用材質,4,4,4,0
+A|Material_462.001,material,ShaderNodeTree,未用備用材質,5,5,5,0
+A|Material_463.001,material,ShaderNodeTree,未用備用材質,5,5,5,0
+A|Material_464.001,material,ShaderNodeTree,未用備用材質,5,5,5,0
+A|Material_465.001,material,ShaderNodeTree,未用備用材質,5,5,5,0
+A|Material_466.001,material,ShaderNodeTree,未用備用材質,5,5,5,0
+A|Material_467.001,material,ShaderNodeTree,未用備用材質,5,5,5,0
+A|Material_468.001,material,ShaderNodeTree,未用備用材質,5,5,5,0
+A|Material_469.001,material,ShaderNodeTree,未用備用材質,5,5,5,0
+A|Material_47,material,ShaderNodeTree,未用備用材質,2,1,2,0
+A|Material_470.001,material,ShaderNodeTree,未用備用材質,5,5,5,0
+A|Material_471.001,material,ShaderNodeTree,未用備用材質,4,4,4,0
+A|Material_472.001,material,ShaderNodeTree,未用備用材質,5,5,5,0
+A|Material_473.001,material,ShaderNodeTree,未用備用材質,5,5,5,0
+A|Material_474.001,material,ShaderNodeTree,未用備用材質,5,5,5,0
+A|Material_475.001,material,ShaderNodeTree,未用備用材質,5,5,5,0
+A|Material_476.001,material,ShaderNodeTree,未用備用材質,5,5,5,0
+A|Material_477.001,material,ShaderNodeTree,未用備用材質,5,5,5,0
+A|Material_478.001,material,ShaderNodeTree,未用備用材質,5,5,5,0
+A|Material_479.001,material,ShaderNodeTree,未用備用材質,5,5,5,0
+A|Material_48,material,ShaderNodeTree,未用備用材質,2,1,2,0
+A|Material_480.001,material,ShaderNodeTree,未用備用材質,5,5,5,0
+A|Material_481.001,material,ShaderNodeTree,未用備用材質,5,5,5,0
+A|Material_482.001,material,ShaderNodeTree,未用備用材質,5,5,5,0
+A|Material_483.001,material,ShaderNodeTree,未用備用材質,5,5,5,0
+A|Material_484.001,material,ShaderNodeTree,遊戲網格,4,4,4,0
+A|Material_485.001,material,ShaderNodeTree,未用備用材質,5,5,5,0
+A|Material_486.001,material,ShaderNodeTree,未用備用材質,4,4,4,0
+A|Material_487.001,material,ShaderNodeTree,未用備用材質,5,5,5,0
+A|Material_488.001,material,ShaderNodeTree,未用備用材質,5,5,5,0
+A|Material_489.001,material,ShaderNodeTree,未用備用材質,4,4,4,0
+A|Material_49,material,ShaderNodeTree,未用備用材質,2,1,2,0
+A|Material_490.001,material,ShaderNodeTree,未用備用材質,4,4,4,0
+A|Material_491.001,material,ShaderNodeTree,未用備用材質,4,4,4,0
+A|Material_492.001,material,ShaderNodeTree,遊戲網格,4,4,4,0
+A|Material_493,material,ShaderNodeTree,未用備用材質,7,8,7,0
+A|Material_494,material,ShaderNodeTree,未用備用材質,5,6,5,0
+A|Material_495,material,ShaderNodeTree,未用備用材質,3,2,3,0
+A|Material_496,material,ShaderNodeTree,遊戲網格,7,6,7,0
+A|Material_497,material,ShaderNodeTree,遊戲網格,2,1,2,0
+A|Material_498.001,material,ShaderNodeTree,遊戲網格,5,5,5,0
+A|Material_498.002,material,ShaderNodeTree,未用備用材質,5,5,5,0
+A|Material_498.003,material,ShaderNodeTree,未用備用材質,5,5,5,0
+A|Material_498.004,material,ShaderNodeTree,未用備用材質,5,5,5,0
+A|Material_498.005,material,ShaderNodeTree,未用備用材質,5,5,5,0
+A|Material_498.006,material,ShaderNodeTree,未用備用材質,5,5,5,0
+A|Material_498.007,material,ShaderNodeTree,未用備用材質,5,5,5,0
+A|Material_498.008,material,ShaderNodeTree,未用備用材質,5,5,5,0
+A|Material_498.009,material,ShaderNodeTree,未用備用材質,5,5,5,0
+A|Material_498.010,material,ShaderNodeTree,未用備用材質,5,5,5,0
+A|Material_498.011,material,ShaderNodeTree,未用備用材質,5,5,5,0
+A|Material_498.012,material,ShaderNodeTree,未用備用材質,5,5,5,0
+A|Material_498.013,material,ShaderNodeTree,未用備用材質,5,5,5,0
+A|Material_498.014,material,ShaderNodeTree,未用備用材質,5,5,5,0
+A|Material_498.015,material,ShaderNodeTree,未用備用材質,5,5,5,0
+A|Material_498.016,material,ShaderNodeTree,未用備用材質,5,5,5,0
+A|Material_498.017,material,ShaderNodeTree,未用備用材質,5,5,5,0
+A|Material_498.018,material,ShaderNodeTree,未用備用材質,5,5,5,0
+A|Material_498.019,material,ShaderNodeTree,未用備用材質,5,5,5,0
+A|Material_498.020,material,ShaderNodeTree,未用備用材質,5,5,5,0
+A|Material_498.021,material,ShaderNodeTree,未用備用材質,5,5,5,0
+A|Material_498.022,material,ShaderNodeTree,未用備用材質,5,5,5,0
+A|Material_498.023,material,ShaderNodeTree,未用備用材質,5,5,5,0
+A|Material_498.024,material,ShaderNodeTree,未用備用材質,5,5,5,0
+A|Material_498.025,material,ShaderNodeTree,未用備用材質,5,5,5,0
+A|Material_498.026,material,ShaderNodeTree,未用備用材質,5,5,5,0
+A|Material_498.027,material,ShaderNodeTree,未用備用材質,5,5,5,0
+A|Material_498.028,material,ShaderNodeTree,未用備用材質,5,5,5,0
+A|Material_498.029,material,ShaderNodeTree,未用備用材質,5,5,5,0
+A|Material_498.030,material,ShaderNodeTree,未用備用材質,5,5,5,0
+A|Material_498.031,material,ShaderNodeTree,未用備用材質,5,5,5,0
+A|Material_498.032,material,ShaderNodeTree,未用備用材質,5,5,5,0
+A|Material_498.033,material,ShaderNodeTree,未用備用材質,5,5,5,0
+A|Material_498.034,material,ShaderNodeTree,未用備用材質,5,5,5,0
+A|Material_498.035,material,ShaderNodeTree,未用備用材質,5,5,5,0
+A|Material_498.036,material,ShaderNodeTree,未用備用材質,5,5,5,0
+A|Material_498.037,material,ShaderNodeTree,未用備用材質,5,5,5,0
+A|Material_498.038,material,ShaderNodeTree,未用備用材質,5,5,5,0
+A|Material_498.039,material,ShaderNodeTree,未用備用材質,5,5,5,0
+A|Material_498.040,material,ShaderNodeTree,未用備用材質,5,5,5,0
+A|Material_498.041,material,ShaderNodeTree,未用備用材質,5,5,5,0
+A|Material_498.042,material,ShaderNodeTree,未用備用材質,5,5,5,0
+A|Material_498.043,material,ShaderNodeTree,未用備用材質,5,5,5,0
+A|Material_498.044,material,ShaderNodeTree,未用備用材質,5,5,5,0
+A|Material_498.045,material,ShaderNodeTree,未用備用材質,5,5,5,0
+A|Material_498.046,material,ShaderNodeTree,未用備用材質,5,5,5,0
+A|Material_498.047,material,ShaderNodeTree,未用備用材質,5,5,5,0
+A|Material_498.048,material,ShaderNodeTree,未用備用材質,5,5,5,0
+A|Material_498.049,material,ShaderNodeTree,未用備用材質,5,5,5,0
+A|Material_498.050,material,ShaderNodeTree,未用備用材質,5,5,5,0
+A|Material_498.051,material,ShaderNodeTree,未用備用材質,5,5,5,0
+A|Material_498.052,material,ShaderNodeTree,未用備用材質,5,5,5,0
+A|Material_498.053,material,ShaderNodeTree,未用備用材質,5,5,5,0
+A|Material_498.054,material,ShaderNodeTree,未用備用材質,5,5,5,0
+A|Material_498.055,material,ShaderNodeTree,未用備用材質,5,5,5,0
+A|Material_498.056,material,ShaderNodeTree,未用備用材質,5,5,5,0
+A|Material_498.057,material,ShaderNodeTree,未用備用材質,5,5,5,0
+A|Material_498.058,material,ShaderNodeTree,未用備用材質,5,5,5,0
+A|Material_498.059,material,ShaderNodeTree,未用備用材質,5,5,5,0
+A|Material_498.060,material,ShaderNodeTree,未用備用材質,5,5,5,0
+A|Material_498.061,material,ShaderNodeTree,未用備用材質,5,5,5,0
+A|Material_498.062,material,ShaderNodeTree,未用備用材質,5,5,5,0
+A|Material_498.063,material,ShaderNodeTree,未用備用材質,5,5,5,0
+A|Material_498.064,material,ShaderNodeTree,未用備用材質,5,5,5,0
+A|Material_498.065,material,ShaderNodeTree,未用備用材質,5,5,5,0
+A|Material_498.066,material,ShaderNodeTree,未用備用材質,5,5,5,0
+A|Material_498.067,material,ShaderNodeTree,未用備用材質,5,5,5,0
+A|Material_498.068,material,ShaderNodeTree,未用備用材質,5,5,5,0
+A|Material_498.069,material,ShaderNodeTree,未用備用材質,5,5,5,0
+A|Material_498.070,material,ShaderNodeTree,未用備用材質,5,5,5,0
+A|Material_498.071,material,ShaderNodeTree,未用備用材質,5,5,5,0
+A|Material_498.072,material,ShaderNodeTree,未用備用材質,5,5,5,0
+A|Material_498.073,material,ShaderNodeTree,未用備用材質,5,5,5,0
+A|Material_498.074,material,ShaderNodeTree,未用備用材質,5,5,5,0
+A|Material_498.075,material,ShaderNodeTree,未用備用材質,5,5,5,0
+A|Material_498.076,material,ShaderNodeTree,未用備用材質,5,5,5,0
+A|Material_498.077,material,ShaderNodeTree,未用備用材質,5,5,5,0
+A|Material_498.078,material,ShaderNodeTree,未用備用材質,5,5,5,0
+A|Material_498.079,material,ShaderNodeTree,未用備用材質,5,5,5,0
+A|Material_498.080,material,ShaderNodeTree,未用備用材質,5,5,5,0
+A|Material_498.081,material,ShaderNodeTree,未用備用材質,5,5,5,0
+A|Material_498.082,material,ShaderNodeTree,未用備用材質,5,5,5,0
+A|Material_498.083,material,ShaderNodeTree,未用備用材質,5,5,5,0
+A|Material_498.084,material,ShaderNodeTree,未用備用材質,5,5,5,0
+A|Material_498.085,material,ShaderNodeTree,未用備用材質,5,5,5,0
+A|Material_498.086,material,ShaderNodeTree,未用備用材質,5,5,5,0
+A|Material_498.087,material,ShaderNodeTree,未用備用材質,5,5,5,0
+A|Material_498.088,material,ShaderNodeTree,未用備用材質,5,5,5,0
+A|Material_498.089,material,ShaderNodeTree,未用備用材質,5,5,5,0
+A|Material_498.090,material,ShaderNodeTree,遊戲網格,5,5,5,0
+A|Material_499,material,ShaderNodeTree,未用備用材質,2,1,2,0
+A|Material_5,material,ShaderNodeTree,未用備用材質,2,1,2,0
+A|Material_50,material,ShaderNodeTree,未用備用材質,2,1,2,0
+A|Material_500,material,ShaderNodeTree,未用備用材質,2,1,2,0
+A|Material_501,material,ShaderNodeTree,未用備用材質,2,1,2,0
+A|Material_502.001,material,ShaderNodeTree,遊戲網格,4,4,4,0
+A|Material_502.002,material,ShaderNodeTree,未用備用材質,4,4,4,0
+A|Material_502.003,material,ShaderNodeTree,遊戲網格,4,4,4,0
+A|Material_502.004,material,ShaderNodeTree,未用備用材質,4,4,4,0
+A|Material_503,material,ShaderNodeTree,遊戲網格,3,2,3,0
+A|Material_504,material,ShaderNodeTree,未用備用材質,2,1,2,0
+A|Material_505,material,ShaderNodeTree,未用備用材質,2,1,2,0
+A|Material_506,material,ShaderNodeTree,未用備用材質,3,2,3,0
+A|Material_507,material,ShaderNodeTree,未用備用材質,3,2,3,0
+A|Material_508,material,ShaderNodeTree,未用備用材質,2,1,2,0
+A|Material_509,material,ShaderNodeTree,未用備用材質,2,1,2,0
+A|Material_51,material,ShaderNodeTree,未用備用材質,2,1,2,0
+A|Material_510,material,ShaderNodeTree,未用備用材質,2,1,2,0
+A|Material_511,material,ShaderNodeTree,未用備用材質,2,1,2,0
+A|Material_512,material,ShaderNodeTree,未用備用材質,2,1,2,0
+A|Material_513,material,ShaderNodeTree,未用備用材質,2,1,2,0
+A|Material_514,material,ShaderNodeTree,未用備用材質,2,1,2,0
+A|Material_515,material,ShaderNodeTree,未用備用材質,2,1,2,0
+A|Material_516,material,ShaderNodeTree,未用備用材質,2,1,2,0
+A|Material_517,material,ShaderNodeTree,未用備用材質,2,1,2,0
+A|Material_518,material,ShaderNodeTree,未用備用材質,2,1,2,0
+A|Material_519,material,ShaderNodeTree,未用備用材質,2,1,2,0
+A|Material_52,material,ShaderNodeTree,未用備用材質,2,1,2,0
+A|Material_520,material,ShaderNodeTree,未用備用材質,2,1,2,0
+A|Material_521,material,ShaderNodeTree,未用備用材質,2,1,2,0
+A|Material_522.001,material,ShaderNodeTree,未用備用材質,5,5,5,0
+A|Material_523.001,material,ShaderNodeTree,未用備用材質,6,8,6,0
+A|Material_523.002,material,ShaderNodeTree,未用備用材質,4,4,4,0
+A|Material_523.003,material,ShaderNodeTree,未用備用材質,4,4,4,0
+A|Material_523.004,material,ShaderNodeTree,未用備用材質,4,4,4,0
+A|Material_524.001,material,ShaderNodeTree,未用備用材質,5,5,5,0
+A|Material_53,material,ShaderNodeTree,未用備用材質,2,1,2,0
+A|Material_530,material,ShaderNodeTree,遊戲網格,22,25,22,0
+A|Material_531,material,ShaderNodeTree,遊戲網格,25,29,25,0
+A|Material_532,material,ShaderNodeTree,遊戲網格,2,1,2,0
+A|Material_534,material,ShaderNodeTree,未用備用材質,3,2,3,0
+A|Material_535,material,ShaderNodeTree,遊戲網格,2,1,2,0
+A|Material_536,material,ShaderNodeTree,未用備用材質,2,1,2,0
+A|Material_54,material,ShaderNodeTree,未用備用材質,2,1,2,0
+A|Material_546,material,ShaderNodeTree,未用備用材質,5,4,5,0
+A|Material_55,material,ShaderNodeTree,遊戲網格,2,1,2,0
+A|Material_56,material,ShaderNodeTree,未用備用材質,2,1,2,0
+A|Material_57,material,ShaderNodeTree,未用備用材質,2,1,2,0
+A|Material_6,material,ShaderNodeTree,未用備用材質,2,1,2,0
+A|Material_61,material,ShaderNodeTree,未用備用材質,2,1,2,0
+A|Material_62,material,ShaderNodeTree,未用備用材質,2,1,2,0
+A|Material_63,material,ShaderNodeTree,未用備用材質,2,1,2,0
+A|Material_64,material,ShaderNodeTree,未用備用材質,2,1,2,0
+A|Material_65,material,ShaderNodeTree,未用備用材質,2,1,2,0
+A|Material_66,material,ShaderNodeTree,遊戲網格,2,1,2,0
+A|Material_67,material,ShaderNodeTree,未用備用材質,2,1,2,0
+A|Material_68,material,ShaderNodeTree,未用備用材質,2,1,2,0
+A|Material_69,material,ShaderNodeTree,未用備用材質,2,1,2,0
+A|Material_7,material,ShaderNodeTree,未用備用材質,2,1,2,0
+A|Material_70,material,ShaderNodeTree,未用備用材質,2,1,2,0
+A|Material_71,material,ShaderNodeTree,未用備用材質,2,1,2,0
+A|Material_72,material,ShaderNodeTree,未用備用材質,2,1,2,0
+A|Material_73,material,ShaderNodeTree,未用備用材質,2,1,2,0
+A|Material_74,material,ShaderNodeTree,未用備用材質,2,1,2,0
+A|Material_75,material,ShaderNodeTree,遊戲網格,3,2,3,0
+A|Material_75.001,material,ShaderNodeTree,未用備用材質,5,5,5,0
+A|Material_75.002,material,ShaderNodeTree,未用備用材質,5,5,5,0
+A|Material_75.003,material,ShaderNodeTree,未用備用材質,5,5,5,0
+A|Material_75.004,material,ShaderNodeTree,未用備用材質,5,5,5,0
+A|Material_75.005,material,ShaderNodeTree,未用備用材質,5,5,5,0
+A|Material_75.006,material,ShaderNodeTree,未用備用材質,5,5,5,0
+A|Material_75.008,material,ShaderNodeTree,未用備用材質,5,5,5,0
+A|Material_75.009,material,ShaderNodeTree,未用備用材質,5,5,5,0
+A|Material_75.010,material,ShaderNodeTree,未用備用材質,5,5,5,0
+A|Material_75.011,material,ShaderNodeTree,未用備用材質,5,5,5,0
+A|Material_75.015,material,ShaderNodeTree,未用備用材質,5,5,5,0
+A|Material_75.032,material,ShaderNodeTree,未用備用材質,5,5,5,0
+A|Material_76,material,ShaderNodeTree,未用備用材質,2,1,2,0
+A|Material_77,material,ShaderNodeTree,未用備用材質,2,1,2,0
+A|Material_78,material,ShaderNodeTree,未用備用材質,2,1,2,0
+A|Material_79,material,ShaderNodeTree,未用備用材質,2,1,2,0
+A|Material_8,material,ShaderNodeTree,遊戲網格,2,1,2,0
+A|Material_80,material,ShaderNodeTree,未用備用材質,2,1,2,0
+A|Material_81,material,ShaderNodeTree,未用備用材質,2,1,2,0
+A|Material_82,material,ShaderNodeTree,未用備用材質,2,1,2,0
+A|Material_83,material,ShaderNodeTree,未用備用材質,2,1,2,0
+A|Material_84,material,ShaderNodeTree,未用備用材質,2,1,2,0
+A|Material_85,material,ShaderNodeTree,未用備用材質,2,1,2,0
+A|Material_86,material,ShaderNodeTree,遊戲網格,2,1,2,0
+A|Material_87,material,ShaderNodeTree,未用備用材質,2,1,2,0
+A|Material_88,material,ShaderNodeTree,未用備用材質,2,1,2,0
+A|Material_89,material,ShaderNodeTree,未用備用材質,2,1,2,0
+A|Material_9,material,ShaderNodeTree,遊戲網格,2,1,2,0
+A|Material_90,material,ShaderNodeTree,未用備用材質,2,1,2,0
+A|Material_91,material,ShaderNodeTree,未用備用材質,2,1,2,0
+A|Material_92,material,ShaderNodeTree,遊戲網格,2,1,2,0
+A|Material_93,material,ShaderNodeTree,未用備用材質,2,1,2,0
+A|Material_94,material,ShaderNodeTree,未用備用材質,2,1,2,0
+A|Material_95,material,ShaderNodeTree,未用備用材質,2,1,2,0
+A|Material_96,material,ShaderNodeTree,遊戲網格,2,1,2,0
+A|Material_97,material,ShaderNodeTree,未用備用材質,2,1,2,0
+A|Material_98,material,ShaderNodeTree,遊戲網格,2,1,2,0
+A|Material_99,material,ShaderNodeTree,未用備用材質,2,1,2,0
+A|North spring limestone • Color,material,ShaderNodeTree,遊戲網格,70,91,69,0
+A|Oxide red pool coping,material,ShaderNodeTree,未用備用材質,2,1,2,0
+A|Oxidised iron fittings,material,ShaderNodeTree,未用備用材質,3,2,3,0
+A|Sandstone • Color,material,ShaderNodeTree,遊戲網格,113,155,113,0
+A|Sunlit capstone,material,ShaderNodeTree,未用備用材質,2,1,2,0
+A|Village water / foam,material,ShaderNodeTree,未用備用材質,4,4,4,0
+A|Village water / foam.001,material,ShaderNodeTree,未用備用材質,2,1,2,0
+A|Village water / foam.002,material,ShaderNodeTree,未用備用材質,2,1,2,0
+A|Village water / foam.003,material,ShaderNodeTree,未用備用材質,2,1,2,0
+A|Village water / foam.004,material,ShaderNodeTree,未用備用材質,3,2,3,0
+A|Village water / foam.005,material,ShaderNodeTree,未用備用材質,3,3,3,0
+A|Village water / foam.006,material,ShaderNodeTree,未用備用材質,4,4,4,0
+A|Village water / glint,material,ShaderNodeTree,未用備用材質,3,2,3,0
+A|Village water / glint.001,material,ShaderNodeTree,未用備用材質,4,4,4,0
+A|Village water / lake,material,ShaderNodeTree,未用備用材質,7,6,7,0
+A|Village water / paddy,material,ShaderNodeTree,未用備用材質,3,2,3,0
+A|Village water / pond,material,ShaderNodeTree,未用備用材質,3,2,3,0
+A|Village water / pond.001,material,ShaderNodeTree,未用備用材質,3,2,3,0
+A|Village water / pond.002,material,ShaderNodeTree,未用備用材質,6,5,6,0
+A|Village water / pool,material,ShaderNodeTree,未用備用材質,4,3,4,0
+A|Village water / pool.001,material,ShaderNodeTree,未用備用材質,4,3,4,0
+A|Village water / pool.002,material,ShaderNodeTree,未用備用材質,2,1,2,0
+A|Village water / pool.003,material,ShaderNodeTree,未用備用材質,3,2,3,0
+A|Village water / pool.004,material,ShaderNodeTree,未用備用材質,6,5,6,0
+A|Village water / pool.005,material,ShaderNodeTree,未用備用材質,3,2,3,0
+A|Village water / spill,material,ShaderNodeTree,未用備用材質,4,4,4,0
+A|Village water / spill.001,material,ShaderNodeTree,未用備用材質,4,4,4,0
+A|Village water / stream,material,ShaderNodeTree,未用備用材質,4,3,4,0
+A|Village water / stream.001,material,ShaderNodeTree,未用備用材質,4,4,4,0
+A|Village water / stream.002,material,ShaderNodeTree,未用備用材質,2,1,2,0
+A|Village water / stream.003,material,ShaderNodeTree,未用備用材質,2,1,2,0
+A|Village water / stream.004,material,ShaderNodeTree,未用備用材質,2,1,2,0
+A|Village water / stream.005,material,ShaderNodeTree,未用備用材質,2,1,2,0
+A|Village water / stream.006,material,ShaderNodeTree,未用備用材質,2,1,2,0
+A|Village water / stream.007,material,ShaderNodeTree,未用備用材質,2,1,2,0
+A|Village water / stream.008,material,ShaderNodeTree,未用備用材質,2,1,2,0
+A|Village water / stream.009,material,ShaderNodeTree,未用備用材質,2,1,2,0
+A|Village water / stream.010,material,ShaderNodeTree,未用備用材質,3,2,3,0
+A|Village water / stream.011,material,ShaderNodeTree,未用備用材質,4,4,4,0
+A|Village water / stream.012,material,ShaderNodeTree,未用備用材質,4,4,4,0
+A|Village water / stream.013,material,ShaderNodeTree,未用備用材質,4,4,4,0
+A|Village water / stream.014,material,ShaderNodeTree,未用備用材質,4,4,4,0
+A|Village water / stream.015,material,ShaderNodeTree,未用備用材質,4,4,4,0
+A|Village water / stream.016,material,ShaderNodeTree,未用備用材質,4,4,4,0
+A|Warm checker paving,material,ShaderNodeTree,遊戲網格,3,2,3,0
+A|Wayside huts_Plinth,material,ShaderNodeTree,未用備用材質,3,2,3,0
+A|Wayside huts_Props,material,ShaderNodeTree,未用備用材質,3,2,3,0
+A|Wayside huts_ThatchRoof,material,ShaderNodeTree,未用備用材質,5,6,5,0
+A|Wayside huts_TimberFrame,material,ShaderNodeTree,未用備用材質,3,2,3,0
+A|Wayside huts_Wall,material,ShaderNodeTree,未用備用材質,3,2,3,0
+A|Weathered taupe granite,material,ShaderNodeTree,未用備用材質,2,1,2,0
+A|Weathered washed campus concrete,material,ShaderNodeTree,未用備用材質,5,4,5,0
+A|Weathered washed campus concrete.001,material,ShaderNodeTree,未用備用材質,5,4,5,0
+A|Weathered washed campus concrete.002,material,ShaderNodeTree,未用備用材質,5,4,5,0
+A|West falls limestone • Color,material,ShaderNodeTree,遊戲網格,360,453,359,0
+Hidden_Village_Derived_LOD|AW4_Wet_Grass.001,group,ShaderNodeTree,現用原材質引用，著色器轉譯,87,111,79,0
+Hidden_Village_Derived_LOD|AW_RainSurface.001,group,ShaderNodeTree,現用原材質引用，著色器轉譯,35,42,35,0
+Hidden_Village_Derived_LOD|B42 · bamboo · .gs_pl1_img.032,material,ShaderNodeTree,遊戲網格,10,10,10,0
+Hidden_Village_Derived_LOD|B42 · crop · .gs_pl1_img.032,material,ShaderNodeTree,遊戲網格,10,10,10,0
+Hidden_Village_Derived_LOD|B42 · crop · .gs_pl1_img.178,material,ShaderNodeTree,遊戲網格,10,10,10,0
+Hidden_Village_Derived_LOD|B42 · fern · .gs_pl1_img.141,material,ShaderNodeTree,遊戲網格,14,17,14,0
+Hidden_Village_Derived_LOD|B42 · flower · .gs_pl1_img.149,material,ShaderNodeTree,遊戲網格,12,13,12,0
+Hidden_Village_Derived_LOD|B42 · flower · .gs_pl1_img.159,material,ShaderNodeTree,遊戲網格,12,13,12,0
+Hidden_Village_Derived_LOD|B42 · flower · pigment,material,ShaderNodeTree,遊戲網格,7,8,7,0
+Hidden_Village_Derived_LOD|B42 · grain · .gs_pl1_img.156,material,ShaderNodeTree,遊戲網格,10,10,10,0
+Hidden_Village_Derived_LOD|B42 · grain · .gs_pl1_img.171,material,ShaderNodeTree,遊戲網格,10,10,10,0
+Hidden_Village_Derived_LOD|B42 · ground · .gs_pl1_img.050,material,ShaderNodeTree,遊戲網格,19,21,19,0
+Hidden_Village_Derived_LOD|B42 · herb · .gs_pl1_img.002,material,ShaderNodeTree,遊戲網格,12,13,12,0
+Hidden_Village_Derived_LOD|B42 · herb · .gs_pl1_img.036,material,ShaderNodeTree,遊戲網格,12,13,12,0
+Hidden_Village_Derived_LOD|B42 · herb · .gs_pl1_img.050,material,ShaderNodeTree,遊戲網格,12,13,12,0
+Hidden_Village_Derived_LOD|B42 · herb · .gs_pl1_img.156,material,ShaderNodeTree,遊戲網格,12,13,12,0
+Hidden_Village_Derived_LOD|B42 · herb · .gs_pl1_img.203,material,ShaderNodeTree,遊戲網格,12,13,12,0
+Hidden_Village_Derived_LOD|B42 · herb · .gs_pl1_img.227,material,ShaderNodeTree,遊戲網格,12,13,12,0
+Hidden_Village_Derived_LOD|B42 · herb · pigment,material,ShaderNodeTree,遊戲網格,7,8,7,0
+Hidden_Village_Derived_LOD|B42 · plume · .gs_pl1_img.156,material,ShaderNodeTree,遊戲網格,10,10,10,0
+Hidden_Village_Derived_LOD|B42 · reed · .gs_pl1_img.050,material,ShaderNodeTree,遊戲網格,10,10,10,0
+Hidden_Village_Derived_LOD|B42 · reed · .gs_pl1_img.156,material,ShaderNodeTree,遊戲網格,10,10,10,0
+Hidden_Village_Derived_LOD|B42 · reed · .gs_pl1_img.169,material,ShaderNodeTree,遊戲網格,10,10,10,0
+Hidden_Village_Derived_LOD|B42 · silver · .gs_pl1_img.156,material,ShaderNodeTree,遊戲網格,10,10,10,0
+Hidden_Village_Derived_LOD|B42 · tea · .gs_pl1_img.102,material,ShaderNodeTree,遊戲網格,14,17,14,0
+Hidden_Village_Derived_LOD|B42 · tea · pigment,material,ShaderNodeTree,遊戲網格,8,9,8,0
+Hidden_Village_Nature_Bank|.gs_autumn_dead_leaves_01.001,material,ShaderNodeTree,未用備用材質,13,15,13,0
+Hidden_Village_Nature_Bank|.gs_autumn_dead_leaves_02.001,material,ShaderNodeTree,未用備用材質,13,15,13,0
+Hidden_Village_Nature_Bank|.gs_autumn_dead_leaves_03.001,material,ShaderNodeTree,遊戲網格,13,15,13,0
+Hidden_Village_Nature_Bank|.gs_autumn_leaves,material,ShaderNodeTree,未用備用材質,11,14,11,0
+Hidden_Village_Nature_Bank|.gs_autumn_plant_a_branch.001,material,ShaderNodeTree,未用備用材質,10,11,10,0
+Hidden_Village_Nature_Bank|.gs_autumn_plant_a_petal.001,material,ShaderNodeTree,未用備用材質,12,13,12,0
+Hidden_Village_Nature_Bank|.gs_autumn_plant_a_stem.001,material,ShaderNodeTree,未用備用材質,2,1,2,0
+Hidden_Village_Nature_Bank|.gs_bark_02,material,ShaderNodeTree,未用備用材質,9,10,9,0
+Hidden_Village_Nature_Bank|.gs_bark_02.001,material,ShaderNodeTree,未用備用材質,28,33,28,0
+Hidden_Village_Nature_Bank|.gs_bark_autumn,material,ShaderNodeTree,未用備用材質,28,33,11,0
+Hidden_Village_Nature_Bank|.gs_bark_autumn.001,material,ShaderNodeTree,遊戲網格,28,33,11,0
+Hidden_Village_Nature_Bank|.gs_bark_bush,material,ShaderNodeTree,未用備用材質,29,34,29,0
+Hidden_Village_Nature_Bank|.gs_bush_leaf.001,material,ShaderNodeTree,未用備用材質,17,16,17,0
+Hidden_Village_Nature_Bank|.gs_clover_leave_01.001,material,ShaderNodeTree,未用備用材質,16,18,16,0
+Hidden_Village_Nature_Bank|.gs_conifer_branch.006,material,ShaderNodeTree,未用備用材質,14,16,14,0
+Hidden_Village_Nature_Bank|.gs_conifer_bush_01.001,material,ShaderNodeTree,未用備用材質,13,15,13,0
+Hidden_Village_Nature_Bank|.gs_conifer_bush_02.003,material,ShaderNodeTree,未用備用材質,13,15,13,0
+Hidden_Village_Nature_Bank|.gs_dandelion_01_head_yellow.001,material,ShaderNodeTree,未用備用材質,5,5,5,0
+Hidden_Village_Nature_Bank|.gs_dandelion_01_leaves.001,material,ShaderNodeTree,未用備用材質,13,15,13,0
+Hidden_Village_Nature_Bank|.gs_dandelion_01_leaves.002,material,ShaderNodeTree,遊戲網格,14,17,14,0
+Hidden_Village_Nature_Bank|.gs_dandelion_01_pollen.001,material,ShaderNodeTree,未用備用材質,2,1,2,0
+Hidden_Village_Nature_Bank|.gs_dead_leaves.001,material,ShaderNodeTree,未用備用材質,10,12,10,0
+Hidden_Village_Nature_Bank|.gs_deciduous_bush_a_leaves.002,material,ShaderNodeTree,未用備用材質,16,20,16,0
+Hidden_Village_Nature_Bank|.gs_dry_leaves,material,ShaderNodeTree,未用備用材質,7,9,7,0
+Hidden_Village_Nature_Bank|.gs_dryland_clump_bush.001,material,ShaderNodeTree,未用備用材質,14,15,14,0
+Hidden_Village_Nature_Bank|.gs_dryland_field.001,material,ShaderNodeTree,未用備用材質,15,16,15,0
+Hidden_Village_Nature_Bank|.gs_dryland_thin.002,material,ShaderNodeTree,未用備用材質,8,8,8,0
+Hidden_Village_Nature_Bank|.gs_flower_petal,material,ShaderNodeTree,遊戲網格,8,10,8,0
+Hidden_Village_Nature_Bank|.gs_flowers_01_petal.001,material,ShaderNodeTree,未用備用材質,11,10,11,0
+Hidden_Village_Nature_Bank|.gs_flowers_01_pollen,material,ShaderNodeTree,未用備用材質,5,4,5,0
+Hidden_Village_Nature_Bank|.gs_forest_clover.001,material,ShaderNodeTree,未用備用材質,12,14,12,0
+Hidden_Village_Nature_Bank|.gs_forest_dead_leaves.001,material,ShaderNodeTree,未用備用材質,30,35,30,0
+Hidden_Village_Nature_Bank|.gs_forest_ferns_a.001,material,ShaderNodeTree,遊戲網格,26,31,26,0
+Hidden_Village_Nature_Bank|.gs_forest_ferns_b.001,material,ShaderNodeTree,遊戲網格,25,30,25,0
+Hidden_Village_Nature_Bank|.gs_forest_young_a_leaves.001,material,ShaderNodeTree,未用備用材質,24,32,24,0
+Hidden_Village_Nature_Bank|.gs_forest_young_stem.001,material,ShaderNodeTree,未用備用材質,9,9,9,0
+Hidden_Village_Nature_Bank|.gs_grass_01.002,material,ShaderNodeTree,遊戲網格,33,39,33,0
+Hidden_Village_Nature_Bank|.gs_grass_2,material,ShaderNodeTree,遊戲網格,6,7,6,0
+Hidden_Village_Nature_Bank|.gs_grass__06,material,ShaderNodeTree,未用備用材質,20,25,15,0
+Hidden_Village_Nature_Bank|.gs_grass__dead_02,material,ShaderNodeTree,遊戲網格,20,25,20,0
+Hidden_Village_Nature_Bank|.gs_grass__dryland,material,ShaderNodeTree,遊戲網格,20,25,19,0
+Hidden_Village_Nature_Bank|.gs_grass__dryland.001,material,ShaderNodeTree,遊戲網格,20,25,19,0
+Hidden_Village_Nature_Bank|.gs_grass_duo.001,material,ShaderNodeTree,遊戲網格,34,38,32,0
+Hidden_Village_Nature_Bank|.gs_grass_flower,material,ShaderNodeTree,未用備用材質,6,8,6,0
+Hidden_Village_Nature_Bank|.gs_leaf_set,material,ShaderNodeTree,遊戲網格,8,11,8,0
+Hidden_Village_Nature_Bank|.gs_moss_2,material,ShaderNodeTree,未用備用材質,6,7,6,0
+Hidden_Village_Nature_Bank|.gs_moss_2.001,material,ShaderNodeTree,未用備用材質,6,7,6,0
+Hidden_Village_Nature_Bank|.gs_nettle-basecolor.001,material,ShaderNodeTree,未用備用材質,11,14,11,0
+Hidden_Village_Nature_Bank|.gs_nettle_stem.001,material,ShaderNodeTree,未用備用材質,19,19,19,0
+Hidden_Village_Nature_Bank|.gs_paperwhite_leaf,material,ShaderNodeTree,遊戲網格,21,24,19,0
+Hidden_Village_Nature_Bank|.gs_poppy_pollen.001,material,ShaderNodeTree,遊戲網格,4,3,2,0
+Hidden_Village_Nature_Bank|.gs_r1,material,ShaderNodeTree,未用備用材質,4,3,4,0
+Hidden_Village_Nature_Bank|.gs_r1.001,material,ShaderNodeTree,未用備用材質,4,3,4,0
+Hidden_Village_Nature_Bank|.gs_r1_mossy,material,ShaderNodeTree,未用備用材質,11,10,11,0
+Hidden_Village_Nature_Bank|.gs_r2,material,ShaderNodeTree,未用備用材質,4,3,4,0
+Hidden_Village_Nature_Bank|.gs_r2.001,material,ShaderNodeTree,未用備用材質,4,3,4,0
+Hidden_Village_Nature_Bank|.gs_r2.002,material,ShaderNodeTree,未用備用材質,4,3,4,0
+Hidden_Village_Nature_Bank|.gs_r2_mossy,material,ShaderNodeTree,未用備用材質,11,10,11,0
+Hidden_Village_Nature_Bank|.gs_r3,material,ShaderNodeTree,未用備用材質,4,3,4,0
+Hidden_Village_Nature_Bank|.gs_r3_mossy,material,ShaderNodeTree,未用備用材質,11,10,11,0
+Hidden_Village_Nature_Bank|.gs_rock_big,material,ShaderNodeTree,未用備用材質,4,3,4,0
+Hidden_Village_Nature_Bank|.gs_rock_big_mossy,material,ShaderNodeTree,未用備用材質,11,10,11,0
+Hidden_Village_Nature_Bank|.gs_rockplain_clover_creeper_leaves.001,material,ShaderNodeTree,未用備用材質,12,16,9,0
+Hidden_Village_Nature_Bank|.gs_rockplain_clover_creeper_leaves.002,material,ShaderNodeTree,遊戲網格,13,18,11,0
+Hidden_Village_Nature_Bank|.gs_rockplain_clover_creeper_stem.001,material,ShaderNodeTree,遊戲網格,6,4,5,0
+Hidden_Village_Nature_Bank|.gs_rockplain_clover_creeper_stem.002,material,ShaderNodeTree,遊戲網格,6,4,5,0
+Hidden_Village_Nature_Bank|.gs_rockplain_fuchsia_flower.001,material,ShaderNodeTree,未用備用材質,12,13,12,0
+Hidden_Village_Nature_Bank|.gs_rockplain_fuchsia_leaves.002,material,ShaderNodeTree,未用備用材質,14,21,14,0
+Hidden_Village_Nature_Bank|.gs_rockplain_fuchsia_stem.002,material,ShaderNodeTree,未用備用材質,4,3,4,0
+Hidden_Village_Nature_Bank|.gs_rockplain_moss_medium.001,material,ShaderNodeTree,未用備用材質,17,18,17,0
+Hidden_Village_Nature_Bank|.gs_rosemary_1_bark.001,material,ShaderNodeTree,未用備用材質,6,5,6,0
+Hidden_Village_Nature_Bank|.gs_seedling_01,material,ShaderNodeTree,未用備用材質,12,16,12,0
+Hidden_Village_Nature_Bank|.gs_seedling_01_stem,material,ShaderNodeTree,未用備用材質,6,4,5,0
+Hidden_Village_Nature_Bank|.gs_seedling_02,material,ShaderNodeTree,未用備用材質,19,23,19,0
+Hidden_Village_Nature_Bank|.gs_seedling_02_stem,material,ShaderNodeTree,未用備用材質,10,10,10,0
+Hidden_Village_Nature_Bank|.gs_stem_01,material,ShaderNodeTree,未用備用材質,4,3,4,0
+Hidden_Village_Nature_Bank|.gs_stem_01.001,material,ShaderNodeTree,未用備用材質,4,3,4,0
+Hidden_Village_Nature_Bank|.gs_translucency.000,group,ShaderNodeTree,未由現用材質輸出連接,9,15,9,0
+Hidden_Village_Nature_Bank|.gs_translucency.001,group,ShaderNodeTree,未由現用材質輸出連接,7,11,7,0
+Hidden_Village_Nature_Bank|.gs_translucency.002,group,ShaderNodeTree,未由現用材質輸出連接,7,11,7,0
+Hidden_Village_Nature_Bank|.gs_translucency.003,group,ShaderNodeTree,未由現用材質輸出連接,9,15,9,0
+Hidden_Village_Nature_Bank|.gs_translucency.004,group,ShaderNodeTree,未由現用材質輸出連接,9,15,9,0
+Hidden_Village_Nature_Bank|.gs_translucency.007,group,ShaderNodeTree,未由現用材質輸出連接,7,11,7,0
+Hidden_Village_Nature_Bank|.gs_translucency.008,group,ShaderNodeTree,現用原材質引用，著色器轉譯,7,11,7,0
+Hidden_Village_Nature_Bank|.gs_translucency.009,group,ShaderNodeTree,未由現用材質輸出連接,7,11,7,0
+Hidden_Village_Nature_Bank|.gs_translucency.010,group,ShaderNodeTree,未由現用材質輸出連接,7,11,7,0
+Hidden_Village_Nature_Bank|.gs_translucency.011,group,ShaderNodeTree,未由現用材質輸出連接,7,11,7,0
+Hidden_Village_Nature_Bank|.gs_translucency.012,group,ShaderNodeTree,現用原材質引用，著色器轉譯,7,11,7,0
+Hidden_Village_Nature_Bank|.gs_translucency.016,group,ShaderNodeTree,現用原材質引用，著色器轉譯,7,11,7,0
+Hidden_Village_Nature_Bank|.gs_translucency.019,group,ShaderNodeTree,未由現用材質輸出連接,7,11,7,0
+Hidden_Village_Nature_Bank|.gs_translucency.020,group,ShaderNodeTree,現用原材質引用，著色器轉譯,7,11,7,0
+Hidden_Village_Nature_Bank|.gs_translucency.021,group,ShaderNodeTree,現用原材質引用，著色器轉譯,8,14,8,0
+Hidden_Village_Nature_Bank|.gs_translucency.022,group,ShaderNodeTree,現用原材質引用，著色器轉譯,7,11,7,0
+Hidden_Village_Nature_Bank|.gs_translucency.023,group,ShaderNodeTree,現用原材質引用，著色器轉譯,7,11,7,0
+Hidden_Village_Nature_Bank|.gs_translucency.025,group,ShaderNodeTree,未由現用材質輸出連接,7,11,7,0
+Hidden_Village_Nature_Bank|.gs_translucency.026,group,ShaderNodeTree,未由現用材質輸出連接,7,11,7,0
+Hidden_Village_Nature_Bank|.gs_translucency.027,group,ShaderNodeTree,未由現用材質輸出連接,9,15,9,0
+Hidden_Village_Nature_Bank|.gs_tropical_bark,material,ShaderNodeTree,未用備用材質,16,17,16,0
+Hidden_Village_Nature_Bank|.gs_tropical_leaves,material,ShaderNodeTree,未用備用材質,14,18,12,0
+Hidden_Village_Nature_Bank|.gs_type_a_weed_.001,material,ShaderNodeTree,未用備用材質,17,20,17,0
+Hidden_Village_Nature_Bank|.gs_type_e.001,material,ShaderNodeTree,未用備用材質,8,8,8,0
+Hidden_Village_Nature_Bank|.gs_type_f.002,material,ShaderNodeTree,未用備用材質,15,15,15,0
+Hidden_Village_Nature_Bank|.gs_weed,material,ShaderNodeTree,遊戲網格,21,25,21,0
+Hidden_Village_Nature_Bank|.gs_weed_leaf,material,ShaderNodeTree,未用備用材質,8,10,8,0
+Hidden_Village_Nature_Bank|.gs_wild_flower_white.001,material,ShaderNodeTree,遊戲網格,8,10,8,0
+Hidden_Village_Nature_Bank|GS Ground 02,material,ShaderNodeTree,未進材質表,12,11,10,0
+Hidden_Village_Nature_Bank|GS Ground 03,material,ShaderNodeTree,未進材質表,11,11,10,0
+Hidden_Village_Nature_Bank|GS Ground 04,material,ShaderNodeTree,未進材質表,11,11,10,0
+Hidden_Village_Nature_Bank|GS Ground 05,material,ShaderNodeTree,未進材質表,12,12,11,0
+Hidden_Village_Nature_Bank|GS Ground 06,material,ShaderNodeTree,未進材質表,11,11,10,0
+Hidden_Village_Nature_Bank|GS Ground 07,material,ShaderNodeTree,未進材質表,10,9,9,0
+Hidden_Village_Nature_Bank|GS Ground 10,material,ShaderNodeTree,未進材質表,10,9,8,0
+Hidden_Village_Nature_Bank|NV2 · Ortho 0,material,ShaderNodeTree,遊戲網格,3,3,3,0
+Hidden_Village_Nature_Bank|NV2 · Ortho 1,material,ShaderNodeTree,遊戲網格,3,3,3,0
+Hidden_Village_Nature_Bank|NV2 · Ortho 2,material,ShaderNodeTree,遊戲網格,3,3,3,0
+Hidden_Village_Trees_Bank|B3 bark old,material,ShaderNodeTree,舊框架材質,24,29,23,0
+Hidden_Village_Trees_Bank|B3 bark pine,material,ShaderNodeTree,遊戲網格,24,29,23,0
+Hidden_Village_Trees_Bank|B3 board plain,material,ShaderNodeTree,舊框架材質,5,3,3,0
+Hidden_Village_Trees_Bank|B3 green plain 1294,material,ShaderNodeTree,未用備用材質,13,12,11,0
+Hidden_Village_Trees_Bank|B3 green plain 1297,material,ShaderNodeTree,未用備用材質,13,12,11,0
+Hidden_Village_Trees_Bank|B3 green plain 1298,material,ShaderNodeTree,未用備用材質,13,12,11,0
+Hidden_Village_Trees_Bank|B3 green plain 1601,material,ShaderNodeTree,未用備用材質,13,12,11,0
+Hidden_Village_Trees_Bank|B3 green plain 1609,material,ShaderNodeTree,未用備用材質,13,12,11,0
+Hidden_Village_Trees_Bank|B3 green plain 1614,material,ShaderNodeTree,未用備用材質,13,12,11,0
+Hidden_Village_Trees_Bank|B3 green plain 1615,material,ShaderNodeTree,未用備用材質,13,12,11,0
+Hidden_Village_Trees_Bank|B3 green plain 1616,material,ShaderNodeTree,未用備用材質,13,12,11,0
+Hidden_Village_Trees_Bank|B3 green plain 1618,material,ShaderNodeTree,未用備用材質,13,12,11,0
+Hidden_Village_Trees_Bank|B3 green plain 1620,material,ShaderNodeTree,未用備用材質,13,12,11,0
+Hidden_Village_Trees_Bank|B3 green plain 1622,material,ShaderNodeTree,未用備用材質,13,12,11,0
+Hidden_Village_Trees_Bank|B3 green plain 1624,material,ShaderNodeTree,未用備用材質,13,12,11,0
+Hidden_Village_Trees_Bank|B3 green plain 1626,material,ShaderNodeTree,未用備用材質,13,12,11,0
+Hidden_Village_Trees_Bank|B3 green plain 1628,material,ShaderNodeTree,未用備用材質,13,12,11,0
+Hidden_Village_Trees_Bank|B3 green plain 1630,material,ShaderNodeTree,未用備用材質,13,12,11,0
+Hidden_Village_Trees_Bank|B3 green plain 1632,material,ShaderNodeTree,未用備用材質,13,12,11,0
+Hidden_Village_Trees_Bank|B3 green plain 553,material,ShaderNodeTree,未用備用材質,13,12,11,0
+Hidden_Village_Trees_Bank|B3 green plain 554,material,ShaderNodeTree,未用備用材質,13,12,11,0
+Hidden_Village_Trees_Bank|B3 green plain 556,material,ShaderNodeTree,未用備用材質,13,12,11,0
+Hidden_Village_Trees_Bank|B3 green plain 564,material,ShaderNodeTree,未用備用材質,13,12,11,0
+Hidden_Village_Trees_Bank|B3 leaf 0ba2972,material,ShaderNodeTree,遊戲網格,22,23,20,0
+Hidden_Village_Trees_Bank|B3 leaf 1257553,material,ShaderNodeTree,遊戲網格,24,24,20,0
+Hidden_Village_Trees_Bank|B3 leaf 27fc191,material,ShaderNodeTree,遊戲網格,22,23,20,0
+Hidden_Village_Trees_Bank|B3 leaf 45df50b,material,ShaderNodeTree,遊戲網格,22,23,20,0
+Hidden_Village_Trees_Bank|B3 leaf 6790209,material,ShaderNodeTree,遊戲網格,22,23,20,0
+Hidden_Village_Trees_Bank|B3 leaf 74ea515,material,ShaderNodeTree,遊戲網格,22,23,20,0
+Hidden_Village_Trees_Bank|B3 leaf 7e36460,material,ShaderNodeTree,遊戲網格,22,23,20,0
+Hidden_Village_Trees_Bank|B3 leaf a3d08ec,material,ShaderNodeTree,遊戲網格,22,23,20,0
+Hidden_Village_Trees_Bank|B3 leaf b2c0f99,material,ShaderNodeTree,遊戲網格,22,23,20,0
+Hidden_Village_Trees_Bank|B3 leaf f873188,material,ShaderNodeTree,遊戲網格,22,23,20,0
+Hidden_Village_Trees_Bank|B3 natlitter 4d82436,material,ShaderNodeTree,遊戲網格,10,9,8,0
+Hidden_Village_Trees_Bank|B3 natlitter 5d45d53,material,ShaderNodeTree,遊戲網格,7,5,5,0
+Hidden_Village_Trees_Bank|B3 natplant 0d7d85b,material,ShaderNodeTree,遊戲網格,13,12,11,0
+Hidden_Village_Trees_Bank|B3 natplant 2038339,material,ShaderNodeTree,遊戲網格,16,16,14,0
+Hidden_Village_Trees_Bank|B3 natplant 257a0fd,material,ShaderNodeTree,遊戲網格,13,12,11,0
+Hidden_Village_Trees_Bank|B3 natplant 324ada5,material,ShaderNodeTree,遊戲網格,16,16,14,0
+Hidden_Village_Trees_Bank|B3 natplant 4e43fc9,material,ShaderNodeTree,遊戲網格,16,16,14,0
+Hidden_Village_Trees_Bank|B3 natplant 67ce48a,material,ShaderNodeTree,遊戲網格,13,12,11,0
+Hidden_Village_Trees_Bank|B3 natplant a2a93f6,material,ShaderNodeTree,遊戲網格,13,12,11,0
+Hidden_Village_Trees_Bank|B3 natplant b4b759a,material,ShaderNodeTree,遊戲網格,16,16,14,0
+Hidden_Village_Trees_Bank|B3 natplant bc49937,material,ShaderNodeTree,遊戲網格,16,16,14,0
+Hidden_Village_Trees_Bank|B3 natplant d5c3a2f,material,ShaderNodeTree,遊戲網格,16,16,14,0
+Hidden_Village_Trees_Bank|B3 natplant ef06f3a,material,ShaderNodeTree,遊戲網格,16,16,14,0
+Hidden_Village_Trees_Bank|B3 natplant plain,material,ShaderNodeTree,遊戲網格,11,10,9,0
+Hidden_Village_Trees_Bank|B3 natrock 78d6587,material,ShaderNodeTree,遊戲網格,26,32,26,0
+Hidden_Village_Trees_Bank|B3 natrock cdfb4f7,material,ShaderNodeTree,未用備用材質,26,32,26,0
+Hidden_Village_Trees_Bank|B3 natrock dd9f5fe,material,ShaderNodeTree,遊戲網格,26,32,26,0
+Hidden_Village_Trees_Bank|B3 natrock ef06f3a,material,ShaderNodeTree,未用備用材質,29,36,29,0
+Hidden_Village_Trees_Bank|B3 petal plain 1619,material,ShaderNodeTree,未用備用材質,13,12,11,0
+Hidden_Village_Trees_Bank|B3 petal plain 1621,material,ShaderNodeTree,未用備用材質,13,12,11,0
+Hidden_Village_Trees_Bank|B3 petal plain 1623,material,ShaderNodeTree,未用備用材質,13,12,11,0
+Hidden_Village_Trees_Bank|B3 petal plain 1625,material,ShaderNodeTree,未用備用材質,13,12,11,0
+Hidden_Village_Trees_Bank|B3 petal plain 1627,material,ShaderNodeTree,未用備用材質,13,12,11,0
+Hidden_Village_Trees_Bank|B3 petal plain 1629,material,ShaderNodeTree,未用備用材質,13,12,11,0
+Hidden_Village_Trees_Bank|B3 petal plain 1631,material,ShaderNodeTree,未用備用材質,13,12,11,0
+Hidden_Village_Trees_Bank|B3 petal plain 1633,material,ShaderNodeTree,未用備用材質,13,12,11,0
+Hidden_Village_Trees_Bank|B3 rock plain 1291,material,ShaderNodeTree,遊戲網格,24,30,24,0
+Hidden_Village_Trees_Bank|B3 rock plain 1304,material,ShaderNodeTree,遊戲網格,24,30,24,0
+Hidden_Village_Trees_Bank|B3 rock plain 1305,material,ShaderNodeTree,遊戲網格,24,30,24,0
+Hidden_Village_Trees_Bank|B3 rock plain 1599,material,ShaderNodeTree,遊戲網格,24,30,24,0
+Hidden_Village_Trees_Bank|B3 rock plain 1612,material,ShaderNodeTree,遊戲網格,24,30,24,0
+Hidden_Village_Trees_Bank|B3 rock plain 1613,material,ShaderNodeTree,遊戲網格,24,30,24,0
+Hidden_Village_Trees_Bank|B3 rock plain 1617,material,ShaderNodeTree,遊戲網格,24,30,24,0
+Hidden_Village_Trees_Bank|B3 rock plain 1634,material,ShaderNodeTree,遊戲網格,24,30,24,0
+Hidden_Village_Trees_Bank|B3 wood old,material,ShaderNodeTree,遊戲網格,25,30,25,0
+Hidden_Village_Trees_Bank|B3 wood pine,material,ShaderNodeTree,遊戲網格,25,30,25,0
+Hidden_Village_Trees_Bank|B3 wood plum,material,ShaderNodeTree,遊戲網格,25,30,25,0
+Hidden_Village_Trees_Bank|B3 wood willow,material,ShaderNodeTree,遊戲網格,25,30,25,0
+Hidden_Village_Trees_Bank|B42 · fern · .gs_pl1_img.141,material,ShaderNodeTree,遊戲網格,14,17,14,0
+Hidden_Village_Trees_Bank|B42 · flower · .gs_pl1_img.149,material,ShaderNodeTree,遊戲網格,12,13,12,0
+Hidden_Village_Trees_Bank|B42 · flower · .gs_pl1_img.159,material,ShaderNodeTree,遊戲網格,12,13,12,0
+Hidden_Village_Trees_Bank|B42 · flower · pigment,material,ShaderNodeTree,遊戲網格,7,8,7,0
+Hidden_Village_Trees_Bank|B42 · grain · .gs_pl1_img.156,material,ShaderNodeTree,遊戲網格,10,10,10,0
+Hidden_Village_Trees_Bank|B42 · herb · .gs_pl1_img.002,material,ShaderNodeTree,遊戲網格,12,13,12,0
+Hidden_Village_Trees_Bank|B42 · herb · .gs_pl1_img.036,material,ShaderNodeTree,遊戲網格,12,13,12,0
+Hidden_Village_Trees_Bank|B42 · herb · .gs_pl1_img.050,material,ShaderNodeTree,遊戲網格,12,13,12,0
+Hidden_Village_Trees_Bank|B42 · herb · .gs_pl1_img.156,material,ShaderNodeTree,遊戲網格,12,13,12,0
+Hidden_Village_Trees_Bank|B42 · herb · .gs_pl1_img.203,material,ShaderNodeTree,遊戲網格,12,13,12,0
+Hidden_Village_Trees_Bank|B42 · herb · pigment,material,ShaderNodeTree,遊戲網格,7,8,7,0
+Hidden_Village_Trees_Bank|B42 · plume · .gs_pl1_img.156,material,ShaderNodeTree,遊戲網格,10,10,10,0
+Hidden_Village_Trees_Bank|B42 · reed · .gs_pl1_img.050,material,ShaderNodeTree,遊戲網格,10,10,10,0
+Hidden_Village_Trees_Bank|B42 · silver · .gs_pl1_img.156,material,ShaderNodeTree,遊戲網格,10,10,10,0

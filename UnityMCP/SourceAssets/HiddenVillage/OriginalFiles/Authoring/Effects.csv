@@ -1,0 +1,9 @@
+﻿名稱,來源 ID,點數,初始狀態,原材質,現況
+AW_EaveDrops,O0013,108,無雨，未觸發,A|Mat_Waterfall_AW_EaveDrops_Light,F1 的 Rainfall 可觸發 108 個簷滴來源，停雨後依母檔持續衰減
+B2_Drip_Drops,O0122,65,可觸發，依時序、位置與距離,A|Mat_Waterfall_B2_Drip_Drops_Light,以原始載入器核對粒子及來源位置
+B2_Waterfall_Spray,O0125,1352,可觸發，依時序、位置與距離,A|Mat_Waterfall_B2_Waterfall_Spray_Light,以原始載入器核對粒子及來源位置
+B2_Weir_Spray,O0126,1890,可觸發，依時序、位置與距離,A|Mat_Waterfall_B2_Weir_Spray_Light,以原始載入器核對粒子及來源位置
+Clock_Spray,O1058,243,可觸發，依時序、位置與距離,A|Mat_Waterfall_Clock_Spray_Light,以原始載入器核對粒子及來源位置
+Fountain_Spray,O1171,532,可觸發，依時序、位置與距離,A|Mat_Waterfall_Fountain_Spray_Light,以原始載入器核對粒子及來源位置
+Mill_Spray,O1436,243,可觸發，依時序、位置與距離,A|Mat_Waterfall_Mill_Spray_Light,以原始載入器核對粒子及來源位置
+Rain_Field,O1630,5400,無雨，未觸發,A|Mat_Waterfall_RainStreak,"F1 的 Rainfall 可觸發 5,400 個雨點來源，預設 0%"

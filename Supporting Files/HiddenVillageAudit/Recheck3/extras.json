@@ -1,0 +1,43 @@
+{
+ "names": {
+  "Tree": 59877,
+  "Flora": 133702,
+  "Arch_and_Rock": 63692
+ },
+ "cols": {
+  "B3_asset": 78978,
+  "B3_id": 78978,
+  "B3_range": 78978,
+  "instance_tint": 133658,
+  "B41_owner": 7825,
+  "B41_pigment": 13868,
+  "B41_span": 7825,
+  "B43_first": 5441,
+  "B43_host": 5441,
+  "B43_origin": 5441,
+  "B43J_first": 2058,
+  "B43J_host": 2058,
+  "B43J_source": 2058,
+  "B43K_first": 6050,
+  "B43K_host": 6050,
+  "B43K_id": 6050,
+  "B43K_source": 6050,
+  "B43C_first": 76,
+  "B43C_host": 76,
+  "B43C_source": 76,
+  "B43D_first": 75,
+  "B43D_host": 75,
+  "B43D_source": 75,
+  "B43E_first": 29,
+  "B43E_host": 29,
+  "B43E_source": 29,
+  "B43F_first": 61,
+  "B43F_host": 61,
+  "B43F_source": 61
+ },
+ "bad": {},
+ "nonwhite": {
+  "instance_tint": 133067,
+  "B41_pigment": 13868
+ }
+}

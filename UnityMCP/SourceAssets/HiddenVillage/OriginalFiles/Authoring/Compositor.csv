@@ -1,0 +1,30 @@
+﻿來源節點,輸出,目標節點,輸入
+Render Layers,Position,Separate XYZ,Vector
+Separate XYZ,Z,Map Range,Value
+Map Range,Result,Math,Value
+Render Layers,Image,Mix,A
+Render Layers,Normal,Bilateral Blur,Determinator
+Render Layers,WaterSurfaceB2,Mix.001,Factor
+Bilateral Blur,Image,Mix.001,B
+Render Layers,Mist,Math.001,Value
+Math.001,Value,Math,Value
+Render Layers,Depth,Map Range.001,Value
+Math,Value,Mix.002,A
+Map Range.001,Result,Mix.002,B
+Render Layers,Depth,Math.002,Value
+Math.002,Value,Math.003,Value
+Math.003,Value,Mix,Factor
+Render Layers,Image,Separate Color,Image
+Mix,Result,Set Alpha,Image
+Separate Color,Alpha,Set Alpha,Alpha
+Set Alpha,Image,Mix.001,A
+Set Alpha,Image,Bilateral Blur,Image
+Set Alpha,Image,Separate Color.001,Image
+Mix.001,Result,Set Alpha.001,Image
+Separate Color.001,Alpha,Set Alpha.001,Alpha
+Math,Value,Separate Color.002,Image
+Mix.002,Result,Set Alpha.002,Image
+Separate Color.002,Alpha,Set Alpha.002,Alpha
+Set Alpha.002,Image,Vector Math,Vector
+Vector Math,Value,Math.003,Value
+Set Alpha.001,Image,Group Output,Image

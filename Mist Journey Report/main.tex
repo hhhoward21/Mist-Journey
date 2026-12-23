@@ -1,0 +1,156 @@
+\documentclass[12pt,letterpaper]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{fontspec}
+\setmainfont{Times New Roman}
+\newfontfamily\zhfont{Microsoft JhengHei}
+\usepackage{setspace}
+\doublespacing
+\usepackage{fancyhdr}
+\usepackage[hidelinks]{hyperref}
+\usepackage{xurl}
+\usepackage{indentfirst}
+\setlength{\parindent}{0.5in}
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{MIST JOURNEY}
+\fancyhead[R]{\thepage}
+\renewcommand{\headrulewidth}{0pt}
+\setlength{\headheight}{15pt}
+\newcommand{\sectionpage}[1]{\clearpage\begin{center}\textbf{#1}\end{center}}
+\begin{document}
+\thispagestyle{fancy}
+\vspace*{1.6in}
+\begin{center}
+\textbf{Mist Journey: A 3D Role-Playing Game Inspired by National Chung Cheng University}
+
+\vspace{0.35in}
+[Author Name]
+
+National Chung Cheng University
+
+{\zhfont 程式設計(一)}
+
+[Instructor Name]
+
+[Submission Date]
+\end{center}
+
+\sectionpage{Abstract}
+Mist Journey is a third-person role-playing game set in a future inspired by National Chung Cheng University. The player follows Aaron Walter after he arrives in a transformed version of the campus ten thousand years in the future. With the help of a flying companion named Naiwa, Aaron speaks with villagers and searches for clues about returning to his own time.
+
+The project combines environmental modeling, character production, video editing, and interactive programming. Blender (Blender Foundation, n.d.) was used to develop and refine the scene, while Unity (Unity Technologies, n.d.) and C\# were used to integrate the world and implement interaction systems. The game includes movement, dialogue, a quest marker system, a map, teleportation points, saving, and scene based audio. The development process also involved repeated work on collision, water, vegetation, lighting, and performance. This report describes the production process, technical decisions, difficulties, and future plans for the project.
+
+\noindent\textit{Keywords} 3D RPG, Unity, Blender, game development, interactive narrative
+
+\sectionpage{Project Background and Motivation}
+The project began with an interest in turning a familiar university campus into an explorable game environment. National Chung Cheng University provided a recognizable spatial reference, including its lake, roads, bridges, and buildings. The design imagined how these places might change over ten thousand years. Familiar landmarks could remain recognizable while their surroundings became a fantasy village.
+
+The project also provided an opportunity to connect programming concepts with visible, interactive results. A game requires input handling, state changes, object movement, and information display. These topics can be demonstrated through a character moving through a scene, interacting with a villager, or loading a saved position.
+
+The main design goal was to create a playable exploration experience. The player should understand where to go, how to interact, and why each conversation matters. The initial scope focused on an opening sequence and a quest that introduces the village. Additional story chapters and activities remain future work.
+
+\sectionpage{Campus Reference and Early Scene Design}
+The first attempts focused on obtaining a three dimensional representation of the campus. BlenderGIS was explored for map imagery and elevation data. Compatibility problems interrupted this approach. OpenStreetMap building outlines were also used to create an early model. Missing height information and overlapping footprints made some buildings inaccurate.
+
+A further attempt examined available map views. The campus did not provide the complete three dimensional building data needed for the intended workflow at that time. The project therefore moved toward an illustrated oblique view based on satellite imagery. AI tools helped generate and refine reference images.
+
+Trying to extract individual objects from the broad image was difficult because many buildings occupied only a small area and hundreds of trees appeared in the view. The team of tools used in the process could not reliably recover consistent views of each object. This experience led to a more direct approach based on a ground reference and independently constructed scene elements.
+
+\sectionpage{Scene Construction in Blender}
+The ground image was prepared by removing buildings and vegetation from the reference image. Python scripts supported cutting, converting, stitching, and processing image transparency. The initial workflow tested whether improving individual tiles produced a meaningful improvement in the complete image. The difference was limited, so later work used a simpler process.
+
+Three.js was used during an early scene prototype. Building placement and environmental details were refined over many iterations. The scene initially accumulated buildings without a clear spatial pattern. A revised layout considered open areas, paths, and the relationship between structures. Small vegetation, rocks, and other objects helped fill selected spaces.
+
+Later work moved into Blender. The scene was refined in stages covering terrain and atmosphere, water, vegetation, and buildings. Water channels and sources were examined for plausibility. The Blender master scene and supporting resources were organized for Unity integration. External plant and material resources were used alongside original scene design (BD3D, n.d.; Blendkit, n.d.). Poly Haven (n.d.-a, n.d.-b, n.d.-c) supplied reference materials for cliffs, mud, and gravel.
+
+\sectionpage{Character Production}
+Character production began with visual reference images. Gemini and other image tools were used to explore appearance and generate views. Attempts to create a character directly in Blender produced results that did not meet the desired quality. Existing body geometry was then explored, with substantial effort required to separate clothing and repair missing geometry.
+
+Several image to 3D approaches were tested. Inconsistent front and side views caused problems with the placement of facial features and ears. The project later adopted a workflow using Charakuru as a reference and Tripo to generate models. The applicable terms depend on the account and input rights (Tripo AI, n.d.). Blender supported further adjustments. Motion references were selected through Mixamo (Adobe, n.d.).
+
+The final protagonist, Aaron Walter, uses a dark hoodie, trousers, shoes, and face covering. Reference views were prepared for the head and body. The model was adjusted, including changes to arm length. Nine village characters and the companion Naiwa were also prepared for use in the game. Large character files were reduced for Unity while original files were retained.
+
+\sectionpage{Opening Video Production}
+The opening video was developed separately from the interactive game systems. Google Flow was first tested with different prompts. A simplified MiniMax H3 workflow was also explored through Google Colab. These attempts did not produce the desired results.
+
+A later workflow used ComfyUI in Colab with a MiniMax H3 model. An existing open source Colab project provided a starting point. The workflow was adjusted to accept the reference images, and prompts were revised after reviewing generated clips. Multiple versions of individual shots were generated before selecting the final sequence.
+
+The selected clips were edited in Microsoft Clipchamp. ComfyUI (The ComfyUI Project, n.d.) provided the node based generation workflow. Video2X was tested for image enhancement, but the resulting file sizes were large, so it was not used for the final workflow. In Unity, the main menu uses a muted looping background video. A new game plays the opening sequence before a short black screen and the first dialogue. Loading an existing save returns the player to the saved progress.
+
+\sectionpage{Unity Interaction Systems}
+Unity integrates the scene, characters, interface, audio, and game logic. C\# scripts handle player input and the transitions between exploration, dialogue, menus, and companion control. The player moves with WASD and jumps with Space. Nearby interactions use F. The interface includes a backpack, a map, and a settings menu.
+
+Naiwa can be summoned using P. Companion control allows the player to guide the flying pet while Aaron remains stationary. The camera follows the controlled character. This mechanic provides a way to explore higher locations.
+
+The dialogue interface places Aaron on the right and other speakers on the left. The active speaker appears brighter. Text is revealed progressively, and Space can reveal the remaining text before advancing the conversation. The opening dialogue introduces the world. A tutorial then explains basic controls and companion interaction.
+
+\sectionpage{Dialogue, Maps, and Saving}
+The main quest asks the player to speak with village characters and search for clues about returning to the present. The villagers include a young villager, an elder, a middle aged villager, a peddler, an herbalist, a brewer, a mason, a water keeper, and the village chief. Their placement was planned around the functions of the surrounding locations.
+
+The quest interface identifies the current character to visit. After a conversation is completed, the next target can be marked on the map. A small map displays the area around the player, while the full map can be opened with M. Travel markers allow movement to designated locations.
+
+The save system includes automatic saving and three manual slots. Saved progress allows the player to continue without replaying the opening. Testing exposed cases where a saved position overlapped a tree or another obstacle, making spawn validation an important part of the integration work.
+
+\sectionpage{Environment, Water, and Audio}
+The Unity scene required adjustments to water geometry, terrain boundaries, and material appearance. Earlier water surfaces could appear above land or show visible seams. The intended treatment distinguished calm lakes, flowing channels, and falling water. Water interaction work included splashes and ripples when the player entered shallow water or landed in it.
+
+The fountain required additional work on the central jet, falling water, impact splashes, and ripples. Grass and soil transitions were also revised to reduce abrupt boundaries. Lighting and shadow settings were adjusted after dark materials and visible shadow patterns appeared in some areas.
+
+Background music was generated using Google Flow Music with a Google AI Pro subscription (Google, n.d.). Tracks were assigned to scenes, with random selection among suitable tracks. Music fades before switching, followed by a short quiet interval. Additional sounds include footsteps, landing, interface clicks, wing movement, and water. Several water effects came from Freesound, including stream, splash, waterfall, and shallow water footsteps (Freesound, n.d.-a, n.d.-b, n.d.-c, n.d.-d).
+
+\sectionpage{Performance and Development Challenges}
+Large scenes created challenges in rendering, loading, and collision. Some regions contained dense vegetation and detailed models. Reducing geometry could improve performance, but aggressive reduction damaged the appearance of leaves and flowers. The project therefore used a target of 30 frames per second while considering the visual effects of each change.
+
+Other problems included camera obstruction, uneven ground, and objects that could trap the player. Collision handling, step height, and camera avoidance were revised. Water surfaces and grass boundaries required repeated inspection across the world. Shader compilation could also interrupt editing, and the editor experienced a graphics device reset.
+
+AI assistance accelerated some tasks but introduced a practical limit. Repeated generation and long sessions consumed available usage allowances. Dividing the work into stages and performing routine operations manually helped manage this constraint. The available records do not establish a universal frame rate across all hardware.
+
+\sectionpage{Individual Work and Future Directions}
+This project was developed individually. The author was responsible for planning the game, selecting reference materials, directing AI assisted production, reviewing outputs, integrating assets, and refining the Unity project. The work included scene design, character preparation, video editing, interface design, programming, and testing. External tools and resources supported these tasks.
+
+The current scope centers on the opening and the first village quest. Future development could extend the story beyond the initial search for clues. More villagers, side quests, hidden details, and additional companion interactions could make exploration more varied. Puzzle solving and item collection are possible additions.
+
+Further work should continue to examine performance on different computers and improve scene transitions, collision reliability, and visual consistency. A public repository is planned. It should include the code, project instructions, and resources that can legally be redistributed. Third party assets with restrictions should be documented through their source pages.
+
+\sectionpage{References}
+\begingroup
+\setlength{\parindent}{-0.5in}
+\setlength{\leftskip}{0.5in}
+\noindent Adobe. (n.d.). \textit{Mixamo FAQ}. \url{https://helpx.adobe.com/creative-cloud/faq/mixamo-faq.html}
+
+\noindent BD3D. (n.d.). \textit{Plant Library}. \url{https://bd3d.gumroad.com/l/plant-library}
+
+\noindent Blender Foundation. (n.d.). \textit{Blender}. \url{https://www.blender.org/}
+
+\noindent Blendkit. (n.d.). \textit{Licenses}. \url{https://www.blendkit.com/docs/licenses/}
+
+\noindent Freesound. (n.d.-d). \textit{Stream river water up close}. \url{https://freesound.org/s/433589/}
+
+\noindent Freesound. (n.d.-a). \textit{Big water splash}. \url{https://freesound.org/s/442773/}
+
+\noindent Freesound. (n.d.-c). \textit{Waterfall 10 sec}. \url{https://freesound.org/s/444245/}
+
+\noindent Freesound. (n.d.-b). \textit{Splashing footsteps shallow water}. \url{https://freesound.org/s/861369/}
+
+\noindent Google. (n.d.). \textit{Get started with Google Flow Music}. \url{https://support.google.com/flow/answer/17083868}
+
+\clearpage
+\begin{center}\textbf{References (continued)}\end{center}
+
+\noindent Poly Haven. (n.d.-a). \textit{Brown Mud 03}. \url{https://polyhaven.com/a/brown_mud_03}
+
+\noindent Poly Haven. (n.d.-b). \textit{Cliff Side}. \url{https://polyhaven.com/a/cliff_side}
+
+\noindent Poly Haven. (n.d.-c). \textit{Gravel Floor}. \url{https://polyhaven.com/a/gravel_floor}
+
+\noindent Poly Haven. (n.d.-d). \textit{License}. \url{https://polyhaven.com/license}
+
+\noindent The ComfyUI Project. (n.d.). \textit{ComfyUI}. \url{https://github.com/Comfy-Org/ComfyUI}
+
+\noindent Tripo AI. (n.d.). \textit{Terms of service}. \url{https://www.tripo3d.ai/terms}
+
+\noindent Unity Technologies. (n.d.). \textit{Unity}. \url{https://unity.com/}
+
+\endgroup
+\end{document}
+

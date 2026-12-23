@@ -1,0 +1,30 @@
+UnityMCP/Library/
+UnityMCP/Logs/
+UnityMCP/Builds/
+UnityMCP/UserSettings/
+**/node_modules/
+*.csproj
+*.sln
+*.slnx
+*.aux
+*.log
+*.out
+proof/
+**/Validation/
+**/Compare/
+**/Screenshots/
+**/screenshots/
+*Scene_Light.zip
+*Unity_Live_Validation.zip
+Supporting Files/.mist-journey-build/
+Supporting Files/.mist-journey-stage/
+Supporting Files/work/clip*/
+Supporting Files/work/**/*.png
+Supporting Files/work/**/*.jpg
+Supporting Files/work/**/*.jpeg
+Source and Exports/*.png
+Source and Exports/*.jpg
+Source and Exports/*.jpeg
+!Source and Exports/Gemini_Generated_Image_biqmfbiqmfbiqmfb.png
+!Source and Exports/Gemini_Generated_Image_1xmffg1xmffg1xmf.jpeg
+*.pdf
