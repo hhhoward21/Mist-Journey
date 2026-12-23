@@ -1,6 +1,6 @@
 # Mist Journey
 
-Unity RPG project and supporting course materials.
+Unity RPG project and Windows game release.
 
 ## Play on Windows
 
@@ -13,8 +13,6 @@ Install Git LFS, then run `git lfs install` and `git lfs pull` after cloning. Op
 ## Contents
 
 - `MistJourney-Unity/` — Unity project, source assets and world payload.
-- `Mist Journey Report/` — report source.
-- `Mist Journey Slides/` — presentation.
 - `Mist Journey Asset Sources/` — asset inventories.
 - `Source and Exports/` — supplied source files, media and exports.
 - `Supporting Files/` — additional project work and audit files.
